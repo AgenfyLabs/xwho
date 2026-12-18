@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1146492710582308864",
+  "handle": "0xSunNFT",
+  "display_name": "0xSun",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "链上数据",
+    "代币化股票",
+    "AI 编程"
+  ],
+  "summary": "分析链上资产的定价机制，也记录用 Cursor 搭建代币数据面板和合约异动监控工具的过程。",
+  "verified_works": [
+    {
+      "title": "代币化股票与链上交易对",
+      "description": "以流动性池中的资产配对为例，拆解链上买入如何影响代币化股票的价格。",
+      "url": "https://x.com/0xSunNFT/status/2095174742450081805"
+    },
+    {
+      "title": "用 Cursor 做两款行情工具",
+      "description": "记录代币数据面板和合约异动监控的开发过程，涉及价格、成交量和持仓量。",
+      "url": "https://x.com/0xSunNFT/status/1979890047261516279"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 210837,
+    "as_of": "2026-12-18T18:36:14+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/0xSunNFT"
+  ],
+  "service_board": null
+}

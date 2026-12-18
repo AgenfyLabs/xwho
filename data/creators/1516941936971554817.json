@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1516941936971554817",
+  "handle": "wolfyxbt",
+  "display_name": "杀破狼 WolfyXBT",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "比特币",
+    "科普视频",
+    "数据可视化"
+  ],
+  "summary": "用短视频和可视化图解介绍比特币的运作过程，也整理交易平台安全事件的经过。",
+  "verified_works": [
+    {
+      "title": "比特币的生命周期",
+      "description": "以三分钟科普视频介绍比特币的生命周期。",
+      "url": "https://x.com/wolfyxbt/status/2113961192515600727"
+    },
+    {
+      "title": "币安安全事件可视化",
+      "description": "用可视化视频复盘币安安全事件，按时间梳理作者对事件的分析。",
+      "url": "https://x.com/wolfyxbt/status/2116398680567930954"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 860774,
+    "as_of": "2026-12-18T18:36:02+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/wolfyxbt"
+  ],
+  "service_board": null
+}

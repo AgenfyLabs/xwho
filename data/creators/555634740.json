@@ -1,0 +1,39 @@
+{
+  "x_user_id": "555634740",
+  "handle": "PhyrexNi",
+  "display_name": "Phyrex",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "比特币",
+    "宏观经济",
+    "市场流动性"
+  ],
+  "summary": "从美联储利率、市场流动性和链上数据出发，分析比特币市场的周期变化。",
+  "verified_works": [
+    {
+      "title": "如何区分比特币反弹与趋势反转",
+      "description": "从利率环境和流动性入手，说明作者判断比特币价格趋势的依据。",
+      "url": "https://x.com/PhyrexNi/status/2131647309448708363"
+    },
+    {
+      "title": "宏观周报中的关税与利率预期",
+      "description": "梳理关税政策、美联储降息预期和科技股走势与比特币市场的关联。",
+      "url": "https://x.com/PhyrexNi/status/1908464956003258863"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 410718,
+    "as_of": "2026-12-18T18:35:57+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/PhyrexNi",
+    "https://x.com/PhyrexNi/status/1522878816384913408"
+  ],
+  "service_board": null
+}

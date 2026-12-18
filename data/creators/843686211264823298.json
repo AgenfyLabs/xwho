@@ -1,0 +1,41 @@
+{
+  "x_user_id": "843686211264823298",
+  "handle": "bitfish",
+  "display_name": "神鱼 DiscusFish",
+  "vertical": "crypto",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "F2Pool",
+    "Cobo",
+    "钱包安全"
+  ],
+  "summary": "鱼池 F2Pool 和 Cobo 联合创始人。通过具体的链上交易讲解钱包授权、私钥生成和资产保管风险。",
+  "verified_works": [
+    {
+      "title": "一笔待确认转账背后的授权风险",
+      "description": "跟踪链上转账的确认状态，说明未撤销的 EIP-7702 委托可能带来什么风险。",
+      "url": "https://x.com/bitfish/status/2115940855408451588"
+    },
+    {
+      "title": "私钥生成为什么需要随机性",
+      "description": "从一宗比特币转移事件切入，解释随机数质量与私钥安全的关系。",
+      "url": "https://x.com/bitfish/status/1978777577469640947"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 227332,
+    "as_of": "2026-12-18T18:36:09+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/bitfish",
+    "https://www.cobo.com/zh/about"
+  ],
+  "service_board": null
+}

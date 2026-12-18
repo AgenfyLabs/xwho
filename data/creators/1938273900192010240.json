@@ -1,0 +1,30 @@
+{
+  "x_user_id": "1938273900192010240",
+  "handle": "tangsanzangbtc",
+  "display_name": "比特唐三藏",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "华语加密社区",
+    "人物图鉴",
+    "XHunt"
+  ],
+  "summary": "整理华语加密社区的人物资料，在 XHunt 的排名基础上，为读者标注每位创作者的账号、项目和关注方向。",
+  "verified_works": [
+    {
+      "title": "华语区币圈影响力人物图鉴·第一期",
+      "description": "按 2026 年 12 月 17 日的 XHunt 华语区榜单，整理前 20 位账号的中文介绍和对照图。",
+      "url": "https://x.com/tangsanzangbtc/status/2133504476040286269"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/tangsanzangbtc"
+  ],
+  "service_board": null
+}
