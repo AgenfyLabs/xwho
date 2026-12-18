@@ -1,0 +1,30 @@
+{
+  "x_user_id": "1111120621713260544",
+  "handle": "Haiteng_okx",
+  "display_name": "海腾",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "交易平台",
+    "安全工程",
+    "自动化测试"
+  ],
+  "summary": "记录交易平台安全团队如何把 AI 用在日常测试和基础设施问题反馈中。",
+  "verified_works": [
+    {
+      "title": "OKX 安全团队的自动化测试记录",
+      "description": "回顾团队引入 AI 辅助安全测试的过程，以及向基础设施供应商报告问题的经历。",
+      "url": "https://x.com/Haiteng_okx/status/2117251488942805211"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/Haiteng_okx"
+  ],
+  "service_board": null
+}

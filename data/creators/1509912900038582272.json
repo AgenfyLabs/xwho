@@ -1,0 +1,30 @@
+{
+  "x_user_id": "1509912900038582272",
+  "handle": "EnHeng456",
+  "display_name": "EnHeng嗯哼.Ai",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "比特币",
+    "早期挖矿",
+    "地址分析"
+  ],
+  "summary": "核对早期比特币区块和钱包标签，解释链上记录能证明什么、哪些身份判断仍是推测。",
+  "verified_works": [
+    {
+      "title": "Patoshi 标签能证明地址归属吗",
+      "description": "从一笔早期挖矿奖励出发，区分区块特征、分析平台的地址标签和持有人身份证据。",
+      "url": "https://x.com/EnHeng456/status/2129164028908077211"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/EnHeng456"
+  ],
+  "service_board": null
+}

@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1365107025772875778",
+  "handle": "GuHype",
+  "display_name": "孤鹤.hl",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "Hyperliquid",
+    "链上应用",
+    "价格发现"
+  ],
+  "summary": "分析 Hyperliquid 上的应用如何把交易价格和智能合约连接起来。",
+  "verified_works": [
+    {
+      "title": "从 Papertrade 看两套执行环境的分工",
+      "description": "用 Papertrade 讨论 HyperCore 的价格发现和 HyperEVM 的可编程能力如何在一个应用中配合。",
+      "url": "https://x.com/GuHype/status/2120839707122905551"
+    },
+    {
+      "title": "链上预测市场里的信息差",
+      "description": "讨论参与者掌握的信息、概率判断和时间差异，以及代币设计如何改变不同参与方的激励。",
+      "url": "https://x.com/GuHype/status/2122949596989243597"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/GuHype"
+  ],
+  "service_board": null
+}

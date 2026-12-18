@@ -1,0 +1,30 @@
+{
+  "x_user_id": "1818492328891604992",
+  "handle": "Mercy_okx",
+  "display_name": "梅西Mercy",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "身份核验",
+    "防骗指南",
+    "账户安全"
+  ],
+  "summary": "用截图说明怎样核实自称平台工作人员的账号，分别整理手机端和网页端的查验方法。",
+  "verified_works": [
+    {
+      "title": "怎样查验 OKX 官方渠道",
+      "description": "列出应用内安全设置和官网的验证入口，用具体场景说明如何核对对方提供的渠道信息。",
+      "url": "https://x.com/Mercy_okx/status/2129964331576217991"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/Mercy_okx"
+  ],
+  "service_board": null
+}

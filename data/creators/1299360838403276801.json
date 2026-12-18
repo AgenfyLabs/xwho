@@ -1,0 +1,30 @@
+{
+  "x_user_id": "1299360838403276801",
+  "handle": "keyahayek",
+  "display_name": "Kay Capital",
+  "vertical": "finance",
+  "role_tags": [],
+  "sub_tags": [
+    "酒店业",
+    "商业地产",
+    "行业观察"
+  ],
+  "summary": "从酒店业主和地产开发商的角度，分析酒店扩张背后的商业动机。",
+  "verified_works": [
+    {
+      "title": "地产开发为什么需要酒店",
+      "description": "结合酒店预订应用的变化，回顾国内酒店扩张期的开发模式，讨论酒店为新区和地产项目引流的作用。",
+      "url": "https://x.com/keyahayek/status/2130634390900482391"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/keyahayek"
+  ],
+  "service_board": null
+}

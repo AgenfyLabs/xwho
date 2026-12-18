@@ -1,0 +1,30 @@
+{
+  "x_user_id": "1499656309565657089",
+  "handle": "EmberCN",
+  "display_name": "余烬",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "链上追踪",
+    "以太坊",
+    "地址分析"
+  ],
+  "summary": "追踪链上大额资金流向，用交易时间、兑换数量和成交均价还原同一组地址的连续操作。",
+  "verified_works": [
+    {
+      "title": "7 Siblings 的两次 ETH 兑换",
+      "description": "按先后顺序列出两笔买入记录，对照每次的资金用量和价格，再汇总买入数量。",
+      "url": "https://x.com/EmberCN/status/2121413894350819451"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/EmberCN"
+  ],
+  "service_board": null
+}

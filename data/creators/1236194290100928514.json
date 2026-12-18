@@ -1,0 +1,30 @@
+{
+  "x_user_id": "1236194290100928514",
+  "handle": "hexiecs",
+  "display_name": "冷静冷静再冷静",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "链上产品",
+    "发行机制",
+    "版本解读"
+  ],
+  "summary": "跟踪链上发行工具的版本变化，关注交易费用如何分配以及项目方能配置哪些参数。",
+  "verified_works": [
+    {
+      "title": "GANG V3 的费用分配变化",
+      "description": "梳理新版对交易税和分红地址的支持，讨论这项变化对项目收入来源的影响。",
+      "url": "https://x.com/hexiecs/status/2115226554246861311"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/hexiecs"
+  ],
+  "service_board": null
+}

@@ -1,0 +1,30 @@
+{
+  "x_user_id": "1456122941192605705",
+  "handle": "0xAA_Science",
+  "display_name": "0xAA",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "钱包安全",
+    "开发工具",
+    "日志隐私"
+  ],
+  "summary": "从钱包失窃案例入手，排查开发工具的会话日志中可能留有哪些敏感信息。",
+  "verified_works": [
+    {
+      "title": "从钱包失窃排查 AI 工具的会话日志",
+      "description": "复盘一起私钥泄露事件，将工具读取的文件和命令输出列为排查线索，保留对泄露路径的疑问。",
+      "url": "https://x.com/0xAA_Science/status/2126966729406607698"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/0xAA_Science"
+  ],
+  "service_board": null
+}

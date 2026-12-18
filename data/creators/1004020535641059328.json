@@ -1,0 +1,30 @@
+{
+  "x_user_id": "1004020535641059328",
+  "handle": "Ice_Frog666666",
+  "display_name": "冰蛙",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "模型服务",
+    "API",
+    "行业观察"
+  ],
+  "summary": "从开发者使用的编程工具往上追溯，梳理模型服务中间商的业务分工。",
+  "verified_works": [
+    {
+      "title": "AI 中转站的上下游",
+      "description": "把上游资源、平台运维、支付分销和下游开发工具放在一起，说明各环节承担的工作。",
+      "url": "https://x.com/Ice_Frog666666/status/2046531239964967188"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/Ice_Frog666666"
+  ],
+  "service_board": null
+}
