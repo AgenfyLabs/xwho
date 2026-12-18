@@ -1,0 +1,30 @@
+{
+  "x_user_id": "1300621581652119552",
+  "handle": "yayabinance",
+  "display_name": "丫丫",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "市场机制",
+    "价格发现",
+    "跨市场观察"
+  ],
+  "summary": "用交易时段不同的市场做对照，解释价格怎样随新消息而变化。",
+  "verified_works": [
+    {
+      "title": "周末消息怎样影响价格发现",
+      "description": "以英伟达相关消息为例，对照美股休市期间的合约交易和开盘时可能出现的价格跳空。",
+      "url": "https://x.com/yayabinance/status/2119678304433381626"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/yayabinance"
+  ],
+  "service_board": null
+}

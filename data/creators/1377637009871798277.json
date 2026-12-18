@@ -1,0 +1,30 @@
+{
+  "x_user_id": "1377637009871798277",
+  "handle": "Super4DeFi",
+  "display_name": "benmo.eth",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "比特币",
+    "社区治理",
+    "扩容争议"
+  ],
+  "summary": "用比特币社区过去的分歧作参照，讨论参与者怎样就技术路线达成共识。",
+  "verified_works": [
+    {
+      "title": "从区块大小之争看社区共识",
+      "description": "回顾比特币扩容争议，比较内部发展路线分歧与共同应对外部风险时形成共识的难度。",
+      "url": "https://x.com/Super4DeFi/status/2129137128525508707"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/Super4DeFi"
+  ],
+  "service_board": null
+}

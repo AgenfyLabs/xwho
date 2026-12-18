@@ -1,0 +1,30 @@
+{
+  "x_user_id": "1394175945532055554",
+  "handle": "yueya_eth",
+  "display_name": "Yueya",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "钱包安全",
+    "链上转账",
+    "防骗清单"
+  ],
+  "summary": "把链上转账容易出错的环节整理成检查清单，尤其关注相似地址造成的误转。",
+  "verified_works": [
+    {
+      "title": "链上转账前的检查清单",
+      "description": "解释转账记录中为什么会出现首尾相似的地址，列出核对完整地址和小额试转等个人习惯。",
+      "url": "https://x.com/yueya_eth/status/2123972429374738583"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/yueya_eth"
+  ],
+  "service_board": null
+}

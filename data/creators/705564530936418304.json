@@ -1,0 +1,30 @@
+{
+  "x_user_id": "705564530936418304",
+  "handle": "thankUcrypto",
+  "display_name": "allincrypto 熬鹰资本",
+  "vertical": "finance",
+  "role_tags": [],
+  "sub_tags": [
+    "交易复盘",
+    "风险管理",
+    "美股"
+  ],
+  "summary": "记录个人交易的判断过程，区分下单前的假设和事后可以复核的退出条件。",
+  "verified_works": [
+    {
+      "title": "一次英伟达交易的决策复盘",
+      "description": "回看从形成想法到调整持仓的时间差，梳理当时关注的事件和预先设定的退出条件。",
+      "url": "https://x.com/thankUcrypto/status/2125155429512855651"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/thankUcrypto"
+  ],
+  "service_board": null
+}

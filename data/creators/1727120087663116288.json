@@ -1,0 +1,30 @@
+{
+  "x_user_id": "1727120087663116288",
+  "handle": "xiejiayinBitget",
+  "display_name": "谢家印",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "证券托管",
+    "资产上链",
+    "交易平台"
+  ],
+  "summary": "从加密平台的视角梳理股票发行与流通过程，关注配售、托管和过户之间的衔接。",
+  "verified_works": [
+    {
+      "title": "加密平台接入美股发行的难点",
+      "description": "以热门公司的上市预期为切入点，逐项讨论投行配售、监管要求、合格托管、过户及锁定期。",
+      "url": "https://x.com/xiejiayinBitget/status/2123473132124320142"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/xiejiayinBitget"
+  ],
+  "service_board": null
+}

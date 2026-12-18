@@ -1,0 +1,30 @@
+{
+  "x_user_id": "635682749",
+  "handle": "suji_yan",
+  "display_name": "Suji Yan",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "以太坊",
+    "开发者社区",
+    "活动组织"
+  ],
+  "summary": "从组织者的角度回顾以太坊社区活动，分享首届 ETH Shanghai 的筹办经验。",
+  "verified_works": [
+    {
+      "title": "首届 ETH Shanghai 筹办图解",
+      "description": "用一组图片回顾团队在 2022 年筹办首届 ETH Shanghai 时的工作思路。",
+      "url": "https://x.com/suji_yan/status/2111121764625580463"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/suji_yan"
+  ],
+  "service_board": null
+}

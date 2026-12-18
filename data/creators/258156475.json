@@ -1,0 +1,31 @@
+{
+  "x_user_id": "258156475",
+  "handle": "ohyishi",
+  "display_name": "Yishi",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "硬件钱包",
+    "DIY",
+    "数字资产安全"
+  ],
+  "summary": "从零件采购、组装和成本入手，讨论自制硬件钱包需要解决的信任问题。",
+  "verified_works": [
+    {
+      "title": "DIY Wallet 硬件钱包自制项目",
+      "description": "从是否信任厂商、零件去哪里找和怎样组装等问题出发，介绍自己整理的硬件钱包项目和演示视频。",
+      "url": "https://x.com/ohyishi/status/2114384644661776408"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/ohyishi",
+    "https://x.com/ohyishi/status/2118728536194441461"
+  ],
+  "service_board": null
+}

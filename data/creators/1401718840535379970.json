@@ -1,0 +1,30 @@
+{
+  "x_user_id": "1401718840535379970",
+  "handle": "hellosuoha",
+  "display_name": "梭教授说",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "市场晨报",
+    "比特币",
+    "美股"
+  ],
+  "summary": "用《梭哈晨报》对照美股和加密市场的波动，分项记录不同资产的市场表现。",
+  "verified_works": [
+    {
+      "title": "11 月 12 日《梭哈晨报》",
+      "description": "比较两个市场的交易活跃度，分别记录比特币、以太坊和 Solana 的当日观察。",
+      "url": "https://x.com/hellosuoha/status/2120701632182915450"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/hellosuoha"
+  ],
+  "service_board": null
+}

@@ -1,0 +1,30 @@
+{
+  "x_user_id": "900935123968737281",
+  "handle": "hebi555",
+  "display_name": "何币",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "预测市场",
+    "平台规则",
+    "用户留存"
+  ],
+  "summary": "关注预测市场的判定规则，比较不同平台处理争议的方式及其对用户信任的影响。",
+  "verified_works": [
+    {
+      "title": "Kalshi 和 Polymarket 的用户体验比较",
+      "description": "对照两家平台的用户增长情况，记录自己对争议判定和用户留存的看法。",
+      "url": "https://x.com/hebi555/status/2130469722743603632"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/hebi555"
+  ],
+  "service_board": null
+}

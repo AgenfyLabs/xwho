@@ -1,0 +1,30 @@
+{
+  "x_user_id": "1535225423658770434",
+  "handle": "maid_crypto",
+  "display_name": "CryptoMaid 加密女仆",
+  "vertical": "finance",
+  "role_tags": [],
+  "sub_tags": [
+    "招股书",
+    "限售期",
+    "美股"
+  ],
+  "summary": "对照招股书和交易日历，按北京时间梳理限售股解禁前后的不同交易时段。",
+  "verified_works": [
+    {
+      "title": "限售期结束后，股票何时可以交易",
+      "description": "以 SPCX 为例，把美东收盘、锁定期结束、盘前交易与常规开盘依次换算为北京时间。",
+      "url": "https://x.com/maid_crypto/status/2130281173029146646"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/maid_crypto"
+  ],
+  "service_board": null
+}

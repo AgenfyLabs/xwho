@@ -1,0 +1,30 @@
+{
+  "x_user_id": "1372876871990272000",
+  "handle": "KuiGas",
+  "display_name": "丰密",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "人物访谈",
+    "交易平台",
+    "现实资产上链"
+  ],
+  "summary": "写加密行业的现场见闻，记录与交易平台经营者讨论产品和合规问题的细节。",
+  "verified_works": [
+    {
+      "title": "与徐明星同桌的交流笔记",
+      "description": "整理在 OKX 活动期间与徐明星的谈话，涉及产品设计、现实资产上链和合规。",
+      "url": "https://x.com/KuiGas/status/2108829459940090259"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/KuiGas"
+  ],
+  "service_board": null
+}
