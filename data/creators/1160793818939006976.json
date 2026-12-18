@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1160793818939006976",
+  "handle": "Cryptosis9_OKX",
+  "display_name": "九妹 OKX",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "OKX",
+    "团队管理",
+    "用户反馈"
+  ],
+  "summary": "在 OKX 从事业务工作，记录如何培养团队成员、处理外部反馈，以及产品决策给一线工作带来的影响。",
+  "verified_works": [
+    {
+      "title": "在 OKX 带团队的经验回顾",
+      "description": "写自己如何把工作方法和判断经验传给同事，以及面对质疑时如何听取反馈。",
+      "url": "https://x.com/Cryptosis9_OKX/status/2127950840510210248"
+    },
+    {
+      "title": "从一次产品讨论谈平台取舍",
+      "description": "回忆团队讨论高息产品时，为什么把标准化产品的基础体验放在前面。",
+      "url": "https://x.com/Cryptosis9_OKX/status/1976828757412622729"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 152513,
+    "as_of": "2026-12-18T18:36:13+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/Cryptosis9_OKX"
+  ],
+  "service_board": null
+}

@@ -1,0 +1,41 @@
+{
+  "x_user_id": "825183199198212096",
+  "handle": "Bitwux",
+  "display_name": "BITWU",
+  "vertical": "crypto",
+  "role_tags": [
+    "investor",
+    "researcher"
+  ],
+  "sub_tags": [
+    "AI Agent",
+    "加密支付",
+    "稳定币"
+  ],
+  "summary": "关注 AI 智能体与加密网络的结合，也从银行存款和美债需求的角度分析稳定币。",
+  "verified_works": [
+    {
+      "title": "智能体如何参与互联网交易",
+      "description": "围绕 Web 4.0，讨论 AI 智能体自主读写、持有资产和交易的设想。",
+      "url": "https://x.com/Bitwux/status/2024766895216558121"
+    },
+    {
+      "title": "稳定币与美债需求",
+      "description": "从银行存款流向稳定币的假设出发，讨论稳定币发行可能怎样影响美债需求。",
+      "url": "https://x.com/Bitwux/status/1927987532844912784"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 392660,
+    "as_of": "2026-12-18T18:36:13+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/Bitwux"
+  ],
+  "service_board": null
+}

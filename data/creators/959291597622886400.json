@@ -1,0 +1,38 @@
+{
+  "x_user_id": "959291597622886400",
+  "handle": "haze0x",
+  "display_name": "Haze",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "GMGN",
+    "链上工具",
+    "前端性能"
+  ],
+  "summary": "参与 GMGN 的链上工具开发，分享网页版性能优化、交易节点部署和产品测试记录。",
+  "verified_works": [
+    {
+      "title": "GMGN 网页版性能优化记录",
+      "description": "分别讨论成交推送、曲线进度、新池和新币的加载表现，以及浏览器插件的影响。",
+      "url": "https://x.com/haze0x/status/2125436401168830747"
+    },
+    {
+      "title": "GMGN 的节点与服务器部署",
+      "description": "介绍分布式服务器、Solana 验证节点和自建 RPC 节点在产品中的作用。",
+      "url": "https://x.com/haze0x/status/1897208914053374265"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 139910,
+    "as_of": "2026-12-18T18:36:19+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/haze0x"
+  ],
+  "service_board": null
+}

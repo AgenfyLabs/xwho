@@ -1,0 +1,42 @@
+{
+  "x_user_id": "902926941413453824",
+  "handle": "cz_binance",
+  "display_name": "赵长鹏 CZ",
+  "vertical": "crypto",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "币安",
+    "储备金证明",
+    "量子安全"
+  ],
+  "summary": "币安联合创始人。提出用默克尔树公开验证交易所储备，也讨论过量子计算对区块链安全的影响。",
+  "verified_works": [
+    {
+      "title": "交易所如何证明持有储备金",
+      "description": "提出用默克尔树验证交易所储备，并说明币安当时的公开计划。",
+      "url": "https://x.com/cz_binance/status/1590055819416330240"
+    },
+    {
+      "title": "量子计算与加密资产安全",
+      "description": "从协议升级的角度讨论采用抗量子算法时的实施难点。",
+      "url": "https://x.com/cz_binance/status/2038957571667825124"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 12900059,
+    "as_of": "2026-12-18T18:35:00+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/cz_binance",
+    "https://x.com/cz_binance/status/2132822716130677042",
+    "https://www.binance.com/zh-CN/about"
+  ],
+  "service_board": null
+}

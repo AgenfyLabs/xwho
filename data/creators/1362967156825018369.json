@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1362967156825018369",
+  "handle": "BroLeon",
+  "display_name": "土澳大狮兄 BroLeon",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "项目访谈",
+    "社会工程学",
+    "平台安全"
+  ],
+  "summary": "整理加密项目团队的访谈笔记，也从公开披露中还原交易平台遇到的安全事件。",
+  "verified_works": [
+    {
+      "title": "与 Aster 团队交流后的笔记",
+      "description": "整理听完演讲后与 Leonard 的交流，记录外界关注如何影响项目团队。",
+      "url": "https://x.com/BroLeon/status/1985711849208496557"
+    },
+    {
+      "title": "招聘骗局如何演变为平台安全事件",
+      "description": "根据币安披露的信息，梳理虚假面试和下载面试作业带来的设备安全风险。",
+      "url": "https://x.com/BroLeon/status/2117640619871158464"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 108363,
+    "as_of": "2026-12-18T18:36:20+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/BroLeon"
+  ],
+  "service_board": null
+}

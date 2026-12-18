@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1427931875935330310",
+  "handle": "sisibinance",
+  "display_name": "sisi",
+  "vertical": "crypto",
+  "role_tags": [],
+  "sub_tags": [
+    "币安",
+    "社区运营",
+    "账户安全"
+  ],
+  "summary": "参与币安中文社区活动和学习营的组织工作，也面向普通用户分享浏览器和账户安全习惯。",
+  "verified_works": [
+    {
+      "title": "使用去中心化应用时的浏览器安全清单",
+      "description": "从浏览器配置隔离、扩展权限到退出登录，列出日常操作中的注意事项。",
+      "url": "https://x.com/sisibinance/status/1797621774236139673"
+    },
+    {
+      "title": "币安学习营济州岛活动回顾",
+      "description": "以组织者视角记录济州岛学习营和社区成员的年度见面。",
+      "url": "https://x.com/sisibinance/status/1987218641302298843"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 148189,
+    "as_of": "2026-12-18T18:36:19+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/sisibinance",
+    "https://x.com/sisibinance/status/2128434700339572771"
+  ],
+  "service_board": null
+}

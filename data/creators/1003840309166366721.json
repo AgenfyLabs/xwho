@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1003840309166366721",
+  "handle": "heyibinance",
+  "display_name": "何一 Yi He",
+  "vertical": "crypto",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "币安",
+    "平台治理",
+    "行业监管"
+  ],
+  "summary": "币安联合创始人。公开回应社区对上币流程的疑问，也写过加密平台在不同市场面临的监管问题。",
+  "verified_works": [
+    {
+      "title": "回应 RONIN 上币信息争议",
+      "description": "从社区对公告前后价格变化的疑问出发，介绍币安内部调查的情况。",
+      "url": "https://x.com/heyibinance/status/1754579213426835695"
+    },
+    {
+      "title": "从网约车和短租平台看加密行业监管",
+      "description": "以 Uber 和 Airbnb 为例，讨论新技术企业进入欧洲市场时面对的监管挑战。",
+      "url": "https://x.com/heyibinance/status/2070538442162028562"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 685763,
+    "as_of": "2026-12-18T18:35:57+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/heyibinance",
+    "https://www.binance.com/zh-CN/about"
+  ],
+  "service_board": null
+}

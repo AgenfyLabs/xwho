@@ -1,0 +1,41 @@
+{
+  "x_user_id": "2985599460",
+  "handle": "star_okx",
+  "display_name": "徐明星 Star Xu",
+  "vertical": "crypto",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "OKX",
+    "账户安全",
+    "X Layer"
+  ],
+  "summary": "OKX 创始人。结合跨站转账、账户标识和 X Layer 的产品设计，解释交易平台如何处理安全与使用体验之间的取舍。",
+  "verified_works": [
+    {
+      "title": "跨站转账为什么要核对 UID",
+      "description": "举例解释不同站点出现相同用户编号时，仅凭编号转账会带来什么风险。",
+      "url": "https://x.com/star_okx/status/2119197544194744687"
+    },
+    {
+      "title": "X Layer 的建设方向",
+      "description": "介绍 X Layer 在交易和去中心化金融领域的定位。",
+      "url": "https://x.com/star_okx/status/1977908815543644521"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 262814,
+    "as_of": "2026-12-18T18:36:08+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": null,
+  "lead_sources": [
+    "manual-deep-verified",
+    "https://x.com/star_okx",
+    "https://www.okx.com/zh-hans/learn/author/star"
+  ],
+  "service_board": null
+}
