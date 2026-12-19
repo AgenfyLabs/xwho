@@ -1,6 +1,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
+import { xHandleFromLink } from "./directory-filters";
 import { CreatorSchema, MilestoneSchema, validationMessage, verticals, type Creator, type Milestone } from "./schema";
 
 export type CreatorFile = { filename: string; value: unknown };
@@ -84,6 +85,7 @@ function card(c: Creator) {
 }
 export function directory(creators: Creator[], query: DirectoryQuery = {}) {
   const visible = publicCreators(creators);
+  const exactHandle = xHandleFromLink(query.q ?? "")?.toLowerCase();
   const needle = query.q?.trim().replace(/^@/, "").toLowerCase();
   const rows = visible.filter(c => {
     const board = c.claim_status === "claimed" ? c.service_board : null;
@@ -92,6 +94,7 @@ export function directory(creators: Creator[], query: DirectoryQuery = {}) {
     if (query.cooperation && !board?.cooperation_tags.some(tag => tag === query.cooperation)) return false;
     if (query.open && !board?.open_for_collab) return false;
     if (query.deep && c.verification_tier !== "deep-verified") return false;
+    if (exactHandle) return c.handle.toLowerCase() === exactHandle;
     return !needle || [c.display_name, c.handle, c.summary, ...c.sub_tags, ...c.verified_works.map(w => w.title), board?.pitch]
       .some(field => field?.toLowerCase().includes(needle));
   });
