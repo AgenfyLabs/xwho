@@ -37,7 +37,7 @@ function Feedback({ state }: { state: ReturnType<typeof useChange> }) {
   const r = state.receipt;
   return <div aria-live="polite">{state.error && <p className="notice error" role="alert">{state.error}</p>}
     {r && <div className="notice">{r.mode === "preview" ? <><p>目前仅供预览，这份资料尚未公开提交。</p><Preview document={r.document} /></> : r.mode === "unchanged" ? "这份资料已经是最新版了。"
-      : <><p>{r.mode === "pr" ? "已提交，等编辑核对后就会更新到黄皮书。" : "已保存，名片将在网站更新后显示。"}</p>
+      : <><p>{r.mode === "pr" ? "已提交，编辑核对后会更新名片。" : "已保存，名片将在网站更新后显示。"}</p>
         <a className="text-link" href={r.url}>{r.mode === "pr" ? "查看审核进度" : "查看修改记录"}</a></>}</div>}
   </div>;
 }
@@ -110,7 +110,7 @@ export function ApplicationForm({ owner, canWrite = false, attempt, authFailed }
     if (!ownerId || !canWrite || !review || state.busy) return;
     void state.send("/api/apply", { intent: publicApplicationIntent, accountId: ownerId, application: review });
   }
-  return <section className="chapter"><h2>{owner ? "加入黄皮书" : "试写一张名片"}</h2>
+  return <section className="chapter"><h2>{owner ? "申请加入 XWho" : "试写一张名片"}</h2>
     {owner && <><p className="muted">可以用 X 上的公开简介和置顶帖起草，也可以自己写。</p>
       <button type="button" className="btn" disabled={state.busy} onClick={importDraft}>从 X 导入草稿</button>
       <p role="status" className="muted">{imported && (suggestions?.summary || pinned

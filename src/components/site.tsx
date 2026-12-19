@@ -2,20 +2,44 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BookOpenText, ExternalLink } from "lucide-react";
+import { ArrowUpRight, Menu, X } from "lucide-react";
+import { useState } from "react";
+import { XMark } from "./x-identity";
+
+const pages = [["/", "找创作者"], ["/tracks", "赛道"], ["/rankings", "排行榜"], ["/events", "今日大事件"]] as const;
+const repo = "https://github.com/AgenfyLabs/xwho";
 
 export function Header() {
   const path = usePathname();
-  return <header className="site-header"><div className="shell header-inner">
-    <Link href="/" className="brand" aria-label="XWho 首页"><BookOpenText aria-hidden="true" />XWho</Link>
-    <nav className="main-nav" aria-label="主导航">
-      {[["/", "创作者名录"], ["/rankings", "排行榜"], ["/events", "今日大事件"], ["/dashboard", "我的名片"]].map(([href, label]) =>
-        <Link key={href} href={href} aria-current={(href === "/" ? path === "/" || path.startsWith("/creator/") : href === "/rankings" ? path === href || path.startsWith("/rankings/") : path === href) ? "page" : undefined}>{label}</Link>)}
-    </nav>
-    <a className="github-nav" href="https://github.com/AgenfyLabs/xwho">GitHub <ExternalLink size={14} aria-hidden="true" /></a>
-  </div></header>;
+  const [open, setOpen] = useState(false);
+  const close = () => setOpen(false);
+  return <header className="site-header" onKeyDown={event => {
+    if (open && event.key === "Escape") { close(); document.getElementById("menu-toggle")?.focus(); }
+  }} onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) close(); }}>
+    <div className="shell header-inner">
+      <Link href="/" className="brand" aria-label="XWho 首页" onClick={close}><XMark size={30} />Who</Link>
+      <button type="button" className="menu-toggle" id="menu-toggle" aria-label={open ? "关闭导航" : "展开导航"}
+        aria-controls="main-nav" aria-expanded={open} onClick={() => setOpen(!open)}>
+        {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
+      </button>
+      <nav id="main-nav" aria-label="主导航" className={open ? "main-nav open" : "main-nav"}>
+        {pages.map(([href, label]) => {
+          const active = href === "/" ? path === "/" || path.startsWith("/creator/") : path === href || path.startsWith(href + "/");
+          return <Link key={href} href={href} aria-current={active ? "page" : undefined} onClick={close}>{label}</Link>;
+        })}
+      </nav>
+      <a className="github-nav" href={repo} target="_blank" rel="noopener noreferrer">GitHub <ArrowUpRight size={15} aria-hidden="true" /></a>
+      <Link className="btn primary profile-nav" href="/dashboard" aria-current={path === "/dashboard" ? "page" : undefined} onClick={close}>
+        <XMark size={15} />我的名片
+      </Link>
+    </div>
+  </header>;
 }
+
 export function Footer() {
-  return <footer className="shell site-footer"><span><strong>XWho</strong> 中文 X 黄皮书</span>
-    <a href="https://github.com/AgenfyLabs/xwho">开源仓库 <ExternalLink size={13} aria-hidden="true" /></a></footer>;
+  return <footer className="shell site-footer">
+    <Link href="/" className="brand" aria-label="XWho 首页"><XMark size={22} />Who</Link>
+    <Link href="/dashboard">认领或申请名片</Link>
+    <a href={repo}>开源仓库 <ArrowUpRight size={14} aria-hidden="true" /></a>
+  </footer>;
 }

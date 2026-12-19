@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { JsonLd } from "@/components/json-ld";
 import { readDataset, verticalCounts } from "@/lib/data";
@@ -23,9 +24,11 @@ export default function TracksPage() {
       <p>{tracksDescription}</p>
       <p>满 10 人的赛道页按粉丝快照排列。身份和主题榜见<Link className="text-link" href={rankingsPath}>全部排行榜</Link>。</p>
     </header>
-    <ul className="entries">{verticals.map(vertical => <li key={vertical}>
-      <Link className="text-link" href={categoryPath(vertical)}>{verticalNames[vertical]}</Link>
-      <span className="meta"> · {counts[vertical]} 人</span>
+    <ul className="board-links">{verticals.map(vertical => <li key={vertical}>
+      <Link href={categoryPath(vertical)}>
+        <strong>{verticalNames[vertical]}</strong><ArrowUpRight size={17} aria-hidden="true" />
+        <span className="meta">{counts[vertical]} 人</span>
+      </Link>
     </li>)}</ul>
     {boards.length > 0 && <nav className="track-nav" aria-label="排行榜"><span>排行榜</span>
       <Link href={rankingsPath}>全部</Link>

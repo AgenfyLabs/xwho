@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import { roleNames, verticalNames, type Creator } from "./schema";
 
 export const siteOrigin = "https://xwho.org";
-export const siteTitle = "XWho · 中文 X 黄皮书";
+export const siteTitle = "XWho · 中文 X 创作者搜索";
 export const siteDescription = "按赛道查找中文 X 创作者的可核验作品，阅读附原始出处的每日动态。";
 export const eventsTitle = "中推今日大事件";
 export const eventsDescription = "按北京时间（UTC+8）逐日查阅中文 X 创作者的可核验动态，并核对每条记录的原始出处。";
 export const dashboardTitle = "我的名片";
-export const dashboardDescription = "使用 X 账号登录，认领或申请你的中文 X 黄皮书名片。";
+export const dashboardDescription = "使用 X 账号登录，认领或申请你的 XWho 名片。";
 const descriptionLimit = 160;
 
 type IndexablePage = {

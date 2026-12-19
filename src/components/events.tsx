@@ -26,12 +26,14 @@ export function Events({ entries }: { entries: DigestEntry[] }) {
     <div className="event-filters"><label>主赛道<select value={vertical} onChange={e => setVertical(e.target.value as Vertical | "")}>
       <option value="">全部赛道</option>{verticals.map(v => <option key={v} value={v}>{verticalNames[v]}</option>)}</select></label>
       <label>事件类型<select value={type} onChange={e => setType(e.target.value as EventType | "")}><option value="">全部事件</option>
-        {eventTypes.map(t => <option key={t} value={t}>{eventNames[t]}</option>)}</select></label></div>
+        {eventTypes.map(t => <option key={t} value={t}>{eventNames[t]}</option>)}</select></label>
+      {(type || vertical) && <button type="button" className="btn" onClick={() => { setVertical(""); setType(""); }}>重置筛选</button>}
+    </div>
     {groups.length ? groups.map(({ day, events }, index) => <section className={`event-day ${index === 0 ? "latest" : ""}`} key={day}>
       <div className="section-head"><h2><time dateTime={day}>{day}</time>{index === 0 && <small>最近一期</small>}</h2>
         <CopyDraft key={events.map(e => e.id).join(",")} day={day} events={events} /></div>
       <ul className="entries">{events.map(e => <li key={e.id}><span className="badge">{eventNames[e.event_type]}</span> <Link href={`/creator/${e.handle}`}>{e.display_name} <span className="handle">@{e.handle}</span></Link>
-        <p>{e.summary}</p><a className="text-link" href={e.source_url}>原始出处 <ExternalLink size={13} /></a></li>)}</ul>
+        <p>{e.summary}</p><a className="text-link" href={e.source_url} target="_blank" rel="noopener noreferrer">原始出处 <ExternalLink size={13} /></a></li>)}</ul>
     </section>) : <Empty kind="calendar" title={entries.length ? "没有匹配的事件" : "首期大事件待收录"}>
       {entries.length ? "可以切换赛道或事件类型，查看其他动态。" : "经核验的产品发布、开源进展与创作动态将在此按日更新，每条都附原始出处。"}</Empty>}
   </>;

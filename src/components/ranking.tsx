@@ -1,34 +1,40 @@
 import Link from "next/link";
+import { Initial, XProfileLink } from "@/components/x-identity";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { JsonLd } from "@/components/json-ld";
 import { breadcrumbJsonLd, type Crumb } from "@/lib/discovery";
 import {
-  rankingJsonLd, rankingPageCount, rankingPagePath, rankingPageSize, rankingPageTitle, rankingsPath,
+  rankingJsonLd, rankingPageCount, rankingPagePath, rankingPageTitle, rankingsPath,
   sliceRanking, type PublishedRanking, type RankingLink,
 } from "@/lib/rankings";
 import { tierNames, verticalNames, type Creator } from "@/lib/schema";
 import { creatorPath } from "@/lib/seo";
 
-function followerText(creator: Creator) {
-  const snapshot = creator.followers_snapshot;
-  if (!snapshot) return "粉丝未知";
-  return `粉丝 ${snapshot.count.toLocaleString("zh-CN")} · 快照 ${snapshot.as_of.slice(0, 10)}`;
-}
-
 export function RankingLinks({ links }: { links: RankingLink[] }) {
   const items = [...links, { path: rankingsPath, title: "全部排行榜" }];
   const unique = items.filter((item, index) => items.findIndex(other => other.path === item.path) === index);
-  return <p>{unique.map((item, index) => <span key={item.path}>{index > 0 && " · "}
-    <Link className="text-link" href={item.path}>{item.title}</Link></span>)}</p>;
+  return <nav className="track-nav" aria-label="相关排行">{unique.map(item =>
+    <Link key={item.path} href={item.path}>{item.title}</Link>)}</nav>;
 }
 
 export function RankingList({ creators, start = 1 }: { creators: Creator[]; start?: number }) {
-  return <ol className="entries ranking" start={start}>{creators.map(creator => <li key={creator.x_user_id}>
-    <Link className="text-link" href={creatorPath(creator)}>{creator.display_name}</Link>
-    <span className="handle"> @{creator.handle}</span>
-    <span className="meta"> · {followerText(creator)} · {verticalNames[creator.vertical]} · {tierNames[creator.verification_tier]}</span>
-    <p>{creator.summary}</p>
-  </li>)}</ol>;
+  return <ol className="ranking" start={start}>{creators.map((creator, index) => {
+    const snapshot = creator.followers_snapshot;
+    return <li key={creator.x_user_id}>
+      <span className="place" aria-label={`第 ${start + index} 名`}>{start + index}</span>
+      <Link className="person" href={creatorPath(creator)}>
+        <Initial person={creator} />
+        <span><strong>{creator.display_name}</strong><span className="handle">@{creator.handle}</span></span>
+      </Link>
+      <div className="rank-summary"><span className="meta">{verticalNames[creator.vertical]} · {tierNames[creator.verification_tier]}</span>
+        <p>{creator.summary}</p></div>
+      <div className="snapshot">
+        {snapshot ? <><strong>粉丝 {snapshot.count.toLocaleString("zh-CN")}</strong>
+          <time dateTime={snapshot.as_of}>快照 {snapshot.as_of.slice(0, 10)}</time></> : "粉丝未知"}
+      </div>
+      <XProfileLink handle={creator.handle} />
+    </li>;
+  })}</ol>;
 }
 
 export function RankingPager({ path, page, pages }: { path: string; page: number; pages: number }) {
@@ -54,9 +60,8 @@ export function RankingArticle({ ranking, crumbs, page = 1 }: { ranking: Publish
     <header className="page-intro">
       <Breadcrumb items={crumbs} />
       <h1>{rankingPageTitle(ranking, page)}</h1>
-      <p>{ranking.intro}</p>
-      <p>{ranking.basis}</p>
-      {slice.pages > 1 && <p>这一页是第 {slice.from}–{slice.to} 名，共 {slice.total} 人，每页 {rankingPageSize} 人。</p>}
+      <p>第 {slice.from}–{slice.to} 名，共 {slice.total} 人。按最近一次粉丝快照降序排列。</p>
+      <details className="method"><summary>收录和排名规则</summary><p>{ranking.intro}</p><p>{ranking.basis}</p></details>
       <RankingLinks links={ranking.seeAlso} />
       <RankingPager path={ranking.path} page={page} pages={rankingPageCount(ranking.creators.length)} />
     </header>
