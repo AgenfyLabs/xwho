@@ -24,7 +24,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
   const missing = [...oauth, ...(!process.env.GITHUB_TOKEN && process.env.GITHUB_WRITE_MODE !== "preview" ? ["GITHUB_TOKEN"] : [])];
   const { auth, application } = await searchParams;
   return <div className={owner ? "reading" : "dashboard-guest"}><header className="page-intro dashboard-intro"><h1>我的名片</h1>
-    {!owner && <p>用 X 账号认领已有名片，或凭一件公开作品申请加入。</p>}</header>
+    {!owner && <p>有人公开提问时，会在 X 上 @ 你。你可以直接在 X 回复，无需先认领。登录后可核对自己的名片，或凭一件公开作品申请加入。</p>}</header>
     {auth && Object.hasOwn(authMessages, auth) && <p className="notice" role="status">{authMessages[auth]}</p>}
     {(!canWrite || oauth.length > 0) && <aside className="notice"><h3>目前只开放草稿预览</h3><p>可以放心试写。草稿只在当前标签页里可见。</p>
       {missing.length > 0 && <details><summary>站点配置说明</summary><p>待配置 <code>{missing.join("、")}</code>。<a className="text-link" href={repoUrl()}>查看项目仓库</a></p></details>}</aside>}

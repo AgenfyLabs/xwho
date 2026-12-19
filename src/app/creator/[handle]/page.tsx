@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ExternalLink } from "lucide-react";
 import { Breadcrumb } from "@/components/breadcrumb";
+import { AskButton } from "@/components/ask-button";
 import { Initial, XProfileLink } from "@/components/x-identity";
 import { JsonLd } from "@/components/json-ld";
 import { publicCreatorByHandle, publicCreators, readDataset } from "@/lib/data";
@@ -57,7 +58,7 @@ export default async function CreatorPage({ params }: { params: Promise<{ handle
           <Link href={categoryPath(c.vertical)}>{verticalNames[c.vertical]}</Link>
         </div>
       </div>
-      <XProfileLink handle={c.handle} label="在 X 上查看" />
+      <div className="actions"><XProfileLink handle={c.handle} /><AskButton person={{ handle: c.handle, display_name: c.display_name }} /></div>
     </header>
     <div className="profile-layout">
       <div>
@@ -83,7 +84,7 @@ export default async function CreatorPage({ params }: { params: Promise<{ handle
       </div>
       <aside>
         <section className="board chapter"><h2>合作与联系</h2>
-          {c.claim_status === "unclaimed" ? <><p>这张名片还没认领，联系方式由创作者自己填写。</p><Link className="btn primary" href="/dashboard">这是我，认领名片</Link></>
+          {c.claim_status === "unclaimed" ? <><p>这张名片还没认领，联系方式由创作者自己填写。</p><Link className="btn primary" href="/dashboard">认领 X 名片</Link></>
             : board ? <><p>{board.open_for_collab ? "正在接合作" : "暂不接合作"}</p><div className="tags">{board.cooperation_tags.map((t, i) => <span key={i}>{t}</span>)}</div>
               {board.pitch && <p className="multiline">{board.pitch}</p>}<dl>{board.contact_channels.map((ch, i) => <div key={i}><dt>{ch.label}</dt>
                 <dd>{HttpUrlSchema.safeParse(ch.value).success ? <a className="text-link" href={ch.value}>{ch.value}</a> : ch.value}</dd></div>)}</dl>
