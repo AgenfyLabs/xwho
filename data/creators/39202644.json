@@ -1,0 +1,32 @@
+{
+  "x_user_id": "39202644",
+  "handle": "RLanceMartin",
+  "display_name": "Lance Martin",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Anthropic",
+    "Agent 工程",
+    "LLM"
+  ],
+  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（Anthropic、Agent 工程、LLM）。本人 X 简介要点：「MTS @anthropicai」",
+  "verified_works": [
+    {
+      "title": "rlancemartin.github.io",
+      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
+      "url": "https://rlancemartin.github.io/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 44490,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T10:52:26+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19"
+  ],
+  "service_board": null
+}

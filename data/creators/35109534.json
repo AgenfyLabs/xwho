@@ -1,0 +1,34 @@
+{
+  "x_user_id": "35109534",
+  "handle": "eugeneyan",
+  "display_name": "Eugene Yan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "ex-bigtech"
+  ],
+  "sub_tags": [
+    "应用机器学习",
+    "LLM 系统",
+    "Amazon"
+  ],
+  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（应用机器学习、LLM 系统、Amazon）。本人 X 简介要点：「member of technical staff. prev principal applied scientist @ amazon, led ml @ alibaba, he…」",
+  "verified_works": [
+    {
+      "title": "eugeneyan.com",
+      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
+      "url": "https://eugeneyan.com"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 33448,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T09:43:01+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19"
+  ],
+  "service_board": null
+}

@@ -1,0 +1,37 @@
+{
+  "x_user_id": "10667972",
+  "handle": "RhysSullivan",
+  "display_name": "Rhys",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Agent 集成",
+    "开发工具",
+    "YC"
+  ],
+  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（Agent 集成、开发工具、YC）。本人 X 简介要点：「building the cloud for personal software. connect all your integrations once, use them with any agent」",
+  "verified_works": [
+    {
+      "title": "rhys.dev",
+      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
+      "url": "http://rhys.dev"
+    },
+    {
+      "title": "Executor",
+      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
+      "url": "http://executor.sh"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 67437,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T20:55:55+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19"
+  ],
+  "service_board": null
+}

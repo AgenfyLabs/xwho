@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1605274291569799168",
+  "handle": "lateinteraction",
+  "display_name": "Omar Khattab",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "DSPy",
+    "GEPA",
+    "MIT CSAIL"
+  ],
+  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（DSPy、GEPA、MIT CSAIL）。本人 X 简介要点：「prof @MIT CSAIL | ColBERT, DSPy, GEPA, RLMs, Pedagogical RL, Weight-Space Programming」",
+  "verified_works": [
+    {
+      "title": "omarkhattab.com",
+      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
+      "url": "https://omarkhattab.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 42560,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T20:48:29+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19"
+  ],
+  "service_board": null
+}
