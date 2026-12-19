@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ArrowUpRight, Menu, X } from "lucide-react";
+import { ArrowUpRight, IdCard, Menu, X } from "lucide-react";
 import { useState } from "react";
 import { XMark } from "./x-identity";
 
@@ -30,7 +30,7 @@ export function Header() {
       </nav>
       <a className="github-nav" href={repo} target="_blank" rel="noopener noreferrer">GitHub <ArrowUpRight size={15} aria-hidden="true" /></a>
       <Link className="btn primary profile-nav" href="/dashboard" aria-current={path === "/dashboard" ? "page" : undefined} onClick={close}>
-        <XMark size={15} />我的名片
+        <IdCard size={16} aria-hidden="true" />{path === "/dashboard" ? "我的名片" : "认领 X 名片"}
       </Link>
     </div>
   </header>;

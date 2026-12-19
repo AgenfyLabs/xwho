@@ -1,0 +1,69 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { ArrowUpRight, Check, Copy, MessageCircle, X } from "lucide-react";
+import { XMark } from "./x-identity";
+import { questionLimit, questionText, xComposer } from "@/lib/question";
+
+type Recipient = { handle: string; display_name: string };
+
+export function AskButton({ person, question = "" }: { person: Recipient; question?: string }) {
+  const [open, setOpen] = useState(false);
+  const trigger = useRef<HTMLButtonElement>(null);
+  return <>
+    <button ref={trigger} type="button" className="btn primary ask" aria-haspopup="dialog"
+      aria-label={`向他提问 · @${person.handle}`} onClick={() => setOpen(true)}>
+      <MessageCircle size={15} aria-hidden="true" />向他提问
+    </button>
+    {open && <QuestionDraft key={person.handle} person={person} initial={question} close={() => {
+      setOpen(false);
+      trigger.current?.focus();
+    }} />}
+  </>;
+}
+
+function QuestionDraft({ person, initial, close }: { person: Recipient; initial: string; close: () => void }) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const input = useRef<HTMLTextAreaElement>(null);
+  const [draft, setDraft] = useState(initial);
+  const [copied, setCopied] = useState<"ready" | "done" | "manual">("ready");
+  useEffect(() => {
+    const el = dialog.current!;
+    el.showModal();
+    input.current?.focus();
+    return () => el.close();
+  }, []);
+  const text = questionText(person.handle, draft);
+  function dismiss() {
+    dialog.current?.close();
+    close();
+  }
+  async function copy() {
+    try { await navigator.clipboard.writeText(text); setCopied("done"); }
+    catch { setCopied("manual"); input.current?.select(); }
+  }
+  return <dialog ref={dialog} className="ask-dialog" aria-label={`向 @${person.handle} 提问`}
+    onCancel={dismiss} onClick={e => { if (e.target === e.currentTarget) dismiss(); }}>
+    <div className="ask-content">
+      <div className="section-head">
+        <h2>向 {person.display_name} 提问</h2>
+        <button type="button" aria-label="关闭提问" className="clear-search" onClick={dismiss}><X size={19} /></button>
+      </div>
+      <p className="handle">@{person.handle}</p>
+      <label>你的问题<textarea ref={input} maxLength={questionLimit} value={draft}
+        onChange={event => { setDraft(event.target.value); setCopied("ready"); }}
+        placeholder="说说你的情况和最想请教的事…" /></label>
+      <span className="draft-length">{draft.length} / {questionLimit}</span>
+      <p className="meta">去 X 编辑会打开一条提及 @{person.handle} 的公开帖子草稿。请勿填写隐私信息。由你确认发布，对方可直接在 X 回复。</p>
+      {copied === "manual" && <p role="status">已选中问题，请手动复制。</p>}
+      <div className="actions">
+        <button type="button" className="btn" disabled={!draft.trim()} onClick={copy}>
+          {copied === "done" ? <><Check size={16} />已复制</> : <><Copy size={16} />复制问题</>}
+        </button>
+        {draft.trim() ? <a className="btn primary" href={xComposer(text)} target="_blank" rel="noopener noreferrer">
+          <XMark />去 X 编辑 <ArrowUpRight size={15} aria-hidden="true" />
+        </a> : <button className="btn primary" disabled><XMark />去 X 编辑 <ArrowUpRight size={15} /></button>}
+      </div>
+    </div>
+  </dialog>;
+}

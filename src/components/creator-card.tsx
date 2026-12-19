@@ -6,9 +6,12 @@ import { ArrowUpRight, ChevronDown, FileCheck2, Link2 } from "lucide-react";
 import type { DirectoryResult } from "@/lib/data";
 import { displayTime } from "@/lib/digest";
 import { roleNames, tierNames, verticalNames } from "@/lib/schema";
+import { AskButton } from "./ask-button";
 import { Initial, XProfileLink } from "./x-identity";
 
-export function CreatorCard({ c }: { c: DirectoryResult["items"][number] }) {
+export function CreatorCard({ c, question, reason, relatedWork = true }: {
+  c: DirectoryResult["items"][number]; question?: string; reason?: string; relatedWork?: boolean;
+}) {
   const [expanded, setExpanded] = useState(false);
   const [featured, ...otherWorks] = c.works;
   const tags = [...c.role_tags.map(t => roleNames[t]), ...c.sub_tags];
@@ -24,8 +27,9 @@ export function CreatorCard({ c }: { c: DirectoryResult["items"][number] }) {
       <small title="XWho 资料核验层级"><FileCheck2 size={13} aria-hidden="true" />{tierNames[c.verification_tier]}</small>
     </div>
     <div className="card-body">
+      {reason && <p className="match-reason">{reason}</p>}
       <p className="card-summary">{c.summary}</p>
-      {featured && <a className="featured-work" href={featured.url} target="_blank" rel="noopener noreferrer">
+      {featured && relatedWork && <a className="featured-work" href={featured.url} target="_blank" rel="noopener noreferrer">
         <Link2 size={15} aria-hidden="true" /><span>{featured.title}</span><ArrowUpRight size={13} aria-hidden="true" />
       </a>}
     </div>
@@ -34,15 +38,17 @@ export function CreatorCard({ c }: { c: DirectoryResult["items"][number] }) {
         <time dateTime={snapshot.as_of} title={displayTime(snapshot.as_of)}>{snapshot.as_of.slice(0, 10)}</time></> : <span>粉丝未知</span>}
     </div>
     <div className="card-actions">
-      <XProfileLink handle={c.handle} />
+      <AskButton person={c} question={question} />
       <button type="button" aria-expanded={expanded} aria-controls={panel} aria-label={`${expanded ? "收起" : "展开"} @${c.handle} 的更多资料`}
         title={expanded ? "收起" : "更多资料"} onClick={() => setExpanded(!expanded)}><ChevronDown size={17} aria-hidden="true" /></button>
     </div>
     <div className="card-extra" id={panel} hidden={!expanded}>
       {tags.length > 0 && <div className="tags">{tags.map((tag, i) => <span key={i}>{tag}</span>)}</div>}
-      {otherWorks.map((w, i) => <a className="text-link" key={i} href={w.url} target="_blank" rel="noopener noreferrer">{w.title} <ArrowUpRight size={14} aria-hidden="true" /></a>)}
+      {(relatedWork ? otherWorks : c.works).map((w, i) => <a className="text-link" key={i} href={w.url} target="_blank" rel="noopener noreferrer">{w.title} <ArrowUpRight size={14} aria-hidden="true" /></a>)}
       {snapshot && <span>粉丝快照于 {displayTime(snapshot.as_of)}</span>}
       <span>{c.claimed ? c.open ? "正在接合作" : "已认领" : "未认领 · 联系方式待本人填写"}</span>
+      {!c.claimed && <Link className="text-link" href="/dashboard">认领 X 名片</Link>}
+      <XProfileLink handle={c.handle} />
       <Link className="text-link" href={profile}>查看完整名片 →</Link>
     </div>
   </article>;

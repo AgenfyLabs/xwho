@@ -75,7 +75,7 @@ export function directoryParams(params: URLSearchParams): DirectoryQuery {
     sort: str("sort"), page: Number(str("page")) || 1,
   };
 }
-function card(c: Creator) {
+export function card(c: Creator) {
   return {
     x_user_id: c.x_user_id, handle: c.handle, display_name: c.display_name, vertical: c.vertical,
     verification_tier: c.verification_tier, role_tags: c.role_tags, sub_tags: c.sub_tags,
@@ -83,11 +83,10 @@ function card(c: Creator) {
     claimed: c.claim_status === "claimed", open: c.claim_status === "claimed" && c.service_board?.open_for_collab === true,
   };
 }
-export function directory(creators: Creator[], query: DirectoryQuery = {}) {
-  const visible = publicCreators(creators);
+export function matchingCreators(creators: Creator[], query: DirectoryQuery) {
   const exactHandle = xHandleFromLink(query.q ?? "")?.toLowerCase();
   const needle = query.q?.trim().replace(/^@/, "").toLowerCase();
-  const rows = visible.filter(c => {
+  return publicCreators(creators).filter(c => {
     const board = c.claim_status === "claimed" ? c.service_board : null;
     if (query.vertical && c.vertical !== query.vertical) return false;
     if (query.role && !c.role_tags.some(tag => tag === query.role)) return false;
@@ -98,6 +97,11 @@ export function directory(creators: Creator[], query: DirectoryQuery = {}) {
     return !needle || [c.display_name, c.handle, c.summary, ...c.sub_tags, ...c.verified_works.map(w => w.title), board?.pitch]
       .some(field => field?.toLowerCase().includes(needle));
   });
+}
+
+export function directory(creators: Creator[], query: DirectoryQuery = {}) {
+  const visible = publicCreators(creators);
+  const rows = matchingCreators(creators, query);
   rows.sort((a, b) => {
     if (query.claimedFirst && a.claim_status !== b.claim_status) return a.claim_status === "claimed" ? -1 : 1;
     if (query.sort === "active") {
