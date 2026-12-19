@@ -1,0 +1,35 @@
+{
+  "x_user_id": "139525566",
+  "handle": "jlowin",
+  "display_name": "Jeremiah Lowin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "FastMCP",
+    "Prefect",
+    "Agent 工具"
+  ],
+  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（FastMCP、Prefect、Agent 工具）。本人 X 简介要点：「Founder & CEO @PrefectIO. Creator @FastMCP. Mostly harmless.」",
+  "verified_works": [
+    {
+      "title": "jlowin.dev",
+      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
+      "url": "https://jlowin.dev"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 13189,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T12:09:34+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19"
+  ],
+  "service_board": null
+}

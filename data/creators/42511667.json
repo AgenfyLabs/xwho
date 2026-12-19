@@ -1,0 +1,35 @@
+{
+  "x_user_id": "42511667",
+  "handle": "joaomdmoura",
+  "display_name": "João Moura",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "CrewAI",
+    "多 Agent",
+    "开源"
+  ],
+  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（CrewAI、多 Agent、开源）。本人 X 简介要点：「Founder of @crewAIInc / prev @clearbit (acc by @hubspot) Open Source enthusiast | Creator…」",
+  "verified_works": [
+    {
+      "title": "CrewAI",
+      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
+      "url": "http://crewai.com"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 23739,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-13T06:05:32+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19"
+  ],
+  "service_board": null
+}

@@ -1,0 +1,37 @@
+{
+  "x_user_id": "19651231",
+  "handle": "sytaylor",
+  "display_name": "Simon Taylor",
+  "vertical": "finance",
+  "role_tags": [],
+  "sub_tags": [
+    "AI 与金融",
+    "Tempo",
+    "稳定币"
+  ],
+  "summary": "金融科技与跨境支付方向的英文 X 实战者（AI 与金融、Tempo、稳定币）。本人 X 简介要点：「Nerd in AI and Finance. Ranting. Views 100% my own」",
+  "verified_works": [
+    {
+      "title": "Tempo",
+      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
+      "url": "http://www.tempo.xyz"
+    },
+    {
+      "title": "Brainfood",
+      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
+      "url": "http://brainfood.xyz"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 74827,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T20:03:16+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19"
+  ],
+  "service_board": null
+}

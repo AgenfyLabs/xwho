@@ -1,0 +1,34 @@
+{
+  "x_user_id": "825766640",
+  "handle": "HamelHusain",
+  "display_name": "Hamel Husain",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "LLM 评测",
+    "Evals",
+    "OpenAI"
+  ],
+  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（LLM 评测、Evals、OpenAI）。本人 X 简介要点：「Evals Evals Evals @OpenAI」",
+  "verified_works": [
+    {
+      "title": "hamel.dev",
+      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
+      "url": "https://hamel.dev"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 72835,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T11:57:34+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19"
+  ],
+  "service_board": null
+}

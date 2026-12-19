@@ -1,0 +1,39 @@
+{
+  "x_user_id": "16012504",
+  "handle": "dsp_",
+  "display_name": "David Soria Parra",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "ex-bigtech"
+  ],
+  "sub_tags": [
+    "MCP",
+    "Anthropic",
+    "开发工具"
+  ],
+  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（MCP、Anthropic、开发工具）。本人 X 简介要点：「Member of Technical Staff @AnthropicAI. Co-Creator of MCP. Ex-Meta. Playing with computers and tech」",
+  "verified_works": [
+    {
+      "title": "experimentalworks.net",
+      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
+      "url": "https://experimentalworks.net/"
+    },
+    {
+      "title": "Model Context Protocol",
+      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
+      "url": "https://modelcontextprotocol.io"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 15918,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T18:48:44+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19"
+  ],
+  "service_board": null
+}
