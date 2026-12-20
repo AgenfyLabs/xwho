@@ -2,10 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Check, Copy, MessageCircle, X } from "lucide-react";
+import { SendQuestion } from "./qa-forms";
+import { useQA } from "./qa-status";
 import { XMark } from "./x-identity";
 import { questionLimit, questionText, xComposer } from "@/lib/question";
 
-type Recipient = { handle: string; display_name: string };
+type Recipient = { x_user_id: string; handle: string; display_name: string };
 
 export function AskButton({ person, question = "" }: { person: Recipient; question?: string }) {
   const [open, setOpen] = useState(false);
@@ -22,7 +24,17 @@ export function AskButton({ person, question = "" }: { person: Recipient; questi
   </>;
 }
 
-function QuestionDraft({ person, initial, close }: { person: Recipient; initial: string; close: () => void }) {
+function QuestionDraft({ person, initial, close }: {
+  person: Recipient; initial: string; close: () => void;
+}) {
+  // Wait for a first status, then freeze it. A focus refresh must not turn a private draft into a public one.
+  const live = useQA();
+  const [snapshot, setSnapshot] = useState(live);
+  useEffect(() => { if (!snapshot && live) setSnapshot(live); }, [live, snapshot]);
+  const accountId = snapshot?.accountId ?? null;
+  const accepts = snapshot?.claims[person.x_user_id] === true && accountId !== person.x_user_id;
+  const [usePublicDraft, setPublicDraft] = useState(false);
+  const privateMode = accepts && !usePublicDraft;
   const dialog = useRef<HTMLDialogElement>(null);
   const input = useRef<HTMLTextAreaElement>(null);
   const [draft, setDraft] = useState(initial);
@@ -50,10 +62,15 @@ function QuestionDraft({ person, initial, close }: { person: Recipient; initial:
         <button type="button" aria-label="关闭提问" className="clear-search" onClick={dismiss}><X size={19} /></button>
       </div>
       <p className="handle">@{person.handle}</p>
+      {accepts ? <div className="qa-tabs" role="group" aria-label="提问方式">
+        <button type="button" aria-pressed={privateMode} onClick={() => setPublicDraft(false)}>站内私密提问</button>
+        <button type="button" aria-pressed={!privateMode} onClick={() => setPublicDraft(true)}>在 X 公开提问</button>
+      </div> : snapshot?.available && <p className="meta">{person.x_user_id === accountId ? "这是你的名片。" : "对方暂未开放站内提问，可在 X 上公开提问。"}</p>}
       <label>你的问题<textarea ref={input} maxLength={questionLimit} value={draft}
         onChange={event => { setDraft(event.target.value); setCopied("ready"); }}
         placeholder="说说你的情况和最想请教的事…" /></label>
       <span className="draft-length">{draft.length} / {questionLimit}</span>
+      {!snapshot ? <p role="status">正在确认接问状态…</p> : privateMode ? <SendQuestion expertId={person.x_user_id} accountId={accountId} draft={draft} /> : <>
       <p className="meta">去 X 编辑会打开一条提及 @{person.handle} 的公开帖子草稿。请勿填写隐私信息。由你确认发布，对方可直接在 X 回复。</p>
       {copied === "manual" && <p role="status">已选中问题，请手动复制。</p>}
       <div className="actions">
@@ -64,6 +81,7 @@ function QuestionDraft({ person, initial, close }: { person: Recipient; initial:
           <XMark />去 X 编辑 <ArrowUpRight size={15} aria-hidden="true" />
         </a> : <button className="btn primary" disabled><XMark />去 X 编辑 <ArrowUpRight size={15} /></button>}
       </div>
+      </>}
     </div>
   </dialog>;
 }

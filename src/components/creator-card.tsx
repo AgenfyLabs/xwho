@@ -6,12 +6,17 @@ import { ArrowUpRight, ChevronDown, FileCheck2, Link2 } from "lucide-react";
 import type { DirectoryResult } from "@/lib/data";
 import { displayTime } from "@/lib/digest";
 import { roleNames, tierNames, verticalNames } from "@/lib/schema";
+import { useQA } from "./qa-status";
+import { claimPath } from "@/lib/qa/shared";
 import { AskButton } from "./ask-button";
 import { Initial, XProfileLink } from "./x-identity";
 
 export function CreatorCard({ c, question, reason, relatedWork = true }: {
   c: DirectoryResult["items"][number]; question?: string; reason?: string; relatedWork?: boolean;
 }) {
+  const qa = useQA();
+  const accepting = qa?.claims[c.x_user_id];
+  const claimed = c.claimed || accepting !== undefined;
   const [expanded, setExpanded] = useState(false);
   const [featured, ...otherWorks] = c.works;
   const tags = [...c.role_tags.map(t => roleNames[t]), ...c.sub_tags];
@@ -25,6 +30,7 @@ export function CreatorCard({ c, question, reason, relatedWork = true }: {
     </Link></h3>
     <div className="card-edition"><span>{verticalNames[c.vertical]}{c.language === "en" && " · EN"}</span>
       <small title="XWho 资料核验层级"><FileCheck2 size={13} aria-hidden="true" />{tierNames[c.verification_tier]}</small>
+      {accepting && <small className="qa-available">可站内提问</small>}
     </div>
     <div className="card-body">
       {reason && <p className="match-reason">{reason}</p>}
@@ -46,8 +52,8 @@ export function CreatorCard({ c, question, reason, relatedWork = true }: {
       {tags.length > 0 && <div className="tags">{tags.map((tag, i) => <span key={i}>{tag}</span>)}</div>}
       {(relatedWork ? otherWorks : c.works).map((w, i) => <a className="text-link" key={i} href={w.url} target="_blank" rel="noopener noreferrer">{w.title} <ArrowUpRight size={14} aria-hidden="true" /></a>)}
       {snapshot && <span>粉丝快照于 {displayTime(snapshot.as_of)}</span>}
-      <span>{c.claimed ? c.open ? "正在接合作" : "已认领" : "未认领 · 联系方式待本人填写"}</span>
-      {!c.claimed && <Link className="text-link" href="/dashboard">认领 X 名片</Link>}
+      <span>{claimed ? c.open ? "正在接合作" : "已认领" : "未认领 · 联系方式待本人填写"}</span>
+      {!claimed && <Link className="text-link" href={claimPath(c.x_user_id)}>认领 X 名片</Link>}
       <XProfileLink handle={c.handle} />
       <Link className="text-link" href={profile}>查看完整名片 →</Link>
     </div>

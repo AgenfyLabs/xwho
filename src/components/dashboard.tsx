@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState, type FormEvent } from "react"
 import { applicationDocument, ApplicationInputSchema, ProfileInputSchema, publicApplicationIntent, type ApplicationInput, type Identity, type ProfileInput } from "@/lib/identity";
 import { applicationInput, draftKey, emptyDraft, pendingApplicationKey, readDraft, takeApplication, withSuggestions, type ApplicationDraft, type ApplicationFields } from "@/lib/application-form";
 import { CreatorSchema, validationMessage, verticalNames, verticals, type Creator, type Vertical } from "@/lib/schema";
+import { questionDraftKey } from "@/lib/qa/shared";
 import type { WriteResult } from "@/lib/github-writer";
 import type { XApplication } from "@/lib/x-application";
 
@@ -159,7 +160,7 @@ export function ProfileForm({ c, canWrite }: { c: Creator; canWrite: boolean }) 
   }
   if (c.claim_status === "hidden") return <section className="chapter"><h2>你的名片已隐藏</h2><p>恢复后，大家会重新看到你的名片和之前保留的合作信息。</p>
     <button className="btn primary" disabled={state.busy} onClick={() => send({ action: "restore" })}>{canWrite ? "恢复我的名片" : "预览恢复效果"}</button><Feedback state={state} /></section>;
-  return <section className="chapter"><h2>{c.claim_status === "unclaimed" ? "认领这张名片" : "编辑我的名片"}</h2>
+  return <section className="chapter"><h2>编辑公开资料</h2>
     <form className="editor" onSubmit={save}><label>公开显示名<input required value={name} onChange={e => setName(e.target.value)} /></label>
       <VerticalSelect value={vertical} set={setVertical} /><label>公开简介<textarea required value={summary} onChange={e => setSummary(e.target.value)} /></label>
       <fieldset><legend>合作与联系</legend><p className="muted">你提交的合作信息会公开在 GitHub 上，修改后仍能查到旧版本。请只留下你愿意公开的内容。</p>
@@ -179,7 +180,7 @@ export function ProfileForm({ c, canWrite }: { c: Creator; canWrite: boolean }) 
 }
 export function SignedIn({ owner }: { owner: Identity }) {
   function clearDraft() {
-    try { sessionStorage.removeItem(draftKey(owner.id)); sessionStorage.removeItem(pendingApplicationKey); } catch { /* Logout still completes. */ }
+    try { sessionStorage.removeItem(questionDraftKey); sessionStorage.removeItem(draftKey(owner.id)); sessionStorage.removeItem(pendingApplicationKey); } catch { /* Logout still completes. */ }
   }
   return <div className="account-row"><span>{owner.name} <strong>@{owner.username}</strong></span>
     <form method="post" action="/api/auth/logout" onSubmit={clearDraft}><button className="btn small">退出登录</button></form></div>;

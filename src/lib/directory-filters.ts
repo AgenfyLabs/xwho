@@ -1,6 +1,6 @@
 import { roles, verticals } from "./schema";
 
-export const defaults = { lang: "zh", q: "", vertical: "", role: "", cooperation: "", open: false, deep: false, claimedFirst: false, sort: "tier", page: 1 };
+export const defaults = { lang: "zh", q: "", vertical: "", role: "", cooperation: "", accepting: false, open: false, deep: false, claimedFirst: false, sort: "tier", page: 1 };
 export type Filters = typeof defaults;
 
 export function xHandleFromLink(input: string) {
@@ -26,7 +26,7 @@ export function readFilters(params: URLSearchParams, cooperationTags: string[]):
   return {
     lang: pick("lang", ["zh", "en", "all"], "zh"), q: params.get("q") ?? "", vertical: pick("vertical", verticals), role: pick("role", roles),
     cooperation: pick("cooperation", cooperationTags), claimedFirst: params.get("claimedFirst") === "1",
-    open: params.get("open") === "1", deep: params.get("deep") === "1", sort: pick("sort", ["active", "followers"], "tier"),
+    accepting: params.get("accepting") === "1", open: params.get("open") === "1", deep: params.get("deep") === "1", sort: pick("sort", ["active", "followers"], "tier"),
     page: Number.isSafeInteger(page) && page > 0 ? page : 1,
   };
 }

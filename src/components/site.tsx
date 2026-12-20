@@ -4,12 +4,21 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight, IdCard, Menu, X } from "lucide-react";
 import { useState } from "react";
+import { Analytics } from "@vercel/analytics/next";
+import { useQA } from "./qa-status";
 import { XMark } from "./x-identity";
 
-const pages = [["/", "找创作者"], ["/tracks", "赛道"], ["/rankings", "排行榜"], ["/events", "今日大事件"]] as const;
+const pages = [["/", "找创作者"], ["/tracks", "赛道"], ["/rankings", "排行榜"], ["/events", "今日大事件"], ["/questions", "我的问答"]] as const;
 const repo = "https://github.com/AgenfyLabs/xwho";
 
+const isPrivate = (path: string) => /^\/(?:questions|q|dashboard)(?:\/|$)/.test(path);
+
+export function SiteAnalytics() {
+  return <Analytics beforeSend={event => isPrivate(new URL(event.url, window.location.origin).pathname) ? null : event} />;
+}
+
 export function Header() {
+  const qa = useQA();
   const path = usePathname();
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
@@ -24,13 +33,13 @@ export function Header() {
       </button>
       <nav id="main-nav" aria-label="主导航" className={open ? "main-nav open" : "main-nav"}>
         {pages.map(([href, label]) => {
-          const active = href === "/" ? path === "/" || path.startsWith("/creator/") : path === href || path.startsWith(href + "/");
+          const active = href === "/" ? path === "/" || path.startsWith("/creator/") : path === href || path.startsWith(href + "/") || (href === "/questions" && path.startsWith("/q/"));
           return <Link key={href} href={href} aria-current={active ? "page" : undefined} onClick={close}>{label}</Link>;
         })}
       </nav>
       <a className="github-nav" href={repo} target="_blank" rel="noopener noreferrer">GitHub <ArrowUpRight size={15} aria-hidden="true" /></a>
       <Link className="btn primary profile-nav" href="/dashboard" aria-current={path === "/dashboard" ? "page" : undefined} onClick={close}>
-        <IdCard size={16} aria-hidden="true" />{path === "/dashboard" ? "我的名片" : "认领 X 名片"}
+        <IdCard size={16} aria-hidden="true" />{isPrivate(path) || qa?.accountId ? "我的名片" : "认领 X 名片"}
       </Link>
     </div>
   </header>;

@@ -1,3 +1,4 @@
+import { withClaims } from "@/lib/qa/store";
 import { NextRequest } from "next/server";
 import { z } from "zod";
 import { readDataset } from "@/lib/data";
@@ -12,6 +13,7 @@ const input = z.object({
   vertical: z.enum(verticals).or(z.literal("")).optional(),
   role: z.enum(roles).or(z.literal("")).optional(),
   cooperation: z.string().max(280).optional(),
+  accepting: z.boolean().optional(),
   open: z.boolean().optional(),
   deep: z.boolean().optional(),
 }).strict();
@@ -19,10 +21,10 @@ const input = z.object({
 async function respond(body: unknown) {
   const request = input.safeParse(body);
   if (!request.success) return Response.json({ error: "请检查问题和筛选条件。" }, { status: 400 });
-  const { question, ...filters } = request.data;
+  const { question, accepting, ...filters } = request.data;
   const headers = { "Cache-Control": "private, no-store" };
   try {
-    const result = await searchByQuestion(readDataset().creators, question, filters);
+    const result = await searchByQuestion(await withClaims(readDataset().creators, accepting), question, filters);
     return Response.json(result, { headers });
   } catch {
     console.error("创作者语义索引或模型暂不可用");

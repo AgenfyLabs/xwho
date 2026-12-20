@@ -1,0 +1,121 @@
+"use client";
+
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
+import { CheckCircle2, Inbox, LockKeyhole, Send } from "lucide-react";
+import { answerLimit, askPath, loginUrl, questionDraftKey as draftKey } from "@/lib/qa/shared";
+import { questionLimit } from "@/lib/question";
+import { XMark } from "./x-identity";
+
+function useSubmit() {
+  const locked = useRef(false);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  async function submit(path: string, data: unknown, done: (receipt: { id?: string }) => void) {
+    if (locked.current) return;
+    locked.current = true;
+    setBusy(true);
+    setError("");
+    try {
+      const response = await fetch(path, {
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data),
+      });
+      const receipt = await response.json();
+      if (response.ok) { done(receipt); return; }
+      setError(receipt.error || "提交失败，请重试。");
+    } catch { setError("没有收到确认，请检查网络后重试。"); }
+    locked.current = false;
+    setBusy(false);
+  }
+  return { busy, error, submit };
+}
+
+export function ClaimPanel({ expertId, handle, accepting }: {
+  expertId: string; handle: string; accepting?: boolean;
+}) {
+  const { busy, error, submit } = useSubmit();
+  const action = accepting === undefined ? "claim" : accepting ? "pause" : "resume";
+  return <section className="qa-panel" aria-label="名片认领与收件箱">
+    <h2>{accepting === undefined ? <Inbox /> : <CheckCircle2 />}
+      {accepting === undefined ? "认领 @" + handle + " 的名片" : "名片已认领"}</h2>
+    <p>{accepting === undefined ? "已核对 X 账号。认领后会在名片上显示接问状态，登录用户可以向你发送站内问题。不会公开联系方式。" :
+      accepting ? "正在接收站内问题。你可以随时暂停，已有问题仍可回答。" : "已暂停接收新问题。已有问题仍可回答。"}</p>
+    <div className="actions">
+      {accepting !== undefined && <Link href="/questions?box=received" className="btn primary">打开收件箱</Link>}
+      <button type="button" className={accepting === undefined ? "btn primary" : "btn"} disabled={busy}
+        onClick={() => submit("/api/qa/claim", { expertId, action }, () => window.location.assign(
+          action === "claim" ? "/questions?box=received" : "/dashboard"))}>
+        {busy ? "正在保存…" : accepting === undefined ? "认领并接收站内提问" : accepting ? "暂停接问" : "恢复接问"}
+      </button>
+    </div>
+    {error && <p role="alert">{error}</p>}
+  </section>;
+}
+
+export function SendQuestion({ accountId, expertId, draft }: {
+  accountId: string | null; expertId: string; draft: string;
+}) {
+  const { busy, error, submit } = useSubmit();
+  const request = useRef<{ id: string; text: string } | null>(null);
+  const [lost, setLost] = useState(false);
+  function login() {
+    try {
+      sessionStorage.setItem(draftKey, JSON.stringify({ expertId, draft, until: Date.now() + 600000 }));
+    } catch { setLost(true); return; }
+    window.location.assign(loginUrl(askPath(expertId)));
+  }
+  function send() {
+    if (!accountId || !draft.trim()) return;
+    if (request.current?.text !== draft) request.current = { text: draft, id: crypto.randomUUID() };
+    void submit("/api/questions", { accountId, expertId, text: draft, requestId: request.current.id },
+      receipt => window.location.replace("/questions/" + receipt.id));
+  }
+  return <>
+    <p className="qa-private"><LockKeyhole size={15} />仅你和收件人可见，免费提问。请勿填写敏感信息。</p>
+    {!accountId && <p className="meta">登录后可检查草稿，再确认发送。</p>}
+    <div className="actions">
+      {accountId ? <button type="button" className="btn primary" disabled={busy || !draft.trim()} onClick={send}>
+        <Send size={16} />{busy ? "正在发送…" : "发送站内提问"}
+      </button> : <button type="button" className="btn primary" onClick={login}><XMark />用 X 登录后提问</button>}
+    </div>
+    {lost && <p role="alert">浏览器无法保存草稿。请先复制问题，再<a className="text-link" href={loginUrl(askPath(expertId))}>登录</a>。</p>}
+    {error && <p role="alert">{error}</p>}
+  </>;
+}
+
+export function ReviewQuestion({ accountId, expertId }: { accountId: string; expertId: string }) {
+  const [text, setText] = useState("");
+  useEffect(() => {
+    try {
+      const item = JSON.parse(sessionStorage.getItem(draftKey) || "null");
+      if (item?.expertId !== expertId) return;
+      sessionStorage.removeItem(draftKey);
+      if (item.until > Date.now() && typeof item.draft === "string") setText(item.draft.slice(0, questionLimit));
+    } catch { /* A blank form is still usable without browser storage. */ }
+  }, [expertId]);
+  return <div className="qa-form">
+    <label>你的问题<textarea value={text} onChange={e => setText(e.target.value)} maxLength={questionLimit} rows={5}
+      placeholder="说明你的情况和最想请教的事…" /></label>
+    <span className="draft-length">{text.length} / {questionLimit}</span>
+    <SendQuestion accountId={accountId} expertId={expertId} draft={text} />
+  </div>;
+}
+
+export function AnswerForm({ accountId, id }: { accountId: string; id: string }) {
+  const [text, setText] = useState("");
+  const { busy, error, submit } = useSubmit();
+  const router = useRouter();
+  return <form className="qa-form" onSubmit={e => {
+    e.preventDefault();
+    if (text.trim()) void submit("/api/questions/" + id + "/answer", { accountId, text }, () => router.refresh());
+  }}>
+    <label>你的回答<textarea required value={text} disabled={busy} onChange={e => setText(e.target.value)}
+      rows={7} maxLength={answerLimit} placeholder="分享你的实际做法、适用条件或可核对的出处…" /></label>
+    <span className="draft-length">{text.length} / {answerLimit}</span>
+    <p className="qa-private"><LockKeyhole size={15} />只发给提问者。每个问题可回答一次，提交后无法修改。</p>
+    {error && <p role="alert">{error}</p>}
+    <div className="actions"><button className="btn primary" type="submit" disabled={busy || !text.trim()}><Send size={16} />
+      {busy ? "正在提交…" : "提交回答"}</button></div>
+  </form>;
+}
