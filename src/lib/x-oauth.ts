@@ -1,5 +1,6 @@
 import { createHash, createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 import { z } from "zod";
+import { safeReturn } from "./qa/shared";
 import { ChangeError, IdentitySchema, type Identity } from "./identity";
 import { XApplicationSchema, xApplication } from "./x-application";
 
@@ -45,9 +46,9 @@ const sessionSchema = IdentitySchema.extend({ application: XApplicationSchema.op
 type LoginSession = z.infer<typeof sessionSchema>;
 export function sessionCookie(owner: LoginSession, now = Date.now()) { return sign("session", sessionSchema.parse(owner), SESSION_TTL, now); }
 export function readSession(cookie?: string, now = Date.now()) { return open(cookie, "session", sessionSchema, now); }
-const flowSchema = z.strictObject({ state: z.string().min(32), verifier: z.string().min(43), application: z.uuid().optional() });
+const flowSchema = z.strictObject({ state: z.string().min(32), verifier: z.string().min(43), application: z.uuid().optional(), next: z.string().optional() });
 const callback = () => `${appOrigin()}/api/auth/x/callback`;
-export function beginOAuth(now = Date.now(), application?: string | null) {
+export function beginOAuth(now = Date.now(), application?: string | null, next?: string | null) {
   if (missingOAuth().length) throw new ChangeError(503, "X 登录尚未配置");
   const state = randomBytes(32).toString("base64url");
   const verifier = randomBytes(48).toString("base64url");
@@ -57,7 +58,7 @@ export function beginOAuth(now = Date.now(), application?: string | null) {
     state, code_challenge: createHash("sha256").update(verifier).digest("base64url"), code_challenge_method: "S256",
   }).toString();
   const attempt = z.uuid().safeParse(application);
-  return { url, cookie: sign("oauth", { state, verifier, application: attempt.success ? attempt.data : undefined }, FLOW_TTL, now) };
+  return { url, cookie: sign("oauth", { state, verifier, application: attempt.success ? attempt.data : undefined, next: attempt.success ? undefined : safeReturn(next) }, FLOW_TTL, now) };
 }
 export function verifyFlow(cookie: string | undefined, state: string | null, now = Date.now()) {
   const flow = open(cookie, "oauth", flowSchema, now);

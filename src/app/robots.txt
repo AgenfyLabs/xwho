@@ -1,65 +1,129 @@
 User-agent: Baiduspider
 Allow: /
 Disallow: /dashboard
+Disallow: /questions
+Disallow: /q/
+Disallow: /api/qa/
+Disallow: /api/questions
 
 User-agent: Baiduspider-image
 Allow: /
 Disallow: /dashboard
+Disallow: /questions
+Disallow: /q/
+Disallow: /api/qa/
+Disallow: /api/questions
 
 User-agent: Sogou web spider
 Allow: /
 Disallow: /dashboard
+Disallow: /questions
+Disallow: /q/
+Disallow: /api/qa/
+Disallow: /api/questions
 
 User-agent: Sogou inst spider
 Allow: /
 Disallow: /dashboard
+Disallow: /questions
+Disallow: /q/
+Disallow: /api/qa/
+Disallow: /api/questions
 
 User-agent: Sogou spider2
 Allow: /
 Disallow: /dashboard
+Disallow: /questions
+Disallow: /q/
+Disallow: /api/qa/
+Disallow: /api/questions
 
 User-agent: bingbot
 Allow: /
 Disallow: /dashboard
+Disallow: /questions
+Disallow: /q/
+Disallow: /api/qa/
+Disallow: /api/questions
 
 User-agent: msnbot
 Allow: /
 Disallow: /dashboard
+Disallow: /questions
+Disallow: /q/
+Disallow: /api/qa/
+Disallow: /api/questions
 
 User-agent: GPTBot
 Allow: /
 Disallow: /dashboard
+Disallow: /questions
+Disallow: /q/
+Disallow: /api/qa/
+Disallow: /api/questions
 
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /dashboard
+Disallow: /questions
+Disallow: /q/
+Disallow: /api/qa/
+Disallow: /api/questions
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /dashboard
+Disallow: /questions
+Disallow: /q/
+Disallow: /api/qa/
+Disallow: /api/questions
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /dashboard
+Disallow: /questions
+Disallow: /q/
+Disallow: /api/qa/
+Disallow: /api/questions
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /dashboard
+Disallow: /questions
+Disallow: /q/
+Disallow: /api/qa/
+Disallow: /api/questions
 
 User-agent: Claude-SearchBot
 Allow: /
 Disallow: /dashboard
+Disallow: /questions
+Disallow: /q/
+Disallow: /api/qa/
+Disallow: /api/questions
 
 User-agent: Google-Extended
 Allow: /
 Disallow: /dashboard
+Disallow: /questions
+Disallow: /q/
+Disallow: /api/qa/
+Disallow: /api/questions
 
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /dashboard
+Disallow: /questions
+Disallow: /q/
+Disallow: /api/qa/
+Disallow: /api/questions
 
 User-agent: *
 Allow: /
 Disallow: /dashboard
+Disallow: /questions
+Disallow: /q/
+Disallow: /api/qa/
+Disallow: /api/questions
 
 Sitemap: https://xwho.org/sitemap.xml

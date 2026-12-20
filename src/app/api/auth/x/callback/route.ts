@@ -1,9 +1,10 @@
 import { NextRequest, NextResponse } from "next/server";
+import { safeReturn } from "@/lib/qa/shared";
 import { ChangeError } from "@/lib/identity";
 import { appOrigin, cookieOptions, exchangeIdentity, FLOW_COOKIE, SESSION_COOKIE, SESSION_TTL, sessionCookie, verifyFlow } from "@/lib/x-oauth";
 
 export async function GET(request: NextRequest) {
-  const target = new URL("/dashboard", process.env.NEXT_PUBLIC_APP_URL ? appOrigin() : request.url);
+  let target = new URL("/dashboard", process.env.NEXT_PUBLIC_APP_URL ? appOrigin() : request.url);
   const query = request.nextUrl.searchParams;
   let session: string | undefined;
   try {
@@ -12,6 +13,8 @@ export async function GET(request: NextRequest) {
     const code = query.get("code");
     if (!code || query.has("error")) throw new ChangeError(401, "登录已取消");
     session = sessionCookie(await exchangeIdentity(code, flow.verifier));
+    const next = safeReturn(flow.next);
+    if (next && !flow.application) target = new URL(next, target);
   } catch (error) {
     target.searchParams.set("auth", error instanceof ChangeError && error.status === 403 ? "scope" : "failed");
   }

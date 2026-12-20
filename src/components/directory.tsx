@@ -12,7 +12,7 @@ import { CreatorCard } from "./creator-card";
 import { Empty } from "./empty";
 
 const suggestions = ["AI Agent", "独立开发", "出海增长", "比特币", "播客"];
-const switches = [["claimedFirst", "已认领优先"], ["open", "正在接合作"], ["deep", "只看深度核验"]] as const;
+const switches = [["accepting", "可站内提问"], ["claimedFirst", "已认领优先"], ["open", "正在接合作"], ["deep", "只看深度核验"]] as const;
 const views = [["list", "列表视图", List], ["grid", "卡片视图", LayoutGrid]] as const;
 
 const languages = [["zh", "中文"], ["en", "英文"], ["all", "全部语言"]] as const;
@@ -125,13 +125,13 @@ export function Directory({ initial, counts }: { initial: DirectoryResult; count
     const timer = setTimeout(async () => {
       try {
         if (question) {
-          const { lang, vertical, role, cooperation, open, deep } = readFilters(new URLSearchParams(query), initial.cooperationTags);
+          const { lang, vertical, role, cooperation, accepting, open, deep } = readFilters(new URLSearchParams(query), initial.cooperationTags);
           const example = !query && examples.find(item => item.question === question);
           const response = example
             ? await fetch(`/api/recommend?example=${example.key}`, { signal })
             : await fetch("/api/recommend", {
               method: "POST", headers: { "Content-Type": "application/json" }, signal,
-              body: JSON.stringify({ question, lang, vertical, role, cooperation, open, deep }),
+              body: JSON.stringify({ question, lang, vertical, role, cooperation, accepting, open, deep }),
             });
           if (!response.ok) throw new Error();
           const next: { items: Recommendation[]; coverage: string; coverage_reason: string } = await response.json();
@@ -245,6 +245,10 @@ export function Directory({ initial, counts }: { initial: DirectoryResult; count
               return <CreatorCard key={c.x_user_id} c={c} question={question} reason={match?.reason} relatedWork={match?.relatedWork} />;
             })}
           </div>
+          : filters.accepting ? <Empty kind="search" title="暂时没人符合这些接问条件">
+            可查看其他创作者的作品，或选择在 X 上公开提问。{" "}
+            <button type="button" className="text-link" onClick={() => change("accepting", false)}>取消「可站内提问」筛选</button>
+          </Empty>
           : question ? <Empty kind="search" title="没有足够的相关资料">{coverageReason} {filters.lang !== "all" &&
             <button type="button" className="text-link" onClick={() => change("lang", "all")}>搜索全部语言</button>} {activeOptions + Number(!!filters.vertical) > 0 &&
             <button type="button" className="text-link" onClick={() => update({ ...defaults, lang: filters.lang })}>移除其他筛选</button>}</Empty>

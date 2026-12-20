@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ExternalLink } from "lucide-react";
 import { Breadcrumb } from "@/components/breadcrumb";
+import { ClaimNotice } from "@/components/qa-status";
 import { AskButton } from "@/components/ask-button";
 import { Initial, XProfileLink } from "@/components/x-identity";
 import { JsonLd } from "@/components/json-ld";
@@ -58,7 +59,7 @@ export default async function CreatorPage({ params }: { params: Promise<{ handle
           <Link href={creatorCategoryPath(c)}>{verticalNames[c.vertical]}</Link>
         </div>
       </div>
-      <div className="actions"><XProfileLink handle={c.handle} /><AskButton person={{ handle: c.handle, display_name: c.display_name }} /></div>
+      <div className="actions"><XProfileLink handle={c.handle} /><AskButton person={{ x_user_id: c.x_user_id, handle: c.handle, display_name: c.display_name }} /></div>
     </header>
     <div className="profile-layout">
       <div>
@@ -84,11 +85,11 @@ export default async function CreatorPage({ params }: { params: Promise<{ handle
       </div>
       <aside>
         <section className="board chapter"><h2>合作与联系</h2>
-          {c.claim_status === "unclaimed" ? <><p>这张名片还没认领，联系方式由创作者自己填写。</p><Link className="btn primary" href="/dashboard">认领 X 名片</Link></>
+          {c.claim_status === "unclaimed" ? <ClaimNotice id={c.x_user_id} claimed={false} />
             : board ? <><p>{board.open_for_collab ? "正在接合作" : "暂不接合作"}</p><div className="tags">{board.cooperation_tags.map((t, i) => <span key={i}>{t}</span>)}</div>
               {board.pitch && <p className="multiline">{board.pitch}</p>}<dl>{board.contact_channels.map((ch, i) => <div key={i}><dt>{ch.label}</dt>
                 <dd>{HttpUrlSchema.safeParse(ch.value).success ? <a className="text-link" href={ch.value}>{ch.value}</a> : ch.value}</dd></div>)}</dl>
-              <small>本人更新于 {displayTime(board.updated_at)}</small></> : <p>已认领 · 本人尚未填写合作信息。</p>}
+              <small>本人更新于 {displayTime(board.updated_at)}</small></> : <ClaimNotice id={c.x_user_id} claimed />}
         </section>
         {similar.length > 0 && <section className="chapter"><h2>相似创作者</h2>
           <ul className="similar">{similar.map(creator => <li key={creator.x_user_id}>
