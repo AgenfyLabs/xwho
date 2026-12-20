@@ -6,10 +6,9 @@
   "role_tags": [],
   "sub_tags": [
     "Plasma",
-    "稳定币链",
-    "支付基础设施"
+    "Split Research"
   ],
-  "summary": "稳定币与加密支付合规方向的英文 X 实战者（Plasma、稳定币链、支付基础设施）。本人 X 简介要点：「@plasma // @split_research • perpetual optimist 🕊」",
+  "summary": "个人简介列出参与的 Plasma 和 Split Research 两个项目。",
   "verified_works": [],
   "quote": null,
   "followers_snapshot": {
@@ -20,7 +19,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-19T05:07:04+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/zaheerebtikar"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

@@ -8,17 +8,10 @@
   ],
   "sub_tags": [
     "Cursor",
-    "编码 Agent",
-    "开发工具"
+    "AI 编程"
   ],
-  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（Cursor、编码 Agent、开发工具）。本人 X 简介要点：「Building @SpaceXAI | @cursor_ai founder」",
-  "verified_works": [
-    {
-      "title": "amansanger.com",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "http://amansanger.com"
-    }
-  ],
+  "summary": "参与创办编程工具 Cursor，个人简介还提及在 SpaceXAI 的开发工作。",
+  "verified_works": [],
   "quote": null,
   "followers_snapshot": {
     "count": 58076,
@@ -28,7 +21,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-18T00:04:05+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/amanrsanger"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

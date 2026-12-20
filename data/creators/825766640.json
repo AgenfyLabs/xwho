@@ -3,20 +3,18 @@
   "handle": "HamelHusain",
   "display_name": "Hamel Husain",
   "vertical": "ai-dev",
-  "role_tags": [
-    "researcher"
-  ],
+  "role_tags": [],
   "sub_tags": [
     "LLM 评测",
     "Evals",
-    "OpenAI"
+    "错误分析"
   ],
-  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（LLM 评测、Evals、OpenAI）。本人 X 简介要点：「Evals Evals Evals @OpenAI」",
+  "summary": "撰写 AI 评测实践指南，讨论如何分析错误、设计测试和判断评测是否有效。",
   "verified_works": [
     {
-      "title": "hamel.dev",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "https://hamel.dev"
+      "title": "AI Evals: Everything You Need to Know",
+      "description": "从错误分析到评测设计的实操问答。",
+      "url": "https://hamel.dev/blog/posts/evals-faq/"
     }
   ],
   "quote": null,
@@ -28,7 +26,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-19T11:57:34+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/HamelHusain"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

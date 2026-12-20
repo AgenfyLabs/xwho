@@ -8,17 +8,11 @@
   ],
   "sub_tags": [
     "Cline",
-    "编码 Agent",
+    "AI 编程",
     "Replit"
   ],
-  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（Cline、编码 Agent、Replit）。本人 X 简介要点：「Founder @cline (acq @replit)」",
-  "verified_works": [
-    {
-      "title": "Cline",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "https://cline.bot"
-    }
-  ],
+  "summary": "创办 AI 编程工具 Cline。个人简介提到 Cline 被 Replit 收购。",
+  "verified_works": [],
   "quote": null,
   "followers_snapshot": {
     "count": 19425,
@@ -28,7 +22,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-18T07:42:13+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/sdrzn"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

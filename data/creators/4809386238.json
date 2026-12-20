@@ -7,16 +7,10 @@
   "sub_tags": [
     "支付运营",
     "预付卡",
-    "跨境通道"
+    "B2B 支付"
   ],
-  "summary": "金融科技与跨境支付方向的英文 X 实战者（支付运营、预付卡、跨境通道）。本人 X 简介要点：「Payments operator. 30 years across WU, Fiserv & SoFi building prepaid, B2B, crypto, global…」",
-  "verified_works": [
-    {
-      "title": "paymentexecutive.com",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "https://www.paymentexecutive.com"
-    }
-  ],
+  "summary": "从事支付运营，参与过预付卡、企业支付和加密支付业务，曾在西联汇款、Fiserv 与 SoFi 工作。",
+  "verified_works": [],
   "quote": null,
   "followers_snapshot": {
     "count": 2762,
@@ -26,7 +20,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-19T09:43:43+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/pymtexecutive"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

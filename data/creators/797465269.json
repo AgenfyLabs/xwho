@@ -8,17 +8,11 @@
   ],
   "sub_tags": [
     "LangChain",
-    "Applied AI",
+    "应用 AI",
     "Agent"
   ],
-  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（LangChain、Applied AI、Agent）。本人 X 简介要点：「Head of Applied AI at @LangChain ~ Interested in agents, drones and rockets ~ prev @anythi…」",
-  "verified_works": [
-    {
-      "title": "GitHub bracesproul",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "https://github.com/bracesproul"
-    }
-  ],
+  "summary": "负责 LangChain 的应用 AI 工作，关注智能体、无人机和火箭。",
+  "verified_works": [],
   "quote": null,
   "followers_snapshot": {
     "count": 6691,
@@ -28,7 +22,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-19T12:42:12+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/BraceSproul"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

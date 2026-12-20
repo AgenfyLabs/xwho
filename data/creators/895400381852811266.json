@@ -9,21 +9,10 @@
   "sub_tags": [
     "Galaxy",
     "加密研究",
-    "市场结构"
+    "Fidelity"
   ],
-  "summary": "稳定币与加密支付合规方向的英文 X 实战者（Galaxy、加密研究、市场结构）。本人 X 简介要点：「Head of Firmwide Research $GLXY @galaxyhq @glxyresearch 🎙️ Past @Fidelity Patron @pubkey_n…」",
-  "verified_works": [
-    {
-      "title": "alexthorn.com",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "http://alexthorn.com"
-    },
-    {
-      "title": "Galaxy Brains",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "http://galaxybrains.io"
-    }
-  ],
+  "summary": "负责 Galaxy 的公司研究工作，曾在富达任职。",
+  "verified_works": [],
   "quote": null,
   "followers_snapshot": {
     "count": 64501,
@@ -33,7 +22,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-19T11:40:56+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/intangiblecoins"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

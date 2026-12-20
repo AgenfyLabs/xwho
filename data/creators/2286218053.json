@@ -8,25 +8,15 @@
   ],
   "sub_tags": [
     "LLM 评测",
-    "数据系统",
-    "CMU"
+    "数据分析",
+    "商业智能"
   ],
-  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（LLM 评测、数据系统、CMU）。本人 X 简介要点：「Incoming assistant professor @CSDatCMU @CMUDB. Interested in next-gen data analytics, BI…」",
+  "summary": "研究数据分析与商业智能，参与研究如何让大模型评测结果更符合人的判断。",
   "verified_works": [
     {
-      "title": "sh-reya.com",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "http://www.sh-reya.com"
-    },
-    {
-      "title": "fsdatalab.github.io",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "http://fsdatalab.github.io"
-    },
-    {
-      "title": "evals.info",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "http://evals.info"
+      "title": "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences",
+      "description": "合著论文，研究如何让大模型辅助评测贴近人的实际判断。",
+      "url": "https://arxiv.org/abs/2404.12272"
     }
   ],
   "quote": null,
@@ -38,7 +28,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-19T16:03:54+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/sh_reya"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

@@ -1,5 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { contactViolations, referralUrl } from "../scripts/validate-data";
+import { publicCreatorByHandle, directory } from "../src/lib/data";
+import { xApplication } from "../src/lib/x-application";
+import { planImport } from "../scripts/import-pool";
 import { board, creator, work } from "./fixtures";
 
 describe("未认领档案不得公开联系方式或邀请链接", () => {
@@ -44,4 +47,30 @@ describe("未认领档案不得公开联系方式或邀请链接", () => {
       claim_status: "claimed", service_board: board, summary: "wx: owner",
     }))).toEqual([]);
   });
+});
+
+it("个人介绍中的邀请链接不会否决原创作者，摘要在推广语前截断", () => {
+  const description = "开发开源工具。https://example.org/join/xyz?ref=test";
+  const suggested = xApplication({ description, protected: false }, "fixture");
+  expect(suggested.summary).toBe("开发开源工具。");
+  const c = creator({ summary: suggested.summary, verified_works: [work], lead_sources: ["editor-request"] });
+  const result = planImport({creators: [], milestones: []}, [c]);
+  expect(result.creators).toEqual([c]);
+  expect(JSON.stringify(directory(result.creators))).not.toContain("ref=test");
+});
+
+it.each(["https://example.org/signup?ref=abc", "example.org/join/abc", "https://example.org/?referral=abc",
+  "助理：@test", "分享福利羊毛", "羊毛店铺", "邀请码 123", "https://www.binance.com/zh-CN"])
+  ("简介截断并拦截公开推广内容 %s", tail => {
+    expect(xApplication({description: "研究支付。"+tail, protected: false}, "fixture").summary).toBe("研究支付。");
+    const c = creator({summary: tail});
+    expect(contactViolations(c)).not.toEqual([]);
+    expect(() => planImport({creators: [], milestones: []}, [c])).toThrow("未认领档案");
+  });
+
+it("会员入口不作为作品展示，原始资料保持不变", () => {
+  const c = creator({verified_works: [work, {...work, url: "https://example.org/join"}]});
+  expect(publicCreatorByHandle([c], c.handle)?.verified_works).toEqual([work]);
+  expect(directory([c]).items[0].works).toEqual([work]);
+  expect(c.verified_works).toHaveLength(2);
 });

@@ -8,10 +8,10 @@
   ],
   "sub_tags": [
     "Gnosis",
-    "Gnosis Pay",
-    "稳定币支付"
+    "Circles",
+    "链上治理"
   ],
-  "summary": "稳定币与加密支付合规方向的英文 X 实战者（Gnosis、Gnosis Pay、稳定币支付）。本人 X 简介要点：「Fair money @aboutCircles, Co-founded Gnosis. Supporting @gnosisDAO, @gnosischain, @gnosisS…」",
+  "summary": "共同创办 Gnosis，参与 Circles 和 Gnosis 生态的建设。",
   "verified_works": [],
   "quote": null,
   "followers_snapshot": {
@@ -22,7 +22,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-18T23:30:29+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/koeppelmann"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

@@ -8,17 +8,10 @@
   ],
   "sub_tags": [
     "Anchorage Digital",
-    "数字资产托管",
-    "合规"
+    "比特币"
   ],
-  "summary": "稳定币与加密支付合规方向的英文 X 实战者（Anchorage Digital、数字资产托管、合规）。本人 X 简介要点：「Co-Founder and CEO Anchorage Digital @Anchorage #bitcoin」",
-  "verified_works": [
-    {
-      "title": "Anchorage Digital",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "https://anchorage.com"
-    }
-  ],
+  "summary": "联合创办 Anchorage Digital 并担任首席执行官，关注比特币。",
+  "verified_works": [],
   "quote": null,
   "followers_snapshot": {
     "count": 18596,
@@ -28,7 +21,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-19T04:30:43+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/nathanmccauley"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

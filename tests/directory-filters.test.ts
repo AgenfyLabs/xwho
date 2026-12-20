@@ -42,7 +42,7 @@ it("返回搜索页可还原筛选和页码，丢弃无效筛选", () => {
 it("首屏提供标语、公开作品、X 主页和筛选入口，不展示隐藏档案或联系资料", () => {
   const html = renderToStaticMarkup(createElement(Directory, { initial: directory(people) }));
   expect(html.replace(/<[^>]+>/g, "")).toContain("AI 解决一半的问题，另一半，得问对人。");
-  for (const text of ["搜索创作者", "按赛道筛选", "列表视图", "卡片视图", 'href="/creator/Test"', 'href="https://x.com/Test"', work.title]) {
+  for (const text of ["输入问题，帮你找到最合适的人", "按名字、作品或 X 链接搜索", "按赛道筛选", "列表视图", "卡片视图", 'href="/creator/Test"', 'href="https://x.com/Test"', work.title]) {
     expect(html).toContain(text);
   }
   for (const text of ["隐藏档案", "x.com/Private", "fixture@example.invalid"]) expect(html).not.toContain(text);

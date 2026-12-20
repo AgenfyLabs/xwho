@@ -8,10 +8,9 @@
   ],
   "sub_tags": [
     "DSPy",
-    "开源维护",
-    "Prompt 工程"
+    "开源维护"
   ],
-  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（DSPy、开源维护、Prompt 工程）。本人 X 简介要点：「lead maintainer of dspy | prev at normal computing, northwestern」",
+  "summary": "担任 DSPy 的主要维护者，曾在 Normal Computing 工作。",
   "verified_works": [],
   "quote": null,
   "followers_snapshot": {
@@ -22,7 +21,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-19T13:16:44+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/isaacbmiller1"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

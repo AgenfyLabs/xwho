@@ -8,6 +8,7 @@ import { roles, verticals } from "@/lib/schema";
 export const runtime = "nodejs";
 const input = z.object({
   question: z.string().trim().min(1).max(questionLimit),
+  lang: z.enum(["zh", "en", "all"]).optional(),
   vertical: z.enum(verticals).or(z.literal("")).optional(),
   role: z.enum(roles).or(z.literal("")).optional(),
   cooperation: z.string().max(280).optional(),

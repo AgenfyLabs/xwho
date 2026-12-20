@@ -7,16 +7,16 @@
     "ex-bigtech"
   ],
   "sub_tags": [
-    "应用机器学习",
-    "LLM 系统",
-    "Amazon"
+    "LLM 评测",
+    "LLM-as-Judge",
+    "应用机器学习"
   ],
-  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（应用机器学习、LLM 系统、Amazon）。本人 X 简介要点：「member of technical staff. prev principal applied scientist @ amazon, led ml @ alibaba, he…」",
+  "summary": "撰写应用机器学习文章，比较用大模型做评委时的效果。曾在亚马逊和阿里巴巴从事机器学习工作。",
   "verified_works": [
     {
-      "title": "eugeneyan.com",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "https://eugeneyan.com"
+      "title": "Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)",
+      "description": "比较大模型评委与人工评测，讨论不同任务下的适用范围。",
+      "url": "https://eugeneyan.com/writing/llm-evaluators/"
     }
   ],
   "quote": null,
@@ -28,7 +28,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-18T09:43:01+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/eugeneyan"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

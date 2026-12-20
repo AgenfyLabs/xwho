@@ -9,12 +9,12 @@
     "Anthropic",
     "开发者社区"
   ],
-  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（Claude Code、Anthropic、开发者社区）。本人 X 简介要点：「Community, Claude, Code. Member of Technical Staff at @AnthropicAI」",
+  "summary": "在 Anthropic 从事技术工作，写过一组 Claude Code 实操教程。",
   "verified_works": [
     {
-      "title": "adocomplete.com",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "https://adocomplete.com"
+      "title": "Advent of Claude: 31 Days of Claude Code",
+      "description": "按天介绍 Claude Code 的使用方法与开发技巧。",
+      "url": "https://adocomplete.com/advent-of-claude-2025/"
     }
   ],
   "quote": null,
@@ -26,7 +26,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-19T05:00:03+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/adocomplete"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

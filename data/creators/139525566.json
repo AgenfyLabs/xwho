@@ -9,15 +9,16 @@
   ],
   "sub_tags": [
     "FastMCP",
-    "Prefect",
-    "Agent 工具"
+    "MCP",
+    "Python",
+    "Prefect"
   ],
-  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（FastMCP、Prefect、Agent 工具）。本人 X 简介要点：「Founder & CEO @PrefectIO. Creator @FastMCP. Mostly harmless.」",
+  "summary": "FastMCP 作者、Prefect 创始人。用 Python 演示如何开发 MCP 服务及交互式应用。",
   "verified_works": [
     {
-      "title": "jlowin.dev",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "https://jlowin.dev"
+      "title": "FastMCP 3.2",
+      "description": "用 Python 开发 MCP 服务，让工具返回交互式界面。",
+      "url": "https://jlowin.dev/blog/fastmcp-3-2"
     }
   ],
   "quote": null,
@@ -29,7 +30,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-18T12:09:34+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/jlowin"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

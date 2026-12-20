@@ -39,6 +39,7 @@ export const ServiceBoardSchema = BoardFieldsSchema.extend({ updated_at: dateTim
 export const CreatorSchema = z.strictObject({
   x_user_id: IdSchema,
   handle: HandleSchema,
+  language: z.enum(["zh", "en"]).optional(),
   display_name: nonempty,
   vertical: z.enum(verticals),
   role_tags: z.array(z.enum(roles)),

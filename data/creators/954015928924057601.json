@@ -3,22 +3,14 @@
   "handle": "lex_node",
   "display_name": "gabriel shapiro",
   "vertical": "crypto",
-  "role_tags": [
-    "founder"
-  ],
+  "role_tags": [],
   "sub_tags": [
-    "加密法律",
-    "MetaLeX",
-    "DeFi 治理"
+    "技术并购",
+    "风险投资",
+    "DeFi 法律"
   ],
-  "summary": "稳定币与加密支付合规方向的英文 X 实战者（加密法律、MetaLeX、DeFi 治理）。本人 X 简介要点：「autonomous attorney ex-BigLaw tech M&A & venture; GC & advisor to many DeFi projects found…」",
-  "verified_works": [
-    {
-      "title": "MetaLeX",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "https://cybercorps.metalex.tech/formation"
-    }
-  ],
+  "summary": "从事技术并购和风险投资相关法律工作，为多个 DeFi 项目提供法律顾问服务。",
+  "verified_works": [],
   "quote": null,
   "followers_snapshot": {
     "count": 79207,
@@ -28,7 +20,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-19T18:48:52+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/lex_node"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

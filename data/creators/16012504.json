@@ -8,22 +8,11 @@
   ],
   "sub_tags": [
     "MCP",
-    "Anthropic",
-    "开发工具"
+    "Model Context Protocol",
+    "Anthropic"
   ],
-  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（MCP、Anthropic、开发工具）。本人 X 简介要点：「Member of Technical Staff @AnthropicAI. Co-Creator of MCP. Ex-Meta. Playing with computers and tech」",
-  "verified_works": [
-    {
-      "title": "experimentalworks.net",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "https://experimentalworks.net/"
-    },
-    {
-      "title": "Model Context Protocol",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "https://modelcontextprotocol.io"
-    }
-  ],
+  "summary": "MCP 协议共同创建者，在 Anthropic 从事技术工作，曾在 Meta 任职。",
+  "verified_works": [],
   "quote": null,
   "followers_snapshot": {
     "count": 15918,
@@ -33,7 +22,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-19T18:48:44+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/dsp_"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

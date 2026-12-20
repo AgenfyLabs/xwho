@@ -5,18 +5,12 @@
   "vertical": "ai-dev",
   "role_tags": [],
   "sub_tags": [
-    "Pipecat",
+    "实时音视频",
     "语音 AI",
-    "实时基础设施"
+    "Daily"
   ],
-  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（Pipecat、语音 AI、实时基础设施）。本人 X 简介要点：「Infrastructure and developer tools for real-time voice, video, and AI. @trydaily // ᓚᘏᗢ //…」",
-  "verified_works": [
-    {
-      "title": "machine-theory.com",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "https://machine-theory.com/"
-    }
-  ],
+  "summary": "为实时音视频和 AI 应用构建基础设施与开发者工具。",
+  "verified_works": [],
   "quote": null,
   "followers_snapshot": {
     "count": 16666,
@@ -26,7 +20,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-19T03:54:04+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/kwindla"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

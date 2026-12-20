@@ -9,14 +9,8 @@
     "Agent 支付",
     "支付 API"
   ],
-  "summary": "金融科技与跨境支付方向的英文 X 实战者（Prava Payments、Agent 支付、支付 API）。本人 X 简介要点：「CEO @pravapayments -Payments API for AI Agents | Backed by @thewtfund | @lossfunk batch 6」",
-  "verified_works": [
-    {
-      "title": "artstreax.com",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "https://www.artstreax.com"
-    }
-  ],
+  "summary": "担任 Prava Payments 首席执行官，为 AI Agent 开发支付 API。",
+  "verified_works": [],
   "quote": null,
   "followers_snapshot": {
     "count": 2514,
@@ -26,7 +20,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-19T20:09:31+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/sushantpandey_"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

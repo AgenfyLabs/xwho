@@ -8,17 +8,10 @@
   ],
   "sub_tags": [
     "Frax Finance",
-    "稳定币",
-    "DeFi"
+    "IQ"
   ],
-  "summary": "稳定币与加密支付合规方向的英文 X 实战者（Frax Finance、稳定币、DeFi）。本人 X 简介要点：「¤ Founder CEO @FraxFinance 💸 $FRAX ¤ 🇺🇸 Cofounder @IQofficial $IQ 🤖 neuroscience & philoso…」",
-  "verified_works": [
-    {
-      "title": "Frax",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "http://frax.com"
-    }
-  ],
+  "summary": "创办 Frax Finance，并参与创办 IQ。",
+  "verified_works": [],
   "quote": null,
   "followers_snapshot": {
     "count": 42648,
@@ -28,7 +21,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-16T07:49:14+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/samkazemian"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

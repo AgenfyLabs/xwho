@@ -9,17 +9,11 @@
   ],
   "sub_tags": [
     "Pydantic",
-    "结构化输出",
-    "Logfire"
+    "Python",
+    "数据校验"
   ],
-  "summary": "AI / Agent 工程与开发工具方向的英文 X 实战者（Pydantic、结构化输出、Logfire）。本人 X 简介要点：「Founder @pydantic.」",
-  "verified_works": [
-    {
-      "title": "Pydantic Logfire",
-      "description": "本人 X 资料中公开的外链（个人站 / 项目站）",
-      "url": "https://pydantic.dev/logfire"
-    }
-  ],
+  "summary": "创办 Pydantic，围绕 Python 类型标注与数据校验开发工具。",
+  "verified_works": [],
   "quote": null,
   "followers_snapshot": {
     "count": 23960,
@@ -29,7 +23,9 @@
   "claim_status": "unclaimed",
   "last_post_at": "2026-12-19T06:23:29+08:00",
   "lead_sources": [
-    "english-seed-2026-12-19"
+    "english-seed-2026-12-19",
+    "https://x.com/samuelcolvin"
   ],
-  "service_board": null
+  "service_board": null,
+  "language": "en"
 }

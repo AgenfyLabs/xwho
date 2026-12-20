@@ -150,7 +150,7 @@ select {
 
 /* The same public profile in rows and cards */
 .creator-list, .ranking { border: 1px solid var(--rule); border-radius: 13px; }
-.creator-list { --columns: minmax(0, 1.15fr) 7rem minmax(0, 2.35fr) 7.5rem 9rem; }
+.creator-list { --columns: minmax(0, 1.15fr) 7rem minmax(0, 2.35fr) 7.5rem 10.5rem; }
 .list-labels, .creator-list .creator-card, .ranking li {
   display: grid; grid-template-columns: var(--columns); gap: .85rem 1.25rem; align-items: center; padding: 1.1rem 1.35rem;
 }
@@ -302,7 +302,7 @@ blockquote { font-size: 1.1rem; line-height: 1.9; margin: 1rem 0; padding-left: 
 
 @media (min-width: 961px) and (max-width: 1160px) {
   .tabs button { padding-inline: .47rem; }
-  .creator-list { --columns: minmax(0, 1.2fr) 5.5rem minmax(0, 2fr) 6rem 9rem; }
+  .creator-list { --columns: minmax(0, 1.2fr) 5.5rem minmax(0, 2fr) 6rem 10.5rem; }
   .creator-list .creator-card, .list-labels, .ranking li { gap: 1rem; padding-inline: 1rem; }
   .card-grid { gap: .6rem; }
   .card-grid .creator-card { padding: .85rem; }
@@ -431,6 +431,11 @@ blockquote { font-size: 1.1rem; line-height: 1.9; margin: 1rem 0; padding-left: 
 /* Questions and user-controlled X drafts */
 .search > svg { color: var(--blue); }
 .suggestions button { font-size: .83rem; }
+.search-options { display: flex; gap: .26rem .8rem; flex-wrap: wrap; align-items: center; justify-content: center; margin: .6rem auto 0; }
+.language-switch { display: flex; padding: 2px; border-radius: 9px; border: 1px solid var(--rule); background: var(--soft); }
+.language-switch button { color: var(--muted); min-height: 32px; padding: .2rem .7rem; font-size: .82rem; border-radius: 7px; }
+.language-switch button:hover { color: var(--blue); }
+.language-switch button[aria-pressed=true] { color: var(--ink); background: white; box-shadow: 0 1px 4px #152a441f; font-weight: 600; }
 .search-mode { display: inline-flex; align-items: center; min-height: 32px; padding: .25rem .5rem; margin-top: .2rem; font-size: .83rem; color: var(--blue); }
 .search-mode:hover { text-decoration: underline; text-underline-offset: .2em; }
 .question-heading { display: flex; gap: .65rem 1rem; align-items: center; flex-wrap: wrap; margin-bottom: .6rem; }
@@ -477,5 +482,6 @@ blockquote { font-size: 1.1rem; line-height: 1.9; margin: 1rem 0; padding-left: 
   .ask-content .actions { gap: .45rem; }
   .ask-content .actions .btn { font-size: .82rem; }
   .ask.btn svg { display: none; }
+  .ask.btn { font-size: .81rem; padding-inline: .46rem; }
   .suggestions button:nth-of-type(n+2) { display: none; }
 }
