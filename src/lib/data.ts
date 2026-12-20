@@ -1,6 +1,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
+import { referralUrl } from "./public-promotion";
 import { xHandleFromLink } from "./directory-filters";
 import { CreatorSchema, MilestoneSchema, validationMessage, verticals, type Creator, type Milestone } from "./schema";
 
@@ -49,11 +50,18 @@ export function readDataset(root = dataRoot()): Dataset {
   return validateDataset(files, readJson(path.join(root, "milestones.json")));
 }
 
+// A plain membership landing page may be an editorial source, but is not a public work.
+function publicProfile(c: Creator) {
+  if (c.claim_status !== "unclaimed") return c;
+  const works = c.verified_works.filter(w => !/\/join\/?(?:[?#]|$)/i.test(w.url) && !referralUrl(w.url));
+  return works.length === c.verified_works.length ? c : { ...c, verified_works: works };
+}
 export function publicCreators(creators: Creator[]) {
-  return creators.filter(c => c.claim_status !== "hidden");
+  return creators.filter(c => c.claim_status !== "hidden").map(publicProfile);
 }
 export function publicCreatorByHandle(creators: Creator[], handle: string) {
-  return creators.find(c => c.claim_status !== "hidden" && c.handle.toLowerCase() === handle.toLowerCase());
+  const profile = creators.find(c => c.claim_status !== "hidden" && c.handle.toLowerCase() === handle.toLowerCase());
+  return profile && publicProfile(profile);
 }
 export function verticalCounts(creators: Creator[]) {
   const counts = Object.fromEntries(verticals.map(v => [v, 0])) as Record<Creator["vertical"], number>;

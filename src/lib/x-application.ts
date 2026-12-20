@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { hasPromotion } from "./public-promotion";
 import { verticals, type Vertical } from "./schema";
 
 export const XApplicationSchema = z.strictObject({
@@ -28,7 +29,7 @@ function bioSummary(value: unknown) {
   let safe = "";
   for (const clause of value.replace(/\p{Cf}/gu, "").split(/(?<=[\n|｜;；。！!，,•])/u)) {
     const normalized = clause.normalize("NFKC");
-    if (privateDetails.some(pattern => pattern.test(normalized))) break;
+    if (hasPromotion(normalized) || privateDetails.some(pattern => pattern.test(normalized))) break;
     safe += clause;
   }
   const summary = Array.from(safe.replace(/[\s|｜;；，,•]+$/u, "").replace(/\s+/gu, " ").trim()).slice(0, 160).join("");

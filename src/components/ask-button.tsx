@@ -12,8 +12,8 @@ export function AskButton({ person, question = "" }: { person: Recipient; questi
   const trigger = useRef<HTMLButtonElement>(null);
   return <>
     <button ref={trigger} type="button" className="btn primary ask" aria-haspopup="dialog"
-      aria-label={`向他提问 · @${person.handle}`} onClick={() => setOpen(true)}>
-      <MessageCircle size={15} aria-hidden="true" />向他提问
+      aria-label={`向他/她提问 · @${person.handle}`} onClick={() => setOpen(true)}>
+      <MessageCircle size={15} aria-hidden="true" />向他/她提问
     </button>
     {open && <QuestionDraft key={person.handle} person={person} initial={question} close={() => {
       setOpen(false);
