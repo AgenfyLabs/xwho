@@ -1,8 +1,8 @@
 import { NextRequest } from "next/server";
 import { z } from "zod";
 import { readDataset } from "@/lib/data";
-import { examples, questionLimit } from "@/lib/question";
-import { recommend } from "@/lib/recommend";
+import { englishExamples, examples, questionLimit } from "@/lib/question";
+import { searchByQuestion } from "@/lib/recommend";
 import { roles, verticals } from "@/lib/schema";
 
 export const runtime = "nodejs";
@@ -22,8 +22,8 @@ async function respond(body: unknown) {
   const { question, ...filters } = request.data;
   const headers = { "Cache-Control": "private, no-store" };
   try {
-    const items = await recommend(readDataset().creators, question, filters);
-    return Response.json({ items }, { headers });
+    const result = await searchByQuestion(readDataset().creators, question, filters);
+    return Response.json(result, { headers });
   } catch {
     console.error("创作者语义索引或模型暂不可用");
     return Response.json({ error: "AI 推荐暂时不可用，请稍后重试。" }, { status: 503, headers });
@@ -32,8 +32,11 @@ async function respond(body: unknown) {
 
 // Only the built-in examples have a GET URL. Free-form questions go in the request body.
 export async function GET(request: NextRequest) {
-  const example = examples.find(item => item.key === request.nextUrl.searchParams.get("example"));
-  return respond({ question: example?.question });
+  const key = request.nextUrl.searchParams.get("example");
+  if (key === "licence") return respond({ question: "香港稳定币发行人牌照申请要注意什么", lang: "all" });
+  const english = englishExamples.find(item => item.key === key);
+  if (english) return respond({ question: english.question, lang: "en" });
+  return respond({ question: examples.find(item => item.key === key)?.question });
 }
 
 export async function POST(request: NextRequest) {

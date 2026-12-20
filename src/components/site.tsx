@@ -39,6 +39,7 @@ export function Header() {
 export function Footer() {
   return <footer className="shell site-footer">
     <Link href="/" className="brand" aria-label="XWho 首页"><XMark size={22} />Who</Link>
+    <Link href="/developers">MCP 接入</Link>
     <Link href="/dashboard">认领或申请名片</Link>
     <a href={repo}>开源仓库 <ArrowUpRight size={14} aria-hidden="true" /></a>
   </footer>;
