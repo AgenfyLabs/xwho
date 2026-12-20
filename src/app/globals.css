@@ -177,7 +177,7 @@ select {
 .card-edition { display: flex; flex-direction: column; align-items: flex-start; gap: .36rem; font-size: .86rem; font-weight: 550; }
 .card-edition small { display: inline-flex; align-items: center; gap: .2rem; font-weight: 400; font-size: .77rem; }
 .card-summary, .rank-summary p { font-size: .9rem; line-height: 1.58; color: #363e49; }
-.card-summary { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.creator-card[data-expanded="false"]:not([data-recommendation]) .card-summary { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .featured-work { display: flex; gap: .35rem; align-items: center; width: fit-content; max-width: 100%; color: var(--blue); font-size: .84rem; margin-top: .4rem; }
 .featured-work svg { flex: none; }
 .snapshot { text-align: right; font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
@@ -194,8 +194,8 @@ select {
 .card-extra { grid-column: 1/-1; border-top: 1px solid var(--rule); padding-top: .9rem; color: var(--muted); font-size: .83rem; }
 .card-extra .tags { width: 100%; }
 .card-extra .text-link:last-child { margin-left: auto; }
-.creator-card[data-expanded="true"] .card-summary { display: block; }
-.creator-card[data-expanded="true"] :is(.person strong, .person .handle, .featured-work span) { white-space: normal; }
+.creator-card[data-expanded="true"] :is(.person strong, .person .handle, .featured-work span),
+.creator-card[data-recommendation] .featured-work span { white-space: normal; }
 .tags, .badges { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; font-size: .84rem; color: var(--muted); }
 .tags :is(span, a), .badge { color: #505b69; background: #f0f3f7; padding: .18rem .52rem; border-radius: 5px; font-size: .8rem; }
 .tags a:hover, .badge { color: var(--blue); background: var(--tint); }
@@ -206,7 +206,7 @@ select {
 .card-grid .card-body { grid-column: 1/-1; min-height: 5.2rem; }
 .card-grid .snapshot { text-align: left; }
 .card-grid .snapshot strong { font-size: .84rem; font-weight: 560; }
-.card-grid .creator-card[data-expanded="false"] .card-summary { min-height: 3.16em; }
+.card-grid .creator-card[data-expanded="false"]:not([data-recommendation]) .card-summary { min-height: 3.16em; }
 .card-grid .card-extra .text-link:last-child { margin-left: 0; }
 
 /* Profile, rankings and events */
@@ -361,7 +361,7 @@ blockquote { font-size: 1.1rem; line-height: 1.9; margin: 1rem 0; padding-left: 
   .view-toggle button { min-height: 34px; width: 37px; }
   .card-grid { grid-template-columns: minmax(0,1fr); }
   .card-grid .creator-card { gap: .85rem; padding: 1rem; }
-  .card-grid .card-body, .card-grid .creator-card[data-expanded="false"] .card-summary { min-height: 0; }
+  .card-grid .card-body, .card-grid .creator-card[data-expanded="false"]:not([data-recommendation]) .card-summary { min-height: 0; }
   .profile-head, .guest-login { flex-wrap: wrap; gap: .85rem; }
   .profile-head .profile-identity { flex: 1; min-width: 60%; }
   .profile-head .actions { width: 100%; justify-content: flex-end; }

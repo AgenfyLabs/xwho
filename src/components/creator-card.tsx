@@ -23,7 +23,7 @@ export function CreatorCard({ c, question, reason, relatedWork = true }: {
   const profile = `/creator/${c.handle}`;
   const snapshot = c.followers_snapshot;
   const panel = `more-${c.x_user_id}`;
-  return <article className="creator-card" data-expanded={expanded}>
+  return <article className="creator-card" data-expanded={expanded} data-recommendation={question ? true : undefined}>
     <h3><Link className="person" href={profile}>
       <Initial person={c} />
       <span><strong>{c.display_name}</strong><span className="handle">@{c.handle}</span></span>
