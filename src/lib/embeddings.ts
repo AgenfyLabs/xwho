@@ -7,10 +7,20 @@ import { roleNames, verticalNames, type Creator } from "./schema";
 export const dimension = 512;
 export const indexPath = join(process.cwd(), ".xwho-search", "creators.json");
 
+// Older imports sometimes recorded a website or link directory as a work.
+// These URLs are useful for discovery, but do not establish subject expertise.
+export function isEvidence(work: Creator["verified_works"][number]) {
+  return !/本人 X 资料中公开的外链|公开身份页|链接聚合页|^可打开的产品站|^X 简介所挂站点/.test(work.description);
+}
+
+export function profileSummary(c: Creator) {
+  return c.summary.split("本人 X 简介要点：").at(-1) ?? c.summary;
+}
+
 export function documentText(c: Creator) {
   const expertise = [verticalNames[c.vertical], ...c.sub_tags, ...c.role_tags.map(t => roleNames[t])];
-  const work = c.verified_works.map(w => w.title).join("，");
-  return [expertise.join("，"), work, c.summary].filter(Boolean).join("。");
+  const work = c.verified_works.filter(isEvidence).map(w => w.title).join("，");
+  return [expertise.join("，"), work, profileSummary(c)].filter(Boolean).join("。");
 }
 
 let model: Promise<InferenceSession> | undefined;

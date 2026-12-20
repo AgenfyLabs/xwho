@@ -5,7 +5,7 @@ import Link from "next/link";
 import { ArrowRight, ArrowUpDown, Check, LayoutGrid, List, Search, SlidersHorizontal, Sparkles, X } from "lucide-react";
 import type { DirectoryResult } from "@/lib/data";
 import type { Recommendation } from "@/lib/recommend";
-import { examples, isQuestion, questionLimit } from "@/lib/question";
+import { englishExamples, examples, isQuestion, questionLimit } from "@/lib/question";
 import { defaults, queryFor, readFilters, xHandleFromLink, type Filters } from "@/lib/directory-filters";
 import { roleNames, roles, verticalNames, verticals } from "@/lib/schema";
 import { CreatorCard } from "./creator-card";
@@ -16,12 +16,6 @@ const switches = [["claimedFirst", "已认领优先"], ["open", "正在接合作
 const views = [["list", "列表视图", List], ["grid", "卡片视图", LayoutGrid]] as const;
 
 const languages = [["zh", "中文"], ["en", "英文"], ["all", "全部语言"]] as const;
-const englishExamples = [
-  { key: "mcp", question: "用 Python 怎么开发 MCP 服务？" },
-  { key: "evals", question: "如何做 LLM 评测？" },
-  { key: "context", question: "How do I manage agent context?" },
-];
-
 export function Directory({ initial, counts }: { initial: DirectoryResult; counts?: Record<string, DirectoryResult["counts"]> }) {
   const [filters, setFilters] = useState<Filters>(defaults);
   const [result, setResult] = useState(initial);
@@ -29,6 +23,7 @@ export function Directory({ initial, counts }: { initial: DirectoryResult; count
   const [question, setQuestion] = useState("");
   const [keywordMode, setKeywordMode] = useState(false);
   const [matches, setMatches] = useState<Recommendation[]>([]);
+  const [coverageReason, setCoverageReason] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [retry, setRetry] = useState(0);
@@ -139,8 +134,11 @@ export function Directory({ initial, counts }: { initial: DirectoryResult; count
               body: JSON.stringify({ question, lang, vertical, role, cooperation, open, deep }),
             });
           if (!response.ok) throw new Error();
-          const next: { items: Recommendation[] } = await response.json();
-          if (!signal.aborted) setMatches(next.items);
+          const next: { items: Recommendation[]; coverage: string; coverage_reason: string } = await response.json();
+          if (!signal.aborted) {
+            setMatches(next.items);
+            setCoverageReason(next.coverage === "sufficient" ? "" : next.coverage_reason);
+          }
         } else {
           const response = await fetch(`/api/directory?${query}`, { signal });
           if (!response.ok) throw new Error();
@@ -226,7 +224,7 @@ export function Directory({ initial, counts }: { initial: DirectoryResult; count
       {(query || question) && <div className="result-info">
         <span role="status">{error ? "搜索失败" : loading ? question ? "正在匹配公开档案和作品…" : "正在筛选…"
           : question ? matches.length ? `推荐 ${matches.length} 人，按问题匹配度排序` : "暂无合适人选" : `找到 ${result.total} 位创作者`}</span>
-        {filters.q.trim() && result.total > 0 && !loading && !filters.q.startsWith("@") && !xHandleFromLink(filters.q) && filters.q.length <= questionLimit &&
+        {filters.q.trim() && !question && result.total > 0 && !loading && !filters.q.startsWith("@") && !xHandleFromLink(filters.q) && filters.q.length <= questionLimit &&
           <button type="button" className="text-link" onClick={() => submit(filters.q, true)}>按问题推荐</button>}
         {filters.q.trim() && <button type="button" className="query-tag" aria-label="移除关键词" onClick={() => enter("")}>
           <span>{filters.q}</span><X size={14} aria-hidden="true" /></button>}
@@ -235,6 +233,8 @@ export function Directory({ initial, counts }: { initial: DirectoryResult; count
           <span>{label}</span><X size={14} aria-hidden="true" /></button>)}
         <button className="text-link" type="button" onClick={reset}>重置</button>
       </div>}
+      {question && !error && !loading && matches.length > 0 && coverageReason &&
+        <p className="meta coverage-reason">{coverageReason}</p>}
       <div aria-busy={loading}>
         {error ? <div className="notice" role="alert">{error} <button className="text-link" onClick={() => setRetry(n => n + 1)}>重试</button></div>
           : loading && (question || result.items.some(c => filters.lang !== "all" && c.language !== filters.lang)) ? <div className="matching" aria-hidden="true" />
@@ -245,9 +245,11 @@ export function Directory({ initial, counts }: { initial: DirectoryResult; count
               return <CreatorCard key={c.x_user_id} c={c} question={question} reason={match?.reason} relatedWork={match?.relatedWork} />;
             })}
           </div>
-          : question ? <Empty kind="search" title="没有足够的相关资料">试试补充具体领域、工具或想解决的难题。{query &&
-            <button type="button" className="text-link" onClick={() => update(defaults)}>移除所有筛选</button>}</Empty>
-          : scope.all ? <Empty kind="search" title="没有匹配的创作者">{filters.q && !xHandleFromLink(filters.q) && !filters.q.startsWith("@") && filters.q.length <= questionLimit &&
+          : question ? <Empty kind="search" title="没有足够的相关资料">{coverageReason} {filters.lang !== "all" &&
+            <button type="button" className="text-link" onClick={() => change("lang", "all")}>搜索全部语言</button>} {activeOptions + Number(!!filters.vertical) > 0 &&
+            <button type="button" className="text-link" onClick={() => update({ ...defaults, lang: filters.lang })}>移除其他筛选</button>}</Empty>
+          : scope.all ? <Empty kind="search" title="没有匹配的创作者">{filters.lang !== "all" &&
+            <button type="button" className="text-link" onClick={() => change("lang", "all")}>搜索全部语言</button>} {filters.q && !xHandleFromLink(filters.q) && !filters.q.startsWith("@") && filters.q.length <= questionLimit &&
             <button className="text-link" onClick={() => submit(filters.q, true)}>按问题推荐</button>} <button className="text-link" onClick={reset}>清除筛选</button></Empty>
           : <Empty title="暂时没有公开名片">前往<Link className="text-link" href="/dashboard">我的名片</Link>，提交你的第一件代表作。</Empty>}
       </div>

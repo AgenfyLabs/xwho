@@ -16,6 +16,12 @@ export const examples = [
   { key: "geo", question: "怎样让 ChatGPT 推荐我的品牌？" },
 ];
 
+export const englishExamples = [
+  { key: "mcp", question: "用 Python 怎么开发 MCP 服务？" },
+  { key: "evals", question: "如何做 LLM 评测？" },
+  { key: "context", question: "How do I manage agent context?" },
+];
+
 export function isQuestion(input: string) {
   const text = input.trim();
   if (!text || /^@[a-z0-9_]{1,15}$/i.test(text) || /^(?:https?:\/\/|(?:www\.|mobile\.)?(?:x|twitter)\.com\/)\S+$/i.test(text)) return false;

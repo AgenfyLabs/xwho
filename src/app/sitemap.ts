@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${origin}/` },
     { url: `${origin}/events` },
+    { url: `${origin}/developers` },
     { url: `${origin}${tracksPath}` },
     { url: `${origin}${rankingsPath}` },
     ...verticals.map(vertical => ({ url: `${origin}${categoryPath(vertical)}` })),

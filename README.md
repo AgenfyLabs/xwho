@@ -39,7 +39,15 @@ npm run dev
 
 `npm run dev` 与 `npm run build` 先在服务器上为公开名片建立本地语义索引。开发期间更新档案后，重启开发服务即可重新生成。索引保存在已忽略的 `.xwho-search/`。仓库中保留[模型出处和分词器](models/bge/README.md)，权重由锁定的 npm 包提供。推理使用 Node 上的 ONNX Runtime Web 和单线程 WASM，无需额外密钥。问题与档案的语义相似度、作品及标签中实际出现的词和核验级别共同决定排序。
 
-自定义问题由 `POST /api/recommend` 接收，正文为 JSON，`question` 限 1 到 240 字符，可附 `vertical`、`role`、`cooperation`、`open` 和 `deep`。只有首页三个固定样例支持 GET，例如 `/api/recommend?example=desktop`。推荐请求不会转发给第三方模型，响应禁止缓存。线上使用生产构建时应验证示例能返回带匹配依据的作品。
+自定义问题由 `POST /api/recommend` 接收，正文为 JSON，`question` 限 1 到 240 字符，可附 `lang`、`vertical`、`role`、`cooperation`、`open` 和 `deep`。只允许固定样例使用 GET，例如 `/api/recommend?example=desktop`、`?example=mcp`、`?example=licence`。推荐请求不会转发给第三方模型，响应禁止缓存。线上使用生产构建时应验证示例能返回带匹配依据的作品。
+
+### 只读 MCP 搜索
+
+[接入指南](https://xwho.org/developers)与[中英文 Skill](skills/xwho-ask-human/SKILL.md)介绍如何使用 `https://xwho.org/api/mcp`。使用官方 SDK 的无会话 Streamable HTTP，在客户端通过 POST 初始化并调用。GET 与 DELETE 返回 405。此端点公开读取现有名片，无需 API Key。没有写入工具、付费、代发或后台通知。
+
+唯一工具 `xwho_search_experts` 接受 `question`、可选的 `vertical`、`lang`（默认 `all`，可选 `zh`、`en`）和 `limit`（1–5，默认 5）。网站默认中文。两端共用相同的语义索引和证据筛选。公开档案未覆盖指定牌照、地区等条件时可以返回空结果。泛主页和导航链接不计作推荐作品。结果中的 `coverage` 衡量公开资料的相关性，不能证明从业资质或回答意愿。
+
+只提交可公开的问题。工具返回的 `x_draft_url` 带有问题和 @账号，用户自行选择打开与发布。客户端不得自动抓取或预览草稿链接。工具不返回联系方式、留言板、金句全文或内部来源。隐藏档案在匹配前排除。回答记录、接单和响应时间均保持空值或关闭，待本人授权和相应服务开放。
 
 仅有邀请、返佣、注册或交易所链接不构成拒收理由。须核实个人原创实绩和活跃度。未认领档案的公开字段不得展示这类链接、联系方式或引流文案。仍排除以带单、喊单为主的账号、空投羊毛、灰产代充、命理擦边、纯搬运营销、互关抽奖、交易所或品牌官方号、媒体机构号、聚合账号和超过 12 个月停更的账号。
 
