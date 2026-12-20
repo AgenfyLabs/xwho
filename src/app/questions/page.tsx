@@ -32,7 +32,7 @@ export default async function Questions({ searchParams }: {
         <h1>我的问答</h1>
         <a href={pagePath(page)} className="btn small"><RefreshCw size={14} />刷新</a>
       </div>
-      <p className="qa-private"><LockKeyhole size={15} />@{user.username} · 仅提问者和收件人可见</p>
+      <p className="qa-private"><LockKeyhole size={15} />@{user.username} · 普通问答仅双方可见，AI 提问的回答经同意后可由授权客户端查收</p>
     </header>
     <nav className="qa-tabs" aria-label="问答分类">
       <Link href="/questions" prefetch={false} aria-current={!received ? "page" : undefined}><Send />我提出的</Link>
@@ -47,7 +47,7 @@ export default async function Questions({ searchParams }: {
       return <li key={item.id}>
         <Link prefetch={false} href={(received ? "/q/" : "/questions/") + item.id}>
           <div className="section-head">
-            <strong>{received ? "@" + item.askerHandle + " 问你" : "你问 @" + handles.get(item.expertId)}</strong>
+            <strong>{received ? "@" + item.askerHandle + " 问你" : "你问 @" + handles.get(item.expertId)}{item.agent && <span className="agent-origin">来自 {item.agent}</span>}</strong>
             <span className="qa-badge" data-done={done}>{done ? "已回答" : received ? "待回答" : "等待回答"}</span>
           </div>
           <p>{item.question}</p>

@@ -9,10 +9,15 @@ const unavailable = () => new ChangeError(404, "问题不存在或当前账号�
 const accountChanged = () => new ChangeError(403, "当前登录账号与操作账号不一致，请刷新页面。");
 const iso = z.coerce.date().transform(value => value.toISOString());
 const thread = z.object({
-  id: z.uuid(), expertId: z.string(), askerHandle: z.string(), question: z.string(),
+  id: z.uuid(), expertId: z.string(), agent: z.string().nullable(),
+  agentActive: z.boolean(), receipt: z.uuid().nullable(), askerHandle: z.string(), question: z.string(),
   createdAt: iso, answer: z.string().nullable(), answeredAt: iso.nullable(),
 });
+const joins = `FROM xwho.questions q LEFT JOIN xwho.answers a ON q.id=a.question_id
+  LEFT JOIN xwho.agent_requests r ON r.question_id=q.id LEFT JOIN xwho.agent_grants g ON g.id=r.grant_id`;
 const fields = `q.id, q.expert_id AS "expertId", q.asker_handle AS "askerHandle",
+  g.client_label AS agent, (g.id IS NOT NULL AND NOT g.revoked AND g.expires_at > now()) AS "agentActive",
+  CASE WHEN q.asker_id=$1 AND NOT g.revoked AND g.expires_at > now() THEN r.id END AS receipt,
   q.question_text AS question, q.created_at AS "createdAt",
   a.answer_text AS answer, a.answered_at AS "answeredAt"`;
 
@@ -70,12 +75,17 @@ export function qaStore(creators: Creator[] = readDataset().creators, run: Query
         WITH target AS (
           SELECT id, expert_id FROM xwho.questions
           WHERE id=$1 AND expert_id=$2 AND NOT (asker_id=ANY($4::text[]))
+            AND $5::boolean = EXISTS (SELECT 1 FROM xwho.agent_requests r JOIN xwho.agent_grants g ON g.id=r.grant_id
+              WHERE r.question_id=$1 AND NOT g.revoked AND g.expires_at>now())
         ), sent AS (
           INSERT INTO xwho.answers(question_id,expert_id,answer_text)
           SELECT id,expert_id,$3 FROM target
           ON CONFLICT (question_id) DO NOTHING RETURNING question_id
+        ), shared AS (
+          UPDATE xwho.agent_requests r SET shared_at=now() FROM sent
+          WHERE $5::boolean AND sent.question_id=r.question_id
         ) SELECT EXISTS(SELECT FROM target) AS permitted, EXISTS(SELECT FROM sent) AS saved`,
-        [id, owner.id, input.text, hidden]);
+        [id, owner.id, input.text, hidden, input.shareWithAgent === true]);
       const row = z.object({ permitted: z.boolean(), saved: z.boolean() }).parse(rows[0]);
       if (!row.permitted) throw unavailable();
       if (!row.saved) throw new ChangeError(409, "该问题已经回答过了，请刷新查看。");
@@ -84,7 +94,7 @@ export function qaStore(creators: Creator[] = readDataset().creators, run: Query
     async inbox(owner: Identity, received: boolean, page: number) {
       if (!allowed(owner.id)) return { items: [], hasMore: false };
       const rows = await read(`
-        SELECT ${fields} FROM xwho.questions q LEFT JOIN xwho.answers a ON q.id=a.question_id
+        SELECT ${fields} ${joins}
         WHERE ${received ? "q.expert_id" : "q.asker_id"}=$1 AND q.expert_id=ANY($2::text[])
           AND NOT (q.asker_id=ANY($3::text[]))
         ORDER BY q.created_at DESC, q.id DESC LIMIT $4 OFFSET $5`,
@@ -95,9 +105,9 @@ export function qaStore(creators: Creator[] = readDataset().creators, run: Query
     async detail(owner: Identity, id: string, received: boolean): Promise<Question | null> {
       if (!allowed(owner.id) || !z.uuid().safeParse(id).success) return null;
       const rows = await read(`
-        SELECT ${fields} FROM xwho.questions q LEFT JOIN xwho.answers a ON q.id=a.question_id
-        WHERE q.id=$1 AND ${received ? "q.expert_id" : "q.asker_id"}=$2
-          AND q.expert_id=ANY($3::text[]) AND NOT (q.asker_id=ANY($4::text[]))`, [id, owner.id, [...visible], hidden]);
+        SELECT ${fields} ${joins}
+        WHERE q.id=$2 AND ${received ? "q.expert_id" : "q.asker_id"}=$1
+          AND q.expert_id=ANY($3::text[]) AND NOT (q.asker_id=ANY($4::text[]))`, [owner.id, id, [...visible], hidden]);
       return rows.length ? thread.parse(rows[0]) : null;
     },
   };

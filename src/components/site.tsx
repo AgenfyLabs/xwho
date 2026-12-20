@@ -11,7 +11,7 @@ import { XMark } from "./x-identity";
 const pages = [["/", "找创作者"], ["/tracks", "赛道"], ["/rankings", "排行榜"], ["/events", "今日大事件"], ["/questions", "我的问答"]] as const;
 const repo = "https://github.com/AgenfyLabs/xwho";
 
-const isPrivate = (path: string) => /^\/(?:questions|q|dashboard)(?:\/|$)/.test(path);
+const isPrivate = (path: string) => /^\/(?:questions|q|dashboard|connect|oauth)(?:\/|$)/.test(path);
 
 export function SiteAnalytics() {
   return <Analytics beforeSend={event => isPrivate(new URL(event.url, window.location.origin).pathname) ? null : event} />;

@@ -10,6 +10,7 @@
     "dev": "next dev",
     "prebuild": "npm run index:creators",
     "build": "next build",
+    "postbuild": "node scripts/setup-agent-qa.mjs",
     "start": "next start",
     "validate:data": "tsx scripts/validate-data.ts",
     "import:pool": "tsx scripts/import-pool.ts",

@@ -58,6 +58,6 @@ it("robots.txt 明示欢迎中文与 Bing 爬虫，并禁止抓取工作台", ()
     groups.get(current)?.push(trimmed);
   }
   expect([...groups.keys()]).toEqual(agents);
-  for (const agent of agents) expect(groups.get(agent)).toEqual(["Allow: /", "Disallow: /dashboard", "Disallow: /questions", "Disallow: /q/", "Disallow: /api/qa/", "Disallow: /api/questions"]);
+  for (const agent of agents) expect(groups.get(agent)).toEqual(["Allow: /", "Disallow: /dashboard", "Disallow: /questions", "Disallow: /q/", "Disallow: /api/qa/", "Disallow: /api/questions", "Disallow: /connect/", "Disallow: /oauth/"]);
   expect(robots.match(/^Sitemap:/gm)).toHaveLength(1);
 });

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
+import { createContext, useContext, useEffect, useState, useSyncExternalStore, type ReactNode } from "react";
 import { claimPath, type PublicClaims } from "@/lib/qa/shared";
 
 type Status = { available: boolean; claims: PublicClaims; accountId: string | null };
@@ -32,6 +32,10 @@ export function QAProvider({ children }: { children: ReactNode }) {
 }
 
 export const useQA = () => useContext(QAContext);
+
+// Avoid accepting clicks on server-rendered controls until React has attached the handlers.
+const noopSubscribe = () => () => {};
+export const useInteractive = () => useSyncExternalStore(noopSubscribe, () => true, () => false);
 
 export function ClaimNotice({ id, claimed }: { id: string; claimed: boolean }) {
   const status = useQA();

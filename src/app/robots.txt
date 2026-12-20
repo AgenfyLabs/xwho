@@ -5,6 +5,8 @@ Disallow: /questions
 Disallow: /q/
 Disallow: /api/qa/
 Disallow: /api/questions
+Disallow: /connect/
+Disallow: /oauth/
 
 User-agent: Baiduspider-image
 Allow: /
@@ -13,6 +15,8 @@ Disallow: /questions
 Disallow: /q/
 Disallow: /api/qa/
 Disallow: /api/questions
+Disallow: /connect/
+Disallow: /oauth/
 
 User-agent: Sogou web spider
 Allow: /
@@ -21,6 +25,8 @@ Disallow: /questions
 Disallow: /q/
 Disallow: /api/qa/
 Disallow: /api/questions
+Disallow: /connect/
+Disallow: /oauth/
 
 User-agent: Sogou inst spider
 Allow: /
@@ -29,6 +35,8 @@ Disallow: /questions
 Disallow: /q/
 Disallow: /api/qa/
 Disallow: /api/questions
+Disallow: /connect/
+Disallow: /oauth/
 
 User-agent: Sogou spider2
 Allow: /
@@ -37,6 +45,8 @@ Disallow: /questions
 Disallow: /q/
 Disallow: /api/qa/
 Disallow: /api/questions
+Disallow: /connect/
+Disallow: /oauth/
 
 User-agent: bingbot
 Allow: /
@@ -45,6 +55,8 @@ Disallow: /questions
 Disallow: /q/
 Disallow: /api/qa/
 Disallow: /api/questions
+Disallow: /connect/
+Disallow: /oauth/
 
 User-agent: msnbot
 Allow: /
@@ -53,6 +65,8 @@ Disallow: /questions
 Disallow: /q/
 Disallow: /api/qa/
 Disallow: /api/questions
+Disallow: /connect/
+Disallow: /oauth/
 
 User-agent: GPTBot
 Allow: /
@@ -61,6 +75,8 @@ Disallow: /questions
 Disallow: /q/
 Disallow: /api/qa/
 Disallow: /api/questions
+Disallow: /connect/
+Disallow: /oauth/
 
 User-agent: OAI-SearchBot
 Allow: /
@@ -69,6 +85,8 @@ Disallow: /questions
 Disallow: /q/
 Disallow: /api/qa/
 Disallow: /api/questions
+Disallow: /connect/
+Disallow: /oauth/
 
 User-agent: ChatGPT-User
 Allow: /
@@ -77,6 +95,8 @@ Disallow: /questions
 Disallow: /q/
 Disallow: /api/qa/
 Disallow: /api/questions
+Disallow: /connect/
+Disallow: /oauth/
 
 User-agent: PerplexityBot
 Allow: /
@@ -85,6 +105,8 @@ Disallow: /questions
 Disallow: /q/
 Disallow: /api/qa/
 Disallow: /api/questions
+Disallow: /connect/
+Disallow: /oauth/
 
 User-agent: ClaudeBot
 Allow: /
@@ -93,6 +115,8 @@ Disallow: /questions
 Disallow: /q/
 Disallow: /api/qa/
 Disallow: /api/questions
+Disallow: /connect/
+Disallow: /oauth/
 
 User-agent: Claude-SearchBot
 Allow: /
@@ -101,6 +125,8 @@ Disallow: /questions
 Disallow: /q/
 Disallow: /api/qa/
 Disallow: /api/questions
+Disallow: /connect/
+Disallow: /oauth/
 
 User-agent: Google-Extended
 Allow: /
@@ -109,6 +135,8 @@ Disallow: /questions
 Disallow: /q/
 Disallow: /api/qa/
 Disallow: /api/questions
+Disallow: /connect/
+Disallow: /oauth/
 
 User-agent: Applebot-Extended
 Allow: /
@@ -117,6 +145,8 @@ Disallow: /questions
 Disallow: /q/
 Disallow: /api/qa/
 Disallow: /api/questions
+Disallow: /connect/
+Disallow: /oauth/
 
 User-agent: *
 Allow: /
@@ -125,5 +155,7 @@ Disallow: /questions
 Disallow: /q/
 Disallow: /api/qa/
 Disallow: /api/questions
+Disallow: /connect/
+Disallow: /oauth/
 
 Sitemap: https://xwho.org/sitemap.xml

@@ -34,11 +34,12 @@ let pg: PGlite;
 beforeAll(async () => {
   pg = await PGlite.create();
   const sql = readFileSync("db/001-questions.sql", "utf8");
-  await pg.exec(sql);
-  await pg.exec(sql);
+  const agent = readFileSync("db/002-agent-questions.sql", "utf8");
+  await pg.exec(sql + agent);
+  await pg.exec(sql + agent);
 }, 20000);
 beforeEach(async () => {
-  await pg.exec("TRUNCATE xwho.answers, xwho.questions, xwho.claims");
+  await pg.exec("TRUNCATE xwho.agent_requests, xwho.agent_preferences, xwho.agent_grants, xwho.answers, xwho.questions, xwho.claims");
   vi.stubEnv("SESSION_SECRET", "s".repeat(40));
   vi.stubEnv("X_CLIENT_ID", "test");
   vi.stubEnv("NEXT_PUBLIC_APP_URL", origin);

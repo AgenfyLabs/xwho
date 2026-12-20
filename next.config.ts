@@ -14,8 +14,17 @@ const config: NextConfig = {
     "/*": ["./data/**/*.json", "./data/creators/.gitkeep"],
     "/api/recommend": searchFiles,
     "/api/mcp": searchFiles,
+    "/api/mcp/ask": searchFiles,
   },
   poweredByHeader: false,
+  async headers() {
+    return ["/connect/:path*", "/questions/:path*", "/dashboard", "/q/:path*", "/oauth/:path*"].map(source => ({
+      source, headers: [
+        { key: "Content-Security-Policy", value: "frame-ancestors 'none'" },
+        { key: "Referrer-Policy", value: "same-origin" },
+      ],
+    }));
+  },
 };
 
 export default config;
