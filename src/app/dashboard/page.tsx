@@ -2,6 +2,9 @@ import { cookies } from "next/headers";
 import Link from "next/link";
 import { XMark } from "@/components/x-identity";
 import { CreatorCard } from "@/components/creator-card";
+import { AgentControls } from "@/components/agent-actions";
+import { grants } from "@/lib/agent/grants";
+import { preference } from "@/lib/agent/requests";
 import { ClaimPanel } from "@/components/qa-forms";
 import { ApplicationForm, ProfileForm, SignedIn } from "@/components/dashboard";
 import { directory, readDataset } from "@/lib/data";
@@ -29,6 +32,9 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
   const oauth = missingOAuth();
   const online = configured() && !oauth.length;
   const claims = online && profile && !mismatch ? await qaStore(creators).claims().catch(() => null) : null;
+  const agent = owner && online && profile?.claim_status !== "hidden" && !mismatch ? await Promise.all([
+    grants(owner.id), claims?.[owner.id] !== undefined ? preference(owner.id) : undefined,
+  ]).catch(() => null) : undefined;
   const canWrite = githubWriteMode() !== "preview";
   const missing = [...oauth, ...(!process.env.GITHUB_TOKEN && process.env.GITHUB_WRITE_MODE !== "preview" ? ["GITHUB_TOKEN"] : [])];
   return <div className={owner ? "reading" : "dashboard-guest"}>
@@ -46,12 +52,14 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
         : profile && profile.claim_status !== "hidden" && (claims
           ? <ClaimPanel expertId={profile.x_user_id} handle={profile.handle} accepting={claims[profile.x_user_id]} />
           : <p className="notice">{online ? "暂时无法读取接问状态，请稍后刷新。" : "站内认领与问答暂未开放，可先在 X 上回复。"}</p>)}
+      {agent ? <AgentControls accountId={owner.id} enabled={agent[1]} connections={agent[0]} />
+        : agent === null && <p className="notice">暂时无法加载 AI 连接，请稍后刷新。</p>}
     </> : <section className="login-box guest-login" aria-label="登录 XWho"><p>使用 X 只读登录，本站不会代发帖子。</p>
       {oauth.length ? <button className="btn primary" disabled>X 登录暂未开放</button>
         : <a className="btn primary" href={target ? loginUrl(claimPath(target.x_user_id)) : "/api/auth/x/login"}><XMark />用 X 账号登录</a>}</section>}
     {!mismatch && <>
       {(!canWrite || oauth.length > 0) && <aside className="notice"><h3>公开资料仅可预览</h3>
-        <p>修改名片资料、联系方式或申请入库只会生成草稿。{online && "站内问答单独保存，双方可见。"}</p>
+        <p>修改名片资料、联系方式或申请入库只会生成草稿。{online && "普通问答仅双方可见。AI 提问在你同意后才会回传回答。"}</p>
         {missing.length > 0 && <details><summary>站点配置说明</summary><p>待配置 <code>{missing.join("、")}</code>。<a className="text-link" href={repoUrl()}>查看项目仓库</a></p></details>}</aside>}
       {owner ? profile ? <ProfileForm c={profile} canWrite={canWrite} /> : <ApplicationForm key={owner.id}
         owner={owner} canWrite={canWrite} attempt={application} authFailed={Boolean(auth)} />

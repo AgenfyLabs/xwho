@@ -550,3 +550,17 @@ blockquote { font-size: 1.1rem; line-height: 1.9; margin: 1rem 0; padding-left: 
   .qa-tabs > * { font-size: .85rem; }
   .qa-panel .actions .btn, .qa-form .actions .btn { flex: 1; }
 }
+
+.agent-review { max-width: 660px; padding-block: clamp(2rem, 8vw, 5rem); }
+.agent-route, .agent-origin { color: var(--blue); font-weight: 560; font-size: .9rem; }
+.agent-route { display: flex; align-items: center; gap: .7rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.agent-origin { margin-left: .6rem; font-size: .8rem; }
+.agent-review h1 { font-size: clamp(1.6rem, 4vw, 2.1rem); margin-bottom: .6rem; }
+.agent-review .qa-letter, .agent-review .qa-panel { margin-block: 1.6rem; }
+.agent-review .qa-panel p + h2 { padding-top: 1.2rem; margin-top: 1.2rem; border-top: 1px solid var(--rule); }
+.agent-decision .actions { justify-content: flex-end; margin-top: 1.6rem; }
+.agent-access, .agent-option .section-head { margin-top: 1rem; border-top: 1px solid var(--rule); padding-top: 1rem; }
+.agent-decision [role="alert"] { color: #a12c21; margin-top: .8rem; text-align: right; }
+@media (max-width: 480px) {
+  .agent-decision .actions { flex-direction: column-reverse; align-items: stretch; }
+}

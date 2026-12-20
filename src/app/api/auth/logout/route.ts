@@ -7,5 +7,6 @@ export function POST(request: NextRequest) {
   const response = NextResponse.redirect(new URL("/dashboard", process.env.NEXT_PUBLIC_APP_URL ? appOrigin() : request.url), 303);
   response.cookies.set(SESSION_COOKIE, "", cookieOptions(0));
   response.cookies.set(FLOW_COOKIE, "", cookieOptions(0));
+  response.cookies.set("xwho_agent_consent", "", cookieOptions(0));
   return response;
 }

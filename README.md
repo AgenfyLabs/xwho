@@ -42,8 +42,8 @@ npm run dev
 
 - 创作者在 `/dashboard` 用 X 只读登录。服务端精确比较数字字符串 ID，只有已收录且公开的名片才可由本人点「认领并接收站内提问」。暂停后仍可回复旧问题。公开合作资料和接问状态相互独立。
 - 提问者只需 X 登录。筛选「可站内提问」或在推荐结果中选择接问者。登录跳转前仅将未发送的草稿暂存于当前标签页的 sessionStorage，有效期 10 分钟，读回或退出时清除。回跳网址不含问题正文。确认发送后在「我的问答」查看进展。
-- 站内提问免费，问题最多 240 字符，回答最多 5000 字符。每个问题只可回答一次。双方分别从「我提出的」和「收到的」打开详情。正文仅供这两个账号在站内查看，隐藏后不展示。不会自动转发、通知、结算、写入 Git、进入搜索索引或用作 MCP 回答。
-- 在已获授权的独立 Neon Postgres 库执行一次 [db/001-questions.sql](db/001-questions.sql)，连接 XWho Production 并配置敏感变量 `DATABASE_URL`。表名为 `xwho.claims`、`xwho.questions`、`xwho.answers`。构建不执行迁移。开发与预览环境不连接生产库，未配置时保留搜索和手动 X 草稿。
+- 站内提问免费，问题最多 240 字符，回答最多 5000 字符。每个问题只可回答一次。双方分别从「我提出的」和「收到的」打开详情。普通站内问答正文仅供这两个账号在站内查看，隐藏后不展示。不会自动转发、通知、结算、写入 Git、进入搜索索引或用作 MCP 回答。
+- 在已获授权的独立 Neon Postgres 库执行一次 [db/001-questions.sql](db/001-questions.sql)，连接 XWho Production 并配置敏感变量 `DATABASE_URL`。表名为 `xwho.claims`、`xwho.questions`、`xwho.answers`。默认构建不执行迁移。开发与预览环境不连接生产库，未配置时保留搜索和手动 X 草稿。
 - `GET /api/qa/status` 提供公开名片接问状态及当前登录者自己的 ID。写入仅接受同源 JSON 和有效签名会话。认领使用 `POST /api/qa/claim`，提问使用 `POST /api/questions`，回答使用 `POST /api/questions/[id]/answer`。同一提问者对相同请求 ID 的原样重试不会重复投递。详情与列表由服务端按当前会话读取。
 - `npm test -- tests/qa.test.ts` 用内存中的 PGlite 执行真实表结构与参数化 SQL，覆盖双方身份隔离、暂停、隐藏、重复投递、并发回答和回跳。请勿用生产账号或真实名片填充测试数据。
 
@@ -53,13 +53,25 @@ npm run dev
 
 自定义问题由 `POST /api/recommend` 接收，正文为 JSON，`question` 限 1 到 240 字符，可附 `lang`、`vertical`、`role`、`cooperation`、`open`、`accepting` 和 `deep`。只允许固定样例使用 GET，例如 `/api/recommend?example=desktop`、`?example=mcp`、`?example=licence`。推荐请求不会转发给第三方模型，响应禁止缓存。线上使用生产构建时应验证示例能返回带匹配依据的作品。
 
+### 从 AI 对话向真人提问
+
+Claude 和 Grok 支持远程 MCP 的版本可以按 [接入指南](https://xwho.org/developers) 添加 `https://xwho.org/api/mcp/ask`。使用 OAuth 自动注册（DCR）与 PKCE S256，用户在 XWho 授权。若 Grok 要求手动配置，使用公开 ID `xwho-grok`、空密钥和 PKCE S256。支持的回调见 `src/lib/agent/oauth.ts`。消费端实际能否接入取决于工作区权限、回调和当前客户端，协议测试不能替代实际登录验收。无需给 AI 提供 X Cookie、令牌或私密资料。
+
+1. 创作者在「我的名片」认领并接收站内提问后，单独开启 AI 接问。默认关闭。暂停站内接问同时暂停 AI 新问题。
+2. `xwho_search_experts` 默认只搜索愿意接问的人。可传 `accepting_only: false` 查阅所有公开作品。以 `accepts_async_questions` 确认接问状态。检索没有结果时应明确告知。
+3. 用户选定一人后，`xwho_ask_experts` 接收原始字符串 `expert_id` 和脱敏的 `question`，返回 `question_id` 及确认链接。在 XWho 核对对象与原文，30 分钟内确认才会送到收件箱。取消、投递后清空草稿，超时草稿失效，同一连接下次准备问题时清理过期正文。相同连接、对象、内容重试复用回执。
+4. 创作者在收到的提问里看到来源，明确同意回传并提交后，提问者回到原对话询问进展。客户端用原回执调用 `xwho_check_answer`，区分 `awaiting_confirmation`、`waiting_for_answer`、`answered`、`expired`、`cancelled`。可在站内提问详情复制查询语句。回执不授予读取权限，其他连接和普通站内问答互相隔离。
+5. 访问令牌有效 1 小时，刷新令牌轮换，授权最长 30 天。在「我的名片」断开后原连接失效，后续回答只留在站内。无法撤回已传至 AI 的内容。没有自动推送、代发、支付或公开答案。
+
+依赖现有问答库和 [db/002-agent-questions.sql](db/002-agent-questions.sql) 中的三张独立表。只在单独授权的 XWho 数据库初始化。普通开发和预览不连接生产库。只有单独授权的生产合并可在提交正文中指定独立标记行 `[xwho-17-init-agent-tables]`。构建成功后，`scripts/setup-agent-qa.mjs` 核对项目、分支、域名和现有表，事务内创建三表和两个索引并核对列，失败会终止部署。常规提交无此标记，不触发建表。测试运行 `npm test -- tests/qa.test.ts tests/agent.test.ts`，使用隔离的 PGlite、签名测试身份和官方 MCP 客户端。Claude 与 Grok 的回调样例用于测试协议和授权隔离，实际验收需分别在客户端使用专门获准的测试账号。
+
 ### 只读 MCP 搜索
 
 [接入指南](https://xwho.org/developers)与[中英文 Skill](skills/xwho-ask-human/SKILL.md)介绍如何使用 `https://xwho.org/api/mcp`。使用官方 SDK 的无会话 Streamable HTTP，在客户端通过 POST 初始化并调用。GET 与 DELETE 返回 405。此端点公开读取现有名片，无需 API Key。没有写入工具、付费、代发或后台通知。
 
 唯一工具 `xwho_search_experts` 接受 `question`、可选的 `vertical`、`lang`（默认 `all`，可选 `zh`、`en`）和 `limit`（1–5，默认 5）。网站默认中文。两端共用相同的语义索引和证据筛选。公开档案未覆盖指定牌照、地区等条件时可以返回空结果。泛主页和导航链接不计作推荐作品。结果中的 `coverage` 衡量公开资料的相关性，不能证明从业资质或回答意愿。
 
-只提交可公开的问题。工具返回的 `x_draft_url` 带有问题和 @账号，用户自行选择打开与发布。客户端不得自动抓取或预览草稿链接。工具不返回联系方式、留言板、金句全文或内部来源。隐藏档案在匹配前排除。MCP 仍只读，`accepts_async_questions` 表示是否接受 Agent 发单，目前为 false。站内接问不等于允许 Agent 代发。
+只提交可公开的问题。工具返回的 `x_draft_url` 带有问题和 @账号，用户自行选择打开与发布。客户端不得自动抓取或预览草稿链接。工具不返回联系方式、留言板、金句全文或内部来源。隐藏档案在匹配前排除。此端点只读，`accepts_async_questions` 表示是否接受 Agent 发单，目前为 false。站内接问不等于允许 Agent 代发。
 
 仅有邀请、返佣、注册或交易所链接不构成拒收理由。须核实个人原创实绩和活跃度。未认领档案的公开字段不得展示这类链接、联系方式或引流文案。仍排除以带单、喊单为主的账号、空投羊毛、灰产代充、命理擦边、纯搬运营销、互关抽奖、交易所或品牌官方号、媒体机构号、聚合账号和超过 12 个月停更的账号。
 

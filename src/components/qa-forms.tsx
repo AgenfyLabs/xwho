@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { CheckCircle2, Inbox, LockKeyhole, Send } from "lucide-react";
 import { answerLimit, askPath, loginUrl, questionDraftKey as draftKey } from "@/lib/qa/shared";
 import { questionLimit } from "@/lib/question";
+import { useInteractive } from "./qa-status";
 import { XMark } from "./x-identity";
 
 function useSubmit() {
@@ -35,6 +36,7 @@ export function ClaimPanel({ expertId, handle, accepting }: {
   expertId: string; handle: string; accepting?: boolean;
 }) {
   const { busy, error, submit } = useSubmit();
+  const interactive = useInteractive();
   const action = accepting === undefined ? "claim" : accepting ? "pause" : "resume";
   return <section className="qa-panel" aria-label="名片认领与收件箱">
     <h2>{accepting === undefined ? <Inbox /> : <CheckCircle2 />}
@@ -43,7 +45,7 @@ export function ClaimPanel({ expertId, handle, accepting }: {
       accepting ? "正在接收站内问题。你可以随时暂停，已有问题仍可回答。" : "已暂停接收新问题。已有问题仍可回答。"}</p>
     <div className="actions">
       {accepting !== undefined && <Link href="/questions?box=received" className="btn primary">打开收件箱</Link>}
-      <button type="button" className={accepting === undefined ? "btn primary" : "btn"} disabled={busy}
+      <button type="button" className={accepting === undefined ? "btn primary" : "btn"} disabled={!interactive || busy}
         onClick={() => submit("/api/qa/claim", { expertId, action }, () => window.location.assign(
           action === "claim" ? "/questions?box=received" : "/dashboard"))}>
         {busy ? "正在保存…" : accepting === undefined ? "认领并接收站内提问" : accepting ? "暂停接问" : "恢复接问"}
@@ -85,6 +87,7 @@ export function SendQuestion({ accountId, expertId, draft }: {
 }
 
 export function ReviewQuestion({ accountId, expertId }: { accountId: string; expertId: string }) {
+  const interactive = useInteractive();
   const [text, setText] = useState("");
   useEffect(() => {
     try {
@@ -95,27 +98,28 @@ export function ReviewQuestion({ accountId, expertId }: { accountId: string; exp
     } catch { /* A blank form is still usable without browser storage. */ }
   }, [expertId]);
   return <div className="qa-form">
-    <label>你的问题<textarea value={text} onChange={e => setText(e.target.value)} maxLength={questionLimit} rows={5}
+    <label>你的问题<textarea disabled={!interactive} value={text} onChange={e => setText(e.target.value)} maxLength={questionLimit} rows={5}
       placeholder="说明你的情况和最想请教的事…" /></label>
     <span className="draft-length">{text.length} / {questionLimit}</span>
     <SendQuestion accountId={accountId} expertId={expertId} draft={text} />
   </div>;
 }
 
-export function AnswerForm({ accountId, id }: { accountId: string; id: string }) {
+export function AnswerForm({ accountId, id, agent }: { accountId: string; id: string; agent: string | null }) {
+  const interactive = useInteractive();
   const [text, setText] = useState("");
   const { busy, error, submit } = useSubmit();
   const router = useRouter();
   return <form className="qa-form" onSubmit={e => {
     e.preventDefault();
-    if (text.trim()) void submit("/api/questions/" + id + "/answer", { accountId, text }, () => router.refresh());
+    if (text.trim()) void submit("/api/questions/" + id + "/answer", { accountId, text, ...(agent ? { shareWithAgent: true } : {}) }, () => router.refresh());
   }}>
-    <label>你的回答<textarea required value={text} disabled={busy} onChange={e => setText(e.target.value)}
+    <label>你的回答<textarea required value={text} disabled={!interactive || busy} onChange={e => setText(e.target.value)}
       rows={7} maxLength={answerLimit} placeholder="分享你的实际做法、适用条件或可核对的出处…" /></label>
     <span className="draft-length">{text.length} / {answerLimit}</span>
-    <p className="qa-private"><LockKeyhole size={15} />只发给提问者。每个问题可回答一次，提交后无法修改。</p>
+    <p className="qa-private"><LockKeyhole size={15} />{agent ? "提交后，提问者和其授权的 " + agent + " 均可读取这条回答。请勿填写敏感信息。" : "只发给提问者。"}每个问题可回答一次，提交后无法修改。</p>
     {error && <p role="alert">{error}</p>}
     <div className="actions"><button className="btn primary" type="submit" disabled={busy || !text.trim()}><Send size={16} />
-      {busy ? "正在提交…" : "提交回答"}</button></div>
+      {busy ? "正在提交…" : agent ? "同意回传并提交回答" : "提交回答"}</button></div>
   </form>;
 }
