@@ -1,0 +1,29 @@
+{
+  "x_user_id": "16806899",
+  "handle": "SherifKozman",
+  "display_name": "KoZman",
+  "vertical": "finance",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Naya",
+    "金融科技基础设施"
+  ],
+  "summary": "创办 Naya，开发金融科技基础设施。",
+  "verified_works": [],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 5158,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T16:24:14+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19",
+    "https://x.com/SherifKozman"
+  ],
+  "service_board": null,
+  "language": "en"
+}

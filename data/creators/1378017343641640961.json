@@ -1,0 +1,29 @@
+{
+  "x_user_id": "1378017343641640961",
+  "handle": "amanrsanger",
+  "display_name": "Aman Sanger",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Cursor",
+    "AI 编程"
+  ],
+  "summary": "参与创办编程工具 Cursor，个人简介还提及在 SpaceXAI 的开发工作。",
+  "verified_works": [],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 58076,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T00:04:05+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19",
+    "https://x.com/amanrsanger"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,37 @@
+{
+  "x_user_id": "3084274082",
+  "handle": "sayashk",
+  "display_name": "Sayash Kapoor",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "researcher"
+  ],
+  "sub_tags": [
+    "AI Agent",
+    "Agent 评测",
+    "AI 政策"
+  ],
+  "summary": "研究 AI Agent 的评测方法、AI 政策与科学应用，参与分析智能体基准测试的成本和可复现性。",
+  "verified_works": [
+    {
+      "title": "AI Agents That Matter",
+      "description": "合著论文，讨论 Agent 基准测试的成本、准确率和可复现性。",
+      "url": "https://arxiv.org/abs/2407.01502"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 16858,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T00:59:54+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19",
+    "https://x.com/sayashk"
+  ],
+  "service_board": null,
+  "language": "en"
+}

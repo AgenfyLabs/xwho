@@ -1,0 +1,29 @@
+{
+  "x_user_id": "385328034",
+  "handle": "RuneKek",
+  "display_name": "Rune",
+  "vertical": "crypto",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Sky",
+    "MakerDAO"
+  ],
+  "summary": "Sky 的联合创始人，项目原名 MakerDAO。",
+  "verified_works": [],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 58980,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T23:16:09+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19",
+    "https://x.com/RuneKek"
+  ],
+  "service_board": null,
+  "language": "en"
+}

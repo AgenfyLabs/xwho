@@ -1,0 +1,31 @@
+{
+  "x_user_id": "1222786244",
+  "handle": "Vtrivedy10",
+  "display_name": "Viv",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "ex-bigtech"
+  ],
+  "sub_tags": [
+    "LangChain Labs",
+    "应用研究",
+    "计算机视觉"
+  ],
+  "summary": "在 LangChain Labs 做应用研究，曾在 AWS 工作，博士研究方向是计算机视觉。",
+  "verified_works": [],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 17579,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T16:33:44+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19",
+    "https://x.com/Vtrivedy10"
+  ],
+  "service_board": null,
+  "language": "en"
+}

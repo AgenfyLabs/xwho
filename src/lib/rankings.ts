@@ -6,7 +6,7 @@ import { roleNames, verticalNames, type Creator, type Role, type Vertical } from
 export const rankingsPath = "/rankings";
 export const rankingsTitle = "中文 X 排行榜";
 export const rankingsDescription = "汇总中文 X 创作者的赛道、身份和主题排行。各榜按粉丝快照从高到低排列，只为至少 10 人的分类建页；赛道榜沿用原来的赛道页。";
-export const rankingsIntro = "这些排行都来自已经公开的创作者档案。赛道榜就是原来的六个赛道页，按主赛道字段收录，避免同一批人再占一个重复地址。身份榜看角色标签，主题榜看子标签里写明的方向。档案没有语言、地区或粉丝增长字段：中文范围来自收录标准，名次只比较每人最近一次粉丝快照。少于 10 人的分类不单独立页。";
+export const rankingsIntro = "这些排行都来自已经公开的创作者档案。赛道榜就是原来的六个赛道页，按主赛道字段收录，避免同一批人再占一个重复地址。身份榜看角色标签，主题榜看子标签里写明的方向。榜单只统计公开的中文档案，名次按每人最近一次粉丝快照排列。少于 10 人的分类不单独立页。";
 export const rankingBasis = "排名依据是档案中的粉丝快照人数，从高到低。快照时点使用东八区（+08:00），与人数成对保存，不是打开本页时的实时粉丝。没有历史快照，因此不计算涨粉。人数相同则深度核验排在接口核验之前；仍相同则按用户名排序，保证顺序稳定。核验层级只在平局时起作用，表示资料核对深度。隐藏档案不进入榜单。";
 export const minRankingSize = 10;
 export const rankingPageSize = 100;
@@ -69,7 +69,7 @@ const specs: Spec[] = [
   {
     id: "followers", kind: "board", group: "overall", path: `${rankingsPath}/followers`,
     title: "中文 X 创作者排行", navLabel: "总榜", scope: "已收录的中文 X 创作者", seeAlso: [],
-    intro: count => `本榜列出 XWho 全部公开档案，共 ${count} 人。目录只收录可核验的中文创作者，但档案里没有单独的语言或地区列，因此这里不按地区拆榜，也不把涨粉当作名次。`,
+    intro: count => `本榜列出 XWho 公开的中文档案，共 ${count} 人。英文创作者可在首页单独搜索。排名按粉丝快照计算，不区分地区。`,
     match: () => true,
   },
   verticalSpec("ai-dev", "AI 领域 X 博主排行", count => `这就是「AI 开发者」赛道页，收录主赛道标为 AI 开发者的公开创作者，共 ${count} 人，用来查找做 AI 工程、产品和研究方向的中文 X 账号。同一地址不再另开一份重复名单。`),
@@ -91,7 +91,7 @@ const specs: Spec[] = [
 const specById = new Map(specs.map(spec => [spec.id, spec]));
 
 export function rankCreators(creators: Creator[]) {
-  return publicCreators(creators).slice().sort((a, b) => {
+  return publicCreators(creators, "zh").slice().sort((a, b) => {
     const byFollowers = (b.followers_snapshot?.count ?? -1) - (a.followers_snapshot?.count ?? -1);
     if (byFollowers) return byFollowers;
     if (a.verification_tier !== b.verification_tier) return a.verification_tier === "deep-verified" ? -1 : 1;
@@ -116,7 +116,7 @@ export type PublishedRanking = {
 };
 
 export function publishedRankings(creators: Creator[]): PublishedRanking[] {
-  const visible = publicCreators(creators);
+  const visible = publicCreators(creators, "zh");
   const matched = new Map(specs.map(spec => [spec.id, rankCreators(visible.filter(spec.match))]));
   const published = new Set(specs.filter(spec => (matched.get(spec.id)?.length ?? 0) >= minRankingSize).map(spec => spec.id));
   return specs.flatMap(spec => {

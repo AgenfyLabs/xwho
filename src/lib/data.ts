@@ -56,36 +56,36 @@ function publicProfile(c: Creator) {
   const works = c.verified_works.filter(w => !/\/join\/?(?:[?#]|$)/i.test(w.url) && !referralUrl(w.url));
   return works.length === c.verified_works.length ? c : { ...c, verified_works: works };
 }
-export function publicCreators(creators: Creator[]) {
-  return creators.filter(c => c.claim_status !== "hidden").map(publicProfile);
+export function publicCreators(creators: Creator[], lang = "all") {
+  return creators.filter(c => c.claim_status !== "hidden" && (lang === "all" || (c.language ?? "zh") === lang)).map(publicProfile);
 }
 export function publicCreatorByHandle(creators: Creator[], handle: string) {
   const profile = creators.find(c => c.claim_status !== "hidden" && c.handle.toLowerCase() === handle.toLowerCase());
   return profile && publicProfile(profile);
 }
-export function verticalCounts(creators: Creator[]) {
+export function verticalCounts(creators: Creator[], lang = "zh") {
   const counts = Object.fromEntries(verticals.map(v => [v, 0])) as Record<Creator["vertical"], number>;
-  const visible = publicCreators(creators);
+  const visible = publicCreators(creators, lang);
   for (const c of visible) counts[c.vertical]++;
   return { all: visible.length, ...counts };
 }
 
 export const PAGE_SIZE = 24;
 export type DirectoryQuery = {
-  q?: string; vertical?: string; role?: string; cooperation?: string; claimedFirst?: boolean;
+  lang?: string; q?: string; vertical?: string; role?: string; cooperation?: string; claimedFirst?: boolean;
   open?: boolean; deep?: boolean; sort?: string; page?: number;
 };
 export function directoryParams(params: URLSearchParams): DirectoryQuery {
   const str = (key: string) => params.get(key) || undefined;
   return {
-    q: str("q"), vertical: str("vertical"), role: str("role"), cooperation: str("cooperation"),
+    lang: ["all", "en"].includes(str("lang") ?? "") ? str("lang") : "zh", q: str("q"), vertical: str("vertical"), role: str("role"), cooperation: str("cooperation"),
     claimedFirst: str("claimedFirst") === "1", open: str("open") === "1", deep: str("deep") === "1",
     sort: str("sort"), page: Number(str("page")) || 1,
   };
 }
 export function card(c: Creator) {
   return {
-    x_user_id: c.x_user_id, handle: c.handle, display_name: c.display_name, vertical: c.vertical,
+    x_user_id: c.x_user_id, language: c.language ?? "zh", handle: c.handle, display_name: c.display_name, vertical: c.vertical,
     verification_tier: c.verification_tier, role_tags: c.role_tags, sub_tags: c.sub_tags,
     summary: c.summary, works: c.verified_works.slice(0, 2), followers_snapshot: c.followers_snapshot,
     claimed: c.claim_status === "claimed", open: c.claim_status === "claimed" && c.service_board?.open_for_collab === true,
@@ -94,7 +94,7 @@ export function card(c: Creator) {
 export function matchingCreators(creators: Creator[], query: DirectoryQuery) {
   const exactHandle = xHandleFromLink(query.q ?? "")?.toLowerCase();
   const needle = query.q?.trim().replace(/^@/, "").toLowerCase();
-  return publicCreators(creators).filter(c => {
+  return publicCreators(creators, query.lang ?? "zh").filter(c => {
     const board = c.claim_status === "claimed" ? c.service_board : null;
     if (query.vertical && c.vertical !== query.vertical) return false;
     if (query.role && !c.role_tags.some(tag => tag === query.role)) return false;
@@ -108,7 +108,7 @@ export function matchingCreators(creators: Creator[], query: DirectoryQuery) {
 }
 
 export function directory(creators: Creator[], query: DirectoryQuery = {}) {
-  const visible = publicCreators(creators);
+  const visible = publicCreators(creators, query.lang ?? "zh");
   const rows = matchingCreators(creators, query);
   rows.sort((a, b) => {
     if (query.claimedFirst && a.claim_status !== b.claim_status) return a.claim_status === "claimed" ? -1 : 1;
@@ -124,7 +124,7 @@ export function directory(creators: Creator[], query: DirectoryQuery = {}) {
   const offset = (page - 1) * PAGE_SIZE;
   return {
     items: rows.slice(offset, offset + PAGE_SIZE).map(card), total: rows.length, page, pages: maxPage, offset,
-    counts: verticalCounts(visible),
+    counts: verticalCounts(visible, "all"),
     cooperationTags: [...new Set(visible.flatMap(c => c.claim_status === "claimed" ? c.service_board?.cooperation_tags ?? [] : []))].sort(),
   };
 }

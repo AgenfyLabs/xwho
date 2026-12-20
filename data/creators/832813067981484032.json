@@ -1,0 +1,29 @@
+{
+  "x_user_id": "832813067981484032",
+  "handle": "isaacbmiller1",
+  "display_name": "Isaac Miller 🧩",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "DSPy",
+    "开源维护"
+  ],
+  "summary": "担任 DSPy 的主要维护者，曾在 Normal Computing 工作。",
+  "verified_works": [],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 2720,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T13:16:44+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19",
+    "https://x.com/isaacbmiller1"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -25,7 +25,7 @@ export function absoluteUrl(path: string) {
 }
 
 export function creatorsInVertical(creators: Creator[], vertical: Vertical) {
-  return publicCreators(creators)
+  return publicCreators(creators, "zh")
     .filter(creator => creator.vertical === vertical)
     .sort((a, b) => {
       if (a.verification_tier !== b.verification_tier) return a.verification_tier === "deep-verified" ? -1 : 1;
@@ -36,7 +36,7 @@ export function creatorsInVertical(creators: Creator[], vertical: Vertical) {
 export function similarCreators(creators: Creator[], current: Creator) {
   const roles = new Set(current.role_tags);
   const subs = new Set(current.sub_tags);
-  const ranked = publicCreators(creators).flatMap(creator => {
+  const ranked = publicCreators(creators, current.language ?? "zh").flatMap(creator => {
     if (creator.x_user_id === current.x_user_id) return [];
     const sharedRoles = creator.role_tags.filter(tag => roles.has(tag)).length;
     const sharedSubs = creator.sub_tags.filter(tag => subs.has(tag)).length;
@@ -58,10 +58,14 @@ export function categoryDescription(vertical: Vertical, count: number) {
 
 export type Crumb = { name: string; path: string };
 
-export function creatorCrumbs(creator: Pick<Creator, "display_name" | "handle" | "vertical">): Crumb[] {
+export function creatorCategoryPath(creator: Pick<Creator, "language" | "vertical">) {
+  return creator.language === "en" ? `/?lang=en&vertical=${creator.vertical}` : categoryPath(creator.vertical);
+}
+
+export function creatorCrumbs(creator: Pick<Creator, "display_name" | "handle" | "vertical" | "language">): Crumb[] {
   return [
     { name: "首页", path: "/" },
-    { name: verticalNames[creator.vertical], path: categoryPath(creator.vertical) },
+    { name: (creator.language === "en" ? "英文 · " : "") + verticalNames[creator.vertical], path: creatorCategoryPath(creator) },
     { name: creator.display_name, path: creatorPath(creator) },
   ];
 }
@@ -153,7 +157,7 @@ export function categoryJsonLd(vertical: Vertical, creators: Creator[]) {
 }
 
 export function llmsText(creators: Creator[]) {
-  const visible = publicCreators(creators);
+  const visible = publicCreators(creators, "zh");
   const lines = [
     "# XWho",
     "",

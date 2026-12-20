@@ -1,0 +1,36 @@
+{
+  "x_user_id": "35109534",
+  "handle": "eugeneyan",
+  "display_name": "Eugene Yan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "ex-bigtech"
+  ],
+  "sub_tags": [
+    "LLM 评测",
+    "LLM-as-Judge",
+    "应用机器学习"
+  ],
+  "summary": "撰写应用机器学习文章，比较用大模型做评委时的效果。曾在亚马逊和阿里巴巴从事机器学习工作。",
+  "verified_works": [
+    {
+      "title": "Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)",
+      "description": "比较大模型评委与人工评测，讨论不同任务下的适用范围。",
+      "url": "https://eugeneyan.com/writing/llm-evaluators/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 33448,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T09:43:01+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19",
+    "https://x.com/eugeneyan"
+  ],
+  "service_board": null,
+  "language": "en"
+}

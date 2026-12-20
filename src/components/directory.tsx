@@ -15,7 +15,14 @@ const suggestions = ["AI Agent", "独立开发", "出海增长", "比特币", "�
 const switches = [["claimedFirst", "已认领优先"], ["open", "正在接合作"], ["deep", "只看深度核验"]] as const;
 const views = [["list", "列表视图", List], ["grid", "卡片视图", LayoutGrid]] as const;
 
-export function Directory({ initial }: { initial: DirectoryResult }) {
+const languages = [["zh", "中文"], ["en", "英文"], ["all", "全部语言"]] as const;
+const englishExamples = [
+  { key: "mcp", question: "用 Python 怎么开发 MCP 服务？" },
+  { key: "evals", question: "如何做 LLM 评测？" },
+  { key: "context", question: "How do I manage agent context?" },
+];
+
+export function Directory({ initial, counts }: { initial: DirectoryResult; counts?: Record<string, DirectoryResult["counts"]> }) {
   const [filters, setFilters] = useState<Filters>(defaults);
   const [result, setResult] = useState(initial);
   const [text, setText] = useState("");
@@ -37,6 +44,10 @@ export function Directory({ initial }: { initial: DirectoryResult }) {
   const activeOptions = active.filter(([, label]) => label).length;
   const query = queryFor(filters);
 
+  const scope = counts?.[filters.lang] ?? initial.counts;
+  const language = filters.lang === "all" ? "中英文" : filters.lang === "en" ? "英文" : "中文";
+  const prompts = filters.lang === "zh" ? examples : englishExamples;
+  const keywords = filters.lang === "en" ? ["FastMCP", "Claude Code", "DSPy", "Stripe"] : suggestions;
   const items = question ? matches : result.items;
   function update(next: Filters, layout = view, ask = question) {
     setQuestion(ask);
@@ -119,13 +130,13 @@ export function Directory({ initial }: { initial: DirectoryResult }) {
     const timer = setTimeout(async () => {
       try {
         if (question) {
-          const { vertical, role, cooperation, open, deep } = readFilters(new URLSearchParams(query), initial.cooperationTags);
+          const { lang, vertical, role, cooperation, open, deep } = readFilters(new URLSearchParams(query), initial.cooperationTags);
           const example = !query && examples.find(item => item.question === question);
           const response = example
             ? await fetch(`/api/recommend?example=${example.key}`, { signal })
             : await fetch("/api/recommend", {
               method: "POST", headers: { "Content-Type": "application/json" }, signal,
-              body: JSON.stringify({ question, vertical, role, cooperation, open, deep }),
+              body: JSON.stringify({ question, lang, vertical, role, cooperation, open, deep }),
             });
           if (!response.ok) throw new Error();
           const next: { items: Recommendation[] } = await response.json();
@@ -146,7 +157,7 @@ export function Directory({ initial }: { initial: DirectoryResult }) {
   return <>
     <section className="hero" aria-labelledby="search-title">
       <h1 id="search-title"><span>AI 解决一半的问题，</span><span>另一半，得问对人。</span></h1>
-      <p><span>从 {initial.counts.all.toLocaleString("zh-CN")} 位中文 X 创作者中，</span><span>找到做过这件事的人。</span></p>
+      <p><span>从 {scope.all.toLocaleString("zh-CN")} 位{language} X 创作者中，</span><span>找到做过这件事的人。</span></p>
       <form role="search" className="search" onSubmit={event => { event.preventDefault(); submit(text); }}>
         {keywordMode ? <Search size={22} aria-hidden="true" /> : <Sparkles size={22} aria-hidden="true" />}
         <input ref={search} type="search" aria-label={keywordMode ? "搜索创作者" : "输入问题，帮你找到最合适的人"} aria-keyshortcuts="/" autoComplete="off" maxLength={questionLimit}
@@ -157,22 +168,29 @@ export function Directory({ initial }: { initial: DirectoryResult }) {
         <button type="submit" className="btn primary">{keywordMode ? "搜索" : "找人"} <ArrowRight size={17} aria-hidden="true" /></button>
       </form>
       <div className="suggestions" role="group" aria-label={keywordMode ? "试试这些关键词" : "试试这些问题"}>
-        <span>试试</span>{keywordMode ? suggestions.map(q =>
+        <span>试试</span>{keywordMode ? keywords.map(q =>
           <button type="button" key={q} onClick={() => submit(q, false)}><span aria-hidden="true">#</span>{q}</button>)
-          : examples.map(item => <button type="button" key={item.key} onClick={() => submit(item.question, true)}>{item.question}</button>)}
+          : prompts.map(item => <button type="button" key={item.key} onClick={() => submit(item.question, true)}>{item.question}</button>)}
       </div>
-      <button className="search-mode" type="button" onClick={() => {
-        reset();
-        setKeywordMode(!keywordMode);
-        search.current?.focus();
-      }}>{keywordMode ? "按问题找人" : "按名字、作品或 X 链接搜索"}</button>
+      <div className="search-options">
+        <div role="group" aria-label="创作者内容语言" className="language-switch">
+          {languages.map(([value, label]) => <button key={value} type="button" aria-pressed={filters.lang === value}
+            onClick={() => change("lang", value)}>{label}</button>)}
+        </div>
+        <button className="search-mode" type="button" onClick={() => {
+          setText("");
+          update({ ...filters, page: 1, q: "" }, view, "");
+          setKeywordMode(!keywordMode);
+          search.current?.focus();
+        }}>{keywordMode ? "按问题找人" : "按名字、作品或 X 链接搜索"}</button>
+      </div>
     </section>
 
     <section ref={results} className="directory" tabIndex={-1} aria-label="创作者搜索结果">
       <div className="directory-tools">
         <div className="tabs" role="group" aria-label="按赛道筛选">
           {(["", ...verticals] as const).map(v => <button type="button" key={v} aria-pressed={filters.vertical === v}
-            onClick={() => change("vertical", v)}>{v ? verticalNames[v] : "全部"}<span>{v ? initial.counts[v] : initial.counts.all}</span></button>)}
+            onClick={() => change("vertical", v)}>{v ? verticalNames[v] : "全部"}<span>{v ? scope[v] : scope.all}</span></button>)}
         </div>
         <div className="actions">
           <button type="button" className="btn filter-toggle" aria-expanded={filtersOpen} aria-controls="directory-filters" onClick={() => setFiltersOpen(!filtersOpen)}>
@@ -219,7 +237,7 @@ export function Directory({ initial }: { initial: DirectoryResult }) {
       </div>}
       <div aria-busy={loading}>
         {error ? <div className="notice" role="alert">{error} <button className="text-link" onClick={() => setRetry(n => n + 1)}>重试</button></div>
-          : question && loading ? <div className="matching" aria-hidden="true" />
+          : loading && (question || result.items.some(c => filters.lang !== "all" && c.language !== filters.lang)) ? <div className="matching" aria-hidden="true" />
           : items.length ? <div className={view === "list" ? "creator-list" : "card-grid"}>
             {view === "list" && <div className="list-labels" aria-hidden="true"><span>创作者</span><span>赛道</span><span>{question ? "推荐依据与作品" : "简介与代表作"}</span><span>粉丝快照</span><span>操作</span></div>}
             {items.map((c, index) => {
@@ -229,7 +247,7 @@ export function Directory({ initial }: { initial: DirectoryResult }) {
           </div>
           : question ? <Empty kind="search" title="没有足够的相关资料">试试补充具体领域、工具或想解决的难题。{query &&
             <button type="button" className="text-link" onClick={() => update(defaults)}>移除所有筛选</button>}</Empty>
-          : initial.counts.all ? <Empty kind="search" title="没有匹配的创作者">{filters.q && !xHandleFromLink(filters.q) && !filters.q.startsWith("@") && filters.q.length <= questionLimit &&
+          : scope.all ? <Empty kind="search" title="没有匹配的创作者">{filters.q && !xHandleFromLink(filters.q) && !filters.q.startsWith("@") && filters.q.length <= questionLimit &&
             <button className="text-link" onClick={() => submit(filters.q, true)}>按问题推荐</button>} <button className="text-link" onClick={reset}>清除筛选</button></Empty>
           : <Empty title="暂时没有公开名片">前往<Link className="text-link" href="/dashboard">我的名片</Link>，提交你的第一件代表作。</Empty>}
       </div>

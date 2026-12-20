@@ -1,0 +1,30 @@
+{
+  "x_user_id": "63064338",
+  "handle": "koeppelmann",
+  "display_name": "koeppelmann",
+  "vertical": "crypto",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Gnosis",
+    "Circles",
+    "链上治理"
+  ],
+  "summary": "共同创办 Gnosis，参与 Circles 和 Gnosis 生态的建设。",
+  "verified_works": [],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 58079,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T23:30:29+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19",
+    "https://x.com/koeppelmann"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,36 @@
+{
+  "x_user_id": "2286218053",
+  "handle": "sh_reya",
+  "display_name": "Shreya Shankar",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "LLM 评测",
+    "数据分析",
+    "商业智能"
+  ],
+  "summary": "研究数据分析与商业智能，参与研究如何让大模型评测结果更符合人的判断。",
+  "verified_works": [
+    {
+      "title": "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences",
+      "description": "合著论文，研究如何让大模型辅助评测贴近人的实际判断。",
+      "url": "https://arxiv.org/abs/2404.12272"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 64122,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T16:03:54+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19",
+    "https://x.com/sh_reya"
+  ],
+  "service_board": null,
+  "language": "en"
+}

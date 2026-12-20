@@ -1,0 +1,38 @@
+{
+  "x_user_id": "139525566",
+  "handle": "jlowin",
+  "display_name": "Jeremiah Lowin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "FastMCP",
+    "MCP",
+    "Python",
+    "Prefect"
+  ],
+  "summary": "FastMCP 作者、Prefect 创始人。用 Python 演示如何开发 MCP 服务及交互式应用。",
+  "verified_works": [
+    {
+      "title": "FastMCP 3.2",
+      "description": "用 Python 开发 MCP 服务，让工具返回交互式界面。",
+      "url": "https://jlowin.dev/blog/fastmcp-3-2"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 13189,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T12:09:34+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19",
+    "https://x.com/jlowin"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,29 @@
+{
+  "x_user_id": "3265756934",
+  "handle": "samkazemian",
+  "display_name": "sam.frax",
+  "vertical": "crypto",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Frax Finance",
+    "IQ"
+  ],
+  "summary": "创办 Frax Finance，并参与创办 IQ。",
+  "verified_works": [],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 42648,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T07:49:14+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19",
+    "https://x.com/samkazemian"
+  ],
+  "service_board": null,
+  "language": "en"
+}

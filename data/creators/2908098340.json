@@ -1,0 +1,30 @@
+{
+  "x_user_id": "2908098340",
+  "handle": "thorwebdev",
+  "display_name": "Thor 雷神 ⚡️",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "ex-bigtech"
+  ],
+  "sub_tags": [
+    "开发者体验",
+    "Google DeepMind",
+    "Supabase"
+  ],
+  "summary": "在 Google DeepMind 从事开发者体验工作，曾在 ElevenLabs 与 Supabase 任职。",
+  "verified_works": [],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 13749,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T18:39:48+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19",
+    "https://x.com/thorwebdev"
+  ],
+  "service_board": null,
+  "language": "en"
+}

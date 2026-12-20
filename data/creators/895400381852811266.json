@@ -1,0 +1,30 @@
+{
+  "x_user_id": "895400381852811266",
+  "handle": "intangiblecoins",
+  "display_name": "Alex Thorn",
+  "vertical": "crypto",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Galaxy",
+    "加密研究",
+    "Fidelity"
+  ],
+  "summary": "负责 Galaxy 的公司研究工作，曾在富达任职。",
+  "verified_works": [],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 64501,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T11:40:56+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19",
+    "https://x.com/intangiblecoins"
+  ],
+  "service_board": null,
+  "language": "en"
+}

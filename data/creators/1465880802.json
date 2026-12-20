@@ -1,0 +1,30 @@
+{
+  "x_user_id": "1465880802",
+  "handle": "LexSokolin",
+  "display_name": "Lex Sokolin | Generative Ventures",
+  "vertical": "finance",
+  "role_tags": [
+    "investor"
+  ],
+  "sub_tags": [
+    "机器经济",
+    "Generative Ventures",
+    "投资"
+  ],
+  "summary": "在 Generative Ventures 投资机器经济领域，曾在 Consensys 担任首席经济学家。",
+  "verified_works": [],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 24249,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T04:45:13+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19",
+    "https://x.com/LexSokolin"
+  ],
+  "service_board": null,
+  "language": "en"
+}

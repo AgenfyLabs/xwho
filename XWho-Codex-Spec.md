@@ -85,6 +85,7 @@
   - `crypto`：币圈
   - `finance`：财经投资
   - `general`：创业与观察
+- **内容语言**（`language`，可选）默认为 `zh`。经核对的英文档案标为 `en`。目录、问题推荐默认中文，可选择英文或全部。中文赛道、榜单只统计中文档案，所有语言共用数字 ID 和 handle 去重规则。个人主页与导航链接只作核对线索，代表作须链接至具体的原始内容。
 - **身份背景标签（`role_tags`，可多选）**：
   `indie-dev`（独立开发者）、`founder`（创始人）、`oss-author`（开源作者）、`ex-bigtech`（前大厂）、`ai-exec`（AI 高管）、`bigtech-exec`（大厂高管）、`investor`（投资人）、`media-editor`（媒体/编辑）、`researcher`（研究员）、`brand-account`（机构/品牌号）
 - **核验分层（`verification_tier`）**：

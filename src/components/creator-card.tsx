@@ -23,7 +23,7 @@ export function CreatorCard({ c, question, reason, relatedWork = true }: {
       <Initial person={c} />
       <span><strong>{c.display_name}</strong><span className="handle">@{c.handle}</span></span>
     </Link></h3>
-    <div className="card-edition"><span>{verticalNames[c.vertical]}</span>
+    <div className="card-edition"><span>{verticalNames[c.vertical]}{c.language === "en" && " · EN"}</span>
       <small title="XWho 资料核验层级"><FileCheck2 size={13} aria-hidden="true" />{tierNames[c.verification_tier]}</small>
     </div>
     <div className="card-body">

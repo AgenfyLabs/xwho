@@ -1,0 +1,30 @@
+{
+  "x_user_id": "16012504",
+  "handle": "dsp_",
+  "display_name": "David Soria Parra",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "ex-bigtech"
+  ],
+  "sub_tags": [
+    "MCP",
+    "Model Context Protocol",
+    "Anthropic"
+  ],
+  "summary": "MCP 协议共同创建者，在 Anthropic 从事技术工作，曾在 Meta 任职。",
+  "verified_works": [],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 15918,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T18:48:44+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19",
+    "https://x.com/dsp_"
+  ],
+  "service_board": null,
+  "language": "en"
+}

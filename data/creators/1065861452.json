@@ -1,0 +1,31 @@
+{
+  "x_user_id": "1065861452",
+  "handle": "samuelcolvin",
+  "display_name": "Samuel Colvin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Pydantic",
+    "Python",
+    "数据校验"
+  ],
+  "summary": "创办 Pydantic，围绕 Python 类型标注与数据校验开发工具。",
+  "verified_works": [],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 23960,
+    "as_of": "2026-12-19T20:58:29+08:00"
+  },
+  "verification_tier": "api-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T06:23:29+08:00",
+  "lead_sources": [
+    "english-seed-2026-12-19",
+    "https://x.com/samuelcolvin"
+  ],
+  "service_board": null,
+  "language": "en"
+}

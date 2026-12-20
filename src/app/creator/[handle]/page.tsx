@@ -8,7 +8,7 @@ import { AskButton } from "@/components/ask-button";
 import { Initial, XProfileLink } from "@/components/x-identity";
 import { JsonLd } from "@/components/json-ld";
 import { publicCreatorByHandle, publicCreators, readDataset } from "@/lib/data";
-import { breadcrumbJsonLd, categoryPath, creatorCrumbs, similarCreators } from "@/lib/discovery";
+import { breadcrumbJsonLd, creatorCategoryPath, creatorCrumbs, similarCreators } from "@/lib/discovery";
 import { rankingsForCreator } from "@/lib/rankings";
 import { displayTime, groupEvents, publicEvents } from "@/lib/digest";
 import { eventNames, HttpUrlSchema, roleNames, tierNames, verticalNames } from "@/lib/schema";
@@ -53,9 +53,9 @@ export default async function CreatorPage({ params }: { params: Promise<{ handle
       <Initial person={c} />
       <div className="profile-identity">
         <h1>{c.display_name}</h1>
-        <div className="badges"><span className="handle">@{c.handle}</span>
+        <div className="badges"><span className="handle">@{c.handle}</span>{c.language === "en" && <span>英文创作者</span>}
           <span className="badge">{tierNames[c.verification_tier]}</span>
-          <Link href={categoryPath(c.vertical)}>{verticalNames[c.vertical]}</Link>
+          <Link href={creatorCategoryPath(c)}>{verticalNames[c.vertical]}</Link>
         </div>
       </div>
       <div className="actions"><XProfileLink handle={c.handle} /><AskButton person={{ handle: c.handle, display_name: c.display_name }} /></div>
@@ -97,7 +97,7 @@ export default async function CreatorPage({ params }: { params: Promise<{ handle
             <span className="meta"> · {verticalNames[creator.vertical]}</span>
             <p>{creator.summary}</p>
           </li>)}</ul>
-          <Link className="text-link" href={categoryPath(c.vertical)}>查看全部{verticalNames[c.vertical]}</Link>
+          <Link className="text-link" href={creatorCategoryPath(c)}>查看全部{verticalNames[c.vertical]}</Link>
         </section>}
       </aside>
     </div>
