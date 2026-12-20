@@ -60,6 +60,7 @@ export function Directory({ initial }: { initial: DirectoryResult }) {
     }
   }
   function reset() {
+    setKeywordMode(false);
     setText("");
     update(defaults, view, "");
   }
@@ -91,6 +92,7 @@ export function Directory({ initial }: { initial: DirectoryResult }) {
       const next = readFilters(params, initial.cooperationTags);
       setFilters(next);
       setText(next.q);
+      setKeywordMode(false);
       setQuestion("");
       setView(params.get("view") === "grid" ? "grid" : "list");
     }
@@ -147,7 +149,7 @@ export function Directory({ initial }: { initial: DirectoryResult }) {
       <p><span>从 {initial.counts.all.toLocaleString("zh-CN")} 位中文 X 创作者中，</span><span>找到做过这件事的人。</span></p>
       <form role="search" className="search" onSubmit={event => { event.preventDefault(); submit(text); }}>
         {keywordMode ? <Search size={22} aria-hidden="true" /> : <Sparkles size={22} aria-hidden="true" />}
-        <input ref={search} type="search" aria-label="搜索创作者" aria-keyshortcuts="/" autoComplete="off" maxLength={questionLimit}
+        <input ref={search} type="search" aria-label={keywordMode ? "搜索创作者" : "输入问题，帮你找到最合适的人"} aria-keyshortcuts="/" autoComplete="off" maxLength={questionLimit}
           placeholder={keywordMode ? "名字、作品、@账号、X 链接" : "输入问题，帮你找到最合适的人"} value={text} onChange={event => enter(event.target.value)} />
         {text ? <button type="button" aria-label="清空搜索" className="clear-search" onClick={() => {
           enter(""); search.current?.focus();
@@ -160,8 +162,8 @@ export function Directory({ initial }: { initial: DirectoryResult }) {
           : examples.map(item => <button type="button" key={item.key} onClick={() => submit(item.question, true)}>{item.question}</button>)}
       </div>
       <button className="search-mode" type="button" onClick={() => {
-        setKeywordMode(!keywordMode);
         reset();
+        setKeywordMode(!keywordMode);
         search.current?.focus();
       }}>{keywordMode ? "按问题找人" : "按名字、作品或 X 链接搜索"}</button>
     </section>
@@ -206,6 +208,8 @@ export function Directory({ initial }: { initial: DirectoryResult }) {
       {(query || question) && <div className="result-info">
         <span role="status">{error ? "搜索失败" : loading ? question ? "正在匹配公开档案和作品…" : "正在筛选…"
           : question ? matches.length ? `推荐 ${matches.length} 人，按问题匹配度排序` : "暂无合适人选" : `找到 ${result.total} 位创作者`}</span>
+        {filters.q.trim() && result.total > 0 && !loading && !filters.q.startsWith("@") && !xHandleFromLink(filters.q) && filters.q.length <= questionLimit &&
+          <button type="button" className="text-link" onClick={() => submit(filters.q, true)}>按问题推荐</button>}
         {filters.q.trim() && <button type="button" className="query-tag" aria-label="移除关键词" onClick={() => enter("")}>
           <span>{filters.q}</span><X size={14} aria-hidden="true" /></button>}
         {active.map(([key, label]) => label && <button type="button" className="query-tag" key={key}

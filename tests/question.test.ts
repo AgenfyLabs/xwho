@@ -21,7 +21,7 @@ const unrelated = creator({ handle: "other", summary: "记录相机评测和摄�
 const people = [unrelated, hidden, publicProfile];
 
 it("区分问题、名字、作品关键词与 X 链接", () => {
-  for (const value of [...examples.map(e => e.question), "@test 怎样做出海推广", "想问摄影布光", "如何做独立开发", "How can I find investors?"]) {
+  for (const value of [...examples.map(e => e.question), "@test 怎样做出海推广", "想问摄影布光", "想做海外收款", "该找哪位", "求教 MCP", "想了解税务", "如何做独立开发", "How can I find investors?"]) {
     expect(isQuestion(value)).toBe(true);
   }
   for (const value of ["", "Tw93", "@name", "Pake", "独立开发", "AI Agent", "https://x.com/test/status/123?s=20", "x.com/test"]) {
@@ -33,8 +33,8 @@ it("只给公开名片提供提问按钮，未打开草稿时不生成发帖链�
   const html = renderToStaticMarkup(createElement(Directory, { initial: directory(people) }));
   expect(html).toContain('placeholder="输入问题，帮你找到最合适的人"');
   expect(html).toContain("认领 X 名片");
-  expect(html.match(/向他提问 · @/g)).toHaveLength(2);
-  expect(html).toContain("向他提问 · @translator");
+  expect(html.match(/向他\/她提问 · @/g)).toHaveLength(2);
+  expect(html).toContain("向他/她提问 · @translator");
   expect(html).not.toContain("@hidden");
   expect(html).not.toContain("intent/tweet");
 });

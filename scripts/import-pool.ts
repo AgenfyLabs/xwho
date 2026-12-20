@@ -3,6 +3,7 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
 import { dataRoot, readDataset, readJson, validateDataset, verticalCounts, type Dataset } from "../src/lib/data";
+import { assertNoUnclaimedContact } from "./validate-data";
 import { shanghaiDay } from "../src/lib/digest";
 import { CreatorSchema, TierSchema, verticalNames, verticals, type Creator, type Tier } from "../src/lib/schema";
 
@@ -48,7 +49,9 @@ export function planImport(before: Dataset, rows: unknown[], tier?: Tier, now = 
     }
     byId.set(candidate.x_user_id, merge(existing, candidate));
   }
-  return validateDataset([...byId].map(([id, value]) => ({ filename: `${id}.json`, value })), before.milestones);
+  const after = validateDataset([...byId].map(([id, value]) => ({ filename: `${id}.json`, value })), before.milestones);
+  assertNoUnclaimedContact(after.creators);
+  return after;
 }
 export function importPool(input: string, root = dataRoot(), tier?: Tier, now = new Date()) {
   const lock = path.join(root, ".xwho-import.lock");
