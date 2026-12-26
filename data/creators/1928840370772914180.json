@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1928840370772914180",
+  "handle": "dhairyadarji786",
+  "display_name": "Dhairya",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "SyncClip",
+    "CleanGemini",
+    "AI 编程"
+  ],
+  "summary": "在真实代码库里试用编程智能体，开发 SyncClip 和 CleanGemini，也为使用 AI 写代码的开发者整理上线检查项。",
+  "verified_works": [
+    {
+      "title": "用 AI 开发应用后，上线前检查什么",
+      "description": "用一张图列出发布前的问题，包括前端是否带有密钥、服务端是否检查身份，以及收费接口有无限流。",
+      "url": "https://x.com/dhairyadarji786/status/2136650709013586294"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T10:30:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1928840370772914180",
+    "https://x.com/dhairyadarji786",
+    "https://x.com/dhairyadarji786/status/2136650709013586294",
+    "https://x.com/dhairyadarji786/status/2135984723386388686"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,34 @@
+{
+  "x_user_id": "927217235411783680",
+  "handle": "mick__net",
+  "display_name": "Mick",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Document Bot",
+    "PDF",
+    "Excel"
+  ],
+  "summary": "为解决航空航天项目中的资料查找问题，开发了能对本地文件夹提问的 Document Bot。",
+  "verified_works": [
+    {
+      "title": "用 Document Bot 查询整份项目资料",
+      "description": "展示如何一起查询文件夹里的 PDF、Word 文档和 Excel 表格，并说明何时可以选择离线模型。",
+      "url": "https://x.com/mick__net/status/2063196477086703944"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-06-06T17:49:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/927217235411783680",
+    "https://x.com/mick__net",
+    "https://x.com/mick__net/status/2063196477086703944"
+  ],
+  "service_board": null,
+  "language": "en"
+}

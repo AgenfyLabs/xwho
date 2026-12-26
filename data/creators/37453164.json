@@ -1,0 +1,37 @@
+{
+  "x_user_id": "37453164",
+  "handle": "andraskindler",
+  "display_name": "Andras Kindler",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "QuickScroll",
+    "Android",
+    "AI 编程",
+    "TDD"
+  ],
+  "summary": "曾为 Android 列表开发快速滚动组件 QuickScroll，近期关注测试驱动开发如何配合 AI 编程。",
+  "verified_works": [
+    {
+      "title": "Android 列表组件 QuickScroll",
+      "description": "为普通列表和可展开列表增加快速滚动功能。作者已归档代码，并注明项目于 2014 年停止开发。",
+      "url": "https://github.com/andraskindler/quickscroll"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T17:21:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/37453164",
+    "https://x.com/andraskindler",
+    "https://x.com/andraskindler/status/2136391952073363550",
+    "https://github.com/andraskindler",
+    "https://x.com/andraskindler/status/2134730445782737303"
+  ],
+  "service_board": null,
+  "language": "en"
+}
