@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1970174002170933248",
+  "handle": "Rakesh_Gowda1",
+  "display_name": "Rakesh",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Aether AI",
+    "Mistral",
+    "Llama"
+  ],
+  "summary": "开发对话平台 Aether AI，让用户在同一个工作区使用多种模型和网页搜索。",
+  "verified_works": [
+    {
+      "title": "Aether AI 的多模型对话界面",
+      "description": "在发布帖中用界面截图介绍编程和学习场景，展示网页搜索与自动选择模型的入口。",
+      "url": "https://x.com/Rakesh_Gowda1/status/2080199350693867654"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-07-23T15:52:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1970174002170933248",
+    "https://x.com/Rakesh_Gowda1",
+    "https://x.com/Rakesh_Gowda1/status/2080199350693867654"
+  ],
+  "service_board": null,
+  "language": "en"
+}

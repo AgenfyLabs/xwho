@@ -1,0 +1,42 @@
+{
+  "x_user_id": "87744054",
+  "handle": "akashships",
+  "display_name": "Akash Singh Sisodia",
+  "vertical": "general",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Doksy",
+    "Tune Route",
+    "iOS",
+    "PDF"
+  ],
+  "summary": "从为客户制作 iOS 应用转向独立开发，推出在 iPhone 上整理证件和文件的 Doksy。",
+  "verified_works": [
+    {
+      "title": "用 Doksy 扫描和归类多页文件",
+      "description": "用手机扫描纸质文件，按标签分类，再将选中的页面导出为可设密码的 PDF。",
+      "url": "https://apps.apple.com/us/app/doksy/id6803893515"
+    },
+    {
+      "title": "用 Tune Route 把歌单和行程保存在一起",
+      "description": "在地图上画出路线并关联 Apple Music 歌单，日后重新打开行程时可以一并找回歌单。",
+      "url": "https://apps.apple.com/us/app/tune-route-music/id6772134494"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T22:01:36+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/87744054",
+    "https://x.com/akashships",
+    "https://x.com/akashships/status/2133563265577865335",
+    "https://x.com/akashships/status/2080192349377036456",
+    "https://x.com/akashships/status/2133200866672795825"
+  ],
+  "service_board": null,
+  "language": "en"
+}

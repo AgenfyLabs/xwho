@@ -1,0 +1,38 @@
+{
+  "x_user_id": "286236338",
+  "handle": "ivantinkers",
+  "display_name": "Ivan Khokhlov",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Roadmappy",
+    "数据分析",
+    "产品开发"
+  ],
+  "summary": "参与开发 Roadmappy，让产品团队安排优先级时能回看最初的客户反馈。",
+  "verified_works": [
+    {
+      "title": "把客户反馈变成 Roadmappy 计划卡片",
+      "description": "在这款工具里，产品团队能将反馈转成计划卡片。团队切换看板和时间线时仍可查看客户原话和关联记录。",
+      "url": "https://roadmappy.io/features/plans/"
+    },
+    {
+      "title": "在 Roadmappy 中整理访谈记录",
+      "description": "展示这款工具如何从日历中选择会议，生成区分发言人的逐字稿，并提取摘要和待办事项。",
+      "url": "https://roadmappy.io/help-center/meeting-recordings/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-19T15:00:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/286236338",
+    "https://x.com/ivantinkers",
+    "https://x.com/ivantinkers/status/2101204691451334978",
+    "https://roadmappy.io/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

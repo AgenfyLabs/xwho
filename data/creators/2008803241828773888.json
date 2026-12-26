@@ -1,0 +1,36 @@
+{
+  "x_user_id": "2008803241828773888",
+  "handle": "ipanditshashi",
+  "display_name": "Shashi Pandit",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "NameSpyAI",
+    "产品开发",
+    "信息检索"
+  ],
+  "summary": "创办 NameSpyAI，把给产品取名时要查的域名、商标和社交账号整理到一页。",
+  "verified_works": [
+    {
+      "title": "用一个候选名称演示 NameSpyAI 的检索报告",
+      "description": "以 quixfind 为例，展示如何分栏列出域名、商标和其他平台的查询结果及复核入口。",
+      "url": "https://www.namespyai.com/search/quixfind"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T01:33:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2008803241828773888",
+    "https://x.com/ipanditshashi",
+    "https://x.com/ipanditshashi/status/2136515676043100586",
+    "https://www.namespyai.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

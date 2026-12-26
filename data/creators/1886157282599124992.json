@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1886157282599124992",
+  "handle": "leospanovic",
+  "display_name": "Leo Španovič",
+  "vertical": "general",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Reassign",
+    "iCloud",
+    "CalDAV",
+    "交互设计"
+  ],
+  "summary": "开发把一天的计划排在圆形钟面上的 Reassign，支持从日历同步日程。",
+  "verified_works": [
+    {
+      "title": "在 Reassign 钟面和日历之间同步日程",
+      "description": "演示在钟面上移动日程后，iCloud 也跟着变动。反向修改同样生效，还支持 Fastmail 和 Nextcloud。",
+      "url": "https://x.com/leospanovic/status/2122702936392253861"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-17T22:46:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1886157282599124992",
+    "https://x.com/leospanovic",
+    "https://x.com/leospanovic/status/2122702936392253861"
+  ],
+  "service_board": null,
+  "language": "en"
+}

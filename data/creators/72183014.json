@@ -1,0 +1,34 @@
+{
+  "x_user_id": "72183014",
+  "handle": "itseduvieira",
+  "display_name": "Edu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Yuri",
+    "个人软件",
+    "信息检索"
+  ],
+  "summary": "在项目管理工作之外开发 Yuri，帮助读者重新理解先前保存的社交平台内容。",
+  "verified_works": [
+    {
+      "title": "用 Yuri 保留收藏帖的上下文",
+      "description": "从学习资料散落在多个平台的问题出发，解释自己开发的工具如何保存帖子、提取媒体和上下文，再给出内容说明。",
+      "url": "https://x.com/itseduvieira/status/2077099452322533429"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-07-15T02:34:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/72183014",
+    "https://x.com/itseduvieira",
+    "https://x.com/itseduvieira/status/2077099452322533429"
+  ],
+  "service_board": null,
+  "language": "en"
+}

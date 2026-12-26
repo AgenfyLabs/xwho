@@ -1,0 +1,34 @@
+{
+  "x_user_id": "149075870",
+  "handle": "mszynalik",
+  "display_name": "Mariusz Szynalik",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Bins Out",
+    "LLM 评测",
+    "个人软件"
+  ],
+  "summary": "为家人开发垃圾收运日程工具 Bins Out，把不同城市的纸质通知用作模型识别测试。",
+  "verified_works": [
+    {
+      "title": "把垃圾收运通知变成家庭日程",
+      "description": "从拍照识别收运日期讲起，记录他如何在不同模型之间比较提取准确度和处理成本。",
+      "url": "https://x.com/mszynalik/status/2130402347075424455"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-09T04:41:15+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/149075870",
+    "https://x.com/mszynalik",
+    "https://x.com/mszynalik/status/2130402347075424455"
+  ],
+  "service_board": null,
+  "language": "en"
+}

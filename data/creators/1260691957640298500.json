@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1260691957640298500",
+  "handle": "ericdjav",
+  "display_name": "Eric Djavid",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "BlablaFrench",
+    "English With Lewis",
+    "Android",
+    "语音 AI"
+  ],
+  "summary": "开发法语学习应用 BlablaFrench，把日常对话、听力练习和发音反馈放在一起。",
+  "verified_works": [
+    {
+      "title": "BlablaFrench 的场景对话练习",
+      "description": "学习者可以和 AI 导师练习点咖啡或问路，再根据逐音反馈调整发音。",
+      "url": "https://play.google.com/store/apps/details?id=com.blablafrench.app"
+    },
+    {
+      "title": "English With Lewis 的自适应练习",
+      "description": "对话难度随学习者的水平变化，词汇练习则根据做错的题目安排。",
+      "url": "https://play.google.com/store/apps/details?id=com.englishwithlewis.app"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:47:30+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1260691957640298500",
+    "https://x.com/ericdjav",
+    "https://x.com/ericdjav/status/2136534314305163562"
+  ],
+  "service_board": null,
+  "language": "en"
+}
