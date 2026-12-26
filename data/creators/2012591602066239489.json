@@ -1,0 +1,33 @@
+{
+  "x_user_id": "2012591602066239489",
+  "handle": "faqdev",
+  "display_name": "Facu",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Infall",
+    "macOS",
+    "iOS"
+  ],
+  "summary": "开发 macOS 和 iOS 应用，制作 Infall，帮助开发者看清本地工具产生的文件占用了多少空间。",
+  "verified_works": [
+    {
+      "title": "Infall 存储空间检查工具",
+      "description": "分类展示缓存、构建产物和开发工具历史记录等占用的空间，供用户逐项检查后选择清理范围。",
+      "url": "https://infallmac.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T01:30:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2012591602066239489",
+    "https://x.com/faqdev",
+    "https://x.com/faqdev/status/2136877202222289406",
+    "https://x.com/faqdev/status/2136824357754437836"
+  ],
+  "service_board": null,
+  "language": "en"
+}

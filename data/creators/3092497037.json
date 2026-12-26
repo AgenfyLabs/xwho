@@ -1,0 +1,38 @@
+{
+  "x_user_id": "3092497037",
+  "handle": "hannesdermutz",
+  "display_name": "Hannes Dermutz",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Dogtales",
+    "iOS",
+    "CloudKit"
+  ],
+  "summary": "iOS 工程师、Dogtales 作者，记录如何把宠物日记的浏览和编辑放到不同尺寸的屏幕上。",
+  "verified_works": [
+    {
+      "title": "Dogtales 宠物日记",
+      "description": "按日期保存遛狗、休息和日常照护等记录，方便主人回顾一天的活动。",
+      "url": "https://apps.apple.com/us/app/dogtales-dog-health-tracker/id6468829982"
+    },
+    {
+      "title": "Dogtales 并排编辑界面演示",
+      "description": "用界面演示比较窄屏和宽屏布局，展示如何在日记列表旁边编辑某条记录。",
+      "url": "https://x.com/hannesdermutz/status/2113269974403875162"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-22T22:03:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3092497037",
+    "https://x.com/hannesdermutz",
+    "https://x.com/hannesdermutz/status/2113269974403875162",
+    "https://x.com/hannesdermutz/status/2100502061959753847"
+  ],
+  "service_board": null,
+  "language": "en"
+}

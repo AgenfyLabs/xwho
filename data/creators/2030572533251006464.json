@@ -1,0 +1,45 @@
+{
+  "x_user_id": "2030572533251006464",
+  "handle": "dmytrovirych",
+  "display_name": "Dmytro Virych",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Localdock",
+    "Wormhole",
+    "macOS"
+  ],
+  "summary": "独立开发 Mac 工具，关注跨设备使用单个窗口、在手机上反馈网页问题和 macOS 应用发布流程。",
+  "verified_works": [
+    {
+      "title": "Wormhole 单窗口演示",
+      "description": "从另一台 Mac 选择一个应用窗口，在当前电脑上查看这个窗口的内容。",
+      "url": "https://x.com/dmytrovirych/status/2132057897601286175"
+    },
+    {
+      "title": "Localdock 网页反馈工具",
+      "description": "在手机或浏览器点选本地开发页面的问题位置，生成含截图的记录，供 Mac 上的编程助手查看。",
+      "url": "https://www.localdock.dev/"
+    },
+    {
+      "title": "Build Mac App 应用模板",
+      "description": "把软件许可、更新和产品网站整理成 Mac 应用开发模板，配套检查用于核对智能体生成的改动。",
+      "url": "https://buildmac.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T23:00:05+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2030572533251006464",
+    "https://x.com/dmytrovirych",
+    "https://x.com/dmytrovirych/status/2136839471597318150",
+    "https://dmytrovirych.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

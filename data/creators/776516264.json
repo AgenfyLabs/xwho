@@ -1,0 +1,46 @@
+{
+  "x_user_id": "776516264",
+  "handle": "dmytrodanylyk",
+  "display_name": "Dmytro Danylyk",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Android",
+    "UI components",
+    "IDE"
+  ],
+  "summary": "Android 开源组件作者，制作按钮状态动画和开发环境中的文件分组插件。",
+  "verified_works": [
+    {
+      "title": "Android 环形进度按钮",
+      "description": "让按钮从普通状态过渡到环形进度显示，用同一控件反馈任务执行过程。",
+      "url": "https://github.com/dmytrodanylyk/circular-progress-button"
+    },
+    {
+      "title": "Android 按钮形态动画",
+      "description": "为按钮提供外形和颜色的渐变动画，并示范如何扩展成进度控件。",
+      "url": "https://github.com/dmytrodanylyk/android-morphing-button"
+    },
+    {
+      "title": "Android 工程文件分组插件",
+      "description": "按文件名在工程视图中分组显示相关文件，保留磁盘上的目录结构。",
+      "url": "https://github.com/dmytrodanylyk/folding-plugin"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-28T02:00:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/776516264",
+    "https://x.com/dmytrodanylyk",
+    "https://x.com/dmytrodanylyk/status/2104269841557565465",
+    "https://x.com/dmytrodanylyk/status/2055889788675428729",
+    "https://github.com/dmytrodanylyk"
+  ],
+  "service_board": null,
+  "language": "en"
+}

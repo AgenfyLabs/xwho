@@ -431,6 +431,12 @@ const associations = [
   ["2480319486", ["Marketing Skills"]],
   ["1409436325", ["Traccia"]],
   ["1857516996755165184", ["Feectory"]],
+  ["1184383192058519552", ["DobroDesk"]],
+  ["2030572533251006464", ["Localdock", "Build Mac App"]],
+  ["2080391252806184960", ["Fyslide", "LocalASO"]],
+  ["1768960564070424576", ["Evidella", "App Preview Video"]],
+  ["993110802", ["Excerpo AI"]],
+  ["1107539185563590656", ["seenode"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -920,6 +926,15 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("MarketingSkills")).toEqual(["Marketing Skills"]);
   expect(names("Traccia AI")).toEqual(["Traccia"]);
   expect(names("Feectory AI")).toEqual(["Feectory"]);
+  expect(names("Dobro Desk")).toEqual(["DobroDesk"]);
+  expect(names("Localdock Dev")).toEqual(["Localdock"]);
+  expect(names("Buildmac.app")).toEqual(["Build Mac App"]);
+  expect(names("Fy Slide")).toEqual(["Fyslide"]);
+  expect(names("Local ASO Mac")).toEqual(["LocalASO"]);
+  expect(names("Evidella RFP")).toEqual(["Evidella"]);
+  expect(names("App Preview Skill")).toEqual(["App Preview Video"]);
+  expect(names("ExcerpoAI")).toEqual(["Excerpo AI"]);
+  expect(names("seenode MCP")).toEqual(["seenode"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

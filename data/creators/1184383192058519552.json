@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1184383192058519552",
+  "handle": "dschewchenko",
+  "display_name": "Dmytro Shevchenko",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "DobroDesk",
+    "Cloudflare Workers"
+  ],
+  "summary": "全栈开发者、CoMStudio 创始人，利用工作之余开发客服系统 DobroDesk，记录产品的迭代过程。",
+  "verified_works": [
+    {
+      "title": "DobroDesk 客服工作台",
+      "description": "集中收取邮件和网站聊天消息，让 AI 根据已审核的资料回答常见问题，把需要判断的对话交给客服人员。",
+      "url": "https://dobrodesk.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T23:44:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1184383192058519552",
+    "https://x.com/dschewchenko",
+    "https://x.com/dschewchenko/status/2134676340070625287"
+  ],
+  "service_board": null,
+  "language": "en"
+}
