@@ -1,0 +1,34 @@
+{
+  "x_user_id": "122679255",
+  "handle": "wimvanbuynder",
+  "display_name": "Wim Van Buynder",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Monocards",
+    "macOS",
+    "MCP"
+  ],
+  "summary": "开发 Mac 设计工具 Monocards，把品牌配色和版式保存在卡片模板里，供用户和智能体复用。",
+  "verified_works": [
+    {
+      "title": "用 Monocards 模板生成项目卡片",
+      "description": "开发者选定模板和品牌样式，手动填入代码片段或用户评价，也可以让接入的智能体完成排版。",
+      "url": "https://monocards.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-25T00:23:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/122679255",
+    "https://x.com/wimvanbuynder",
+    "https://x.com/wimvanbuynder/status/2125264043845812333"
+  ],
+  "service_board": null,
+  "language": "en"
+}

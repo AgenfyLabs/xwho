@@ -1,0 +1,33 @@
+{
+  "x_user_id": "2332239093",
+  "handle": "lovish888",
+  "display_name": "Lovish",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Compresso",
+    "Windows",
+    "macOS"
+  ],
+  "summary": "开发桌面视频压缩工具 Compresso，记录从首个应用到 Windows 商店上架的过程。",
+  "verified_works": [
+    {
+      "title": "在电脑上离线压缩视频的 Compresso",
+      "description": "这个应用在 Mac 或 Windows 电脑上直接处理视频，用户可以在没有网络连接的情况下缩小文件。",
+      "url": "https://compresso.xyz/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T07:35:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2332239093",
+    "https://x.com/lovish888",
+    "https://x.com/lovish888/status/2136244335159247102",
+    "https://x.com/lovish888/status/2136235520741270014"
+  ],
+  "service_board": null,
+  "language": "en"
+}

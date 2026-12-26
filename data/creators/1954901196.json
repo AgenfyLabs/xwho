@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1954901196",
+  "handle": "flaviuscj1",
+  "display_name": "Flavius",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Miez",
+    "Romania",
+    "News analysis"
+  ],
+  "summary": "开发罗马尼亚新闻对照工具 Miez，方便读者从同一事件出发比较不同报道。",
+  "verified_works": [
+    {
+      "title": "Miez 怎样呈现同一件事的不同报道",
+      "description": "他在发布说明里介绍了按事件归集报道的设计，让读者对照来自不同立场的媒体如何描述一件事。",
+      "url": "https://x.com/flaviuscj1/status/2077022406376341514"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T04:21:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1954901196",
+    "https://x.com/flaviuscj1",
+    "https://x.com/flaviuscj1/status/2136557932783292430",
+    "https://x.com/flaviuscj1/status/2077022406376341514"
+  ],
+  "service_board": null,
+  "language": "en"
+}

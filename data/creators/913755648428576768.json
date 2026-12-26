@@ -1,0 +1,35 @@
+{
+  "x_user_id": "913755648428576768",
+  "handle": "ms_panchenko",
+  "display_name": "Max Panchenko",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "RemRent",
+    "Search",
+    "Real estate"
+  ],
+  "summary": "RemRent 创始人，在巴西开发按房源照片内容筛选租赁信息的搜索工具。",
+  "verified_works": [
+    {
+      "title": "通过照片里的细节筛选巴西房源",
+      "description": "使用者先选择城市或街区，再按照片中可见的地板、窗外景色、家具或家电筛选住宅。",
+      "url": "https://remrent.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-10T02:24:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/913755648428576768",
+    "https://x.com/ms_panchenko",
+    "https://x.com/ms_panchenko/status/2130730225814118445",
+    "https://x.com/ms_panchenko/status/2101676044734333004"
+  ],
+  "service_board": null,
+  "language": "en"
+}

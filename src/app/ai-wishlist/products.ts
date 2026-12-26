@@ -469,6 +469,16 @@ const products: (Product & { ownerId: string })[] = [
     topics: "振荡器模型、图像生成、计算效率", aliases: "Unconventional AI 振荡器模型" },
   { name: "Zoom AI Companion", icon: "zoomcompanion", category: "AI 助手", ownerId: "19739933",
     topics: "会议笔记、语音转写、摘要质量", aliases: "Zoom Companion 会议笔记" },
+  { name: "Statefold", icon: "statefold", category: "编程工具", ownerId: "942412840673169408",
+    topics: "云端任务、智能体交接、移动预览", aliases: "State Fold 移动预览" },
+  { name: "Sound Native", icon: "soundnative", category: "AI 助手", ownerId: "68904398",
+    topics: "口语练习、表达纠正、个人复习卡", aliases: "SoundNative 口语练习" },
+  { name: "Monocards", icon: "monocards", category: "AI 助手", ownerId: "122679255",
+    topics: "品牌样式、设计模板、智能体填充", aliases: "Mono Cards 品牌样式" },
+  { name: "SoftSync", icon: "softsync", category: "AI 助手", ownerId: "1887872383748636672",
+    topics: "销售线索、会议笔记、跟进审批", aliases: "Soft Sync 跟进审批" },
+  { name: "ask.recipes", icon: "askrecipes", category: "AI 助手", ownerId: "104504161",
+    topics: "菜谱搜索、食材搭配、个人食谱集", aliases: "Ask Recipes 个人食谱集" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

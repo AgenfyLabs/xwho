@@ -14,6 +14,11 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "云端任务、智能体交接、移动预览": "Cloud tasks, switching agents, mobile previews",
+  "口语练习、表达纠正、个人复习卡": "Speaking practice, phrasing feedback, personal flashcards",
+  "品牌样式、设计模板、智能体填充": "Brand styling, design templates, agent-assisted layouts",
+  "销售线索、会议笔记、跟进审批": "Sales leads, meeting notes, follow-up approvals",
+  "菜谱搜索、食材搭配、个人食谱集": "Recipe search, ingredient pairing, personal cookbooks",
   "行为变化、风险标签、文件定位": "Behaviour changes, risk labels, file locations",
   "对话剪辑、画面布局、视频导出": "Conversational edits, scene layout, video exports",
   "来电分流、服务区域、上门预约": "Call routing, service areas, appointment slots",

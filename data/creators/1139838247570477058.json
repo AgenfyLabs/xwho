@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1139838247570477058",
+  "handle": "waelnassaf",
+  "display_name": "Wael Assaf",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "Next.js",
+    "React",
+    "Tools for Noobs"
+  ],
+  "summary": "独立创业的全栈开发者，使用 React 和 Next.js 开发 Tools for Noobs 等网页工具。",
+  "verified_works": [
+    {
+      "title": "在浏览器里转换国际化域名",
+      "description": "Tools for Noobs 中的域名工具在带非 ASCII 字符的名称和 Punycode 编码之间双向转换。",
+      "url": "https://www.toolsfornoobs.com/tools/text/idn-encoder-and-decoder"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-23T21:37:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1139838247570477058",
+    "https://x.com/waelnassaf",
+    "https://x.com/waelnassaf/status/2124859779688419391",
+    "https://www.waelassaf.me/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
