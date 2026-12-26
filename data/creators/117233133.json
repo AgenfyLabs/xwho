@@ -1,0 +1,38 @@
+{
+  "x_user_id": "117233133",
+  "handle": "cHHillee",
+  "display_name": "Horace He",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Thinking Machines",
+    "TinkerBench",
+    "Inference"
+  ],
+  "summary": "Thinking Machines 研究工程人员，研究如何复现语言模型推理结果和评估智能体微调模型的能力。",
+  "verified_works": [
+    {
+      "title": "同一条输入为何会产生不同的推理结果",
+      "description": "他与同事追踪同一输入和其他请求一起处理时发生的数值差异，并介绍让计算结果不受批次变化影响的方法。",
+      "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"
+    },
+    {
+      "title": "如何评估智能体定制小模型的能力",
+      "description": "他介绍团队设计评测的动机，讨论怎样把模型选择、数据准备、训练与结果检查放进同一个微调任务。",
+      "url": "https://x.com/cHHillee/status/2134068499328958874"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T07:29:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/117233133",
+    "https://x.com/cHHillee",
+    "https://x.com/cHHillee/status/2134068499328958874",
+    "https://thinkingmachines.ai/news/tinkerbench/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

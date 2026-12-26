@@ -1,0 +1,38 @@
+{
+  "x_user_id": "278240583",
+  "handle": "patrickmineault",
+  "display_name": "Patrick Mineault",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "NeuroAI",
+    "Blender",
+    "AI safety"
+  ],
+  "summary": "Amaranth Foundation 的神经科学与人工智能研究者，参与撰写 AI 安全研究路线图，也设计三维重建小实验。",
+  "verified_works": [
+    {
+      "title": "MarvinBench 用转台上的宠物测试三维重建",
+      "description": "他拍下自己的狗在转台上的不同角度，让模型在 Blender 中重建外形，并尝试把重建结果放入不同的想象场景。",
+      "url": "https://x.com/patrickmineault/status/2136224929917935793"
+    },
+    {
+      "title": "从神经科学研究 AI 系统的安全性",
+      "description": "他和合作者从人面对陌生情况、探索环境与协作的方式入手，讨论神经科学怎样帮助提出和检验 AI 安全问题。",
+      "url": "https://arxiv.org/abs/2411.18526"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T06:18:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/278240583",
+    "https://x.com/patrickmineault",
+    "https://x.com/patrickmineault/status/2136224929917935793",
+    "https://x.com/patrickmineault/status/1863618405518983668"
+  ],
+  "service_board": null,
+  "language": "en"
+}

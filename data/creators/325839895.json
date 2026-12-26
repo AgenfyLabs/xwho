@@ -1,0 +1,34 @@
+{
+  "x_user_id": "325839895",
+  "handle": "CaimingXiong",
+  "display_name": "Caiming Xiong",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Recursive",
+    "BLIP",
+    "Vision-language models"
+  ],
+  "summary": "Recursive 联合创始人，曾参与 Salesforce 的 AI 研究，研究图像与语言的联合建模。",
+  "verified_works": [
+    {
+      "title": "BLIP 怎样改进图像和文字的配对",
+      "description": "他和合作者通过生成新图注和筛除不匹配图注来改善训练材料，研究同一个模型框架如何支持图文检索与描述生成。",
+      "url": "https://arxiv.org/abs/2201.12086"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-09T03:50:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/325839895",
+    "https://x.com/CaimingXiong",
+    "https://x.com/CaimingXiong/status/2130389582319669716"
+  ],
+  "service_board": null,
+  "language": "en"
+}

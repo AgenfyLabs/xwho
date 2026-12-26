@@ -1,0 +1,40 @@
+{
+  "x_user_id": "793023",
+  "handle": "Suhail",
+  "display_name": "Suhail",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Particle",
+    "TraceBench",
+    "Inference"
+  ],
+  "summary": "Particle 创始人，开发面向应用和智能体的模型推理服务，并参与发布模拟编程任务负载的基准。",
+  "verified_works": [
+    {
+      "title": "Particle 的开放权重模型推理接口",
+      "description": "开发者通过同一个服务调用不同的开放权重模型，为应用或智能体处理推理请求。",
+      "url": "https://particle.ai/"
+    },
+    {
+      "title": "TraceBench 如何模拟编程智能体请求",
+      "description": "团队使用合成提示词保留上下文增长、相同前缀和轮次间停顿的特征，用来测量推理服务处理连续请求的表现。",
+      "url": "https://github.com/ParticleAI/tracebench"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T03:43:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/793023",
+    "https://x.com/Suhail",
+    "https://x.com/Suhail/status/2135823515987374272",
+    "https://x.com/Suhail/status/2135823514016022969"
+  ],
+  "service_board": null,
+  "language": "en"
+}

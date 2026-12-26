@@ -1,0 +1,36 @@
+{
+  "x_user_id": "535358285",
+  "handle": "DavidSHolz",
+  "display_name": "David Holz",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Midjourney",
+    "Leap Motion",
+    "Image generation"
+  ],
+  "summary": "Midjourney 创始人，此前创办 Leap Motion，参与构建从文字与参考图生成图像的创作工具。",
+  "verified_works": [
+    {
+      "title": "Midjourney 怎样使用灵感图",
+      "description": "他创办的团队让创作者把一张或多张图加入提示，参考主体和构图生成新画面，也可以单独指定风格参考。",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32040250122381-Inspiration-Images"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T09:50:56+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/535358285",
+    "https://x.com/DavidSHolz",
+    "https://x.com/DavidSHolz/status/2136640877527540135",
+    "https://docs.midjourney.com/hc/en-us/articles/32764383466893-Editor",
+    "https://x.com/DavidSHolz/status/2135579351290613969"
+  ],
+  "service_board": null,
+  "language": "en"
+}

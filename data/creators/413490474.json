@@ -1,0 +1,37 @@
+{
+  "x_user_id": "413490474",
+  "handle": "embirico",
+  "display_name": "Alexander Embiricos",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Codex",
+    "Product management",
+    "Developer tools"
+  ],
+  "summary": "参与 OpenAI Codex 产品管理，跟踪版本发布的依赖关系，向开发者了解他们在对话中切换模型的原因。",
+  "verified_works": [
+    {
+      "title": "用 Codex 追踪发布前的多项修改",
+      "description": "在 OpenAI 公开访谈中，同事讲述了他怎样用 Codex 汇总开发进展与用户反馈，并随发布准备的变化更新计划。",
+      "url": "https://forum.openai.com/en/public/videos/event-replay-codex-is-for-everyone-why-codex-matters-beyond-code-2026-05-13"
+    },
+    {
+      "title": "介绍 Codex 桌面端的自动审批设置",
+      "description": "他在功能变更当天解释默认的审批方式怎样调整，并附上团队对新设置的说明。",
+      "url": "https://x.com/embirico/status/2133269926370849019"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T10:48:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/413490474",
+    "https://x.com/embirico",
+    "https://x.com/embirico/status/2134118565339082989"
+  ],
+  "service_board": null,
+  "language": "en"
+}

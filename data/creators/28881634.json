@@ -1,0 +1,35 @@
+{
+  "x_user_id": "28881634",
+  "handle": "JnBrymn",
+  "display_name": "John Berryman",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Arcturus Labs",
+    "Search",
+    "Prompt engineering"
+  ],
+  "summary": "Arcturus Labs 创始人，曾参与 GitHub 代码搜索与早期 Copilot 开发，撰写搜索和 AI 应用设计文章。",
+  "verified_works": [
+    {
+      "title": "从文本补全到智能体运行环境的产品决策",
+      "description": "他按时间回顾提示工程和智能体运行方式的变化，分析模型能力改变后，产品团队早期的哪些设计假设需要重审。",
+      "url": "https://arcturus-labs.com/blog/2026/03/22/the-ai-product-era-youre-building-for-might-already-be-over/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T03:18:58+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/28881634",
+    "https://x.com/JnBrymn",
+    "https://x.com/JnBrymn/status/2135455072616415592",
+    "https://arcturus-labs.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

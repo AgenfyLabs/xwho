@@ -1,0 +1,33 @@
+{
+  "x_user_id": "5721582",
+  "handle": "altryne",
+  "display_name": "Alex Volkov",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "ThursdAI",
+    "Speech recognition",
+    "Podcasting"
+  ],
+  "summary": "ThursdAI 播客主持人，和开发者讨论开放模型、编程工具与语音技术的发布和使用体验。",
+  "verified_works": [
+    {
+      "title": "同一期节目比较编程模型和语音转写工具",
+      "description": "他在节目中和嘉宾讨论 Opus、Codex 与 Qwen 的编程能力，并介绍 Voxtral 的语音转写进展。",
+      "url": "https://thursdai.news/ep/feb-05-2026"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T16:06:36+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/5721582",
+    "https://x.com/altryne",
+    "https://x.com/altryne/status/2136735414937661598",
+    "https://thursdai.news/guests/altryne"
+  ],
+  "service_board": null,
+  "language": "en"
+}

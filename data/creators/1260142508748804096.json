@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1260142508748804096",
+  "handle": "MaartenGr",
+  "display_name": "Maarten Grootendorst",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "BERTopic",
+    "Transformers",
+    "数据分析"
+  ],
+  "summary": "Google DeepMind 技术团队成员、BERTopic 作者，制作图解教程讲解主题建模和语言模型。",
+  "verified_works": [
+    {
+      "title": "BERTopic 从一组文档提取主题",
+      "description": "他把文档向量聚类后，按类别计算词语的重要性，为每个文档簇提取能概括其内容的词。",
+      "url": "https://github.com/MaartenGr/BERTopic"
+    },
+    {
+      "title": "用两个模型解释循环 Transformer",
+      "description": "他用一系列图比较两种模型怎样重复使用网络层，并讨论循环结构在训练中如何保持稳定。",
+      "url": "https://x.com/MaartenGr/status/2135402043799924945"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T23:48:15+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1260142508748804096",
+    "https://x.com/MaartenGr",
+    "https://x.com/MaartenGr/status/2135402043799924945",
+    "https://arxiv.org/abs/2203.05794"
+  ],
+  "service_board": null,
+  "language": "en"
+}

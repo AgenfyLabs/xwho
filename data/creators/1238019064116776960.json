@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1238019064116776960",
+  "handle": "pauliusztin_",
+  "display_name": "Paul Iusztin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Decoding AI",
+    "RAG",
+    "教程"
+  ],
+  "summary": "Decoding AI 创始人、AI 工程师，合著大语言模型工程手册，用代码和课程介绍模型从训练到上线的过程。",
+  "verified_works": [
+    {
+      "title": "大语言模型工程手册配套代码",
+      "description": "他与 Maxime Labonne 合著的手册配有训练流水线、检索增强生成和 AWS 部署示例，读者可以逐步搭建完整应用。",
+      "url": "https://github.com/PacktPublishing/LLM-Engineers-Handbook"
+    },
+    {
+      "title": "从编程工具拆解智能体的运行环境",
+      "description": "他介绍了自己拆解 Claude Code、OpenCode 和 Pi 后设计的课程，让学习者从零搭建编程智能体并理解模型周边的执行逻辑。",
+      "url": "https://x.com/pauliusztin_/status/2114401218462105994"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T17:30:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1238019064116776960",
+    "https://x.com/pauliusztin_",
+    "https://x.com/pauliusztin_/status/2136756406481010707"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,33 @@
+{
+  "x_user_id": "352806502",
+  "handle": "trq212",
+  "display_name": "Thariq Shihipar",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Computer use",
+    "Claude Code",
+    "Developer tools"
+  ],
+  "summary": "现就职于 OpenAI，此前参与 Claude Code 开发，记录模型通过屏幕操作软件的实验。",
+  "verified_works": [
+    {
+      "title": "模型什么时候需要看屏幕才能操作电脑",
+      "description": "他记录自己试用视觉交互接口的过程，比较通过截图理解界面的灵活性和由此带来的速度、可靠性问题。",
+      "url": "https://www.thariq.io/blog/claudecomputer/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T04:43:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/352806502",
+    "https://x.com/trq212",
+    "https://x.com/trq212/status/2136201139758444925",
+    "https://x.com/trq212/status/2135902019483480122"
+  ],
+  "service_board": null,
+  "language": "en"
+}

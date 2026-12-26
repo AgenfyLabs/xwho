@@ -1,0 +1,44 @@
+{
+  "x_user_id": "731538535795163136",
+  "handle": "sarahookr",
+  "display_name": "Sara Hooker",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Adaption",
+    "Model compression",
+    "Machine learning"
+  ],
+  "summary": "Adaption 联合创始人兼首席执行官，研究模型压缩和可解释性，并开发定制模型的训练平台。",
+  "verified_works": [
+    {
+      "title": "Adaption 如何连接训练数据与模型更新",
+      "description": "她创办的团队把数据集优化、自动训练和用户反馈结合起来，让开发者按具体任务调整模型。",
+      "url": "https://adaptionlabs.ai/info/what-is-adaption"
+    },
+    {
+      "title": "模型压缩后平均准确率掩盖了什么",
+      "description": "她与合作者检查压缩模型在各个样本上的表现，发现整体准确率相近时，错误也可能集中在一小部分样本上。",
+      "url": "https://arxiv.org/abs/2010.03058"
+    },
+    {
+      "title": "如何比较神经网络的特征重要性解释",
+      "description": "团队用图像分类数据检验不同方法对特征重要性的判断，并把结果和随机选择特征的基线进行比较。",
+      "url": "https://arxiv.org/abs/1806.10758"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T17:37:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/731538535795163136",
+    "https://x.com/sarahookr",
+    "https://x.com/sarahookr/status/2136395999778337023"
+  ],
+  "service_board": null,
+  "language": "en"
+}

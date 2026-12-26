@@ -209,6 +209,12 @@ const associations = [
   ["1040117906720215040", ["Celesto CI"]],
   ["1873066818178564101", ["Freegate"]],
   ["1475997838404370433", ["Puchi"]],
+  ["1046844574486818816", ["Cortex AI Gateway"]],
+  ["2610102511", ["Writesonic"]],
+  ["793023", ["Particle"]],
+  ["535358285", ["Midjourney"]],
+  ["1260142508748804096", ["BERTopic"]],
+  ["731538535795163136", ["Adaption"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -443,6 +449,12 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("执行器缓存")).toEqual(["Celesto CI"]);
   expect(names("流式回复")).toEqual(["Freegate"]);
   expect(names("共享预算")).toEqual(["Puchi"]);
+  expect(names("模型准入")).toEqual(["Cortex AI Gateway"]);
+  expect(names("情感倾向")).toEqual(["Writesonic"]);
+  expect(names("TraceBench")).toEqual(["Particle"]);
+  expect(names("灵感图")).toEqual(["Midjourney"]);
+  expect(names("文档聚类")).toEqual(["BERTopic"]);
+  expect(names("AutoScientist")).toEqual(["Adaption"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

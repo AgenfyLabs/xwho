@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1046844574486818816",
+  "handle": "RamaswmySridhar",
+  "display_name": "Sridhar Ramaswamy",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Snowflake",
+    "Cortex AI Gateway",
+    "Machine learning"
+  ],
+  "summary": "Snowflake 首席执行官、Neeva 联合创始人，写企业模型选择和大规模机器学习系统的实践经验。",
+  "verified_works": [
+    {
+      "title": "Cortex AI Gateway 怎样根据任务选择模型",
+      "description": "他解释了企业怎样限定可用模型、设置成本与性能的取舍，再由网关按任务选择模型并评估结果。",
+      "url": "https://www.snowflake.com/en/blog/ai-intelligence-efficiency-dynamic-model-routing/"
+    },
+    {
+      "title": "回顾 Google 早期大规模逻辑回归系统",
+      "description": "他回忆团队面对的难题，一套系统在实践中表现出色，但工程师很难完整解释它为何作出具体判断。",
+      "url": "https://x.com/RamaswmySridhar/status/2132829318497927533"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T21:01:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1046844574486818816",
+    "https://x.com/RamaswmySridhar",
+    "https://x.com/RamaswmySridhar/status/2134635254522769485",
+    "https://x.com/RamaswmySridhar/status/2132829318497927533",
+    "https://www.snowflake.com/en/blog/authors/sridhar-ramaswamy/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1393424079634395139",
+  "handle": "AnimaAnandkumar",
+  "display_name": "Anima Anandkumar",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Caltech",
+    "Neural operators",
+    "Physics"
+  ],
+  "summary": "加州理工学院教授、Accelerated Understanding 联合创始人，研究怎样用机器学习模拟物理过程。",
+  "verified_works": [
+    {
+      "title": "用傅里叶神经算子学习一族方程的解",
+      "description": "她和合作者用神经算子学习参数到方程解之间的映射，研究模型如何在同一类物理问题的不同设置之间复用。",
+      "url": "https://arxiv.org/abs/2010.08895"
+    },
+    {
+      "title": "Accelerated Understanding 的物理模拟研究方向",
+      "description": "她在创办说明中解释团队为何把时间和三个空间维度一起建模，尝试用同一类模型研究不同物理现象。",
+      "url": "https://x.com/AnimaAnandkumar/status/2092236528898675014"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T00:04:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1393424079634395139",
+    "https://x.com/AnimaAnandkumar",
+    "https://x.com/AnimaAnandkumar/status/2132869316794327522"
+  ],
+  "service_board": null,
+  "language": "en"
+}

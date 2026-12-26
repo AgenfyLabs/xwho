@@ -14,6 +14,12 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "模型准入、任务路由、成本权衡": "Model permissions, task routing, cost trade-offs",
+  "品牌提及、情感倾向、竞品对照": "Brand mentions, sentiment, competitor comparisons",
+  "开放权重模型、推理请求、负载回放": "Open-weight models, inference requests, workload replay",
+  "灵感图、风格参考、选区编辑": "Inspiration images, style references, selection editing",
+  "文档聚类、主题提取、关键词权重": "Document clustering, topic extraction, term weights",
+  "数据集优化、模型定制、持续学习": "Dataset optimisation, model customisation, continuous learning",
   "创业案例、照片建模、模型导出": "Startup examples, photo modelling, 3D exports",
   "关键词对照、品牌引用、搜索排名": "Keyword comparisons, brand citations, search rankings",
   "命令预览、终端切换、权限审批": "Shell instruction previews, terminal switching, permissions",
