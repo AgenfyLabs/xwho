@@ -1,0 +1,38 @@
+{
+  "x_user_id": "15780523",
+  "handle": "lunixbochs",
+  "display_name": "Ryan Hileman",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Talon",
+    "Speech recognition",
+    "Accessibility"
+  ],
+  "summary": "开发语音控制工具 Talon，让用户用口述、声音和视线操作电脑，也能为编程任务定义命令。",
+  "verified_works": [
+    {
+      "title": "Talon 1.0 的语音模型更新",
+      "description": "他发布了新版语音控制工具，更新说明分别介绍连续听写、命令识别和说话人验证所用的模型。",
+      "url": "https://x.com/lunixbochs/status/2102037736941387823"
+    },
+    {
+      "title": "用 Talon 定义免手操作命令",
+      "description": "示例展示怎样把短语映射成文本输入，也能配合视线定位和声音完成点击、滚动。",
+      "url": "https://talonvoice.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-21T22:10:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15780523",
+    "https://x.com/lunixbochs",
+    "https://x.com/lunixbochs/status/2102037736941387823",
+    "https://talonvoice.com/dl/latest/changelog.html"
+  ],
+  "service_board": null,
+  "language": "en"
+}

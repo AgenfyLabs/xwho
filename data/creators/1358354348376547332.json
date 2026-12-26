@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1358354348376547332",
+  "handle": "hartner12",
+  "display_name": "Daniel Mehlhart",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Luma",
+    "Voice",
+    "Architecture"
+  ],
+  "summary": "在德国独立开发建筑项目管理工具 Luma，关注建筑师如何在工地口述工作记录。",
+  "verified_works": [
+    {
+      "title": "用 Luma 口述施工日志",
+      "description": "建筑师可以在现场说出工作内容，记录工时、安排日期并把任务分给团队成员。",
+      "url": "https://luma-app.io/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-14T21:20:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1358354348376547332",
+    "https://x.com/hartner12",
+    "https://x.com/hartner12/status/2121594040885944552",
+    "https://luma-app.io/impressum"
+  ],
+  "service_board": null,
+  "language": "en"
+}

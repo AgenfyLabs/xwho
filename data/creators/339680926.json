@@ -1,0 +1,37 @@
+{
+  "x_user_id": "339680926",
+  "handle": "shubroski",
+  "display_name": "Shubhro Saha",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Apple Watch",
+    "Stable Diffusion",
+    "iOS"
+  ],
+  "summary": "软件工程师，写过编程智能体的手表通知教程，也为 Stable Diffusion 做过 iOS 客户端。",
+  "verified_works": [
+    {
+      "title": "在 Apple Watch 接收编程任务完成通知",
+      "description": "他写了一个调用 Pushcut 的脚本，并给出在 Codex 和 Claude Code 里触发通知的配置。",
+      "url": "https://www.shubhro.com/coding-agents-notify-apple-watch/"
+    },
+    {
+      "title": "Etch 的 iOS 图像生成实验",
+      "description": "他把 DreamStudio 托管的 Stable Diffusion 接到手机界面，记录了让更多人试用文生图的思路。",
+      "url": "https://www.shubhro.com/2022/09/26/etch-ai-photos/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T23:13:03+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/339680926",
+    "https://x.com/shubroski",
+    "https://x.com/shubroski/status/2136117961907675453"
+  ],
+  "service_board": null,
+  "language": "en"
+}

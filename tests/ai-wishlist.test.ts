@@ -278,6 +278,13 @@ const associations = [
   ["9973082", ["PRzilla"]],
   ["14835908", ["Air"]],
   ["11322372", ["Signed"]],
+  ["58784294", ["Scenario"]],
+  ["249552023", ["Persi", "SpecWeave"]],
+  ["972069545363017728", ["Voicy", "RomeoSEO"]],
+  ["1310309538", ["Radar Lab"]],
+  ["100599752", ["Jasper"]],
+  ["1102622174274310149", ["PufferLib"]],
+  ["15780523", ["Talon"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -589,6 +596,15 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("白板识别")).toEqual(["PRzilla"]);
   expect(names("Feldroy")).toEqual(["Air"]);
   expect(names("投资组合更新")).toEqual(["Signed"]);
+  expect(names("游戏美术素材")).toEqual(["Scenario"]);
+  expect(names("多助手审查")).toEqual(["Persi"]);
+  expect(names("验收条件交接")).toEqual(["SpecWeave"]);
+  expect(names("UseVoicy")).toEqual(["Voicy"]);
+  expect(names("旧文更新")).toEqual(["RomeoSEO"]);
+  expect(names("电子简报赞助")).toEqual(["Radar Lab"]);
+  expect(names("Jasper Art")).toEqual(["Jasper"]);
+  expect(names("PufferAI")).toEqual(["PufferLib"]);
+  expect(names("Talon Voice")).toEqual(["Talon"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

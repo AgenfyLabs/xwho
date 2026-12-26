@@ -1,0 +1,40 @@
+{
+  "x_user_id": "249552023",
+  "handle": "aabyzov",
+  "display_name": "Anton Abyzov",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Persi",
+    "Codex",
+    "Claude Code"
+  ],
+  "summary": "开发开源桌面工具 Persi 和开发流程工具 SpecWeave，关注不同编程助手之间怎样交接工作。",
+  "verified_works": [
+    {
+      "title": "Persi 的多助手桌面工作区",
+      "description": "在自己的电脑上组织多个编程助手，可以让一个助手修改代码，再让另一个检查结果。",
+      "url": "https://github.com/anton-abyzov/persi"
+    },
+    {
+      "title": "SpecWeave 的需求和任务交接",
+      "description": "先把需求写成可检查的计划和任务，方便切换编程工具后继续工作并核对结果。",
+      "url": "https://github.com/anton-abyzov/specweave"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-25T01:15:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/249552023",
+    "https://x.com/aabyzov",
+    "https://x.com/aabyzov/status/2125277021718687888",
+    "https://persi.dev/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

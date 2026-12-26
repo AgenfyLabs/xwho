@@ -1,0 +1,33 @@
+{
+  "x_user_id": "803101565305266177",
+  "handle": "vovahimself",
+  "display_name": "Vova Zakharov",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Claude",
+    "代码审查",
+    "Agent Skills"
+  ],
+  "summary": "开发代码审查辅助技能，尝试把审阅者的意见直接传给正在工作的编程助手。",
+  "verified_works": [
+    {
+      "title": "把代码评审意见实时交给 Claude",
+      "description": "为大幅代码变更生成可批注的审阅稿，每条意见都能送回原会话，供编程助手逐项处理。",
+      "url": "https://x.com/vovahimself/status/2120131025913143607"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-10T20:26:41+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/803101565305266177",
+    "https://x.com/vovahimself",
+    "https://x.com/vovahimself/status/2120131025913143607",
+    "https://x.com/vovahimself/status/2118341360466166013"
+  ],
+  "service_board": null,
+  "language": "en"
+}

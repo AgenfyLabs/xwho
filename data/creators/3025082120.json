@@ -1,0 +1,35 @@
+{
+  "x_user_id": "3025082120",
+  "handle": "ShayneRedford",
+  "display_name": "Shayne Longpre",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Data Provenance Initiative",
+    "AI research",
+    "Anthropic"
+  ],
+  "summary": "发起 Data Provenance Initiative，在 Anthropic 做技术研究，关注模型训练数据的授权和署名。",
+  "verified_works": [
+    {
+      "title": "追溯 AI 数据集的许可和署名",
+      "description": "他和合作者追溯数据集的上游来源，核对原始许可与后续分发时保留的说明。",
+      "url": "https://arxiv.org/pdf/2310.16787"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-07-29T00:47:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3025082120",
+    "https://x.com/ShayneRedford",
+    "https://x.com/ShayneRedford/status/2082145952031453632",
+    "https://www.shaynelongpre.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

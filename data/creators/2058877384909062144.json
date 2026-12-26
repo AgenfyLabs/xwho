@@ -1,0 +1,35 @@
+{
+  "x_user_id": "2058877384909062144",
+  "handle": "am56ay",
+  "display_name": "Matt",
+  "vertical": "general",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "Rawnd",
+    "Photography",
+    "Web apps"
+  ],
+  "summary": "独立开发浏览器照片编辑器 Rawnd，关注怎样让用户在本机整理和处理相机原片。",
+  "verified_works": [
+    {
+      "title": "用 Rawnd 在本地挑选与处理原片",
+      "description": "用户在电脑浏览器中打开照片目录，筛选原片、调整画面并导出，全程在本地处理。",
+      "url": "https://rawnd.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-10T02:54:29+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2058877384909062144",
+    "https://x.com/am56ay",
+    "https://x.com/am56ay/status/2130737866896793958"
+  ],
+  "service_board": null,
+  "language": "en"
+}

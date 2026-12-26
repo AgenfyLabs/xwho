@@ -1,0 +1,41 @@
+{
+  "x_user_id": "58784294",
+  "handle": "emmanuel_2m",
+  "display_name": "Emmanuel de Maistre",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Scenario",
+    "Blender",
+    "3D"
+  ],
+  "summary": "Scenario 联合创始人兼首席执行官，参与把生成式图像、视频和三维素材工具带进 Blender。",
+  "verified_works": [
+    {
+      "title": "Blender OS 的开源发布",
+      "description": "他在演示中介绍团队怎样把不同创作任务放进 Blender 视口，让创作者在同一个工作区处理素材。",
+      "url": "https://x.com/emmanuel_2m/status/2128888188290912710"
+    },
+    {
+      "title": "Scenario 的视觉素材制作平台",
+      "description": "团队可以用已有美术素材训练模型，再用这些模型制作风格相近的图像和游戏资产。",
+      "url": "https://www.scenario.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-05T00:24:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/58784294",
+    "https://x.com/emmanuel_2m",
+    "https://x.com/emmanuel_2m/status/2128888188290912710",
+    "https://www.scenario.com/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

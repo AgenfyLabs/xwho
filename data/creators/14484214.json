@@ -1,0 +1,34 @@
+{
+  "x_user_id": "14484214",
+  "handle": "eerac",
+  "display_name": "Eric Rachlin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "ChatGPT",
+    "AI tools",
+    "User interfaces"
+  ],
+  "summary": "有计算机科学和 Body Labs 工作背景，写文章分析模型能力和界面设计如何一起影响 AI 的使用方式。",
+  "verified_works": [
+    {
+      "title": "从 ChatGPT 的早期形态看产品预测",
+      "description": "他回顾早期对话界面的局限，分别讨论模型改进、网页检索、执行代码和接入外部服务的前景。",
+      "url": "https://x.com/eerac/status/2129982577612095825"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-08T00:53:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14484214",
+    "https://x.com/eerac",
+    "https://x.com/eerac/status/2129982577612095825"
+  ],
+  "service_board": null,
+  "language": "en"
+}

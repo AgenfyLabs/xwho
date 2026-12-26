@@ -1,0 +1,35 @@
+{
+  "x_user_id": "100599752",
+  "handle": "DaveRogenmoser",
+  "display_name": "Dave Rogenmoser",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Jasper",
+    "Generative AI",
+    "Marketing"
+  ],
+  "summary": "营销 AI 平台 Jasper 联合创始人，曾写信向用户解释 Jasper Art 如何从附加功能发展为独立产品。",
+  "verified_works": [
+    {
+      "title": "Jasper Art 独立发布的用户信",
+      "description": "他以读者用文字和图像做书的经历为例，介绍团队为什么让用户可以单独使用绘图工具。",
+      "url": "https://www.jasper.ai/blog/2022-customer-letter"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-02T06:11:38+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/100599752",
+    "https://x.com/DaveRogenmoser",
+    "https://x.com/DaveRogenmoser/status/2127888381015199862",
+    "https://www.jasper.ai/blog/july-11-important-update-from-ceo"
+  ],
+  "service_board": null,
+  "language": "en"
+}

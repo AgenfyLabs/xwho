@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1260828308",
+  "handle": "Sam_Awrabi",
+  "display_name": "Sam Awrabi",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "investor"
+  ],
+  "sub_tags": [
+    "Banyan Ventures",
+    "AI infrastructure",
+    "Chips"
+  ],
+  "summary": "Banyan Ventures 创始人，投资早期 AI 基础设施项目，也写芯片公司面临的量产问题。",
+  "verified_works": [
+    {
+      "title": "评估 AI 芯片时容易漏掉的供货问题",
+      "description": "他从投资者的角度讨论跑分之外的难题，包括厂商能否组织供应链并扩大交付规模。",
+      "url": "https://x.com/Sam_Awrabi/status/2135487738539569169"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T05:28:46+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1260828308",
+    "https://x.com/Sam_Awrabi",
+    "https://x.com/Sam_Awrabi/status/2135487738539569169",
+    "https://www.banyan-vc.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

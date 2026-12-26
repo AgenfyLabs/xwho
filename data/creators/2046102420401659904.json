@@ -1,0 +1,37 @@
+{
+  "x_user_id": "2046102420401659904",
+  "handle": "MallahGanpat",
+  "display_name": "Ganpat Mallah",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "E Teleprompter",
+    "Exam Timer Online",
+    "Web apps"
+  ],
+  "summary": "开发浏览器里的提词器和考场计时工具，分别解决录制时读稿和考试时分配时间的问题。",
+  "verified_works": [
+    {
+      "title": "E Teleprompter 的滚动读稿界面",
+      "description": "用户可以在工作区切换文稿、设置字体，再按说话节奏调整滚动速度。",
+      "url": "https://eteleprompter.com/"
+    },
+    {
+      "title": "Exam Timer Online 考场计时器",
+      "description": "设好考试开始和结束时间后，考场屏幕会显示时间进度，帮助考生安排答题节奏。",
+      "url": "https://examtimer.online/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-12T23:19:29+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2046102420401659904",
+    "https://x.com/MallahGanpat",
+    "https://x.com/MallahGanpat/status/2120899288347865194"
+  ],
+  "service_board": null,
+  "language": "en"
+}
