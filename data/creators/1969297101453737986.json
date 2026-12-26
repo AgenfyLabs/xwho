@@ -1,0 +1,47 @@
+{
+  "x_user_id": "1969297101453737986",
+  "handle": "alphacooked",
+  "display_name": "Karthik Gangula",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "vLLM",
+    "LoRA",
+    "Rust",
+    "软件工程"
+  ],
+  "summary": "为 vLLM 贡献多模态推理基准和模型适配代码，也写文章讲解并发数据结构。",
+  "verified_works": [
+    {
+      "title": "分阶段测量多模态输入的处理时间",
+      "description": "为 vLLM 的 Rust 前端加入基准命令，分别记录媒体读取、图像和音视频预处理、提示词展开等环节的耗时。",
+      "url": "https://github.com/vllm-project/vllm/pull/51922"
+    },
+    {
+      "title": "让 LLaVA-NeXT 的视觉模块支持 LoRA",
+      "description": "扩展 vLLM 的模型适配代码，让视觉编码器以及连接视觉与语言模块的组件也能使用 LoRA。",
+      "url": "https://github.com/vllm-project/vllm/pull/49788"
+    },
+    {
+      "title": "多线程怎样安全地共用一个栈",
+      "description": "从一把锁保护整个栈讲起，比较分锁、无锁栈和内存安全回收方案。",
+      "url": "https://www.krtk.app/blog/11-threads-in-stacks"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T10:13:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1969297101453737986",
+    "https://x.com/alphacooked",
+    "https://x.com/alphacooked/status/2133385156383932655",
+    "https://www.krtk.app/",
+    "https://github.com/gangula-karthik"
+  ],
+  "service_board": null,
+  "language": "en"
+}

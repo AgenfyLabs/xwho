@@ -14,6 +14,12 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "离线对话、模型导入、内存限制": "Offline chat, model imports, memory limits",
+  "浏览器回放、信息遮挡、录像导出": "Browser replay, redaction, video export",
+  "任务看板、智能体协作、MCP 接口": "Task boards, agent collaboration, MCP integration",
+  "商店截图、文案生成、多语言排版": "Store screenshots, copy generation, localized layouts",
+  "土耳其语对话、口语纠错、词汇复习": "Turkish conversations, speaking feedback, vocabulary review",
+  "法语拼写、听写练习、语法讲解": "French spelling, dictation, grammar explanations",
   "实验追踪、训练记录、模型评测": "Experiment tracking, training logs, model evaluation",
   "界面草图、组件生成、设计画布": "UI mockups, component generation, design canvas",
   "个人客户管理、对话检索、跟进提醒": "Personal CRM, conversation search, follow-up reminders",

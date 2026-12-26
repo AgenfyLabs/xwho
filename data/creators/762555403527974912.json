@@ -1,0 +1,41 @@
+{
+  "x_user_id": "762555403527974912",
+  "handle": "ilyosme",
+  "display_name": "Ilyos Olimov",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "AppX",
+    "React Native",
+    "Expo",
+    "提示词"
+  ],
+  "summary": "参与开发移动应用生成工具 AppX，记录用户怎样描述产品想法，以及团队如何在手机上预览生成的应用。",
+  "verified_works": [
+    {
+      "title": "用户给应用生成工具的第一条指令",
+      "description": "从 AppX 项目的第一条指令入手，按用途和描述方式归纳需求，文末交代了样本选择和分析局限。",
+      "url": "https://appx.uz/blog/what-people-ask-ai-app-builder-to-build-2026"
+    },
+    {
+      "title": "为什么团队另做了一款手机预览工具",
+      "description": "记录 Expo Go 更新后遇到的 iPhone 兼容问题，以及团队怎样开发自己的应用预览工具。",
+      "url": "https://appx.uz/blog/why-we-built-appx-go"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-16T17:07:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/762555403527974912",
+    "https://x.com/ilyosme",
+    "https://x.com/ilyosme/status/2111021283739906525",
+    "https://appx.uz/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

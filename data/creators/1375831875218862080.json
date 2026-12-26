@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1375831875218862080",
+  "handle": "arpitneewaliya",
+  "display_name": "Arpit Neewaliya",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Zanshin Focus",
+    "Next.js",
+    "TypeScript",
+    "交互设计"
+  ],
+  "summary": "开发专注工具 Zanshin Focus 和地图项目 Cerebral Earth，分享从界面草稿到网页实现的过程。",
+  "verified_works": [
+    {
+      "title": "把专注计时和日常记录放在一起",
+      "description": "Zanshin Focus 将番茄钟、任务、习惯追踪和日记放进同一工作区，也提供带环境音的专注模式。",
+      "url": "https://github.com/arpitneewaliya/zanshin-focus-app"
+    },
+    {
+      "title": "在地图上浏览新闻和地区数据",
+      "description": "Cerebral Earth 把新闻标记和世界银行经济指标放到交互地图上，可在不同底图间切换。",
+      "url": "https://github.com/arpitneewaliya/cerebral-earth"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-14T14:34:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1375831875218862080",
+    "https://x.com/arpitneewaliya",
+    "https://x.com/arpitneewaliya/status/2121492026168582601",
+    "https://arpitneewaliya.vercel.app/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

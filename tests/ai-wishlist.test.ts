@@ -53,6 +53,11 @@ const associations = [
   ["842560988683550721", ["Superdesign"]],
   ["14260608", ["YouSpot"]],
   ["480233486", ["Agent Swarm"]],
+  ["4774517295", ["OnDevice LLM"]],
+  ["225323876", ["Offview"]],
+  ["788724763", ["Tasqex"]],
+  ["1445819223771533313", ["Lingue"]],
+  ["2786008474", ["TurkishFluent", "Français Avec Marcel"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(2, "0")}`, display_name: `Person ${String(index).padStart(2, "0")}`, language: "en",
@@ -111,6 +116,13 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("super design")).toEqual(["Superdesign"]);
   expect(names("solo crm")).toEqual(["YouSpot"]);
   expect(names("agent-swarm.dev")).toEqual(["Agent Swarm"]);
+  expect(names("on-device llm")).toEqual(["OnDevice LLM"]);
+  expect(names("off view")).toEqual(["Offview"]);
+  expect(names("kanban MCP")).toEqual(["Tasqex"]);
+  expect(names("ASO 截图")).toEqual(["Lingue"]);
+  expect(names("Turkish Fluent")).toEqual(["TurkishFluent"]);
+  expect(names("francais avec marcel")).toEqual(["Français Avec Marcel"]);
+  expect(names("法语 听写")).toEqual(["Français Avec Marcel"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

@@ -1,0 +1,36 @@
+{
+  "x_user_id": "225323876",
+  "handle": "Ahmadbukhari",
+  "display_name": "Ahmad Bukhari",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Offview",
+    "Claude Code",
+    "Codex",
+    "编程智能体"
+  ],
+  "summary": "开发 Offview，让使用编程智能体的人可以回看任务过程中发生的浏览器操作。",
+  "verified_works": [
+    {
+      "title": "回看智能体的浏览器任务",
+      "description": "Offview 把任务对话和浏览器中的操作放在同一个回放界面，用户可以对照检查每一步，并在分享前遮挡画面中的信息。",
+      "url": "https://github.com/syedahmad0786/Offview"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T21:42:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/225323876",
+    "https://x.com/Ahmadbukhari",
+    "https://x.com/Ahmadbukhari/status/2136457437666492723",
+    "https://github.com/syedahmad0786"
+  ],
+  "service_board": null,
+  "language": "en"
+}

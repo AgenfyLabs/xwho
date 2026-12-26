@@ -1,0 +1,40 @@
+{
+  "x_user_id": "788724763",
+  "handle": "RBouschery",
+  "display_name": "Robert Bouschery",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Tasqex",
+    "MCP",
+    "Apple Mail",
+    "智能体"
+  ],
+  "summary": "开发人与智能体共用的任务看板 Tasqex，也为 macOS 的邮件应用编写了 MCP 接口。",
+  "verified_works": [
+    {
+      "title": "让人与智能体共用一块任务看板",
+      "description": "开发者可以在网页上整理任务和评论，智能体通过 MCP 或 API 查看和更新同一块看板。",
+      "url": "https://github.com/rbouschery/tasqex"
+    },
+    {
+      "title": "用 MCP 连接 Apple Mail",
+      "description": "为 macOS 上的邮件应用提供查询接口，支持列出邮箱、按条件搜索邮件和读取消息。",
+      "url": "https://github.com/rbouschery/apple-mail-mcp"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-01T03:49:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/788724763",
+    "https://x.com/RBouschery",
+    "https://x.com/RBouschery/status/2127490258845733115"
+  ],
+  "service_board": null,
+  "language": "en"
+}

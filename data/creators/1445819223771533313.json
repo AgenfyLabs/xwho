@@ -1,0 +1,43 @@
+{
+  "x_user_id": "1445819223771533313",
+  "handle": "radomir_3",
+  "display_name": "Radomir Drndarski",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "StoreParity",
+    "Lingue",
+    "App Store",
+    "ASO"
+  ],
+  "summary": "为应用开发者制作工具，用 StoreParity 对照各地区的定价，用 Lingue 设计和翻译商店截图。",
+  "verified_works": [
+    {
+      "title": "逐项检查应用在不同地区的定价",
+      "description": "StoreParity 把当前价格和按购买力计算的参考价并排列出，便于开发者逐项核对后再安排调价。",
+      "url": "https://apps.apple.com/us/app/storeparity-localize-prices/id6822001330"
+    },
+    {
+      "title": "把应用原图做成可编辑的商店截图",
+      "description": "介绍 Lingue 如何根据应用画面生成标题和版式初稿，再让开发者调整构图、制作不同语言的版本。",
+      "url": "https://lingue.app/ai-aso-screenshots/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T05:40:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1445819223771533313",
+    "https://x.com/radomir_3",
+    "https://x.com/radomir_3/status/2135852979861561445",
+    "https://lingue.app/",
+    "https://storeparity.com/blog/app-store-prices-by-country"
+  ],
+  "service_board": null,
+  "language": "en"
+}

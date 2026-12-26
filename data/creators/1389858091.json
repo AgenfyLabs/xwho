@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1389858091",
+  "handle": "LalitDhameliya",
+  "display_name": "Lalit Dhameliya",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Android",
+    "Flutter",
+    "交互设计"
+  ],
+  "summary": "独立开发移动应用，公开了 Android 按钮组件和 Flutter 新闻阅读界面的实现。",
+  "verified_works": [
+    {
+      "title": "在 Android 按钮里显示处理进度",
+      "description": "用组件和布局示例展示如何让文字按钮或图片按钮在原位置显示操作进度。",
+      "url": "https://github.com/lalitdhameliya/ProgressButton"
+    },
+    {
+      "title": "用 Flutter 实现带视差滚动的新闻界面",
+      "description": "在 Newsify 示例中公开新闻阅读界面的代码和滚动动效演示。",
+      "url": "https://github.com/lalitdhameliya/Newsify"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-11T16:15:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1389858091",
+    "https://x.com/LalitDhameliya",
+    "https://x.com/LalitDhameliya/status/2131301711637598214",
+    "https://github.com/lalitdhameliya"
+  ],
+  "service_board": null,
+  "language": "en"
+}
