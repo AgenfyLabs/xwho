@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1375825160",
+  "handle": "tyrell_turing",
+  "display_name": "Blake Richards",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "SCAMPER",
+    "Reinforcement learning",
+    "Simulation"
+  ],
+  "summary": "研究 AI 与神经科学的交叉问题，参与开发模拟虚拟动物在探索和目标任务中运动方式的模型。",
+  "verified_works": [
+    {
+      "title": "用 SCAMPER 比较虚拟动物探索和完成任务时的动作",
+      "description": "他参与的研究用虚拟啮齿动物演示强化学习中的运动控制。项目视频分别展示自由探索和追寻目标时动作怎样变化。",
+      "url": "https://aidansirbu.com/SCAMPER-site/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-10T02:45:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1375825160",
+    "https://x.com/tyrell_turing",
+    "https://x.com/tyrell_turing/status/2130735552345350345"
+  ],
+  "service_board": null,
+  "language": "en"
+}

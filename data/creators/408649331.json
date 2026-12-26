@@ -1,0 +1,41 @@
+{
+  "x_user_id": "408649331",
+  "handle": "ipinak",
+  "display_name": "Giannis Pinakoulakis",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "iOS",
+    "Grabie",
+    "Backend"
+  ],
+  "summary": "从后端开发回到 iOS，和伙伴开发餐厅点单系统 Grabie，也独立制作应用、记录测试和发布中的小技巧。",
+  "verified_works": [
+    {
+      "title": "把扫码订单关联到餐桌和客房的 Grabie",
+      "description": "顾客扫码打开菜单并下单，系统把订单和相应的餐桌、客房或区域关联起来，工作人员可以在手机或平板上查看和处理。",
+      "url": "https://grabie.co/"
+    },
+    {
+      "title": "复用一台专门截图的 iOS 模拟器",
+      "description": "他演示用 simctl 创建有专门名称的模拟器，让不同应用沿用相同的设备尺寸和系统配置制作截图。",
+      "url": "https://x.com/ipinak/status/2133189149632909529"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T21:15:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/408649331",
+    "https://x.com/ipinak",
+    "https://x.com/ipinak/status/2133189149632909529",
+    "https://x.com/ipinak/status/2115344444463685777",
+    "https://github.com/ipinak"
+  ],
+  "service_board": null,
+  "language": "en"
+}

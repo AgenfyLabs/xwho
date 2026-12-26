@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1701678193147580416",
+  "handle": "AlexBinninger",
+  "display_name": "Alexandre Binninger",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Boldbobbin",
+    "Computer graphics",
+    "MCP"
+  ],
+  "summary": "计算机图形学研究者、Boldbobbin 创办人，研究怎样把平面图像转换成能用线材和其他材料制作出来的图案。",
+  "verified_works": [
+    {
+      "title": "在 Boldbobbin 里从图像制作机绣图案",
+      "description": "编辑器支持从图像提取轮廓并调整针迹。它也允许通过 MCP 接入编程助手，让使用者描述图案并在工作区查看编辑进度。",
+      "url": "https://boldbobbin.com/"
+    },
+    {
+      "title": "让有限配色的低多边形图形适合实际制作",
+      "description": "他介绍共同完成的 ALPS 研究，把图像概括成颜色受限的多边形区域，并展示这种表示怎样用于刺绣和马赛克。",
+      "url": "https://x.com/AlexBinninger/status/2077293481878331545"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T04:21:12+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1701678193147580416",
+    "https://x.com/AlexBinninger",
+    "https://x.com/AlexBinninger/status/2134021182395691226",
+    "https://alexandrebinninger.com/",
+    "https://alexandrebinninger.com/ALPS/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

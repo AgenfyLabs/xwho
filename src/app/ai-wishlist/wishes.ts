@@ -14,6 +14,16 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "引用跟踪、关键词对照、页面起草": "Citation tracking, keyword comparisons, page drafts",
+  "理发店来电、预约登记、日历同步": "Salon calls, bookings, calendar sync",
+  "穿搭预览、衣物质感、照片光影": "Outfit previews, fabric texture, photo lighting",
+  "餐盘照片、成分估计、用餐记录": "Meal photos, nutrient estimates, food logs",
+  "现场图像、技术指导、可视化编辑": "Field images, technical guidance, visual editing",
+  "素材剪辑、品牌风格、短片审阅": "Footage editing, brand style, video review",
+  "刺绣图案、针迹编辑、助手连接": "Embroidery design, stitch editing, agent connection",
+  "简历检查、岗位对照、表述建议": "Résumé checks, role comparisons, wording suggestions",
+  "应用构思、界面设计、原生代码": "App concepts, screen design, native code",
+  "镜头描述、参考图片、模型选择": "Shot descriptions, image references, model selection",
   "购物问答、商品提及、搜索排名": "Shopping answers, product mentions, search rankings",
   "通话归档、语音转写、结果复核": "Call history, transcripts, outcome review",
   "手机审阅、任务进度、操作确认": "Mobile review, task progress, action confirmation",

@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1338290707",
+  "handle": "thevedp",
+  "display_name": "Ved Prakash",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Botric",
+    "AI search",
+    "GEO"
+  ],
+  "summary": "担任 Botric 首席执行官，关注同一问题多次提问后，怎样区分稳定出现的引用和偶然出现的结果。",
+  "verified_works": [
+    {
+      "title": "在 Botric 中比较 AI 回答和搜索结果里的可见性",
+      "description": "平台跟踪不同助手对问题的回答，结合网站在搜索关键词中的表现，识别内容缺口并起草对应的页面。",
+      "url": "https://botric.ai/"
+    },
+    {
+      "title": "给重复提问的 AI 搜索实验设计对照",
+      "description": "他建议按购买意图给问题分组，多次运行相同提问，再比较引用占比和反复出现的域名，减少单次回答变化对判断的影响。",
+      "url": "https://x.com/thevedp/status/2133627464115216776"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T02:16:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1338290707",
+    "https://x.com/thevedp",
+    "https://x.com/thevedp/status/2133627464115216776"
+  ],
+  "service_board": null,
+  "language": "en"
+}

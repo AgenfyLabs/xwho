@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1484875712767139842",
+  "handle": "adarshpolarcut",
+  "display_name": "Adarsh",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Polarcut",
+    "AI",
+    "视频"
+  ],
+  "summary": "创办 Polarcut，面向媒体团队开发用已有素材制作不同版本短片的后期工具。",
+  "verified_works": [
+    {
+      "title": "用 Polarcut 从既有素材起草短片",
+      "description": "产品试点让团队接入素材，说明视频要求、品牌风格和分发渠道。工具据此制作短片，再交给团队审阅和选择。",
+      "url": "https://polarcut.io/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-08T03:45:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1484875712767139842",
+    "https://x.com/adarshpolarcut",
+    "https://x.com/adarshpolarcut/status/2107920201992081447"
+  ],
+  "service_board": null,
+  "language": "en"
+}

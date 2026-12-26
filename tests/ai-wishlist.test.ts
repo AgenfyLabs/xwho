@@ -163,6 +163,15 @@ const associations = [
   ["1026782631441166336", ["ReleaseRocket"]],
   ["1654077919", ["SAGLY"]],
   ["390289138", ["Rainfrog"]],
+  ["1338290707", ["Botric"]],
+  ["1395397145939808261", ["BarberReceptionist"]],
+  ["1865870013208412160", ["OutFy", "CalorieCam"]],
+  ["2622810082", ["Blinkin"]],
+  ["1484875712767139842", ["Polarcut"]],
+  ["1701678193147580416", ["Boldbobbin"]],
+  ["2088116129625681920", ["Versadox"]],
+  ["2091890499154042880", ["built.new"]],
+  ["1912705085651709952", ["Lyvia"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -348,6 +357,16 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Release Rocket")).toEqual(["ReleaseRocket"]);
   expect(names("AI Lazy Setup")).toEqual(["SAGLY"]);
   expect(names("Rainfrog AI")).toEqual(["Rainfrog"]);
+  expect(names("Botric AI")).toEqual(["Botric"]);
+  expect(names("Barber Receptionist")).toEqual(["BarberReceptionist"]);
+  expect(names("穿搭预览")).toEqual(["OutFy"]);
+  expect(names("Calorie Cam")).toEqual(["CalorieCam"]);
+  expect(names("现场图像")).toEqual(["Blinkin"]);
+  expect(names("Polar Cut")).toEqual(["Polarcut"]);
+  expect(names("Bold Bobbin")).toEqual(["Boldbobbin"]);
+  expect(names("简历检查")).toEqual(["Versadox"]);
+  expect(names("BuiltNew")).toEqual(["built.new"]);
+  expect(names("Lyvia Art")).toEqual(["Lyvia"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

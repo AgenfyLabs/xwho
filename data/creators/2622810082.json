@@ -1,0 +1,34 @@
+{
+  "x_user_id": "2622810082",
+  "handle": "suesswiesauer",
+  "display_name": "Jo",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Blinkin",
+    "Visual AI",
+    "智能体"
+  ],
+  "summary": "创办 Blinkin，开发把图像理解、表单与人工操作说明组合在一起的可视化工具。",
+  "verified_works": [
+    {
+      "title": "把现场图片接入 Blinkin 的分步指导流程",
+      "description": "使用者可以在编辑器中组合照片、视频、表单和视觉模型，为技术人员安排从提交现场信息到查看操作说明的步骤。",
+      "url": "https://blinkin.io/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T23:03:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2622810082",
+    "https://x.com/suesswiesauer",
+    "https://x.com/suesswiesauer/status/2136478040834326871"
+  ],
+  "service_board": null,
+  "language": "en"
+}
