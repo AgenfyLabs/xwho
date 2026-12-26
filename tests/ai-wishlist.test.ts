@@ -311,6 +311,19 @@ const associations = [
   ["122053508", ["Temporal"]],
   ["14710664", ["Flighty"]],
   ["15524875", ["Circe"]],
+  ["1993565247639371781", ["RedFox Agent Plugins"]],
+  ["1091048659284721664", ["BuildBase"]],
+  ["772096081", ["BloodQL"]],
+  ["451874359", ["HandWrought"]],
+  ["821545835389485056", ["Gear Shift AI"]],
+  ["960205532", ["HMU"]],
+  ["871750791706681345", ["Video to Skill"]],
+  ["1430917412451360768", ["Greenwash", "Rewind Director"]],
+  ["942382652694282240", ["Jot"]],
+  ["1718885711276134400", ["Make Agent Fast"]],
+  ["2110241", ["HiDock"]],
+  ["1004659232631861248", ["SnapPile"]],
+  ["1316064120", ["Rehearse"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -661,6 +674,20 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("智能体插件版本")).toEqual(["Temporal"]);
   expect(names("桌面智能体切换")).toEqual(["Circe"]);
   expect(names("航班延误预测")).toEqual(["Flighty"]);
+  expect(names("红狐创作技能")).toEqual(["RedFox Agent Plugins"]);
+  expect(names("智能体授权管理")).toEqual(["BuildBase"]);
+  expect(names("智能体仪表盘")).toEqual(["BloodQL"]);
+  expect(names("文档内写作编辑")).toEqual(["HandWrought"]);
+  expect(names("模型换挡")).toEqual(["Gear Shift AI"]);
+  expect(names("附近活动匹配")).toEqual(["HMU"]);
+  expect(names("教程转技能")).toEqual(["Video to Skill"]);
+  expect(names("弱化断言检查")).toEqual(["Greenwash"]);
+  expect(names("回顾短片剪辑")).toEqual(["Rewind Director"]);
+  expect(names("本地笔记检索")).toEqual(["Jot"]);
+  expect(names("客服知识审核")).toEqual(["Make Agent Fast"]);
+  expect(names("会议录音转写")).toEqual(["HiDock"]);
+  expect(names("截图栈")).toEqual(["SnapPile"]);
+  expect(names("演讲语速分析")).toEqual(["Rehearse"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

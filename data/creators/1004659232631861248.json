@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1004659232631861248",
+  "handle": "ifelsecatch",
+  "display_name": "Tobias Wiedenhöfer",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "macOS",
+    "SnapPile",
+    "SwiftUI"
+  ],
+  "summary": "开发常驻 Mac 菜单栏的小工具，用 SnapPile 整理临时截图并让编程智能体通过 MCP 读取所选图像。",
+  "verified_works": [
+    {
+      "title": "SnapPile 临时截图栈",
+      "description": "在菜单栏收集一组屏幕截图，用户可以将图片拖入聊天窗口，也可以开启 MCP 让智能体按需取用。",
+      "url": "https://github.com/twdnhfr/snappile"
+    },
+    {
+      "title": "MenuTune 菜单栏播放器",
+      "description": "用户把视频链接粘贴到 Mac 菜单栏的小型播放器中，收起面板后可以继续播放。",
+      "url": "https://github.com/twdnhfr/menutune"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-14T17:08:38+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1004659232631861248",
+    "https://x.com/ifelsecatch",
+    "https://x.com/ifelsecatch/status/2110296714188120457",
+    "https://wdnhfr.de/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

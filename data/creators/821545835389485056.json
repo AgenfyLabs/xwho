@@ -1,0 +1,35 @@
+{
+  "x_user_id": "821545835389485056",
+  "handle": "Lautaro_Baro",
+  "display_name": "Lau Baró",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "Chrome extensions",
+    "ChatGPT",
+    "Gear Shift AI"
+  ],
+  "summary": "The Science Edge 联合创始人，制作浏览器扩展，尝试简化日常使用 ChatGPT 时切换模型的操作。",
+  "verified_works": [
+    {
+      "title": "Gear Shift AI 模型切换扩展",
+      "description": "首个公开测试版把 ChatGPT 的模型和推理设置做成换挡控件，用户可在对话时直接调整。",
+      "url": "https://x.com/Lautaro_Baro/status/2102403563179933935"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-24T01:48:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/821545835389485056",
+    "https://x.com/Lautaro_Baro",
+    "https://x.com/Lautaro_Baro/status/2102817435719983205"
+  ],
+  "service_board": null,
+  "language": "en"
+}

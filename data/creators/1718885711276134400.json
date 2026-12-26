@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1718885711276134400",
+  "handle": "makeagent_fast",
+  "display_name": "Ricky",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "Make Agent Fast",
+    "智能体",
+    "Customer support"
+  ],
+  "summary": "独立开发客服产品 Make Agent Fast，帮助小型企业把网站资料变成可以先审核、再交给智能体使用的回答。",
+  "verified_works": [
+    {
+      "title": "Make Agent Fast 客服智能体",
+      "description": "商家可以审核从网站提取的问答，再让智能体在网页和消息渠道中依据已批准的内容回复。",
+      "url": "https://makeagent.fast/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T17:48:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1718885711276134400",
+    "https://x.com/makeagent_fast",
+    "https://x.com/makeagent_fast/status/2136761098594578446",
+    "https://x.com/makeagent_fast/status/2136656932098154570"
+  ],
+  "service_board": null,
+  "language": "en"
+}

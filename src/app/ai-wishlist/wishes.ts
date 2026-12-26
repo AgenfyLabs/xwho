@@ -14,6 +14,20 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "内容技能、视频转写、跨平台检索": "Creator skills, video transcription, cross-platform research",
+  "智能体授权、权限范围、MCP 接入": "Agent consent, permissions, MCP integration",
+  "数据库浏览、关系图、智能体仪表盘": "Database browsing, relationship diagrams, agent-built dashboards",
+  "文档内修改、写作上下文、编辑体验": "In-document revisions, writing context, editor usability",
+  "模型切换、推理设置、浏览器快捷操作": "Model switching, reasoning settings, browser shortcuts",
+  "活动计划、附近匹配、私下邀请": "Activity planning, nearby matches, private invites",
+  "教程转换、步骤检查、技能文件生成": "Tutorial conversion, step checks, skill generation",
+  "测试变更、断言检查、合并前审查": "Test changes, assertion checks, pull request review",
+  "个人视频、镜头筛选、剪辑时间线": "Personal videos, clip selection, editing timeline",
+  "本地笔记、Markdown、智能体检索": "Local notes, Markdown, agent search",
+  "知识审核、网站问答、跨渠道客服": "Knowledge review, website Q&A, multichannel support",
+  "会议录音、转写、摘要模板": "Meeting recording, transcription, summary templates",
+  "临时截图、MCP 取图、窗口选择": "Temporary screenshots, MCP access, window selection",
+  "演讲练习、语速分析、WebMCP 反馈": "Speaking practice, pace analysis, WebMCP feedback",
   "航班延误预测、延误原因、登机口提醒": "Flight delay predictions, causes, gate alerts",
   "桌面智能体、逐个切换模型、运行环境": "Desktop agents, per-agent models, runtime selection",
   "本地模型、角色分工、共享物资": "Local models, agent roles, shared resources",

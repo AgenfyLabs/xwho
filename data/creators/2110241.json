@@ -1,0 +1,40 @@
+{
+  "x_user_id": "2110241",
+  "handle": "seansong",
+  "display_name": "Sean Song",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "HiDock",
+    "Meeting notes",
+    "Ollama"
+  ],
+  "summary": "HiDock 联合创始人，开发会议录音和转写产品，分享本地模型生成会议摘要时遇到的问题。",
+  "verified_works": [
+    {
+      "title": "HiDock 的 HiNotes 转写与摘要",
+      "description": "团队将录音转成分段文字，并通过不同摘要模板整理谈话中需要回顾的内容。",
+      "url": "https://www.hidock.com/pages/hinotes"
+    },
+    {
+      "title": "定位本地会议摘要截断的原因",
+      "description": "他追查 Ollama 如何传递推理设置，发现模型在推理过程中占用了原本留给最终摘要的输出空间。",
+      "url": "https://x.com/seansong/status/2131909759054045568"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T22:20:05+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2110241",
+    "https://x.com/seansong",
+    "https://x.com/seansong/status/2135017468771119448",
+    "https://www.hidock.com/blogs/user-guide/insider-tips-for-better-productivity-with-hidock"
+  ],
+  "service_board": null,
+  "language": "en"
+}

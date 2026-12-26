@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1091048659284721664",
+  "handle": "Dharmendra_Jago",
+  "display_name": "Dharmendra Jagodana",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "BuildBase",
+    "MCP",
+    "SaaS"
+  ],
+  "summary": "创立 BuildBase，为 SaaS 应用开发后端组件，重点处理 AI 智能体代表用户操作时的授权和访问范围。",
+  "verified_works": [
+    {
+      "title": "BuildBase 智能体接入",
+      "description": "开发者可通过 MCP 连接应用，用户可以查看授权内容、确认访问范围，之后也可以取消连接。",
+      "url": "https://www.buildbase.app/ai-agents"
+    },
+    {
+      "title": "BuildBase 应用开发文档",
+      "description": "文档介绍如何在 React 应用里接入身份验证、工作区切换和角色权限管理。",
+      "url": "https://docs.buildbase.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T13:13:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1091048659284721664",
+    "https://x.com/Dharmendra_Jago",
+    "https://x.com/Dharmendra_Jago/status/2133792721529938080",
+    "https://www.buildbase.app/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

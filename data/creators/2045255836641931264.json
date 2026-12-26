@@ -1,0 +1,35 @@
+{
+  "x_user_id": "2045255836641931264",
+  "handle": "MnFounder",
+  "display_name": "Daniel",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Browser games",
+    "AI coding",
+    "智能体"
+  ],
+  "summary": "在工作之余使用编程智能体开发个人项目，制作需要队员口头协作的浏览器游戏 Speak Before Zero。",
+  "verified_works": [
+    {
+      "title": "Speak Before Zero 合作游戏",
+      "description": "他介绍了自己的业余项目。游戏演示中一名玩家看到装置，其余玩家阅读手册，大家通过对话在倒计时内完成任务。",
+      "url": "https://x.com/MnFounder/status/2126284674683052400"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:31:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2045255836641931264",
+    "https://x.com/MnFounder",
+    "https://x.com/MnFounder/status/2136832152742641955",
+    "https://x.com/SpeakBeforeZero/status/2114449779841196541"
+  ],
+  "service_board": null,
+  "language": "en"
+}
