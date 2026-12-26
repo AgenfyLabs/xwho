@@ -1,0 +1,40 @@
+{
+  "x_user_id": "2164623379",
+  "handle": "ChShersh",
+  "display_name": "Dmitrii Kovanikov",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "CCL",
+    "软件工程",
+    "开发工具"
+  ],
+  "summary": "设计配置语言 CCL，用开源实现和技术长文讲解组合规则如何影响配置文件的读写。",
+  "verified_works": [
+    {
+      "title": "CCL 配置语言的开源实现",
+      "description": "公开 CCL 的实现和使用示例，展示怎样用一套规则描述配置数据。",
+      "url": "https://github.com/chshersh/ccl"
+    },
+    {
+      "title": "怎样为配置语言选择基础规则",
+      "description": "从简单规则怎样组合讲起，介绍他为 CCL 选择的表达方式和设计取舍。",
+      "url": "https://chshersh.com/blog/2025-01-06-the-most-elegant-configuration-language.html"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T23:00:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2164623379",
+    "https://x.com/ChShersh",
+    "https://x.com/ChShersh/status/2136114683870650451",
+    "https://github.com/chshersh"
+  ],
+  "service_board": null,
+  "language": "en"
+}

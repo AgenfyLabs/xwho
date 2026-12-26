@@ -1,0 +1,40 @@
+{
+  "x_user_id": "153933445",
+  "handle": "janwilmake",
+  "display_name": "Jan Wilmake",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "OpenAPI",
+    "MCP",
+    "uithub",
+    "开发工具"
+  ],
+  "summary": "为智能体开发接口文档检索工具，也记录自己怎样用语音指令制作小型应用。",
+  "verified_works": [
+    {
+      "title": "让编程助手按需查找 API 文档",
+      "description": "让助手先查找对应的 OpenAPI 规范，阅读简要说明，再按任务选取具体接口查看参数和用法。",
+      "url": "https://github.com/janwilmake/openapi-mcp-server"
+    },
+    {
+      "title": "跑步途中用语音制作会合工具",
+      "description": "记录他如何在跑步途中用语音指令制作 Halfway，帮助跑友选出双方途中能碰面的地方。",
+      "url": "https://x.com/janwilmake/status/2136470004870619308"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T22:31:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/153933445",
+    "https://x.com/janwilmake",
+    "https://x.com/janwilmake/status/2136470004870619308"
+  ],
+  "service_board": null,
+  "language": "en"
+}

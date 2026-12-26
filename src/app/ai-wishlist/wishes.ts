@@ -14,6 +14,9 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "邮件分类、回复草稿、附件整理": "Email labeling, reply drafts, attachment management",
+  "团队对话、模型选择、智能体记忆": "Team chat, model selection, agent memory",
+  "对话导出、笔记属性、每日链接": "Chat exports, note properties, daily links",
   "离线对话、模型导入、内存限制": "Offline chat, model imports, memory limits",
   "浏览器回放、信息遮挡、录像导出": "Browser replay, redaction, video export",
   "任务看板、智能体协作、MCP 接口": "Task boards, agent collaboration, MCP integration",

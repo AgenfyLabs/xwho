@@ -1,0 +1,43 @@
+{
+  "x_user_id": "158899715",
+  "handle": "elie2222",
+  "display_name": "Elie Steinbock",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Inbox Zero",
+    "Rakazo",
+    "智能体",
+    "开源"
+  ],
+  "summary": "开发开源邮件助手 Inbox Zero 和团队对话工具 Rakazo，研究怎样让智能体处理日常工作。",
+  "verified_works": [
+    {
+      "title": "在收件箱里整理邮件和起草回复",
+      "description": "助手按规则整理来信，预先起草回复，也可协助处理日程与附件。",
+      "url": "https://github.com/elie222/inbox-zero"
+    },
+    {
+      "title": "让多个助手参与同一场团队对话",
+      "description": "Rakazo 支持自托管。团队可以选择模型和运行环境，给不同的机器人分配任务和独立的记忆。",
+      "url": "https://github.com/elie222/rakazo"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-12T02:08:36+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/158899715",
+    "https://x.com/elie2222",
+    "https://x.com/elie2222/status/2120579460571296070",
+    "https://github.com/elie222",
+    "https://www.getinboxzero.com/blog/post/why-build-an-open-source-saas"
+  ],
+  "service_board": null,
+  "language": "en"
+}

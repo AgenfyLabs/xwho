@@ -1,0 +1,32 @@
+{
+  "x_user_id": "84490044",
+  "handle": "petergyang",
+  "display_name": "Peter Yang",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Claude Code",
+    "编程智能体",
+    "教程"
+  ],
+  "summary": "用可跟做的应用项目讲解 AI 编程，重视在动手前写清验收条件，并检查智能体交付的结果。",
+  "verified_works": [
+    {
+      "title": "用 Claude Code 做家庭活动查询应用",
+      "description": "以帮家长挑选本地活动为例，演示怎样把地点、时间和兴趣等条件变成应用功能。",
+      "url": "https://creatoreconomy.so/p/20-tips-to-master-claude-code-in-35-min-build-an-app"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T09:00:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/84490044",
+    "https://x.com/petergyang",
+    "https://x.com/petergyang/status/2136628100087882236"
+  ],
+  "service_board": null,
+  "language": "en"
+}
