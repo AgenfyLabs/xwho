@@ -14,6 +14,18 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "内容日历、跨平台排期、命令行集成": "Content calendar, cross-platform scheduling, CLI integration",
+  "操作录制、演示校验、AI 沙盒": "Walkthroughs, demo checks, AI sandboxes",
+  "社区筛选、需求识别、匹配原因": "Community filters, intent detection, match explanations",
+  "材料分类、时间线、原文追溯": "Document categories, timelines, source references",
+  "共享记忆、项目决策、跨工具同步": "Shared memory, project decisions, cross-tool sync",
+  "渠道筛选、表单预填、提交确认": "Channel matching, form preparation, submission review",
+  "任务拆分、角色分配、审批收件箱": "Task breakdown, role assignment, approvals inbox",
+  "收藏整理、语义检索、书签导出": "Saved collections, semantic search, bookmark exports",
+  "智能体分工、任务跟踪、交付物": "Agent roles, task tracking, deliverables",
+  "目标拆解、子任务排序、专注计时": "Goal planning, task ordering, focus timer",
+  "邮件分组、回复草稿、发件前审核": "Inbox groups, draft replies, review before sending",
+  "自托管、会议记录、资料检索": "Self-hosting, meeting notes, document search",
   "连接器配置、工具调用授权、审计记录": "Connector setup, tool permissions, audit logs",
   "艺术家档案、作品补录、同名辨别": "Artist profiles, project credits, name matching",
   "操作审批、权限规则、拦截日志": "Action approvals, access rules, blocked actions",

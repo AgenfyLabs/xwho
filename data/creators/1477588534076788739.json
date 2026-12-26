@@ -1,0 +1,31 @@
+{
+  "x_user_id": "1477588534076788739",
+  "handle": "ananyacode",
+  "display_name": "Ananya",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "flowline",
+    "Education"
+  ],
+  "summary": "为练习英语拼写开发 flowline，把打字练习中容易忽略的拼写问题拆成单词和句子练习。",
+  "verified_works": [
+    {
+      "title": "在 flowline 里补全句子中的单词",
+      "description": "演示从单词练习切换到句子模式，练习者根据上下文把没有拼完的词补齐。",
+      "url": "https://x.com/ananyacode/status/2136413183480877353"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T18:46:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1477588534076788739",
+    "https://x.com/ananyacode",
+    "https://x.com/ananyacode/status/2136413183480877353"
+  ],
+  "service_board": null,
+  "language": "en"
+}

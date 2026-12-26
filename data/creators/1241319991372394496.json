@@ -1,0 +1,45 @@
+{
+  "x_user_id": "1241319991372394496",
+  "handle": "haukejung",
+  "display_name": "Hauke",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "Stepshots",
+    "SeggWat",
+    "Rust"
+  ],
+  "summary": "独立开发 Stepshots 和 SeggWat，帮助软件团队及时发现产品演示失效的步骤，收集用户遇到的问题。",
+  "verified_works": [
+    {
+      "title": "用 Stepshots 在界面改动后复查产品演示",
+      "description": "开发者录下操作并给截图加上标注，界面更新后可以在持续集成中重放各步，查出失效的按钮和标注位置。",
+      "url": "https://stepshots.com/"
+    },
+    {
+      "title": "SeggWat 如何保留报错时的页面信息",
+      "description": "嵌入网页的反馈组件可以把截图和浏览器版本随问题一起提交，帮助开发者还原用户看到的情况。",
+      "url": "https://seggwat.com/"
+    },
+    {
+      "title": "为 Oxidt 技术博客制作首页动画",
+      "description": "他在视频里展示如何把开源 Rust 工具的名称放入一幅动态风景中，作为技术博客的首页。",
+      "url": "https://x.com/haukejung/status/2135672874220274016"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T17:44:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1241319991372394496",
+    "https://x.com/haukejung",
+    "https://x.com/haukejung/status/2135672874220274016"
+  ],
+  "service_board": null,
+  "language": "en"
+}

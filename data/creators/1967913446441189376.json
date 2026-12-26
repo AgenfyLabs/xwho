@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1967913446441189376",
+  "handle": "daudtechdev",
+  "display_name": "داؤد",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "One Buck Board",
+    "UX"
+  ],
+  "summary": "共同创办 One Buck Board，和团队一起改进选取多个格子时的检查与结算流程。",
+  "verified_works": [
+    {
+      "title": "把多次选格结算合并为一次确认",
+      "description": "他与团队展示改版后的交互。用户可以先选多个格子，一次核对全部选择，再进入同一个结算流程。",
+      "url": "https://x.com/daudtechdev/status/2136704176587702571"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T14:02:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1967913446441189376",
+    "https://x.com/daudtechdev",
+    "https://x.com/daudtechdev/status/2136704176587702571"
+  ],
+  "service_board": null,
+  "language": "en"
+}

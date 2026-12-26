@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1997394557034799105",
+  "handle": "BrenBuilds",
+  "display_name": "Bren",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Blender",
+    "AI",
+    "3D"
+  ],
+  "summary": "测试编程模型，并把模型用于三维制作，分享从场景布局到检查成片的分工。",
+  "verified_works": [
+    {
+      "title": "在 Blender 中呈现华盛顿的城市变迁",
+      "description": "他用海岸线、道路和建筑轮廓表现城市的变化，并说明不同模型如何分担场景安排、制作和检查工作。",
+      "url": "https://x.com/BrenBuilds/status/2136553324874698941"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T04:03:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1997394557034799105",
+    "https://x.com/BrenBuilds",
+    "https://x.com/BrenBuilds/status/2136553324874698941"
+  ],
+  "service_board": null,
+  "language": "en"
+}

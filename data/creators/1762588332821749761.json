@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1762588332821749761",
+  "handle": "ericrbuilds",
+  "display_name": "Eric Rodriguez",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "LaborIA",
+    "ChatGPT"
+  ],
+  "summary": "独立开发面向西班牙求职者的 LaborIA，也用学员实际会问的问题来检查课程能否被 AI 找到。",
+  "verified_works": [
+    {
+      "title": "在 LaborIA 查询职业信息和培训课程",
+      "description": "网站把职业薪资资料、行业协议和课程入口按求职问题分类，读者可以从想了解的工作或想学的技能开始查找。",
+      "url": "https://laboria.app/"
+    },
+    {
+      "title": "用不同问法检查课程在 ChatGPT 中的可见度",
+      "description": "他把熟悉的搜索措辞换成学员购买课程前的具体问题，对照哪些问法能找到课程，并据此调整页面内容。",
+      "url": "https://x.com/ericrbuilds/status/2124264669565128935"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-26T04:57:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1762588332821749761",
+    "https://x.com/ericrbuilds",
+    "https://x.com/ericrbuilds/status/2125695475601068253"
+  ],
+  "service_board": null,
+  "language": "en"
+}

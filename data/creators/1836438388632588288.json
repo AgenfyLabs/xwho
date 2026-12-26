@@ -1,0 +1,31 @@
+{
+  "x_user_id": "1836438388632588288",
+  "handle": "buildSandeep",
+  "display_name": "Sandeep Sanwariya",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Operic",
+    "智能体"
+  ],
+  "summary": "开发 Operic，探索怎样在团队日常工作中为 AI 助手明确职责、任务背景和需要人工批准的步骤。",
+  "verified_works": [
+    {
+      "title": "在 Operic 中从团队目标追踪到具体任务",
+      "description": "团队可以将目标分成任务，分配给不同角色，并在同一个收件箱里查看对话和等待批准的操作。",
+      "url": "https://operic.dev/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T19:27:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1836438388632588288",
+    "https://x.com/buildSandeep",
+    "https://x.com/buildSandeep/status/2136061081789612419"
+  ],
+  "service_board": null,
+  "language": "en"
+}

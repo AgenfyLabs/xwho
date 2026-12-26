@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1364105804996087809",
+  "handle": "bhavikbuilds",
+  "display_name": "Bhavik Agarwal",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "post2all",
+    "MCP",
+    "CLI"
+  ],
+  "summary": "开发 post2all，把团队管理的内容日历和编程智能体可调用的发布工具接到一起。",
+  "verified_works": [
+    {
+      "title": "在 post2all 中从命令行安排内容发布",
+      "description": "他在发布说明里介绍跨平台日历、排期与 MCP 集成，并演示智能体能通过命令行完成哪些发布步骤。",
+      "url": "https://x.com/bhavikbuilds/status/2069748549722730662"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T12:28:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1364105804996087809",
+    "https://x.com/bhavikbuilds",
+    "https://x.com/bhavikbuilds/status/2136680651919400967"
+  ],
+  "service_board": null,
+  "language": "en"
+}
