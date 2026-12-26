@@ -1,5 +1,6 @@
 "use client";
 
+import { useI18n } from "@/components/locale";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { createContext, useContext, useEffect, useState, useSyncExternalStore, type ReactNode } from "react";
@@ -38,10 +39,11 @@ const noopSubscribe = () => () => {};
 export const useInteractive = () => useSyncExternalStore(noopSubscribe, () => true, () => false);
 
 export function ClaimNotice({ id, claimed }: { id: string; claimed: boolean }) {
+  const { t } = useI18n();
   const status = useQA();
   const active = status?.claims[id];
-  if (active !== undefined || claimed) return <p>{active ? "本人已认领，可以在站内提问。" :
-    active === false ? "本人已认领，当前暂停接收新问题。" : "已认领，暂无公开合作信息。"}</p>;
-  return <><p>{status?.available ? "这张名片还没认领。本人登录后可接收站内问题。" : "联系方式由创作者自己填写。"}</p>
-    <Link className="btn" href={claimPath(id)}>认领 X 名片</Link></>;
+  if (active !== undefined || claimed) return <p>{active ? t("本人已认领，可以在站内提问。") :
+    active === false ? t("本人已认领，当前暂停接收新问题。") : t("已认领，暂无公开合作信息。")}</p>;
+  return <><p>{status?.available ? t("这张名片还没认领。本人登录后可接收站内问题。") : t("联系方式由创作者自己填写。")}</p>
+    <Link className="btn" href={claimPath(id)}>{t("认领 X 名片")}</Link></>;
 }

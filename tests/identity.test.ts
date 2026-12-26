@@ -1,3 +1,5 @@
+import * as locale from "../src/lib/i18n/server";
+import { i18n } from "../src/lib/i18n/shared";
 import { createHash } from "node:crypto";
 import { NextRequest } from "next/server";
 import { afterEach, beforeEach, expect, it, vi } from "vitest";
@@ -144,6 +146,7 @@ it("写路由检查登录、来源及白名单；无令牌只返回本人补丁"
   expect((await applyPost(request({ vertical: "media", summary: "测试", work_urls: [] }))).status).toBe(400);
 });
 it("详情路由隐藏与未知均调用 Next 404，公开 handle 忽略大小写", async () => {
+  vi.spyOn(locale, "getI18n").mockResolvedValue(i18n("en"));
   vi.spyOn(data, "readDataset").mockReturnValue({ creators: [creator({ claim_status: "hidden" })], milestones: [] });
   for (const handle of [owner.username.toUpperCase(), "missing"]) {
     await expect(CreatorPage({ params: Promise.resolve({ handle }) })).rejects.toMatchObject({ digest: expect.stringContaining("404") });

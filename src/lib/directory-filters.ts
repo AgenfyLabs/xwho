@@ -9,22 +9,22 @@ export function xHandleFromLink(input: string) {
   return match[1];
 }
 
-export function queryFor(filters: Filters) {
+export function queryFor(filters: Filters, explicitLanguage = false) {
   const query = new URLSearchParams();
   const handle = xHandleFromLink(filters.q);
   for (const key of Object.keys(defaults) as (keyof Filters)[]) {
     const value = key === "q" && handle ? `https://x.com/${handle}` : filters[key];
-    if (value !== defaults[key]) query.set(key, value === true ? "1" : String(value));
+    if (value !== defaults[key] || (explicitLanguage && key === "lang")) query.set(key, value === true ? "1" : String(value));
   }
   return query.toString();
 }
 
-export function readFilters(params: URLSearchParams, cooperationTags: string[]): Filters {
+export function readFilters(params: URLSearchParams, cooperationTags: string[], fallbackLanguage: "en" | "zh" = "zh"): Filters {
   const pick = (key: string, choices: readonly string[], fallback = "") =>
     choices.find(value => value === params.get(key)) ?? fallback;
   const page = Number(params.get("page"));
   return {
-    lang: pick("lang", ["zh", "en", "all"], "zh"), q: params.get("q") ?? "", vertical: pick("vertical", verticals), role: pick("role", roles),
+    lang: pick("lang", ["zh", "en", "all"], fallbackLanguage), q: params.get("q") ?? "", vertical: pick("vertical", verticals), role: pick("role", roles),
     cooperation: pick("cooperation", cooperationTags), claimedFirst: params.get("claimedFirst") === "1",
     accepting: params.get("accepting") === "1", open: params.get("open") === "1", deep: params.get("deep") === "1", sort: pick("sort", ["active", "followers"], "tier"),
     page: Number.isSafeInteger(page) && page > 0 ? page : 1,

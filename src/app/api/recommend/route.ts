@@ -1,3 +1,4 @@
+import { localCard } from "@/lib/i18n/editorial";
 import { withClaims } from "@/lib/qa/store";
 import { NextRequest } from "next/server";
 import { z } from "zod";
@@ -18,14 +19,14 @@ const input = z.object({
   deep: z.boolean().optional(),
 }).strict();
 
-async function respond(body: unknown) {
+async function respond(body: unknown, englishUI = false) {
   const request = input.safeParse(body);
   if (!request.success) return Response.json({ error: "请检查问题和筛选条件。" }, { status: 400 });
   const { question, accepting, ...filters } = request.data;
   const headers = { "Cache-Control": "private, no-store" };
   try {
     const result = await searchByQuestion(await withClaims(readDataset().creators, accepting), question, filters);
-    return Response.json(result, { headers });
+    return Response.json(englishUI ? { ...result, items: result.items.map(c => localCard(c, "en")) } : result, { headers });
   } catch {
     console.error("创作者语义索引或模型暂不可用");
     return Response.json({ error: "AI 推荐暂时不可用，请稍后重试。" }, { status: 503, headers });
@@ -48,5 +49,5 @@ export async function POST(request: NextRequest) {
   if (Number(request.headers.get("content-length")) > 8192) {
     return Response.json({ error: "问题太长" }, { status: 413 });
   }
-  return respond(await request.json().catch(() => null));
+  return respond(await request.json().catch(() => null), request.nextUrl.searchParams.get("ui") === "en");
 }

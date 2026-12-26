@@ -34,10 +34,10 @@ export function groupEvents(entries: DigestEntry[], vertical?: Vertical, type?: 
   return [...groups].sort(([a], [b]) => b.localeCompare(a))
     .map(([day, events]) => ({ day, events: events.sort((a, b) => a.id.localeCompare(b.id)) }));
 }
-export function formatDraft(day: string, events: DigestEntry[]) {
+export function formatDraft(day: string, events: DigestEntry[], locale: "en" | "zh" = "zh") {
   const oneLine = (value: string) => value.replace(/\s+/gu, " ").trim();
   return [
-    `中推今日大事件｜${day}（UTC+8）`,
+    locale === "en" ? `Chinese X highlights · ${day} (UTC+8)` : `中推今日大事件｜${day}（UTC+8）`,
     ...events.map((e, i) => `${i + 1}. @${e.handle} ${oneLine(e.display_name)}\n${oneLine(e.summary)}\n${e.source_url}`),
   ].join("\n\n");
 }

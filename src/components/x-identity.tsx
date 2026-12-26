@@ -1,3 +1,6 @@
+"use client";
+
+import { useI18n } from "@/components/locale";
 import { ArrowUpRight } from "lucide-react";
 import type { Creator } from "@/lib/schema";
 
@@ -8,8 +11,9 @@ export function XMark({ size = 16 }: { size?: number }) {
 }
 
 export function XProfileLink({ handle, label }: { handle: string; label?: string }) {
+  const { en } = useI18n();
   return <a className={label ? "btn primary" : "x-link"} href={`https://x.com/${handle}`} target="_blank" rel="noopener noreferrer"
-    aria-label={`在 X 上查看 @${handle}（新窗口）`} title={`在 X 上查看 @${handle}`}>
+    aria-label={(en ? `View @${handle} on X (new window)` : `在 X 上查看 @${handle}（新窗口）`)} title={(en ? `View @${handle} on X` : `在 X 上查看 @${handle}`)}>
     <XMark />{label}<ArrowUpRight size={13} aria-hidden="true" />
   </a>;
 }

@@ -1,3 +1,4 @@
+import { LocaleContext } from "../src/components/locale";
 import { NextRequest } from "next/server";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -30,7 +31,7 @@ it("区分问题、名字、作品关键词与 X 链接", () => {
 });
 
 it("只给公开名片提供提问按钮，未打开草稿时不生成发帖链接", () => {
-  const html = renderToStaticMarkup(createElement(Directory, { initial: directory(people) }));
+  const html = renderToStaticMarkup(createElement(LocaleContext.Provider, { value: "zh" }, createElement(Directory, { initial: directory(people) })));
   expect(html).toContain('placeholder="输入问题，帮你找到最合适的人"');
   expect(html).toContain("认领 X 名片");
   expect(html.match(/向他\/她提问 · @/g)).toHaveLength(2);

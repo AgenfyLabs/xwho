@@ -1,6 +1,7 @@
+import { i18n, type Locale } from "./i18n/shared";
 import { publicCreators } from "./data";
 import { categoryPath, isVertical, type Crumb } from "./discovery";
-import { clipText, creatorPath, siteOrigin, siteTitle } from "./seo";
+import { clipText, creatorPath, siteOrigin, siteTitle, siteCopy, collectionCopy } from "./seo";
 import { roleNames, verticalNames, type Creator, type Role, type Vertical } from "./schema";
 
 export const rankingsPath = "/rankings";
@@ -270,30 +271,32 @@ function itemList(items: { name: string; path: string }[], order?: string, start
   };
 }
 
-export function rankingsIndexJsonLd(rankings: PublishedRanking[]) {
+export function rankingsIndexJsonLd(rankings: PublishedRanking[], locale: Locale = "zh") {
+  const info = collectionCopy(rankingsTitle, rankingsDescription, rankingsPath, locale);
   return {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: rankingsTitle,
+    name: info.title,
     url: absoluteUrl(rankingsPath),
-    description: rankingsDescription,
-    inLanguage: "zh-CN",
-    isPartOf: { ...websiteRef },
-    mainEntity: itemList(rankings.map(ranking => ({ name: ranking.title, path: ranking.path }))),
+    description: info.description,
+    inLanguage: siteCopy(locale).lang,
+    isPartOf: { ...websiteRef, name: siteCopy(locale).title },
+    mainEntity: itemList(rankings.map(ranking => ({ name: i18n(locale).label(ranking.title), path: ranking.path }))),
   };
 }
 
-export function rankingJsonLd(ranking: PublishedRanking, page = 1) {
+export function rankingJsonLd(ranking: PublishedRanking, page = 1, locale: Locale = "zh") {
+  const info = collectionCopy(rankingPageTitle(ranking, page), rankingPageDescription(ranking, page), ranking.path, locale);
   const slice = sliceRanking(ranking.creators, page);
   if (!slice) throw new Error(`排行页超出范围 · ${ranking.path} · ${page}`);
   return {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: rankingPageTitle(ranking, page),
+    name: info.title,
     url: absoluteUrl(rankingPagePath(ranking.path, page)),
-    description: rankingPageDescription(ranking, page),
-    inLanguage: "zh-CN",
-    isPartOf: { ...websiteRef },
+    description: info.description,
+    inLanguage: siteCopy(locale).lang,
+    isPartOf: { ...websiteRef, name: siteCopy(locale).title },
     mainEntity: itemList(
       slice.items.map(creator => ({ name: creator.display_name, path: creatorPath(creator) })),
       "https://schema.org/ItemListOrderDescending",
