@@ -1,0 +1,35 @@
+{
+  "x_user_id": "18652102",
+  "handle": "rafaelfranca",
+  "display_name": "Rafael França",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Ruby on Rails",
+    "Ruby",
+    "Open source"
+  ],
+  "summary": "Ruby on Rails 核心团队成员，参与框架发布和回归检查，也在探索用形式模型核对 Rails 行为。",
+  "verified_works": [
+    {
+      "title": "Rails 5.2.2 候选版的回归检查",
+      "description": "他在发布公告中整理各组件的改动记录，说明正式发布前发现回归问题应如何反馈。",
+      "url": "https://discuss.rubyonrails.org/t/rails-5-2-2-rc1-has-been-released/73381"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-08T07:23:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/18652102",
+    "https://x.com/rafaelfranca",
+    "https://x.com/rafaelfranca/status/2130080844450762967",
+    "https://rubyonrails.org/community"
+  ],
+  "service_board": null,
+  "language": "en"
+}

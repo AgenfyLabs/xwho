@@ -1,0 +1,35 @@
+{
+  "x_user_id": "731253",
+  "handle": "miyagawa",
+  "display_name": "Tatsuhiko Miyagawa",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Perl",
+    "CPAN",
+    "cpanminus"
+  ],
+  "summary": "软件工程师和播客作者，开发 cpanminus，简化从 CPAN 安装 Perl 模块的流程。",
+  "verified_works": [
+    {
+      "title": "用 cpanminus 安装 Perl 模块",
+      "description": "这个命令行程序按模块名获取源代码，解包、构建并完成安装。",
+      "url": "https://github.com/miyagawa/cpanminus"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T04:38:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/731253",
+    "https://x.com/miyagawa",
+    "https://x.com/miyagawa/status/2136562356683718746",
+    "https://github.com/miyagawa"
+  ],
+  "service_board": null,
+  "language": "en"
+}

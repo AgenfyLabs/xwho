@@ -1,0 +1,41 @@
+{
+  "x_user_id": "492678204",
+  "handle": "mattdesl",
+  "display_name": "Matt DesLauriers",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author",
+    "researcher"
+  ],
+  "sub_tags": [
+    "Windfoil",
+    "WebGPU",
+    "Creative coding"
+  ],
+  "summary": "艺术家和创意编程工具作者，研究矢量图形的实时渲染，也开发浏览器生成艺术工具。",
+  "verified_works": [
+    {
+      "title": "Windfoil 的实时矢量绘制方法",
+      "description": "他提出一种适合 GPU 的覆盖率计算方法，把光栅化和可微矢量绘制放在同一个框架下讨论。",
+      "url": "https://arxiv.org/abs/2610.02468"
+    },
+    {
+      "title": "用 canvas-sketch 做生成艺术实验",
+      "description": "项目把 JavaScript 创作时常用的模块和工具放在一起，帮助创作者在浏览器里试验和导出画面。",
+      "url": "https://github.com/mattdesl/canvas-sketch"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T19:33:24+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/492678204",
+    "https://x.com/mattdesl",
+    "https://x.com/mattdesl/status/2135700295434805371",
+    "https://x.com/mattdesl/status/2107044581963653176"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,37 @@
+{
+  "x_user_id": "8131272",
+  "handle": "unconed",
+  "display_name": "Steven Wittens",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Use.GPU",
+    "WebGPU",
+    "Typography"
+  ],
+  "summary": "开发 Use.GPU，结合网页交互图解介绍图形编程和文字渲染技术。",
+  "verified_works": [
+    {
+      "title": "用 Use.GPU 组合网页图形",
+      "description": "开发者可以把图形、着色器和数据可视化组合成实时更新的 WebGPU 场景。",
+      "url": "https://usegpu.live/"
+    },
+    {
+      "title": "用亚像素距离变换绘制文字",
+      "description": "文章用图解呈现字形边界和像素的关系，解释 Use.GPU 如何处理小尺寸文字的边缘。",
+      "url": "https://acko.net/blog/subpixel-distance-transform/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T20:43:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/8131272",
+    "https://x.com/unconed",
+    "https://x.com/unconed/status/2136805078098931792"
+  ],
+  "service_board": null,
+  "language": "en"
+}

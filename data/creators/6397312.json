@@ -1,0 +1,39 @@
+{
+  "x_user_id": "6397312",
+  "handle": "DamianEdwards",
+  "display_name": "Damian Edwards",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "ASP.NET Core",
+    "Minimal APIs",
+    ".NET"
+  ],
+  "summary": "在微软从事开发平台工作，编写 ASP.NET Core 的精简接口示例和扩展库。",
+  "verified_works": [
+    {
+      "title": "在 MinimalApiPlayground 试写 HTTP 接口",
+      "description": "他把托管应用和定义 HTTP 接口的实验整理到可运行的项目里，方便对照不同写法。",
+      "url": "https://github.com/DamianEdwards/MinimalApiPlayground"
+    },
+    {
+      "title": "MinimalApis.Extensions 的参数和响应工具",
+      "description": "扩展库提供参数绑定和结果类型等辅助功能，供开发者在定义接口时复用。",
+      "url": "https://github.com/DamianEdwards/MinimalApis.Extensions"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T06:02:03+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/6397312",
+    "https://x.com/DamianEdwards",
+    "https://x.com/DamianEdwards/status/2135858502157713439"
+  ],
+  "service_board": null,
+  "language": "en"
+}

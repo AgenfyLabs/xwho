@@ -1,0 +1,40 @@
+{
+  "x_user_id": "92482377",
+  "handle": "jgthms",
+  "display_name": "Jeremy Thomas",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Bulma",
+    "CSS",
+    "ChordsCrush"
+  ],
+  "summary": "开发了 CSS 框架 Bulma，也制作了和弦练习游戏 ChordsCrush，擅长把技术概念做成交互实例。",
+  "verified_works": [
+    {
+      "title": "Bulma 的网页样式组件",
+      "description": "开源框架把布局、表单和常用界面样式整理成可组合的 CSS 类，开发者可以按需使用。",
+      "url": "https://github.com/jgthms/bulma"
+    },
+    {
+      "title": "用不同键盘练习和弦的 ChordsCrush",
+      "description": "他在发布时介绍几种玩法，既能用电脑键盘和手机，也能接上 MIDI 键盘练习。",
+      "url": "https://x.com/jgthms/status/2011430939990315193"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-01-14T21:31:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/92482377",
+    "https://x.com/jgthms",
+    "https://x.com/jgthms/status/2011430939990315193",
+    "https://jgthms.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

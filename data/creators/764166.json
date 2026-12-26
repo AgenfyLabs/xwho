@@ -1,0 +1,40 @@
+{
+  "x_user_id": "764166",
+  "handle": "zpao",
+  "display_name": "Paul O’Shannessy",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "React",
+    "JSX",
+    "QR codes"
+  ],
+  "summary": "曾在 React 核心团队工作，撰写框架升级说明，也开发了在页面上生成二维码的组件。",
+  "verified_works": [
+    {
+      "title": "React 0.12 的接口和术语调整",
+      "description": "他在官方发布说明中整理接口、JSX 和开发工具的变化，帮助应用作者判断哪些写法需要调整。",
+      "url": "https://legacy.reactjs.org/blog/2014/10/28/react-v0.12.html"
+    },
+    {
+      "title": "用 qrcode.react 绘制二维码",
+      "description": "这组组件可以把输入内容绘制成 SVG 或 Canvas 图形，便于嵌入 React 页面。",
+      "url": "https://github.com/zpao/qrcode.react"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-03T08:44:12+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/764166",
+    "https://x.com/zpao",
+    "https://x.com/zpao/status/2128289162541600928",
+    "https://github.com/zpao"
+  ],
+  "service_board": null,
+  "language": "en"
+}

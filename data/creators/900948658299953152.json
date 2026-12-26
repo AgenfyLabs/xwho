@@ -1,0 +1,42 @@
+{
+  "x_user_id": "900948658299953152",
+  "handle": "prasenx",
+  "display_name": "Prasenjit",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "world-taste",
+    "pixel-taste",
+    "Three.js"
+  ],
+  "summary": "用编程助手制作网页游戏，把三维场景和像素画的创作方法整理成开源工具。",
+  "verified_works": [
+    {
+      "title": "用 world-taste 组织三维场景",
+      "description": "这套给编程助手使用的说明把真实参考、场景美术和浏览器检查串起来，帮助创作者控制地点和时间的氛围。",
+      "url": "https://github.com/StarKnightt/world-taste"
+    },
+    {
+      "title": "用 pixel-taste 生成可探索的像素世界",
+      "description": "项目约定像素画布、调色方式和缩放规则，让场景中的角色和环境保持统一风格。",
+      "url": "https://github.com/StarKnightt/pixel-taste"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T01:36:24+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/900948658299953152",
+    "https://x.com/prasenx",
+    "https://x.com/prasenx/status/2136516425116262588",
+    "https://github.com/StarKnightt",
+    "https://www.prasen.dev/",
+    "https://x.com/prasenx/status/2136470648763326787"
+  ],
+  "service_board": null,
+  "language": "en"
+}

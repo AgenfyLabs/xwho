@@ -1,0 +1,39 @@
+{
+  "x_user_id": "158704969",
+  "handle": "rvagg",
+  "display_name": "Rod Vagg",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Node.js",
+    "npm",
+    "Git"
+  ],
+  "summary": "开发 npm 软件包徽章工具 nodei.co，也用简短示例讲解代码审阅期间怎样整理 Git 提交。",
+  "verified_works": [
+    {
+      "title": "为 npm 软件包生成动态徽章的 nodei.co",
+      "description": "这个开源工具将软件包统计信息做成能放进仓库说明文件的 SVG 徽章，可以调整显示样式。",
+      "url": "https://github.com/rvagg/nodei.co"
+    },
+    {
+      "title": "用 Git fixup 整理审阅中的改动",
+      "description": "他介绍怎样在审阅期间分开提交小修改，合并前再把每次修订归回对应的原始提交。",
+      "url": "https://x.com/rvagg/status/2015623645503332500"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-01-26T11:11:40+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/158704969",
+    "https://x.com/rvagg",
+    "https://x.com/rvagg/status/2015623645503332500"
+  ],
+  "service_board": null,
+  "language": "en"
+}

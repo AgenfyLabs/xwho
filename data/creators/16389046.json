@@ -1,0 +1,39 @@
+{
+  "x_user_id": "16389046",
+  "handle": "soulwire",
+  "display_name": "Justin Windle",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Creative coding",
+    "WebSocket",
+    "Web animation"
+  ],
+  "summary": "用代码制作可交互的视觉实验，从重放手写笔迹到复原早年的多人太空游戏。",
+  "verified_works": [
+    {
+      "title": "把 reMarkable 笔迹重放成动画",
+      "description": "他提取笔画的矢量记录，保留每个点的压力、速度和方向，再用网页渲染器重画涂鸦。",
+      "url": "https://x.com/soulwire/status/2039709651650965683"
+    },
+    {
+      "title": "复原用 WebSocket 联机的太空游戏",
+      "description": "他重新整理与合作者当年写下的代码，展示太空游戏恢复运行的进度。",
+      "url": "https://x.com/soulwire/status/2032203251030888577"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-04-02T22:20:51+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/16389046",
+    "https://x.com/soulwire",
+    "https://x.com/soulwire/status/2039709651650965683",
+    "https://x.com/soulwire/status/2032203251030888577",
+    "https://soulwire.co.uk/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

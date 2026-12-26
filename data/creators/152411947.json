@@ -1,0 +1,35 @@
+{
+  "x_user_id": "152411947",
+  "handle": "alexjlockwood",
+  "display_name": "Alex Lockwood",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Shape Shifter",
+    "Android",
+    "SVG"
+  ],
+  "summary": "从事移动端设计系统开发，创建 Shape Shifter，让设计者在浏览器里制作图标动画。",
+  "verified_works": [
+    {
+      "title": "用 Shape Shifter 制作矢量图标动画",
+      "description": "编辑器把图形路径的变化放在时间线上，便于调整过渡并生成适用于 Android 或网页的动画。",
+      "url": "https://github.com/alexjlockwood/ShapeShifter"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-10T09:26:36+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/152411947",
+    "https://x.com/alexjlockwood",
+    "https://x.com/alexjlockwood/status/2108730887731134694",
+    "https://shapeshifter.design/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

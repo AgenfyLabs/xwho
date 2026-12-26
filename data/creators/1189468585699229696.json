@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1189468585699229696",
+  "handle": "alightinastorm",
+  "display_name": "robot 3.0",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Spawn",
+    "Game development",
+    "Animation"
+  ],
+  "summary": "在 Spawn 创作游戏和角色模组，公开分享 AI 辅助游戏制作的实践。",
+  "verified_works": [
+    {
+      "title": "Make Me Robot 的第三人称角色模组",
+      "description": "模组把角色模型、骨骼和整套动作放在一起，让玩家可以走跑、翻滚和攀爬。",
+      "url": "https://www.spawn.co/mods/make-me-robot"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T20:41:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1189468585699229696",
+    "https://x.com/alightinastorm",
+    "https://x.com/alightinastorm/status/2136804471632024021",
+    "https://www.spawn.co/%40robot"
+  ],
+  "service_board": null,
+  "language": "en"
+}

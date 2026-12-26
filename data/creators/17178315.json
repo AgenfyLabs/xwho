@@ -1,0 +1,33 @@
+{
+  "x_user_id": "17178315",
+  "handle": "Una",
+  "display_name": "Una Kravets",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "CSS",
+    "Web design",
+    "Accessibility"
+  ],
+  "summary": "前端开发者和播客主持人，用可运行的 CSS 示例讲解网页主题、文字对比度和现代布局。",
+  "verified_works": [
+    {
+      "title": "让 CSS 根据背景选择配色",
+      "description": "她组合明暗模式、对比色函数和样式查询，演示怎样根据背景改变文字和界面配色。",
+      "url": "https://una.im/modern-css-theming"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T05:12:12+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/17178315",
+    "https://x.com/Una",
+    "https://x.com/Una/status/2136208344377434403",
+    "https://una.im/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

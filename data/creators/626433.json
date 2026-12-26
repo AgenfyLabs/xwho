@@ -1,0 +1,33 @@
+{
+  "x_user_id": "626433",
+  "handle": "Josh",
+  "display_name": "Josh Lowensohn",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Computer vision",
+    "Hardware",
+    "Product reporting"
+  ],
+  "summary": "曾为 The Verge 撰写科技报道，关注消费硬件怎样把图像识别带进日常场景。",
+  "verified_works": [
+    {
+      "title": "追访会识别食物的 June 烤箱",
+      "description": "他采访开发团队，描述顶部摄像头如何辨别食物，以及识别结果怎样影响风扇和加热元件的工作。",
+      "url": "https://www.theverge.com/2015/6/9/8751947/june-oven-identify-your-food"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-16T00:28:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/626433",
+    "https://x.com/Josh",
+    "https://x.com/Josh/status/2110769892307951669",
+    "https://www.theverge.com/authors/josh-lowensohn"
+  ],
+  "service_board": null,
+  "language": "en"
+}

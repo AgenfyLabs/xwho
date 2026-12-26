@@ -1,0 +1,35 @@
+{
+  "x_user_id": "66682794",
+  "handle": "paulmillr",
+  "display_name": "Paul Miller",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Chokidar",
+    "Node.js",
+    "File watching"
+  ],
+  "summary": "开发 JavaScript 开源库，关注文件系统事件怎样在不同操作系统上保持一致。",
+  "verified_works": [
+    {
+      "title": "用 Chokidar 统一文件变化通知",
+      "description": "库把不同系统发来的底层通知整理成新增、修改和删除等事件，并过滤重复报告。",
+      "url": "https://github.com/paulmillr/chokidar"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T18:38:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/66682794",
+    "https://x.com/paulmillr",
+    "https://x.com/paulmillr/status/2136773647226519778",
+    "https://paulmillr.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
