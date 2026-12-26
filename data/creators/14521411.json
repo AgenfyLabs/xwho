@@ -1,0 +1,40 @@
+{
+  "x_user_id": "14521411",
+  "handle": "floydophone",
+  "display_name": "Pete Hunt",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "React",
+    "webpack",
+    "Developer education"
+  ],
+  "summary": "参与过 React 开发，编写面向前端新手的学习指南和基于实际项目的 webpack 配置示例。",
+  "verified_works": [
+    {
+      "title": "React 初学者的学习顺序",
+      "description": "他把 React 周边的工具和概念分开介绍，说明学习基础界面开发时可以把哪些内容留到以后。",
+      "url": "https://github.com/petehunt/react-howto"
+    },
+    {
+      "title": "webpack 项目配置手册",
+      "description": "这份手册参考团队在 Instagram 的实践，按常见构建需求组织配置方法。",
+      "url": "https://github.com/petehunt/webpack-howto"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T11:20:16+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14521411",
+    "https://x.com/floydophone",
+    "https://x.com/floydophone/status/2134851418247029179",
+    "https://github.com/petehunt"
+  ],
+  "service_board": null,
+  "language": "en"
+}

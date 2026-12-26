@@ -1,0 +1,39 @@
+{
+  "x_user_id": "79140061",
+  "handle": "assertchris",
+  "display_name": "Christopher Pitt",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Web development",
+    "Pixel art",
+    "Game development"
+  ],
+  "summary": "从事网页开发，也制作能在浏览器里玩的像素游戏，公开按键设计和开发过程。",
+  "verified_works": [
+    {
+      "title": "浏览器冒险游戏 Future Days",
+      "description": "玩家用方向键移动，在地图里冲刺和战斗，回到角色的房子后可以存档。",
+      "url": "https://assertchris.itch.io/future-days"
+    },
+    {
+      "title": "用方向键控制光标的 Riaan’s Review",
+      "description": "他在作品页记录了为朋友制作游戏的缘起，并演示怎样用方向键移动指针。",
+      "url": "https://assertchris.itch.io/riaans-review"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T13:34:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/79140061",
+    "https://x.com/assertchris",
+    "https://x.com/assertchris/status/2136334833030746146",
+    "https://assertchris.dev/",
+    "https://assertchris.itch.io/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

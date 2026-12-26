@@ -1,0 +1,36 @@
+{
+  "x_user_id": "25858695",
+  "handle": "armon",
+  "display_name": "Armon Dadgar",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "HashiCorp",
+    "Go",
+    "Data structures"
+  ],
+  "summary": "HashiCorp 联合创始人，开发 Go 语言数据结构工具，关注基础设施软件和程序设计。",
+  "verified_works": [
+    {
+      "title": "Go 语言基数树实现 go-radix",
+      "description": "项目针对稀疏节点组织树结构，支持按顺序遍历和查找最大、最小值。",
+      "url": "https://github.com/armon/go-radix"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T00:24:37+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/25858695",
+    "https://x.com/armon",
+    "https://x.com/armon/status/2133236868624040040",
+    "https://github.com/armon"
+  ],
+  "service_board": null,
+  "language": "en"
+}

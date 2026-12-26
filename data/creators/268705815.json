@@ -1,0 +1,45 @@
+{
+  "x_user_id": "268705815",
+  "handle": "nolimits4web",
+  "display_name": "Vladimir Kharlampidi",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Swiper",
+    "Framework7",
+    "t0ggles"
+  ],
+  "summary": "创建触摸滑动组件 Swiper 和移动应用框架 Framework7，也开发让人和 AI 智能体共用看板的 t0ggles。",
+  "verified_works": [
+    {
+      "title": "面向团队和智能体的 t0ggles",
+      "description": "项目管理工具把任务和笔记放在共享看板上，智能体可以通过 MCP 更新任务。",
+      "url": "https://t0ggles.com/"
+    },
+    {
+      "title": "支持触摸交互的 Swiper",
+      "description": "组件提供移动网页中的触摸滑动和轮播切换，支持硬件加速过渡。",
+      "url": "https://github.com/nolimits4web/swiper"
+    },
+    {
+      "title": "移动应用开发框架 Framework7",
+      "description": "这个开源框架让开发者使用 HTML 等网页技术编写适配 iOS 和 Android 的应用界面。",
+      "url": "https://github.com/framework7io/framework7"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-19T01:46:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/268705815",
+    "https://x.com/nolimits4web",
+    "https://x.com/nolimits4web/status/2123110726697205763",
+    "https://github.com/nolimits4web"
+  ],
+  "service_board": null,
+  "language": "en"
+}

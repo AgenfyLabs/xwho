@@ -1,0 +1,47 @@
+{
+  "x_user_id": "122053508",
+  "handle": "francesc",
+  "display_name": "Francesc Campoy",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Temporal",
+    "Go",
+    "AI agents"
+  ],
+  "summary": "在 Temporal 参与智能体开发工具的集成和测试，也制作 Go 编程节目和配套代码。",
+  "verified_works": [
+    {
+      "title": "在 Temporal 核对智能体插件规范",
+      "description": "他介绍怎样让多个智能体分工编写插件规范，通过测试发现遗漏并修正实现。",
+      "url": "https://x.com/francesc/status/2128553627367456778"
+    },
+    {
+      "title": "在 Temporal 工作进程里报告插件版本",
+      "description": "他为 Go 开发工具包提交的改动，让工作进程在定期报告状态时带上插件版本。",
+      "url": "https://github.com/temporalio/sdk-go/commit/2f272185f1b9929ec36d87bdcc4f7712129c49c6"
+    },
+    {
+      "title": "Go 节目 justforfunc 示例代码",
+      "description": "配套仓库按节目集数整理 Go 示例，读者能对照视频查看代码审查和实现过程。",
+      "url": "https://github.com/campoy/justforfunc"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-04T02:15:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/122053508",
+    "https://x.com/francesc",
+    "https://x.com/francesc/status/2128553627367456778",
+    "https://github.com/campoy",
+    "https://docs.temporal.io/ai",
+    "https://github.com/temporalio/sdk-python/commit/f4474ed0b8ac91ab0329c6d8947dba7fc122f9eb"
+  ],
+  "service_board": null,
+  "language": "en"
+}

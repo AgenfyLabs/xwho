@@ -1,0 +1,40 @@
+{
+  "x_user_id": "788508",
+  "handle": "bagwaa",
+  "display_name": "Richard Bagshaw",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "PHP",
+    "Laravel",
+    "Docker"
+  ],
+  "summary": "开发 PHP 和 Laravel 应用，发布过持续集成环境的构建配置和内容管理系统的事件通知插件。",
+  "verified_works": [
+    {
+      "title": "为 PHP 项目准备的 Dockerfile",
+      "description": "他把自己在 PHP 项目和持续集成流程中使用的镜像构建方式整理成一份简短配置。",
+      "url": "https://github.com/bagwaa/php-docker"
+    },
+    {
+      "title": "Statamic 事件通知插件",
+      "description": "这个插件把 Statamic 发生的事件传给指定的 Webhook，便于与其他工具连接。",
+      "url": "https://github.com/bagwaa/webhook"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-18T19:43:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/788508",
+    "https://x.com/bagwaa",
+    "https://x.com/bagwaa/status/2123019283496333707",
+    "https://github.com/bagwaa"
+  ],
+  "service_board": null,
+  "language": "en"
+}

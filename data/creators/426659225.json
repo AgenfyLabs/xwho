@@ -1,0 +1,39 @@
+{
+  "x_user_id": "426659225",
+  "handle": "NMeuleman",
+  "display_name": "Nicky Meuleman",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Rust",
+    "Advent of Code",
+    "JavaScript"
+  ],
+  "summary": "用 Rust 解答编程谜题，逐步展示如何整理输入、选择数据结构和改进解题代码。",
+  "verified_works": [
+    {
+      "title": "用 Rust 统计车站货箱编号",
+      "description": "他从一串货箱编号出发，用哈希表汇总每个编号出现的次数。",
+      "url": "https://nickymeuleman.netlify.app/blog/aoc2026-day01/"
+    },
+    {
+      "title": "雾林地图的 Rust 解题笔记",
+      "description": "第三天的笔记从森林地图输入开始，在分步解题后单独讨论怎样提高程序速度。",
+      "url": "https://nickymeuleman.netlify.app/blog/aoc2026-day03/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-02T00:11:54+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/426659225",
+    "https://x.com/NMeuleman",
+    "https://x.com/NMeuleman/status/2127797849882497213",
+    "https://x.com/NMeuleman/status/2127797852651077639",
+    "https://x.com/NMeuleman/status/2128568120248086851"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,36 @@
+{
+  "x_user_id": "17069513",
+  "handle": "jhusain",
+  "display_name": "Jafar Husain",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "JavaScript",
+    "ReactiveX",
+    "Functional programming"
+  ],
+  "summary": "参与编写互动式 JavaScript 练习，帮助开发者从熟悉的数组操作学起，逐步理解响应式编程。",
+  "verified_works": [
+    {
+      "title": "在浏览器里学习函数式 JavaScript",
+      "description": "学习者从映射和过滤开始，在网页里填写代码，再把处理集合的函数组合起来完成练习。",
+      "url": "https://reactivex.io/learnrx/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-21T02:50:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/17069513",
+    "https://x.com/jhusain",
+    "https://x.com/jhusain/status/2101745956098072917",
+    "https://github.com/jhusain/learnrx",
+    "https://github.com/ReactiveX/learnrx/commit/4fd1c1388d16925934a748f3a09f8e04367ef2c2"
+  ],
+  "service_board": null,
+  "language": "en"
+}
