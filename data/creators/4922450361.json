@@ -1,0 +1,38 @@
+{
+  "x_user_id": "4922450361",
+  "handle": "_KarenHao",
+  "display_name": "Karen Hao",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Empire of AI",
+    "Reporting",
+    "AI"
+  ],
+  "summary": "调查记者，著有 Empire of AI，关注大型人工智能公司的扩张以及社区的回应。",
+  "verified_works": [
+    {
+      "title": "Empire of AI 对人工智能产业扩张的调查",
+      "description": "她从对 OpenAI 的长期报道出发，追踪开发大型人工智能系统需要的资金、劳动力和资源。",
+      "url": "https://www.penguinrandomhouse.com/books/743569/empire-of-ai-by-karen-hao/9780593657508/"
+    },
+    {
+      "title": "用 The AI Resist List 记录各地社区行动",
+      "description": "她发起的项目整理不同地区回应大型 AI 系统扩张的案例，让读者查看行动记录和相关背景。",
+      "url": "https://airesistlist.org/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-05-21T06:41:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/4922450361",
+    "https://x.com/_KarenHao",
+    "https://x.com/_KarenHao/status/2057230251093074268",
+    "https://karendhao.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

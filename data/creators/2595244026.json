@@ -1,0 +1,40 @@
+{
+  "x_user_id": "2595244026",
+  "handle": "ESYudkowsky",
+  "display_name": "Eliezer Yudkowsky",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "AI alignment",
+    "MIRI",
+    "Books"
+  ],
+  "summary": "机器智能研究所联合创始人，撰写人工智能对齐与监督方面的著作并参与公开辩论。",
+  "verified_works": [
+    {
+      "title": "与 Nate Soares 合著的人工智能风险论述",
+      "description": "他与合作者阐述自己的判断，讨论能力超出人类的系统可能追求哪些目标，以及这些目标为什么可能与人的利益冲突。",
+      "url": "https://www.hachettebookgroup.com/titles/yudkowsky-eliezer/if-anyone-builds-it-everyone-dies/9780316595643/"
+    },
+    {
+      "title": "与 Geoffrey Irving 辩论可扩展监督",
+      "description": "他与 Geoffrey Irving 讨论，能否用模型间的辩论帮助人判断难以直接核查的回答。",
+      "url": "https://x.com/ESYudkowsky/status/2135167026859835682"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T08:14:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2595244026",
+    "https://x.com/ESYudkowsky",
+    "https://x.com/ESYudkowsky/status/2135167026859835682",
+    "https://intelligence.org/team/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

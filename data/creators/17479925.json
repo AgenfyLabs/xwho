@@ -1,0 +1,33 @@
+{
+  "x_user_id": "17479925",
+  "handle": "robbensinger",
+  "display_name": "Rob Bensinger",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "MIRI",
+    "AI alignment",
+    "Science communication"
+  ],
+  "summary": "在机器智能研究所从事研究传播，解释人工智能风险讨论中容易混淆的假设。",
+  "verified_works": [
+    {
+      "title": "不同能力水平的 AI 风险论证能否直接类推",
+      "description": "他逐项讨论读者如何理解关于超级智能的风险判断，解释为何他认为这些判断不能按比例套用到能力较弱的模型。",
+      "url": "https://x.com/robbensinger/status/2136706659267256711"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T14:12:20+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/17479925",
+    "https://x.com/robbensinger",
+    "https://x.com/robbensinger/status/2136706659267256711",
+    "https://intelligence.org/team/rob-bensinger/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

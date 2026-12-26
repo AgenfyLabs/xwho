@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1462226416292958211",
+  "handle": "sushbuilds",
+  "display_name": "Sush Builds",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Sip Sort",
+    "iOS",
+    "Android"
+  ],
+  "summary": "开发并发布手机解谜游戏 Sip Sort，玩家通过在杯子之间倒饮料完成咖啡馆的订单。",
+  "verified_works": [
+    {
+      "title": "Sip Sort 中按颜色整理饮料的谜题",
+      "description": "玩家点选杯子，把饮料倒入空杯或顶层颜色相同的杯子，直至每杯只剩一种饮料。",
+      "url": "https://apps.apple.com/us/app/sip-sort-caf%C3%A9-drink-puzzle/id6829616571"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-04T17:17:38+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1462226416292958211",
+    "https://x.com/sushbuilds",
+    "https://x.com/sushbuilds/status/2128780760421376091",
+    "https://play.google.com/store/apps/details?id=com.sushiroll.sipsort"
+  ],
+  "service_board": null,
+  "language": "en"
+}

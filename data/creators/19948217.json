@@ -1,0 +1,32 @@
+{
+  "x_user_id": "19948217",
+  "handle": "benjedwards",
+  "display_name": "Benj Edwards",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "NES",
+    "Oblo",
+    "Computer history"
+  ],
+  "summary": "软件开发者与计算机技术史作者，在 NES 实机上展示游戏原型和图形效果的实现。",
+  "verified_works": [
+    {
+      "title": "在 NES 实机上演示 Oblo 的水面效果",
+      "description": "他在视频中分别用 MMC1、MMC3 和 MMC5 演示水面效果，解释实现方式，并展示更大的三维游戏原型。",
+      "url": "https://x.com/benjedwards/status/2134049225726185564"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T06:12:38+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/19948217",
+    "https://x.com/benjedwards",
+    "https://x.com/benjedwards/status/2134049225726185564"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,38 @@
+{
+  "x_user_id": "14647871",
+  "handle": "lachygroom",
+  "display_name": "Lachy Groom",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Physical Intelligence",
+    "Robotics",
+    "π0",
+    "π1"
+  ],
+  "summary": "参与 Physical Intelligence 的通用机器人研究，联合署名介绍 π0 和 π1 的技术文章。",
+  "verified_works": [
+    {
+      "title": "π0 如何结合不同机器人的操作数据",
+      "description": "他和团队介绍如何把视觉语言预训练、公开操作数据集和不同设备上的灵巧操作示范用于同一套机器人策略。",
+      "url": "https://www.pi.website/blog/pi0"
+    },
+    {
+      "title": "把动作加入 π1 的多模态预训练",
+      "description": "他参与撰写的技术文章介绍团队怎样将动作与图像、视频和语言一同训练，让机器人按详细指令完成多步任务。",
+      "url": "https://www.pi.website/blog/pi1"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T01:28:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14647871",
+    "https://x.com/lachygroom",
+    "https://x.com/lachygroom/status/2132890463103517115"
+  ],
+  "service_board": null,
+  "language": "en"
+}

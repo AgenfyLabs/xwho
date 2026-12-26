@@ -1,0 +1,37 @@
+{
+  "x_user_id": "195810803",
+  "handle": "JakeHendy",
+  "display_name": "Jake Hendy",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AWS",
+    "CloudFormation",
+    "AWS CDK"
+  ],
+  "summary": "云工程师，撰写 AWS 控制台与基础设施代码的实战笔记，记录不同开发接口的行为。",
+  "verified_works": [
+    {
+      "title": "AWS 控制台里的操作对应哪些 API",
+      "description": "他从使用控制台和编写代码的两种体验出发，讨论怎样让开发者更容易弄清界面动作与接口请求的对应关系。",
+      "url": "https://jakehendy.com/2023/02/05/What-does-the-console-actually-do/"
+    },
+    {
+      "title": "CDK 自定义资源怎样把结果传回 CloudFormation",
+      "description": "他沿着包装函数追踪返回值，说明为什么自定义资源要把数据放在 Data 字段，以及哪一层负责序列化。",
+      "url": "https://jakehendy.com/2021/03/23/CDK-Custom-Resources/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T18:20:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/195810803",
+    "https://x.com/JakeHendy",
+    "https://x.com/JakeHendy/status/2136044266850070986"
+  ],
+  "service_board": null,
+  "language": "en"
+}

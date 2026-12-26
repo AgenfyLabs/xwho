@@ -1,0 +1,39 @@
+{
+  "x_user_id": "27015881",
+  "handle": "jluan",
+  "display_name": "David Luan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Adept",
+    "ACT-1",
+    "智能体"
+  ],
+  "summary": "曾联合创办 Adept，撰文说明如何让机器学习系统协助人使用已有软件。",
+  "verified_works": [
+    {
+      "title": "David Luan 对 Adept 人机协作方向的阐述",
+      "description": "他在创办公告中解释，团队为何把人使用软件的实际过程作为研究起点，以及怎样让用户保留决策权。",
+      "url": "https://www.adept.ai/blog/introducing-adept/"
+    },
+    {
+      "title": "Adept 团队的 ACT-1 浏览器演示",
+      "description": "团队展示模型如何观察浏览器当前页面，选择界面中的元素，执行点击、输入或滚动操作。",
+      "url": "https://www.adept.ai/blog/act-1/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-10T05:57:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/27015881",
+    "https://x.com/jluan",
+    "https://x.com/jluan/status/2130783818101714961"
+  ],
+  "service_board": null,
+  "language": "en"
+}

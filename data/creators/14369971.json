@@ -1,0 +1,35 @@
+{
+  "x_user_id": "14369971",
+  "handle": "juansequeda",
+  "display_name": "Juan Sequeda",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Knowledge graphs",
+    "LLM",
+    "Data management"
+  ],
+  "summary": "知识图谱研究者，实验比较语言模型借助不同数据表示回答企业数据问题的效果。",
+  "verified_works": [
+    {
+      "title": "本体建模怎样影响企业数据问答",
+      "description": "他与 Dean Allemang 比较不同知识表示方式，考察把数据库概念和关系写进本体后，语言模型能否更准确地回答问题。",
+      "url": "https://arxiv.org/abs/2405.11706"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T05:03:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14369971",
+    "https://x.com/juansequeda",
+    "https://x.com/juansequeda/status/2136206069961724013",
+    "https://x.com/juansequeda/status/1792849507454947658"
+  ],
+  "service_board": null,
+  "language": "en"
+}
