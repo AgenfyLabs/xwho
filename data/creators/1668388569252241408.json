@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1668388569252241408",
+  "handle": "helloitsaustin",
+  "display_name": "Austin Lau",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Growth",
+    "MCP",
+    "Figma"
+  ],
+  "summary": "Austin Lau 在 OpenAI 从事增长工作，分享用 AI 管理搜索广告、把口述的产品想法转成界面草图的实际过程。",
+  "verified_works": [
+    {
+      "title": "用 Skydive 把口述想法变成 Figma 界面",
+      "description": "他一边口述应用商店的设计想法，一边展示 Skydive 怎样把这些想法转成可继续修改的 Figma 界面。",
+      "url": "https://x.com/helloitsaustin/status/2132560434498834496"
+    },
+    {
+      "title": "用 Cowork 插件管理搜索广告",
+      "description": "他示范了怎样用 MCP 连接 Google Ads 接口，再把重复的搜索广告工作整理成可调用的技能。",
+      "url": "https://x.com/helloitsaustin/status/2036553581625745511"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-15T03:36:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1668388569252241408",
+    "https://x.com/helloitsaustin",
+    "https://x.com/helloitsaustin/status/2132560434498834496"
+  ],
+  "service_board": null,
+  "language": "en"
+}

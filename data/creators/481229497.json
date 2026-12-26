@@ -1,0 +1,37 @@
+{
+  "x_user_id": "481229497",
+  "handle": "HeyNikhila",
+  "display_name": "Nikhil Agrawal",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Form builder",
+    "SaaS",
+    "Automation"
+  ],
+  "summary": "Nikhil Agrawal 创办了表单工具 FormNX，结合自然语言生成和可视化编辑，也公开记录产品推广中的自动化实验。",
+  "verified_works": [
+    {
+      "title": "FormNX 智能表单生成器",
+      "description": "输入一段英文需求，生成包含字段、校验规则和下拉选项的表单，随后可在编辑器里调整。",
+      "url": "https://formnx.com/ai-form-builder"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T16:34:38+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/481229497",
+    "https://x.com/HeyNikhila",
+    "https://x.com/HeyNikhila/status/2136742469706690853",
+    "https://github.com/twf-nikhila",
+    "https://formnx.com/about",
+    "https://formnx.com/dpa"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,37 @@
+{
+  "x_user_id": "823654780543369216",
+  "handle": "N1njaCodex",
+  "display_name": "NinjaCodex",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Three.js",
+    "WebGL",
+    "Game prototypes"
+  ],
+  "summary": "NinjaCodex 用浏览器游戏和交互控件测试编程模型，还把实时语音角色接入三维场景。",
+  "verified_works": [
+    {
+      "title": "带语音角色的三维海啸逃生游戏",
+      "description": "他在 Three.js 海啸逃生原型中接入 Vivix，玩家可以一边移动，一边与虚拟角色进行实时语音交流。",
+      "url": "https://x.com/N1njaCodex/status/2136043066116935906"
+    },
+    {
+      "title": "藏着水下场景的音量滑块",
+      "description": "作者请 Fable 制作一个音量控件，展示拖动滑块时水下场景随之变化的交互效果。",
+      "url": "https://x.com/N1njaCodex/status/2119883560937001387"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T18:15:27+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/823654780543369216",
+    "https://x.com/N1njaCodex",
+    "https://x.com/N1njaCodex/status/2136043066116935906"
+  ],
+  "service_board": null,
+  "language": "en"
+}

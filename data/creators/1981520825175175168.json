@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1981520825175175168",
+  "handle": "DimitrisKoute",
+  "display_name": "Dimitris Koutentakis",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Data centers",
+    "Infrastructure",
+    "Energy"
+  ],
+  "summary": "Atomarine 联合创始人兼 CEO Dimitris Koutentakis 参与海上数据中心设计，探索怎样在浮式平台上安排计算、供电和冷却。",
+  "verified_works": [
+    {
+      "title": "Atomarine 海上数据中心方案",
+      "description": "项目展示了海上计算平台的设计思路，以及独立供电和冷却在平台中的安排。",
+      "url": "https://atomarine.co/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T03:23:03+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1981520825175175168",
+    "https://x.com/DimitrisKoute",
+    "https://x.com/DimitrisKoute/status/2135456097720758410",
+    "https://www.ycombinator.com/companies/atomarine"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1849306838753239040",
+  "handle": "iumarmirza",
+  "display_name": "Umar Mirza",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "JavaScript",
+    "Animation",
+    "AI 编程"
+  ],
+  "summary": "Umar Mirza 通过代码绘画实验探索生成动画，展示模型怎样用连续的 JavaScript 笔触构成画面。",
+  "verified_works": [
+    {
+      "title": "用 JavaScript 笔触绘制模型自述",
+      "description": "他请 Fable 把自己的发展过程画成动画，逐帧用代码描绘笔触。",
+      "url": "https://x.com/iumarmirza/status/2120003159049572359"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T00:20:22+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1849306838753239040",
+    "https://x.com/iumarmirza",
+    "https://x.com/iumarmirza/status/2136859675077595277"
+  ],
+  "service_board": null,
+  "language": "en"
+}

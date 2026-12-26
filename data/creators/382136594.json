@@ -1,0 +1,39 @@
+{
+  "x_user_id": "382136594",
+  "handle": "DanielZambrini",
+  "display_name": "Daniel Zambrini",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Python",
+    "视频",
+    "开源"
+  ],
+  "summary": "Daniel Zambrini 用代码制作动画短片，公开生成场景的源码，也通过动作场面比较模型的编排能力。",
+  "verified_works": [
+    {
+      "title": "Squirrel View 松鼠视角短片",
+      "description": "项目用 Python 生成一片橡树林，把镜头放在红松鼠的视角，公开了短片和生成场景的代码。",
+      "url": "https://github.com/Zambrini/squirrel-view-opus-5-6"
+    },
+    {
+      "title": "Fable 动作编排测试",
+      "description": "他用火柴人的打斗场面测试 Fable 的动作衔接和慢镜头表现。",
+      "url": "https://x.com/DanielZambrini/status/2119893834276507954"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T01:27:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/382136594",
+    "https://x.com/DanielZambrini",
+    "https://x.com/DanielZambrini/status/2136876490029445410"
+  ],
+  "service_board": null,
+  "language": "en"
+}

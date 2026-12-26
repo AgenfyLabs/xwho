@@ -1,0 +1,37 @@
+{
+  "x_user_id": "2036503273591676928",
+  "handle": "anand_bongir",
+  "display_name": "Anand Bongir",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "MCP",
+    "Product design",
+    "Animation"
+  ],
+  "summary": "Anand Bongir 设计本地活动日历 Pune Events，探索怎样让人和 AI 助手都能查询城市活动，也用代码做绘画动画。",
+  "verified_works": [
+    {
+      "title": "Pune Events 城市活动日历",
+      "description": "日历将浦那的活动按日期和类别整理，支持个人日历订阅，并为智能体提供只读 MCP 接口。",
+      "url": "https://pune.events/"
+    },
+    {
+      "title": "一粒种子的绘画动画",
+      "description": "他展示如何通过模型生成的绘画程序，把一粒种子的经历画成一幅幅相互覆盖的画面。",
+      "url": "https://x.com/anand_bongir/status/2120166327033925952"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-25T23:16:47+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2036503273591676928",
+    "https://x.com/anand_bongir",
+    "https://x.com/anand_bongir/status/2125609650464977124"
+  ],
+  "service_board": null,
+  "language": "en"
+}

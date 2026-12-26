@@ -1,0 +1,36 @@
+{
+  "x_user_id": "14712261",
+  "handle": "josesaezmerino",
+  "display_name": "Jose Saez-Merino",
+  "vertical": "general",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "macOS",
+    "Screen recording",
+    "3D"
+  ],
+  "summary": "独立开发者 Jose Saez-Merino 从三维动效设计转向应用开发，为 Mac 制作了集录屏和演示剪辑于一体的 Matte。",
+  "verified_works": [
+    {
+      "title": "Matte 应用演示录制与剪辑",
+      "description": "Matte 录制 Mac 或 iPhone 上的操作，在编辑器中平滑光标轨迹，并将录屏做成三维应用演示。",
+      "url": "https://www.matte.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T00:47:22+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14712261",
+    "https://x.com/josesaezmerino",
+    "https://x.com/josesaezmerino/status/2136866473373213008",
+    "https://matte.app/terms",
+    "https://matte.app/blog/matte-vs-rotato"
+  ],
+  "service_board": null,
+  "language": "en"
+}

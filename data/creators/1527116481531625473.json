@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1527116481531625473",
+  "handle": "internetphysics",
+  "display_name": "Viren",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Animation",
+    "智能体",
+    "视频"
+  ],
+  "summary": "Viren 把有关智能体如何分工的问题写成短片需求，用生成视频呈现想象中的工作场景。",
+  "verified_works": [
+    {
+      "title": "用北极工坊讲解智能体工作流",
+      "description": "他请 Opus 用短片表现怎样把圣诞工坊里的事务分解为智能体可以协作完成的工作。",
+      "url": "https://x.com/internetphysics/status/2136907378389901333"
+    },
+    {
+      "title": "智能体集群的一天",
+      "description": "作者用一天的工作作为叙事线索，让模型想象大型智能体集群内部如何运作。",
+      "url": "https://x.com/internetphysics/status/2136159763830550917"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T03:29:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1527116481531625473",
+    "https://x.com/internetphysics",
+    "https://x.com/internetphysics/status/2136907378389901333"
+  ],
+  "service_board": null,
+  "language": "en"
+}

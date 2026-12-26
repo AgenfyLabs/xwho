@@ -1,0 +1,40 @@
+{
+  "x_user_id": "2015234942213783552",
+  "handle": "AodenTeoMT",
+  "display_name": "Aoden Teo",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Voice AI",
+    "Speech synthesis",
+    "Miso Labs"
+  ],
+  "summary": "Miso Labs 研究员兼 CEO Aoden Teo 开发表达情绪的语音模型，研究怎样同时利用文本和音频上下文生成对话。",
+  "verified_works": [
+    {
+      "title": "Miso One 语音模型发布",
+      "description": "Teo 介绍了团队面向有情绪变化的对话开发的文本转语音模型，。",
+      "url": "https://x.com/AodenTeoMT/status/2062204362102100295"
+    },
+    {
+      "title": "MisoTTS 对话语音生成研究",
+      "description": "他与 Cassidy Dalva 共同说明 MisoTTS 如何结合文字和音频上下文，生成带有表现力的语音。",
+      "url": "https://www.misolabs.ai/blog/miso-tts-8b"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-06-04T00:06:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2015234942213783552",
+    "https://x.com/AodenTeoMT",
+    "https://x.com/AodenTeoMT/status/2062204362102100295"
+  ],
+  "service_board": null,
+  "language": "en"
+}

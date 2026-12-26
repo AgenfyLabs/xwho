@@ -1191,6 +1191,20 @@ const products: (Product & { ownerId: string })[] = [
     topics: "人形机器人、连续动作、多步任务", aliases: "Cortex Humanoid 人形运动控制" },
   { name: "prompts.chat", icon: "promptschat", category: "AI 助手", ownerId: "229021888",
     topics: "提示词共享、工作流、私有部署", aliases: "FKA Prompts 提示词协作库" },
+  { name: "Pune Events", icon: "puneevents", category: "AI 助手", ownerId: "2036503273591676928",
+    topics: "城市活动、日历订阅、MCP 查询", aliases: "Pune Calendar 浦那活动日历" },
+  { name: "WarpFusion", icon: "warpfusion", category: "AI 助手", ownerId: "435945593",
+    topics: "视频风格化、示例参数、效果对比", aliases: "Warp Fusion 视频风格化工具" },
+  { name: "ArcaneGAN", icon: "arcanegan", category: "模型与 API", ownerId: "435945593",
+    topics: "图像风格、视频转换、模型演示", aliases: "Arcane GAN 图像风格转换" },
+  { name: "Edge0", icon: "edge0", category: "模型与 API", ownerId: "886311068",
+    topics: "手机推理、分层存储、内存压缩", aliases: "Edge Zero 手机本地大模型" },
+  { name: "Miso One", icon: "misoone", category: "模型与 API", ownerId: "2015234942213783552",
+    topics: "文本转语音、情绪表达、对话语调", aliases: "Miso Labs 情感语音生成" },
+  { name: "Ciridae", icon: "ciridae", category: "AI 助手", ownerId: "706960089257787392",
+    topics: "企业工作流、客户服务、业务估价", aliases: "Ciridae Business 企业业务助手" },
+  { name: "FormNX", icon: "formnx", category: "AI 助手", ownerId: "481229497",
+    topics: "表单描述、字段校验、选项生成", aliases: "FormNX AI 表单字段生成" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {
