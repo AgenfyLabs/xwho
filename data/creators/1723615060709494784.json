@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1723615060709494784",
+  "handle": "uttaranxnayak",
+  "display_name": "Uttaran Nayak",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Alchemyst AI",
+    "Agent memory"
+  ],
+  "summary": "Alchemyst AI 联合创始人兼 CEO，关注销售和客服团队如何在多次对话之间保留客户背景。",
+  "verified_works": [
+    {
+      "title": "Alchemyst AI 上下文服务",
+      "description": "开发者可为 AI 工具接入对话记忆，在新请求中找回相关的历史信息。",
+      "url": "https://getalchemyst.com/docs"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T16:16:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1723615060709494784",
+    "https://x.com/uttaranxnayak",
+    "https://x.com/uttaranxnayak/status/2136737981553909915",
+    "https://getalchemyst.com/about",
+    "https://x.com/uttaranxnayak/status/2135703101499986322"
+  ],
+  "service_board": null,
+  "language": "en"
+}

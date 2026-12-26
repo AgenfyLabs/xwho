@@ -1,0 +1,40 @@
+{
+  "x_user_id": "190493046",
+  "handle": "bmtriet",
+  "display_name": "Minh Triet Bui",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "ClipBo",
+    "LiveTranslate",
+    "Desktop apps"
+  ],
+  "summary": "开发桌面 AI 工具，围绕剪贴板、截图和实时字幕设计快捷操作，以英语和越南语分享实践。",
+  "verified_works": [
+    {
+      "title": "ClipBo 桌面快捷操作",
+      "description": "在桌面上选中文字、复制内容或截取画面后，可以直接对所选内容调用 AI 操作。",
+      "url": "https://github.com/bmtriet/clipBo"
+    },
+    {
+      "title": "LiveTranslate 悬浮翻译字幕",
+      "description": "在会议窗口上方显示透明字幕层，使用 Gemini Live 转写并翻译语音。",
+      "url": "https://github.com/bmtriet/liveTransOverlay"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T14:31:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/190493046",
+    "https://x.com/bmtriet",
+    "https://x.com/bmtriet/status/2136711445840887992",
+    "https://github.com/bmtriet"
+  ],
+  "service_board": null,
+  "language": "en"
+}

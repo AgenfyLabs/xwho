@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1760527642619514880",
+  "handle": "GonnabeNikhil",
+  "display_name": "Nikhil Mourya",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "TrenTorch",
+    "CUDA",
+    "LLM inference"
+  ],
+  "summary": "维护机器学习练习平台 TrenTorch，整理从 CUDA 索引基础到大模型推理算子的学习路径。",
+  "verified_works": [
+    {
+      "title": "CUDA 练习路线",
+      "description": "他按知识依赖安排练习，从索引和归约开始，再进入矩阵乘法、注意力和键值缓存。",
+      "url": "https://x.com/GonnabeNikhil/status/2136797474476175461"
+    },
+    {
+      "title": "TrenTorch 机器学习练习平台",
+      "description": "平台把机器学习、CUDA 和推理课程与配套题目放在一起，让读者边学边实现。",
+      "url": "https://trentorch.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T20:13:12+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1760527642619514880",
+    "https://x.com/GonnabeNikhil",
+    "https://x.com/GonnabeNikhil/status/2136797474476175461",
+    "https://github.com/TrenTorch/TrenTorch"
+  ],
+  "service_board": null,
+  "language": "en"
+}

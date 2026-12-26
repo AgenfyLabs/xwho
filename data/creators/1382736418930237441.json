@@ -1,0 +1,43 @@
+{
+  "x_user_id": "1382736418930237441",
+  "handle": "aakash_env",
+  "display_name": "Aakash Sharma",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Ottune",
+    "PixelErase",
+    "TypeScript"
+  ],
+  "summary": "开发 AI 搜索引用分析工具和图片处理应用，也公开了处理异步回调的工程实现。",
+  "verified_works": [
+    {
+      "title": "Ottune 引用分析",
+      "description": "查看 AI 问答引擎中产品被提及和引用的情况，帮助团队检查内容覆盖。",
+      "url": "https://ottune-geo.vercel.app/"
+    },
+    {
+      "title": "PixelErase 图片去背景",
+      "description": "通过异步任务处理图片，支持批量移除背景并输出透明 PNG 文件。",
+      "url": "https://remove-bg-io.vercel.app/"
+    },
+    {
+      "title": "分布式 Webhook 投递系统",
+      "description": "他用队列处理异步通知，为暂时失败的任务设置逐步延长的重试间隔，并允许重新处理未能送达的消息。",
+      "url": "https://github.com/aakash-env/Distributed-Webhook-Delivery-System"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T19:09:09+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1382736418930237441",
+    "https://x.com/aakash_env",
+    "https://x.com/aakash_env/status/2133157478359503327",
+    "https://aakashisdev.vercel.app/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
