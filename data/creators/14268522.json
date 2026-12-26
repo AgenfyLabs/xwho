@@ -1,0 +1,40 @@
+{
+  "x_user_id": "14268522",
+  "handle": "javiercast",
+  "display_name": "javiercast",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Travel",
+    "JavaScript",
+    "数据分析"
+  ],
+  "summary": "独立开发旅行工具 CrowdPinch，把景点分时客流估算和游客现场反馈放在一起，帮助旅行者挑选参观时间。",
+  "verified_works": [
+    {
+      "title": "CrowdPinch 景点客流查询",
+      "description": "让出行者按景点查询繁忙时段，并提交自己看到的排队情况。",
+      "url": "https://crowd-pinch.com/"
+    },
+    {
+      "title": "CrowdPinch 如何估算客流",
+      "description": "说明怎样结合不同场所的到访规律和开放时间，估算一天中较清静的时段。",
+      "url": "https://crowd-pinch.com/methodology/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T12:36:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14268522",
+    "https://x.com/javiercast",
+    "https://x.com/javiercast/status/2134508148169818583",
+    "https://x.com/javiercast/status/2066020079452459443"
+  ],
+  "service_board": null,
+  "language": "en"
+}

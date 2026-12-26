@@ -1,0 +1,41 @@
+{
+  "x_user_id": "66633946",
+  "handle": "itswesty",
+  "display_name": "Matt West",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Web design",
+    "Next.js",
+    "Web development"
+  ],
+  "summary": "Boostkit 创办人，为制造企业和专业服务公司设计网站，公开介绍如何整理产品线和客户案例。",
+  "verified_works": [
+    {
+      "title": "KeepMe 香氛制造网站改版",
+      "description": "重建制造商网站，梳理业务能力，帮助访客了解不同的香氛制造服务。",
+      "url": "https://boostkit.io/work/keepme-fragrance-manufacturing"
+    },
+    {
+      "title": "Fuel Media 媒体审计网站",
+      "description": "用 Next.js 为媒体审计团队制作网站，组织业务说明和过往案例。",
+      "url": "https://boostkit.io/work/fuel-media-marketing-website"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T06:22:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/66633946",
+    "https://x.com/itswesty",
+    "https://x.com/itswesty/status/2135138861772681603",
+    "https://boostkit.io/about",
+    "https://boostkit.io/work"
+  ],
+  "service_board": null,
+  "language": "en"
+}

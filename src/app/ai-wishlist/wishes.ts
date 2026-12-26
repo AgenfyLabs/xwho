@@ -14,6 +14,20 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "财务问答、数据表、收支记录": "Finance questions, data tables, income and expenses",
+  "每周菜单、食材清单、家庭口味": "Weekly menus, grocery lists, household tastes",
+  "开发文档、页面编辑、版本同步": "Developer docs, page editing, release updates",
+  "动画组件、交互设计、React 技能": "Animated components, interaction design, React skills",
+  "职位匹配、招聘沟通、面试排期": "Job matching, recruiter conversations, interview scheduling",
+  "电话智能体、通话评测、模拟订单": "Voice agents, phone tests, mock orders",
+  "诊所前台、预约变动、消息分流": "Clinic administration, schedule changes, message routing",
+  "菜品照片、食谱步骤、替换食材": "Dish photos, recipes, ingredient swaps",
+  "餐厅菜单、口味偏好、菜品筛选": "Restaurant menus, dietary preferences, dish suggestions",
+  "图卡练习、语音指令、作答记录": "Picture activities, spoken prompts, response history",
+  "内容排期、发布回顾、智能体连接": "Content scheduling, post analytics, agent connections",
+  "注册事件、邮件草稿、人工复核": "Signup events, email drafts, human review",
+  "只读查询、流量报告、营销分析": "Read-only queries, traffic reports, marketing analytics",
+  "旅行地点、逐日行程、同行计划": "Saved places, daily itineraries, shared travel plans",
   "音频转写、说话人区分、字幕导出": "Audio transcription, speaker labels, subtitle export",
   "讲义整理、随堂测验、自适应复习": "Lecture notes, practice questions, adaptive review",
   "对话式购物、商品发现、购物车组件": "Conversational shopping, product discovery, cart components",

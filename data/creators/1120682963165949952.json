@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1120682963165949952",
+  "handle": "baris_v2",
+  "display_name": "Barış Gürbüzler",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Marketing analytics",
+    "MCP",
+    "数据分析"
+  ],
+  "summary": "Hardal 联合创办人兼首席执行官，记录团队从周末项目转向营销分析的经历，并共同撰写 AI 辅助工作的内部指南。",
+  "verified_works": [
+    {
+      "title": "Hardal 从周末项目到营销分析产品",
+      "description": "两位创办人回顾团队为何重新选择分析工具的目标市场。",
+      "url": "https://usehardal.com/handbook/core-of-hardal/company-history"
+    },
+    {
+      "title": "Hardal 的团队 AI 使用指南",
+      "description": "与合作者说明使用助手时如何在交付前读懂、检查和验证产出。",
+      "url": "https://usehardal.com/handbook/company/working-with-ai"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T17:09:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1120682963165949952",
+    "https://x.com/baris_v2",
+    "https://x.com/baris_v2/status/2135664028638724540",
+    "https://usehardal.com/handbook/company/organization",
+    "https://usehardal.com/mcp"
+  ],
+  "service_board": null,
+  "language": "en"
+}

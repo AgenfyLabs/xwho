@@ -480,6 +480,18 @@ const associations = [
   ["961932682493091840", ["Alokai"]],
   ["1151425052942000128", ["Flowbite MCP"]],
   ["905338848447627264", ["Supabase Assistant"]],
+  ["108987106", ["Nuvio"]],
+  ["714384529495105537", ["MyMenu"]],
+  ["1162775414768635909", ["Docny"]],
+  ["845896752783937537", ["Planes Agent Kit"]],
+  ["1695257180", ["VibeTwin"]],
+  ["1937476938551218176", ["GRAI Voice Bench"]],
+  ["1184396023151714304", ["Eureka"]],
+  ["813021076393443328", ["CookThis", "Meni"]],
+  ["8293072", ["SuperChild"]],
+  ["1605955089822277634", ["SquidX", "Fromly"]],
+  ["1120682963165949952", ["Hardal MCP"]],
+  ["1488577826374795267", ["Pingo"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -1030,6 +1042,20 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Alokai Commerce Apps")).toEqual(["Alokai"]);
   expect(names("Flowbite Components")).toEqual(["Flowbite MCP"]);
   expect(names("Supabase AI Assistant")).toEqual(["Supabase Assistant"]);
+  expect(names("Nuvio Finance")).toEqual(["Nuvio"]);
+  expect(names("MyMenu Planner")).toEqual(["MyMenu"]);
+  expect(names("Docny Docs")).toEqual(["Docny"]);
+  expect(names("UsePlanes")).toEqual(["Planes Agent Kit"]);
+  expect(names("VibeTwin Hiring")).toEqual(["VibeTwin"]);
+  expect(names("GRAI Labs")).toEqual(["GRAI Voice Bench"]);
+  expect(names("Eureka MD")).toEqual(["Eureka"]);
+  expect(names("CookThis Recipes")).toEqual(["CookThis"]);
+  expect(names("Meni Scanner")).toEqual(["Meni"]);
+  expect(names("SuperChild Practice")).toEqual(["SuperChild"]);
+  expect(names("SquidX Social")).toEqual(["SquidX"]);
+  expect(names("Fromly Mail")).toEqual(["Fromly"]);
+  expect(names("Hardal Analytics")).toEqual(["Hardal MCP"]);
+  expect(names("Pingo Travel")).toEqual(["Pingo"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

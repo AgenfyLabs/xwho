@@ -1,0 +1,38 @@
+{
+  "x_user_id": "743567220211539968",
+  "handle": "doooyle",
+  "display_name": "Ryan Doyle",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "SaaS",
+    "Publishing",
+    "Event data"
+  ],
+  "summary": "从销售转向软件开发，制作了面向内容创作者的赞助查询工具，也整理会议参展机构和赞助价格数据。",
+  "verified_works": [
+    {
+      "title": "Book a Sponsor 赞助查询",
+      "description": "按同类通讯、播客和视频频道过往的赞助记录查找相关品牌。",
+      "url": "https://bookasponsor.com/"
+    },
+    {
+      "title": "ConferenceDB 展会资料库",
+      "description": "按会议整理参展机构和赞助价格，支持导出列表。",
+      "url": "https://conferencedatabase.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T08:41:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/743567220211539968",
+    "https://x.com/doooyle",
+    "https://x.com/doooyle/status/2136261030149857504",
+    "https://rpdoyle.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

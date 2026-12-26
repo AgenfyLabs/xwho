@@ -1,0 +1,41 @@
+{
+  "x_user_id": "456611355",
+  "handle": "andriibondards",
+  "display_name": "Andrii Bondar",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Apple Watch",
+    "Product design",
+    "Game development"
+  ],
+  "summary": "设计工程师，独自开发 Apple Watch 国际象棋应用 ScrollChess，也写过产品设计师如何从 Figma 走向代码实现。",
+  "verified_works": [
+    {
+      "title": "ScrollChess 手表棋局设计",
+      "description": "介绍为手表独立实现的走棋规则、搜索逻辑和棋子图形，以及怎样测试操作用时。",
+      "url": "https://scrollchess.com/about"
+    },
+    {
+      "title": "从设计稿到生产代码的 PUSH UX 观察",
+      "description": "从设计交接流程出发，讨论 AI 工具如何改变产品设计师和工程师的协作。",
+      "url": "https://x.com/andriibondards/status/2117668038589747418"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T02:09:41+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/456611355",
+    "https://x.com/andriibondards",
+    "https://x.com/andriibondards/status/2135800022939885790",
+    "https://x.com/andriibondards/status/2117668038589747418",
+    "https://hackernoon.com/u/andriibondar"
+  ],
+  "service_board": null,
+  "language": "en"
+}

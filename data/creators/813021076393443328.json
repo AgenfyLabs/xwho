@@ -1,0 +1,40 @@
+{
+  "x_user_id": "813021076393443328",
+  "handle": "itsusamak",
+  "display_name": "Usama Kashif",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "Android",
+    "AI",
+    "Food apps"
+  ],
+  "summary": "独立开发 Android 应用，用 CookThis 从照片生成家常做法，用 Meni 从餐厅菜单里挑选符合个人口味的菜品。",
+  "verified_works": [
+    {
+      "title": "CookThis 看图做菜",
+      "description": "把菜品照片或截图转成在家能照着做的食谱，列出替换食材和采购清单。",
+      "url": "https://www.usamakashif.me/cookthis/"
+    },
+    {
+      "title": "Meni 餐厅菜单扫描",
+      "description": "拍下餐厅菜单，根据饮食偏好挑选可以点的菜。",
+      "url": "https://www.usamakashif.me/meni/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T23:53:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/813021076393443328",
+    "https://x.com/itsusamak",
+    "https://x.com/itsusamak/status/2136852831332425981"
+  ],
+  "service_board": null,
+  "language": "en"
+}

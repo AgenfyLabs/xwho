@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1488577826374795267",
+  "handle": "halkesgin",
+  "display_name": "Halil",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "iOS",
+    "Travel",
+    "AI"
+  ],
+  "summary": "参与开发 iPhone 旅行应用 Pingo，围绕地点收藏、同行者协作和按天规划行程设计功能。",
+  "verified_works": [
+    {
+      "title": "Pingo 逐日行程规划",
+      "description": "根据收藏地点、出行日期和同行者偏好，把旅行地点排进每天的路线。",
+      "url": "https://pingoapp.co/ai-trip-planner"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T01:38:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1488577826374795267",
+    "https://x.com/halkesgin",
+    "https://x.com/halkesgin/status/2135792189066059799",
+    "https://pingoapp.co/about",
+    "https://x.com/halkesgin/status/2135148896162599086"
+  ],
+  "service_board": null,
+  "language": "en"
+}

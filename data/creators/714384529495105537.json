@@ -1,0 +1,42 @@
+{
+  "x_user_id": "714384529495105537",
+  "handle": "maxvidalinc",
+  "display_name": "Maxime Vidalinc",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "iOS",
+    "Meal planning",
+    "AI"
+  ],
+  "summary": "在本职工作之外独立开发 AI 膳食计划工具 MyMenu 和手机游戏 Neon Lastline，分享如何让智能体分担日常任务。",
+  "verified_works": [
+    {
+      "title": "MyMenu 一周菜单与采购清单",
+      "description": "根据家庭人数、口味和预算编排一周菜单，并把要买的食材合成一份清单。",
+      "url": "https://apps.apple.com/us/app/mymenu-ai-meal-planner/id6743213349"
+    },
+    {
+      "title": "Neon Lastline 单手生存游戏",
+      "description": "围绕单手操作设计的离线生存游戏，玩家在连续攻势间调整装备。",
+      "url": "https://apps.apple.com/us/app/neon-lastline-survivor/id6805505374?platform=ipad"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T04:14:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/714384529495105537",
+    "https://x.com/maxvidalinc",
+    "https://x.com/maxvidalinc/status/2134744180048248872",
+    "https://x.com/maxvidalinc/status/2115419178740175322",
+    "https://usemealplanner.com/",
+    "https://max-vidalinc.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
