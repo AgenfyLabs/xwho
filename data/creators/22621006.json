@@ -1,0 +1,37 @@
+{
+  "x_user_id": "22621006",
+  "handle": "markbowley",
+  "display_name": "Mark Bowley",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Retrospecty",
+    "Product design",
+    "教程"
+  ],
+  "summary": "设计师，制作带测验的 AI 词汇表，也用智能体帮助创业团队在动工前查找相似产品失败的原因。",
+  "verified_works": [
+    {
+      "title": "Do You Speak AI 的术语卡片和回忆练习",
+      "description": "词汇表从 CPU、GPU 等硬件概念讲到推理时计算。读者可以在浏览词条和测验之间切换，检查自己能否说清这些概念。",
+      "url": "https://doyouspeakai.netlify.app/"
+    },
+    {
+      "title": "Retrospecty 如何查找相似创业项目的失败案例",
+      "description": "他展示了怎样围绕一项创业设想，让研究智能体查找过去相似的企业和产品，再整理出带出处的风险分析。",
+      "url": "https://x.com/markbowley/status/2121285349179863175"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T21:01:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/22621006",
+    "https://x.com/markbowley",
+    "https://x.com/markbowley/status/2136084774808965623"
+  ],
+  "service_board": null,
+  "language": "en"
+}

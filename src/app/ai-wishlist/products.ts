@@ -393,6 +393,20 @@ const products: (Product & { ownerId: string })[] = [
     topics: "线程状态、批准提醒、跨窗口队列", aliases: "Zeda 编辑器 跨窗口队列" },
   { name: "Short.now", icon: "shortnow", category: "AI 助手", ownerId: "1776717530968502272",
     topics: "片段选择、字幕制作、竖屏构图", aliases: "Short Now 竖屏构图" },
+  { name: "Humanize AI Writer", icon: "humanizewriter", category: "AI 助手", ownerId: "2079461324808224769",
+    topics: "英文改稿、增删对照、可读性", aliases: "HumanizeAIWriter 增删对照" },
+  { name: "TokenNations", icon: "tokennations", category: "编程工具", ownerId: "1764526695711748096",
+    topics: "编程用量、国家分组、命令行统计", aliases: "Token Nations 国家分组" },
+  { name: "AgentCenter", icon: "agentcenter", category: "编程工具", ownerId: "3286871",
+    topics: "智能体状态、端口占用、资源释放", aliases: "Agent Center 端口占用" },
+  { name: "Braus", icon: "braus", category: "AI 助手", ownerId: "1131141644097642497",
+    topics: "界面操作、屏幕识别、模型选择", aliases: "Braus AI 界面操作" },
+  { name: "Retrospecty", icon: "retrospecty", category: "AI 助手", ownerId: "22621006",
+    topics: "失败案例、相似产品、风险分析", aliases: "Retrospecty AI 失败案例" },
+  { name: "GigScout", icon: "gigscout", category: "AI 助手", ownerId: "1821706269012398080",
+    topics: "远程项目、技能匹配、职位重排", aliases: "Gig Scout 职位重排" },
+  { name: "Bold Video", icon: "boldvideo", category: "AI 助手", ownerId: "5408192",
+    topics: "视频资料库、课程问答、内容检索", aliases: "BoldVideo 课程问答" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

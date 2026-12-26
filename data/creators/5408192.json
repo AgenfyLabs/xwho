@@ -1,0 +1,34 @@
+{
+  "x_user_id": "5408192",
+  "handle": "marcelfahle",
+  "display_name": "Marcel Fahle",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Bold Video",
+    "视频",
+    "Knowledge retrieval"
+  ],
+  "summary": "创办 Bold Video，把已有课程和直播录像整理成能回答学员问题的视频资料库。",
+  "verified_works": [
+    {
+      "title": "用 Bold Video 从课程录像中查找答案",
+      "description": "讲师可以批量导入教程、直播回放和会议录像。学员提问时，工具参考已有材料，结合课程上下文组织回答。",
+      "url": "https://boldvideo.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T17:44:37+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/5408192",
+    "https://x.com/marcelfahle",
+    "https://x.com/marcelfahle/status/2136397695992377434"
+  ],
+  "service_board": null,
+  "language": "en"
+}

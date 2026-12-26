@@ -1,0 +1,40 @@
+{
+  "x_user_id": "18017938",
+  "handle": "martinrue",
+  "display_name": "Martin Rue",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Esperanto",
+    "Language learning",
+    "2D"
+  ],
+  "summary": "为语言学习者制作互动工具，尝试把世界语地标画成可以探索的二维城市。",
+  "verified_works": [
+    {
+      "title": "Esperantujo 世界语城市原型",
+      "description": "他在视频中请观众辨认城市里的地标，并介绍下一步想法，让学习者在探索地图时听到像播客一样的语言课程。",
+      "url": "https://x.com/martinrue/status/2136741697111642432"
+    },
+    {
+      "title": "Forvilo 在 Mac 菜单栏查找单词发音",
+      "description": "他把 Forvo 的发音检索做成菜单栏应用，让读者遇到陌生词时能从桌面直接查找音频。",
+      "url": "https://github.com/martinrue/forvilo"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T17:48:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/18017938",
+    "https://x.com/martinrue",
+    "https://x.com/martinrue/status/2136761064289374541",
+    "https://martinrue.com/projects/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

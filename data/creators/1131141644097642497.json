@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1131141644097642497",
+  "handle": "lovera_simone",
+  "display_name": "Simone Lovera",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Braus",
+    "Desktop automation",
+    "智能体"
+  ],
+  "summary": "参与开发 Braus，探索如何让 AI 通过屏幕上的控件操作没有开放接口的软件。",
+  "verified_works": [
+    {
+      "title": "Braus 对模型选择的扩展说明",
+      "description": "他在视频中介绍了 Braus 新增的模型选择，并在后续原文解释应用场景，让模型在没有接口时也能通过界面执行操作。",
+      "url": "https://x.com/lovera_simone/status/2117656219758285177"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-05T00:30:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1131141644097642497",
+    "https://x.com/lovera_simone",
+    "https://x.com/lovera_simone/status/2118017931606884510"
+  ],
+  "service_board": null,
+  "language": "en"
+}

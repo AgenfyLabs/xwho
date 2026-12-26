@@ -14,6 +14,13 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "英文改稿、增删对照、可读性": "English revisions, highlighted edits, readability",
+  "编程用量、国家分组、命令行统计": "Coding usage, country groups, CLI reports",
+  "智能体状态、端口占用、资源释放": "Agent status, port usage, resource cleanup",
+  "界面操作、屏幕识别、模型选择": "Interface actions, screen reading, model selection",
+  "失败案例、相似产品、风险分析": "Startup failures, comparable products, risk analysis",
+  "远程项目、技能匹配、职位重排": "Remote contracts, skill matching, job ranking",
+  "视频资料库、课程问答、内容检索": "Video libraries, course Q&A, content retrieval",
   "应用诊断、日志读取、操作批准": "App diagnosis, log access, operator approval",
   "资料检索、内容核实、发布后检查": "Research, fact checking, live page checks",
   "本地任务、智能体协作、状态记录": "Local tasks, agent collaboration, saved state",

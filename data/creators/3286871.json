@@ -1,0 +1,40 @@
+{
+  "x_user_id": "3286871",
+  "handle": "joncphillips",
+  "display_name": "Jon C. Phillips",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "AgentCenter",
+    "Runlight",
+    "macOS"
+  ],
+  "summary": "开发 Mac 上的编程智能体管理工具 AgentCenter 和开源网站分析工具 Runlight，关注本地资源占用与数据存放位置。",
+  "verified_works": [
+    {
+      "title": "在 AgentCenter 中查看任务状态与资源占用",
+      "description": "开发者可以看到哪些任务在等人回应，并查看编程会话结束后仍被占用的端口、内存和磁盘空间。",
+      "url": "https://agentcenter.sh/"
+    },
+    {
+      "title": "Runlight 把网站访问统计放进应用数据库",
+      "description": "开源工具直接在站点应用中运行，把访问统计写进开发者自己的数据库，提供可自行托管的分析界面。",
+      "url": "https://runlight.sh/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T11:03:12+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3286871",
+    "https://x.com/joncphillips",
+    "https://x.com/joncphillips/status/2136659063135990074",
+    "https://joncphillips.com/projects/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

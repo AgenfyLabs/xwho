@@ -1,0 +1,39 @@
+{
+  "x_user_id": "2007084931663667200",
+  "handle": "leingoedbloed",
+  "display_name": "Leendert Goedbloed",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Alatusa",
+    "Claude Code",
+    "Customer support"
+  ],
+  "summary": "创办 Alatusa，为通过聊天接单的商家整合多平台消息，也分享自己给编程智能体分配任务的方法。",
+  "verified_works": [
+    {
+      "title": "Alatusa 如何让店员共用消息收件箱",
+      "description": "团队可以在一处处理 WhatsApp、Instagram 和 Messenger 的对话，查看客户从哪条广告进来，并协调由谁回复。",
+      "url": "https://alatusa.com/"
+    },
+    {
+      "title": "把 Claude Code 的检索工作分给多个智能体",
+      "description": "他从上下文被反复读取的问题出发，用图说明如何保留一个对话入口，把资料搜索分给不同智能体。",
+      "url": "https://x.com/leingoedbloed/status/2133544674216345797"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T11:13:30+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2007084931663667200",
+    "https://x.com/leingoedbloed",
+    "https://x.com/leingoedbloed/status/2136299265827758303"
+  ],
+  "service_board": null,
+  "language": "en"
+}

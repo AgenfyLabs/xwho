@@ -1,0 +1,37 @@
+{
+  "x_user_id": "2084661610384433152",
+  "handle": "nihalgoud_04",
+  "display_name": "Nihal Goud",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "React",
+    "JavaScript",
+    "Maps"
+  ],
+  "summary": "全栈开发者，用 React 制作大学生测验平台，也为印多尔居民制作社区义诊活动地图。",
+  "verified_works": [
+    {
+      "title": "QuizMind 的分类答题和计分界面",
+      "description": "他用 React 和路由组件搭建适配手机与电脑的答题界面。学生按类别选题，在作答后查看得分。",
+      "url": "https://github.com/nihalgd/QuizMind-College-Quiz-Platform"
+    },
+    {
+      "title": "HealthCamp Connect 的义诊地点筛选地图",
+      "description": "他把印多尔的义诊活动列表与地图放在一起，提供地区、检查项目等条件，便于从列表定位到活动地点。",
+      "url": "https://github.com/nihalgd/Health-Camp-Locator"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-04T23:46:30+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2084661610384433152",
+    "https://x.com/nihalgoud_04",
+    "https://x.com/nihalgoud_04/status/2084667299760574482"
+  ],
+  "service_board": null,
+  "language": "en"
+}

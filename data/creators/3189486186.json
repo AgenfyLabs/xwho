@@ -1,0 +1,34 @@
+{
+  "x_user_id": "3189486186",
+  "handle": "ScriptedDreamer",
+  "display_name": "dsoulMvin",
+  "vertical": "general",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Paintly",
+    "Drawing",
+    "Game design"
+  ],
+  "summary": "独立游戏开发者，在 Paintly 中设计多人续画玩法，让参与者比较同一个开头能画出多少种结果。",
+  "verified_works": [
+    {
+      "title": "Paintly 的同题续画玩法",
+      "description": "作者的发布帖展示了一幅没有画完的图。每位参与者都从相同线条开始，自由补画后再看其他人的版本。",
+      "url": "https://x.com/ScriptedDreamer/status/2098828051840970810"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-13T01:36:16+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3189486186",
+    "https://x.com/ScriptedDreamer",
+    "https://x.com/ScriptedDreamer/status/2098828051840970810"
+  ],
+  "service_board": null,
+  "language": "en"
+}
