@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1425585940542763010",
+  "handle": "cwolferesearch",
+  "display_name": "Cameron R. Wolfe",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "PPO",
+    "GRPO",
+    "大模型",
+    "教程"
+  ],
+  "summary": "撰写 Deep (Learning) Focus，用公式、代码和算法比较讲解大模型训练。",
+  "verified_works": [
+    {
+      "title": "从奖励信号讲到大模型强化学习",
+      "description": "从状态、动作和奖励讲起，比较逐词元与整段回答两种建模方式，再展开 PPO 和 GRPO 的实现思路。",
+      "url": "https://x.com/cwolferesearch/status/2091872097723359673"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-24T20:55:47+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1425585940542763010",
+    "https://x.com/cwolferesearch",
+    "https://x.com/cwolferesearch/status/2091872097723359673"
+  ],
+  "service_board": null,
+  "language": "en"
+}

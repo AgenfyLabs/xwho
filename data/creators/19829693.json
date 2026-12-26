@@ -1,0 +1,40 @@
+{
+  "x_user_id": "19829693",
+  "handle": "danshipper",
+  "display_name": "Dan Shipper",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Every",
+    "智能体",
+    "工作流"
+  ],
+  "summary": "联合创办 Every，写作主题包括智能体应用设计和团队采用自动化工具后的工作分工。",
+  "verified_works": [
+    {
+      "title": "怎样让智能体完成界面里的操作",
+      "description": "他和 Claude 共同撰写这篇文章，从 Reader 和 Anecdote 的开发经验出发，讨论如何让智能体通过工具完成用户可在界面执行的操作。",
+      "url": "https://every.to/chain-of-thought/agent-native-architectures-how-to-build-apps-after-the-end-of-code"
+    },
+    {
+      "title": "Every 采用自动化之后的团队分工",
+      "description": "从团队使用智能体的经历出发，介绍他对自动化为何仍会带来更多专业工作需求的分析。",
+      "url": "https://x.com/danshipper/status/2057514494960513272"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-05-22T01:30:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/19829693",
+    "https://x.com/danshipper",
+    "https://x.com/danshipper/status/2057514494960513272",
+    "https://every.to/on-every/cora-is-out-of-beta-give-ai-your-inbox-take-back-your-life"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -87,6 +87,14 @@ const products: (Product & { ownerId: string })[] = [
     topics: "Mac 本地推理、图像输入、模型微调", aliases: "Neywa Labs MLX VLM Apple Silicon" },
   { name: "Aura", icon: "aurabuild", category: "编程工具", ownerId: "5797422",
     topics: "网页生成、页面布局、视觉设计", aliases: "Aura.build Aura Build AI 建站" },
+  { name: "Weights & Biases", icon: "wandb", category: "编程工具", ownerId: "13920962",
+    topics: "实验追踪、训练记录、模型评测", aliases: "W&B wandb Weights and Biases CoreWeave" },
+  { name: "Superdesign", icon: "superdesign", category: "编程工具", ownerId: "842560988683550721",
+    topics: "界面草图、组件生成、设计画布", aliases: "Super Design Superdesign.dev" },
+  { name: "YouSpot", icon: "youspot", category: "AI 助手", ownerId: "14260608",
+    topics: "个人客户管理、对话检索、跟进提醒", aliases: "You Spot Solo CRM YouSpot.com" },
+  { name: "Agent Swarm", icon: "agentswarm", category: "编程工具", ownerId: "480233486",
+    topics: "任务分派、执行进度、编辑器集成", aliases: "Desplega agent-swarm.dev AgentSwarm" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

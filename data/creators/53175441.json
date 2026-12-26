@@ -1,0 +1,34 @@
+{
+  "x_user_id": "53175441",
+  "handle": "bentossell",
+  "display_name": "Ben Tossell",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "investor"
+  ],
+  "sub_tags": [
+    "Factory",
+    "AI 编程",
+    "工作流"
+  ],
+  "summary": "从实际交付的小工具出发，记录自己如何在终端里与编程智能体合作。",
+  "verified_works": [
+    {
+      "title": "用编程智能体制作 Feed 和 Factory Wrapped",
+      "description": "回顾他如何开发跟踪社区讨论与 GitHub 问题的 Feed，以及为团队制作 Factory Wrapped 的第一版。",
+      "url": "https://x.com/bentossell/status/2006352820140749073"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T02:39:15+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/53175441",
+    "https://x.com/bentossell",
+    "https://x.com/bentossell/status/2135807464365002772"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1507536562480824321",
+  "handle": "YiMaTweets",
+  "display_name": "Yi Ma",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "CRATE",
+    "Transformer",
+    "计算机视觉",
+    "开源"
+  ],
+  "summary": "研究深度网络怎样压缩和表示数据，也在香港大学的课程中试用并公开教学工具。",
+  "verified_works": [
+    {
+      "title": "从压缩和稀疏化理解 Transformer",
+      "description": "与合作者从同一个优化目标出发，分别解释自注意力和后续网络层在表示学习中的作用。",
+      "url": "https://arxiv.org/abs/2306.01129"
+    },
+    {
+      "title": "DATA8014 课程团队开放教学工具",
+      "description": "介绍他和课程团队在课堂试用并开放的教学工具，邀请其他师生继续改进。",
+      "url": "https://x.com/YiMaTweets/status/2135553828204503170"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T09:51:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1507536562480824321",
+    "https://x.com/YiMaTweets",
+    "https://x.com/YiMaTweets/status/2135553828204503170"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "14260608",
+  "handle": "dharmesh",
+  "display_name": "Dharmesh Shah",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "HubSpot",
+    "YouSpot",
+    "CRM"
+  ],
+  "summary": "联合创办 HubSpot，开发面向个人的客户关系管理工具 YouSpot，用 AI 整理对话和后续安排。",
+  "verified_works": [
+    {
+      "title": "YouSpot 为什么聚焦个人客户关系管理",
+      "description": "在试发布后解释自己怎样确定产品边界，区分个人维护业务关系和团队管理销售流程的需求。",
+      "url": "https://x.com/dharmesh/status/2093380397514039340"
+    },
+    {
+      "title": "从收件箱历史找回业务关系",
+      "description": "在产品设计说明中解释怎样从往来记录中回答问题，例如曾和哪家公司的人聊过，或有哪些邀请还没回复。",
+      "url": "https://youspot.com/about"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-29T00:49:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14260608",
+    "https://x.com/dharmesh",
+    "https://x.com/dharmesh/status/2093380397514039340",
+    "https://www.hubspot.com/company/management/dharmesh-shah"
+  ],
+  "service_board": null,
+  "language": "en"
+}

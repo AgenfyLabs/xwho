@@ -49,6 +49,10 @@ const associations = [
   ["180115578", ["Tinker"]],
   ["726009698", ["MLX-VLM"]],
   ["5797422", ["Aura"]],
+  ["13920962", ["Weights & Biases"]],
+  ["842560988683550721", ["Superdesign"]],
+  ["14260608", ["YouSpot"]],
+  ["480233486", ["Agent Swarm"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(2, "0")}`, display_name: `Person ${String(index).padStart(2, "0")}`, language: "en",
@@ -101,6 +105,12 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("TinkerBench")).toEqual(["Tinker"]);
   expect(names("mlx_vlm")).toEqual(["MLX-VLM"]);
   expect(names("Aura.build")).toEqual(["Aura"]);
+  expect(names("W&B")).toEqual(["Weights & Biases"]);
+  expect(names("wandb 模型评测")).toEqual(["Weights & Biases"]);
+  expect(names("weights and biases")).toEqual(["Weights & Biases"]);
+  expect(names("super design")).toEqual(["Superdesign"]);
+  expect(names("solo crm")).toEqual(["YouSpot"]);
+  expect(names("agent-swarm.dev")).toEqual(["Agent Swarm"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

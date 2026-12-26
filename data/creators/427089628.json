@@ -1,0 +1,32 @@
+{
+  "x_user_id": "427089628",
+  "handle": "lexfridman",
+  "display_name": "Lex Fridman",
+  "vertical": "media",
+  "role_tags": [],
+  "sub_tags": [
+    "Claude Code",
+    "Anthropic",
+    "AI 编程"
+  ],
+  "summary": "主持 Lex Fridman Podcast，通过长篇访谈记录 AI 系统背后的工程选择。",
+  "verified_works": [
+    {
+      "title": "与 Claude Code 和平台工程负责人对谈",
+      "description": "与 Boris Cherny 和 Katelyn Lesse 讨论 Claude Code、平台工程以及 AI 给编程带来的变化。",
+      "url": "https://x.com/lexfridman/status/2134763065577017570"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T05:29:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/427089628",
+    "https://x.com/lexfridman",
+    "https://x.com/lexfridman/status/2134763065577017570"
+  ],
+  "service_board": null,
+  "language": "en"
+}
