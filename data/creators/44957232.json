@@ -1,0 +1,36 @@
+{
+  "x_user_id": "44957232",
+  "handle": "yakudoo",
+  "display_name": "Karim Maaloul",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Three.js",
+    "WebGL",
+    "JavaScript"
+  ],
+  "summary": "用 Three.js 制作浏览器里的互动场景，公开动画教程以及原型到完整游戏的示例。",
+  "verified_works": [
+    {
+      "title": "The Aviator 飞行场景示例",
+      "description": "仓库收录教程的演示和游戏源码，展示如何在 Three.js 场景里让飞机和周围的物体动起来。",
+      "url": "https://github.com/yakudoo/TheAviator"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T17:53:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/44957232",
+    "https://x.com/yakudoo",
+    "https://x.com/yakudoo/status/2136037448069312666",
+    "https://x.com/yakudoo/status/2114750651720958105",
+    "https://github.com/yakudoo"
+  ],
+  "service_board": null,
+  "language": "en"
+}

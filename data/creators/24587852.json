@@ -1,0 +1,39 @@
+{
+  "x_user_id": "24587852",
+  "handle": "marcinignac",
+  "display_name": "Marcin Ignac",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Nodes",
+    "WebGPU",
+    "Data visualization"
+  ],
+  "summary": "创立设计工作室 Variable，参与开发可视化编程工具 Nodes，并用代码把比赛数据转化成图像。",
+  "verified_works": [
+    {
+      "title": "Nodes 可视化编程工具",
+      "description": "和团队一起开发可视化画布，让设计师把代码组织成相互连接的节点，边调整逻辑边查看图像变化。",
+      "url": "https://nodes.io/"
+    },
+    {
+      "title": "用电竞比赛数据作画",
+      "description": "团队从英雄联盟全球总决赛的官方比赛数据中提取各场对局的特征，为不同场次分别创作图像。",
+      "url": "https://x.com/marcinignac/status/2128106974789218599"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T01:58:20+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/24587852",
+    "https://x.com/marcinignac",
+    "https://x.com/marcinignac/status/2133985225810063670"
+  ],
+  "service_board": null,
+  "language": "en"
+}

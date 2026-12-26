@@ -1,0 +1,42 @@
+{
+  "x_user_id": "17429881",
+  "handle": "vogella",
+  "display_name": "Lars Vogel",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author",
+    "founder"
+  ],
+  "sub_tags": [
+    "Eclipse",
+    "Java",
+    "教程"
+  ],
+  "summary": "参与 Eclipse 开源开发，编写面向 Java 开发者的工作区配置和项目管理教程。",
+  "verified_works": [
+    {
+      "title": "使用 Eclipse 开发 Java 程序",
+      "description": "从初次启动和工作区选择讲起，说明项目结构及自动保存等设置如何影响日常编辑。",
+      "url": "https://www.vogella.com/tutorials/Eclipse/article.html"
+    },
+    {
+      "title": "Git 版本控制教程",
+      "description": "结合实际命令解释暂存、分支推送和合并，并讨论如何设置拉取代码时的变基行为。",
+      "url": "https://www.vogella.com/tutorials/Git/article.html"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T21:21:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/17429881",
+    "https://x.com/vogella",
+    "https://x.com/vogella/status/2133915683134042377",
+    "https://github.com/vogella",
+    "https://accounts.eclipse.org/users/lvogel"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "11288622",
+  "handle": "_md",
+  "display_name": "Marcello Duarte",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "PHP",
+    "智能体",
+    "PhpSpec"
+  ],
+  "summary": "维护 PHP 行为驱动开发框架 PhpSpec，撰写用 PHP 构建智能体、接入模型和设计工具调用的实践指南。",
+  "verified_works": [
+    {
+      "title": "用 PHP 构建 AI 应用",
+      "description": "书中通过完整应用演示如何连接语言模型、流式输出回答，并让智能体使用工具。",
+      "url": "https://leanpub.com/building-ai-applications-with-php"
+    },
+    {
+      "title": "PhpSpec 行为规范框架",
+      "description": "参与维护将用户场景与对象行为规范放在一起的 PHP 测试框架，开发者可以用 Gherkin 描述功能需求。",
+      "url": "https://github.com/phpspec/phpspec"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-07T02:58:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/11288622",
+    "https://x.com/_md",
+    "https://x.com/_md/status/2129651676621799686",
+    "https://x.com/_md/status/2129601804086219091"
+  ],
+  "service_board": null,
+  "language": "en"
+}
