@@ -1,0 +1,35 @@
+{
+  "x_user_id": "19079098",
+  "handle": "ericlbarnes",
+  "display_name": "Eric L. Barnes",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Laravel",
+    "PHP",
+    "教程"
+  ],
+  "summary": "创办 Laravel News，把框架的版本变化、用法教程和代码示例整理给 PHP 开发者。",
+  "verified_works": [
+    {
+      "title": "Laravel News 的开发者出版项目",
+      "description": "从他创办的技术博客开始，这个项目逐步加入播客和周报，用多种形式解释 Laravel 的更新。",
+      "url": "https://laravel-news.com/about"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T09:48:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/19079098",
+    "https://x.com/ericlbarnes",
+    "https://x.com/ericlbarnes/status/2136640218237382669",
+    "https://ericlbarnes.com/projects"
+  ],
+  "service_board": null,
+  "language": "en"
+}

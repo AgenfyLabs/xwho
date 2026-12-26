@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1047227002388959232",
+  "handle": "giannis_daras",
+  "display_name": "Giannis Daras",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Diffusion models",
+    "Generative AI",
+    "Machine learning"
+  ],
+  "summary": "在麻省理工学院研究生成模型，关注训练样本有缺陷时如何学习可靠的图像生成方法。",
+  "verified_works": [
+    {
+      "title": "用有缺陷的数据训练 Ambient Diffusion Omni",
+      "description": "与合作者研究如何利用受损的训练样本，减少训练扩散模型时对高质量数据筛选的依赖。",
+      "url": "https://giannisdaras.com/publication/ambient_omni"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-24T02:36:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1047227002388959232",
+    "https://x.com/giannis_daras",
+    "https://x.com/giannis_daras/status/2124935105382695392"
+  ],
+  "service_board": null,
+  "language": "en"
+}

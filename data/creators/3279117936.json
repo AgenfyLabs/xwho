@@ -1,0 +1,41 @@
+{
+  "x_user_id": "3279117936",
+  "handle": "denisyarats",
+  "display_name": "Denis Yarats",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "researcher",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Perplexity",
+    "Reinforcement learning",
+    "DrQ-v2"
+  ],
+  "summary": "Perplexity 联合创始人兼技术负责人，研究视觉强化学习，也介绍团队训练自主研究系统的工作。",
+  "verified_works": [
+    {
+      "title": "DrQ-v2 的视觉连续控制方法",
+      "description": "他与合作者改进使用图像增强的强化学习方法，让智能体直接从像素观测中学习连续动作。",
+      "url": "https://arxiv.org/abs/2107.09645"
+    },
+    {
+      "title": "Perplexity Frontier Research 的研究方向",
+      "description": "介绍团队怎样用大规模强化学习来训练可以自主开展研究的系统。",
+      "url": "https://x.com/denisyarats/status/2122356607266836706"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-16T23:50:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3279117936",
+    "https://x.com/denisyarats",
+    "https://x.com/denisyarats/status/2122356607266836706"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,38 @@
+{
+  "x_user_id": "91159914",
+  "handle": "fffiloni",
+  "display_name": "Sylvain Filoni",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Hugging Face",
+    "IDOL Commons",
+    "3D"
+  ],
+  "summary": "在 Hugging Face 上开发交互式机器学习演示，让用户从图片出发制作和分享三维资产。",
+  "verified_works": [
+    {
+      "title": "共享三维场景的 IDOL Commons",
+      "description": "用户可以从图片生成三维高斯泼溅结果，预览角度、补充署名和许可信息，再决定是否分享。",
+      "url": "https://huggingface.co/spaces/fffiloni/idol-commons"
+    },
+    {
+      "title": "IDOL Commons 社区资产数据集",
+      "description": "配套数据集保存社区公开的三维资产记录和分类标签，便于检索和区分素材。",
+      "url": "https://huggingface.co/datasets/fffiloni/idol-community-assets"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-12T06:50:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/91159914",
+    "https://x.com/fffiloni",
+    "https://x.com/fffiloni/status/2131521989651099850",
+    "https://huggingface.co/fffiloni"
+  ],
+  "service_board": null,
+  "language": "en"
+}

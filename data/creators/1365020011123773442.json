@@ -1,0 +1,42 @@
+{
+  "x_user_id": "1365020011123773442",
+  "handle": "Teknium",
+  "display_name": "Teknium",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Hermes Agent",
+    "智能体",
+    "Mistral"
+  ],
+  "summary": "Nous Research 联合创始人，负责 Hermes Agent 的工程开发，也发布基于 Mistral 的指令微调模型。",
+  "verified_works": [
+    {
+      "title": "Hermes Agent 的开发与发布",
+      "description": "他在发布帖中介绍如何把代码任务和日常操作交给同一个助手，项目文档还说明了记忆和技能的复用方式。",
+      "url": "https://x.com/Teknium/status/2026760653743206502"
+    },
+    {
+      "title": "OpenHermes 2.5 的 Mistral 模型",
+      "description": "发布面向指令跟随和多轮对话的模型及使用说明，标注所用的数据集和消息格式。",
+      "url": "https://huggingface.co/teknium/OpenHermes-2.5-Mistral-7B"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T20:15:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1365020011123773442",
+    "https://x.com/Teknium",
+    "https://x.com/Teknium/status/2136797958847025351",
+    "https://x.com/teknium/status/2026760653743206502",
+    "https://hermes-agent.nousresearch.com/docs/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

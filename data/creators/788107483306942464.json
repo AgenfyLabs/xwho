@@ -1,0 +1,35 @@
+{
+  "x_user_id": "788107483306942464",
+  "handle": "c_valenzuelab",
+  "display_name": "Cristóbal Valenzuela",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Runway",
+    "视频",
+    "计算机视觉"
+  ],
+  "summary": "Runway 联合创始人，写作探讨计算机视觉和生成模型如何改变艺术家制作影像的方式。",
+  "verified_works": [
+    {
+      "title": "从视觉研究到 Runway 创作工具",
+      "description": "在署名文章中回顾 Runway 测试版的由来，解释团队怎样把视觉研究成果交给创作者使用。",
+      "url": "https://runway.com/news/building-impossible-things"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T01:48:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/788107483306942464",
+    "https://x.com/c_valenzuelab",
+    "https://x.com/c_valenzuelab/status/2136157057384333516",
+    "https://runway.com/research/introducing-runway-gen-4"
+  ],
+  "service_board": null,
+  "language": "en"
+}

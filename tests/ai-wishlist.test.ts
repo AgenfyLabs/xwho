@@ -259,6 +259,19 @@ const associations = [
   ["285428413", ["Zoo Design Studio"]],
   ["3374231", ["IrnBru"]],
   ["668863", ["Vercel Agent"]],
+  ["1365020011123773442", ["Hermes Agent"]],
+  ["884406703", ["Featherless.ai"]],
+  ["2385913832", ["Letta"]],
+  ["5483052", ["Glif"]],
+  ["2353861069", ["Make Sense"]],
+  ["557902603", ["timm"]],
+  ["834956706", ["SupportFast"]],
+  ["788107483306942464", ["Runway"]],
+  ["29239591", ["MCP Agent Mail"]],
+  ["240008974", ["ARC-AGI-3"]],
+  ["89538466", ["Spellbook"]],
+  ["91159914", ["IDOL Commons"]],
+  ["79957442", ["Lovable"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -550,6 +563,19 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Zookeeper")).toEqual(["Zoo Design Studio"]);
   expect(names("Irn Bru")).toEqual(["IrnBru"]);
   expect(names("生产排障")).toEqual(["Vercel Agent"]);
+  expect(names("智能体技能")).toEqual(["Hermes Agent"]);
+  expect(names("无服务器推理")).toEqual(["Featherless.ai"]);
+  expect(names("MemGPT")).toEqual(["Letta"]);
+  expect(names("Glif V2")).toEqual(["Glif"]);
+  expect(names("makesense.ai")).toEqual(["Make Sense"]);
+  expect(names("PyTorch Image Models")).toEqual(["timm"]);
+  expect(names("客服组件")).toEqual(["SupportFast"]);
+  expect(names("RunwayML")).toEqual(["Runway"]);
+  expect(names("文件预约")).toEqual(["MCP Agent Mail"]);
+  expect(names("ARC Prize")).toEqual(["ARC-AGI-3"]);
+  expect(names("合同批注")).toEqual(["Spellbook"]);
+  expect(names("高斯泼溅")).toEqual(["IDOL Commons"]);
+  expect(names("Lovable.dev")).toEqual(["Lovable"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

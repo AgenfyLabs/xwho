@@ -1,0 +1,35 @@
+{
+  "x_user_id": "96135022",
+  "handle": "mark_riedl",
+  "display_name": "Mark Riedl",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Interactive fiction",
+    "Game AI",
+    "NLP"
+  ],
+  "summary": "佐治亚理工学院教授，研究怎样让人工智能构建可供读者用自然语言探索的故事世界。",
+  "verified_works": [
+    {
+      "title": "为互动小说生成可探索的世界",
+      "description": "合作论文研究如何为文字游戏安排地点和物件，使读者的互动符合故事主题与日常常识。",
+      "url": "https://arxiv.org/abs/2001.10161"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-17T01:35:51+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/96135022",
+    "https://x.com/mark_riedl",
+    "https://x.com/mark_riedl/status/2122383156137332788",
+    "https://eilab.gatech.edu/mark-riedl"
+  ],
+  "service_board": null,
+  "language": "en"
+}

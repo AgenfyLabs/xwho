@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1209960539390201864",
+  "handle": "dwarkesh_sp",
+  "display_name": "Dwarkesh Patel",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Podcast",
+    "Reinforcement learning",
+    "Robotics"
+  ],
+  "summary": "主持技术长访谈，向研究者追问强化学习的适用范围和机器人从现实环境中学习的难点。",
+  "verified_works": [
+    {
+      "title": "与 Andrej Karpathy 探讨智能体学习的瓶颈",
+      "description": "在访谈中追问为什么训练智能体需要很长时间，以及模型怎样从已有输出中继续学习。",
+      "url": "https://www.dwarkesh.com/p/andrej-karpathy"
+    },
+    {
+      "title": "与 Sergey Levine 谈机器人研究的分工",
+      "description": "他向 Levine 提问，大型模型实验室是否也会主导机器人领域，以及机器人研究有哪些不同。",
+      "url": "https://x.com/dwarkesh_sp/status/2135431719062827048"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T01:46:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1209960539390201864",
+    "https://x.com/dwarkesh_sp",
+    "https://x.com/dwarkesh_sp/status/2135431719062827048"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -14,6 +14,19 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "会话记忆、技能复用、工具调用": "Session memory, skill reuse, tool calls",
+  "模型切换、推理延迟、接口兼容": "Model switching, inference latency, API compatibility",
+  "长期记忆、状态更新、跨会话检索": "Long-term memory, state updates, cross-session retrieval",
+  "创意描述、多模型选择、广告短片": "Creative briefs, model selection, short ads",
+  "图片标注、类别管理、标注导出": "Image annotation, class management, label exports",
+  "预训练权重、图像分类、特征提取": "Pretrained weights, image classification, feature extraction",
+  "文档问答、客服组件、人工复核": "Document Q&A, support widget, human review",
+  "视频生成、镜头衔接、动作控制": "Video generation, continuity between shots, motion control",
+  "智能体信箱、文件预约、协作记录": "Agent inboxes, file reservations, coordination history",
+  "交互环境、动作反馈、评测记录": "Interactive environments, action feedback, evaluation logs",
+  "合同批注、审阅规则、条款对照": "Contract redlines, review rules, clause comparison",
+  "三维预览、素材署名、授权说明": "3D previews, asset credits, license details",
+  "网页生成、移动应用、发布配置": "Web generation, mobile apps, release settings",
   "问题标签、自动修正、合并前检查": "Issue labels, automated fixes, checks before merging",
   "跨助手记忆、任务保存、软件包复用": "Memory across assistants, saved jobs, package reuse",
   "应用预览、浏览器操作、界面调试": "App preview, browser actions, interface debugging",

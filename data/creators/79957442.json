@@ -1,0 +1,36 @@
+{
+  "x_user_id": "79957442",
+  "handle": "antonosika",
+  "display_name": "Anton Osika",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Lovable",
+    "AI coding",
+    "Mobile apps"
+  ],
+  "summary": "创办 Lovable，展示怎样用自然语言开发网页应用和原生移动应用。",
+  "verified_works": [
+    {
+      "title": "用 Lovable 制作原生移动应用",
+      "description": "介绍团队为移动端增加的开发能力，以及面向 App Store 和 Google Play 的应用制作流程。",
+      "url": "https://x.com/antonosika/status/2133563301040963760"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T23:25:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/79957442",
+    "https://x.com/antonosika",
+    "https://x.com/antonosika/status/2135033967850242238",
+    "https://github.com/AntonOsika",
+    "https://lovable.dev/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

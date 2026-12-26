@@ -1,0 +1,35 @@
+{
+  "x_user_id": "15430177",
+  "handle": "johnlindquist",
+  "display_name": "John Lindquist",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Script Kit",
+    "Automation",
+    "AI coding"
+  ],
+  "summary": "开发开源桌面脚本工具 Script Kit，也分享用编程助手快速完成游戏原型的实验。",
+  "verified_works": [
+    {
+      "title": "Script Kit 桌面脚本工具",
+      "description": "用跨平台桌面应用编写并执行脚本，方便把经常重复的操作做成随时能调用的小工具。",
+      "url": "https://github.com/johnlindquist/kit"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-15T05:53:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15430177",
+    "https://x.com/johnlindquist",
+    "https://x.com/johnlindquist/status/2132594941641781413",
+    "https://www.scriptkit.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

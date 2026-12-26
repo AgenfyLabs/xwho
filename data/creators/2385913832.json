@@ -1,0 +1,42 @@
+{
+  "x_user_id": "2385913832",
+  "handle": "charlespacker",
+  "display_name": "Charles Packer",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "researcher",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Letta",
+    "MemGPT",
+    "智能体"
+  ],
+  "summary": "Letta 联合创始人兼首席执行官，从 MemGPT 研究出发，开发能在多次对话之间保留记忆的智能体。",
+  "verified_works": [
+    {
+      "title": "MemGPT 如何管理有限的上下文",
+      "description": "他与合作者借鉴操作系统的分层存储办法，在不同层级之间搬移信息，支持长对话和文档分析。",
+      "url": "https://arxiv.org/abs/2310.08560"
+    },
+    {
+      "title": "有状态智能体平台 Letta",
+      "description": "团队把记忆管理做成可供开发者调用的平台，让智能体在任务之间保留和更新信息。",
+      "url": "https://github.com/letta-ai/letta"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T05:35:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2385913832",
+    "https://x.com/charlespacker",
+    "https://x.com/charlespacker/status/2135851841812648350",
+    "https://charlespacker.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

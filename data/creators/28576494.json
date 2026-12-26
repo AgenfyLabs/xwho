@@ -1,0 +1,39 @@
+{
+  "x_user_id": "28576494",
+  "handle": "felixrieseberg",
+  "display_name": "Felix Rieseberg",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Electron",
+    "Creative coding",
+    "AI coding"
+  ],
+  "summary": "把旧电脑环境做成跨平台桌面应用，也用 AI 编程工具制作可以自由探索的家乡地图。",
+  "verified_works": [
+    {
+      "title": "在 Electron 中运行 Windows 95",
+      "description": "开源桌面项目让用户在现代 macOS、Windows 或 Linux 环境中体验早期操作系统。",
+      "url": "https://github.com/felixrieseberg/windows95"
+    },
+    {
+      "title": "把德国故乡做成开放地图",
+      "description": "展示自己用 Opus 辅助开发的个人项目，让访客自由探索以故乡为原型的虚拟世界。",
+      "url": "https://x.com/felixrieseberg/status/2135104418165211159"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T04:05:36+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/28576494",
+    "https://x.com/felixrieseberg",
+    "https://x.com/felixrieseberg/status/2135104418165211159"
+  ],
+  "service_board": null,
+  "language": "en"
+}

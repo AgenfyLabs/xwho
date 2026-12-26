@@ -1,0 +1,36 @@
+{
+  "x_user_id": "779497280651071488",
+  "handle": "WillManidis",
+  "display_name": "Will Manidis",
+  "vertical": "finance",
+  "role_tags": [
+    "founder",
+    "investor"
+  ],
+  "sub_tags": [
+    "AI infrastructure",
+    "投资",
+    "Software"
+  ],
+  "summary": "创办语言模型公司 ScienceIO，后来从投资与产业角度撰写文章，讨论 AI 支出的实际产出。",
+  "verified_works": [
+    {
+      "title": "从工具投入看 AI 的实际产出",
+      "description": "以木工工具为例，讨论怎样区分使用模型的开销与人们真正做成的工作。",
+      "url": "https://minutes.substack.com/p/tool-shaped-objects"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-29T21:15:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/779497280651071488",
+    "https://x.com/WillManidis",
+    "https://x.com/WillManidis/status/2115794572131651953",
+    "https://willmanidis.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

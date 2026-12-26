@@ -1,0 +1,36 @@
+{
+  "x_user_id": "89538466",
+  "handle": "scottastevenson",
+  "display_name": "Scott Stevenson",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Spellbook",
+    "Legal AI",
+    "Contract review"
+  ],
+  "summary": "担任 Spellbook 首席执行官，团队把合同核对、修改建议和后续管理整合进同一套 AI 工具。",
+  "verified_works": [
+    {
+      "title": "Spellbook 的合同审阅工具",
+      "description": "他负责的产品可按团队约定的审阅标准检查合同，并把建议修改直接标在相应条款上。",
+      "url": "https://www.spellbook.com/features/review"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T09:21:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/89538466",
+    "https://x.com/scottastevenson",
+    "https://x.com/scottastevenson/status/2136633459778928917",
+    "https://www.spellbook.legal/about",
+    "https://www.spellbook.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

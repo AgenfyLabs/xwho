@@ -1,0 +1,32 @@
+{
+  "x_user_id": "7103272",
+  "handle": "girlie_mac",
+  "display_name": "Tomomi I",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "JavaScript",
+    "教程",
+    "Technical illustration"
+  ],
+  "summary": "用手绘技术图解讲编程，把容易混淆的概念和代码示例画在一起。",
+  "verified_works": [
+    {
+      "title": "用手绘图拆解编程概念",
+      "description": "她把 JavaScript 数据类型、函数和数组等主题整理成一组可以配合教程阅读的图解。",
+      "url": "https://github.com/girliemac/a-picture-is-worth-a-1000-words"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-30T10:49:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/7103272",
+    "https://x.com/girlie_mac",
+    "https://x.com/girlie_mac/status/2115999519699779818"
+  ],
+  "service_board": null,
+  "language": "en"
+}

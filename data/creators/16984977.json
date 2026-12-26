@@ -1,0 +1,37 @@
+{
+  "x_user_id": "16984977",
+  "handle": "deliprao",
+  "display_name": "Delip Rao",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "founder"
+  ],
+  "sub_tags": [
+    "NLP",
+    "PyTorch",
+    "教程"
+  ],
+  "summary": "研究自然语言处理，用配套代码和数据讲解怎样通过 PyTorch 实现文本模型。",
+  "verified_works": [
+    {
+      "title": "自然语言处理教材的 PyTorch 实验",
+      "description": "他为合著的自然语言处理教材公开示例代码与数据，让读者能在本地重复书中的实验。",
+      "url": "https://github.com/delip/PyTorchNLPBook"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T12:44:03+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/16984977",
+    "https://x.com/deliprao",
+    "https://x.com/deliprao/status/2136684443289198639",
+    "https://deliprao.com/",
+    "https://github.com/delip"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,32 @@
+{
+  "x_user_id": "11855482",
+  "handle": "brad_frost",
+  "display_name": "Brad Frost",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Design systems",
+    "Atomic Design",
+    "Web design"
+  ],
+  "summary": "网页设计师和作者，用组件之间的组合关系解释怎样创建和维护设计系统。",
+  "verified_works": [
+    {
+      "title": "Atomic Design 的组件设计方法",
+      "description": "从简单的界面元素讲到完整页面，说明团队如何构建能在多个项目中复用的设计系统。",
+      "url": "https://atomicdesign.bradfrost.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T22:10:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/11855482",
+    "https://x.com/brad_frost",
+    "https://x.com/brad_frost/status/2135015047201952009"
+  ],
+  "service_board": null,
+  "language": "en"
+}
