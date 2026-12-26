@@ -1,0 +1,33 @@
+{
+  "x_user_id": "18282165",
+  "handle": "sasj_nl",
+  "display_name": "Saskia Freeke",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Processing",
+    "p5.js",
+    "Generative art"
+  ],
+  "summary": "艺术家和创意程序员，用代码持续试验几何图案与动画，也把屏幕上的图形转化为实体结构。",
+  "verified_works": [
+    {
+      "title": "Daily Art 每日生成艺术",
+      "description": "持续用 Processing 等工具改变图形的排列与运动，把每天的实验按年份汇编成视频。",
+      "url": "https://sasj.nl/portfolio/daily/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T04:40:38+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/18282165",
+    "https://x.com/sasj_nl",
+    "https://x.com/sasj_nl/status/2136562785177714812",
+    "https://sasj.nl/about/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

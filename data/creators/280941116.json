@@ -1,0 +1,38 @@
+{
+  "x_user_id": "280941116",
+  "handle": "annaridler",
+  "display_name": "Anna Ridler",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Machine learning",
+    "Datasets",
+    "Generative art"
+  ],
+  "summary": "自己拍摄和标注训练图像，将数据集和机器学习模型分别做成艺术装置，展示数据选择怎样改变生成结果。",
+  "verified_works": [
+    {
+      "title": "Myriad 郁金香图像数据集",
+      "description": "她将亲手标注的郁金香照片作为装置展出，让观众看到构建后续影像作品训练集的过程。",
+      "url": "https://annaridler.com/works/myriad-tulips"
+    },
+    {
+      "title": "Mosaic Virus 三屏影像",
+      "description": "在三块屏幕上呈现模型生成的郁金香，花瓣上的条纹随比特币价格变化，呼应历史上的郁金香投机热。",
+      "url": "https://annaridler.com/works/mosaic-2019"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T04:50:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/280941116",
+    "https://x.com/annaridler",
+    "https://x.com/annaridler/status/2135115591635886532",
+    "https://annaridler.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

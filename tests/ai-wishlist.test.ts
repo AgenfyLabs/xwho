@@ -309,6 +309,8 @@ const associations = [
   ["915264349", ["Minecraft Agent Swarm"]],
   ["268705815", ["t0ggles"]],
   ["122053508", ["Temporal"]],
+  ["14710664", ["Flighty"]],
+  ["15524875", ["Circe"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -657,6 +659,8 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("MinecraftAgentSwarm")).toEqual(["Minecraft Agent Swarm"]);
   expect(names("协作项目看板")).toEqual(["t0ggles"]);
   expect(names("智能体插件版本")).toEqual(["Temporal"]);
+  expect(names("桌面智能体切换")).toEqual(["Circe"]);
+  expect(names("航班延误预测")).toEqual(["Flighty"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

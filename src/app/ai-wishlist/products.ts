@@ -671,6 +671,10 @@ const products: (Product & { ownerId: string })[] = [
     topics: "项目看板、智能体任务、MCP 同步", aliases: "t0ggles AI 协作项目看板" },
   { name: "Temporal", icon: "temporal", category: "编程工具", ownerId: "122053508",
     topics: "智能体插件、任务恢复、版本报告", aliases: "Temporal AI Agent SDK 智能体插件版本" },
+  { name: "Flighty", icon: "flighty", category: "AI 助手", ownerId: "14710664",
+    topics: "航班延误预测、延误原因、登机口提醒", aliases: "Flighty delay prediction 航班延误预测" },
+  { name: "Circe", icon: "circe", category: "AI 助手", ownerId: "15524875",
+    topics: "桌面智能体、逐个切换模型、运行环境", aliases: "Circe Hermes Freehand 桌面智能体切换" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

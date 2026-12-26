@@ -1,0 +1,40 @@
+{
+  "x_user_id": "14710664",
+  "handle": "rjonesy",
+  "display_name": "Ryan Jones",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Flighty",
+    "Machine learning",
+    "iOS"
+  ],
+  "summary": "Flighty 创始人兼 CEO。关注航班追踪、延误预测，以及旅客在转机途中需要及时知道的变化。",
+  "verified_works": [
+    {
+      "title": "Flighty 航班追踪",
+      "description": "旅客可以查看航班状态，在登机口发生变化或航班可能延误时收到提醒。",
+      "url": "https://flighty.com/"
+    },
+    {
+      "title": "Flighty 延误预测",
+      "description": "团队用机器学习分析执飞飞机的前序航班和航空管理部门数据，估计可能的延误时长并解释原因。",
+      "url": "https://flighty.com/help/delay-predictions"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T01:34:16+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14710664",
+    "https://x.com/rjonesy",
+    "https://x.com/rjonesy/status/2135428721352012190",
+    "https://flighty.com/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

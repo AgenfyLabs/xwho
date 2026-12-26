@@ -14,6 +14,8 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "航班延误预测、延误原因、登机口提醒": "Flight delay predictions, causes, gate alerts",
+  "桌面智能体、逐个切换模型、运行环境": "Desktop agents, per-agent models, runtime selection",
   "本地模型、角色分工、共享物资": "Local models, agent roles, shared resources",
   "项目看板、智能体任务、MCP 同步": "Project boards, agent tasks, MCP sync",
   "智能体插件、任务恢复、版本报告": "Agent plugins, workflow recovery, version reporting",

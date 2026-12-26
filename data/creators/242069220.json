@@ -1,0 +1,40 @@
+{
+  "x_user_id": "242069220",
+  "handle": "NadiehBremer",
+  "display_name": "Nadieh Bremer",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Data visualization",
+    "Generative art",
+    "数据分析"
+  ],
+  "summary": "创立 Visual Cinnamon，设计数据可视化作品，记录从数据搜集和草图到成品的取舍。",
+  "verified_works": [
+    {
+      "title": "CHART 数据可视化设计",
+      "description": "她从自己的项目中提炼练习，带读者重新设计常用图表，逐步尝试更自由的数据艺术表达。",
+      "url": "https://www.visualcinnamon.com/chart/"
+    },
+    {
+      "title": "Data Sketches 创作实录",
+      "description": "与 Shirley Wu 合著，拆解两人如何围绕相同的主题找数据、画草图，最终做出风格不同的可视化作品。",
+      "url": "https://www.datasketch.es/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-02-13T00:42:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/242069220",
+    "https://x.com/NadiehBremer",
+    "https://x.com/NadiehBremer/status/2021988196062761368",
+    "https://www.visualcinnamon.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

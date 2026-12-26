@@ -1,0 +1,33 @@
+{
+  "x_user_id": "723041135413727232",
+  "handle": "generateme_blog",
+  "display_name": "GenerateMe",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Processing",
+    "Clojure",
+    "Generative art"
+  ],
+  "summary": "以 GenerateMe 为名发布生成艺术实验，编写处理高密度点阵与图像效果的绘图教程。",
+  "verified_works": [
+    {
+      "title": "用对数密度映射绘制密集点阵",
+      "description": "从 Java2D 直接绘图的效果出发，在 Processing 中逐步实现对数密度渲染，对照观察高密度区域的细节。",
+      "url": "https://generateme.wordpress.com/2018/10/24/smooth-rendering-log-density-mapping/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-02-14T05:55:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/723041135413727232",
+    "https://x.com/generateme_blog",
+    "https://x.com/generateme_blog/status/2022429355507683683",
+    "https://generateme.wordpress.com/about/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

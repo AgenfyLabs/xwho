@@ -1,0 +1,40 @@
+{
+  "x_user_id": "74691846",
+  "handle": "keithclarkcouk",
+  "display_name": "Keith Clark",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "WebGL",
+    "CSS",
+    "Web Components"
+  ],
+  "summary": "编写浏览器图形组件和开发者工具，研究怎样用 HTML 和 CSS 实现三维效果并检查兼容性。",
+  "verified_works": [
+    {
+      "title": "Shaderview 着色器组件",
+      "description": "把 WebGL 着色器封装成可以嵌入 HTML 文档的自定义元素，页面附带多种渲染示例。",
+      "url": "https://keithclark.github.io/shaderview/"
+    },
+    {
+      "title": "CSS 特性兼容性检查扩展",
+      "description": "开发者可以逐项禁用 CSS 特性，检查缺少相应支持时布局和样式如何变化。",
+      "url": "https://github.com/keithclark/css-feature-toggle-devtools-extension"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-15T05:56:51+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/74691846",
+    "https://x.com/keithclarkcouk",
+    "https://x.com/keithclarkcouk/status/2132595702169829850",
+    "https://keithclark.co.uk/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

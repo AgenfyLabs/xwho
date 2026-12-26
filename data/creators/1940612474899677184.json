@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1940612474899677184",
+  "handle": "yiwen_lin",
+  "display_name": "Yi-Wen Lin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "WebGL",
+    "Creative coding",
+    "JavaScript"
+  ],
+  "summary": "图形工程师，用 WebGL 做视觉实验，公开浏览器作品的源码并说明运行时的兼容性限制。",
+  "verified_works": [
+    {
+      "title": "Sketches 图形实验集",
+      "description": "他把自己的 WebGL 草图、源码和在线演示放在一起，读者可以对照运行结果查看实现。",
+      "url": "https://github.com/yiwenl/Sketches"
+    },
+    {
+      "title": "Alfrid 图形工具集",
+      "description": "这套 WebGL 工具为顶点位置、纹理坐标和变换矩阵约定默认名称，便于在不同草图中使用。",
+      "url": "https://github.com/yiwenl/Alfrid"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T00:37:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1940612474899677184",
+    "https://x.com/yiwen_lin",
+    "https://x.com/yiwen_lin/status/2135776754396487937",
+    "https://x.com/yiwen_lin/status/2064244013650108683"
+  ],
+  "service_board": null,
+  "language": "en"
+}

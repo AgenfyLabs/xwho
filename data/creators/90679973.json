@@ -1,0 +1,45 @@
+{
+  "x_user_id": "90679973",
+  "handle": "simjp",
+  "display_name": "JP Simard",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Swift",
+    "Mobile development",
+    "AI coding"
+  ],
+  "summary": "开发解析 Swift 源码和 YAML 文件的开源工具，并撰文讨论团队怎样借助语言模型把网页功能迁移到移动端。",
+  "verified_works": [
+    {
+      "title": "AI 时代的移动开发",
+      "description": "他用网页端的改动作为参考实现，结合已有的移动端代码，解释如何给智能体提供跨平台移植所需的上下文。",
+      "url": "https://www.jpsim.com/mobile-development-in-the-age-of-ai/"
+    },
+    {
+      "title": "SourceKitten 源码分析工具",
+      "description": "框架和命令行工具通过 SourceKit 解析 Swift 语法树，并提取 Swift 或 Objective-C 项目里的文档注释。",
+      "url": "https://github.com/jpsim/SourceKitten"
+    },
+    {
+      "title": "Yams 数据解析库",
+      "description": "提供在 Swift 项目中读取和处理 YAML 文档的接口。",
+      "url": "https://github.com/jpsim/Yams"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-04-14T22:36:20+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/90679973",
+    "https://x.com/simjp",
+    "https://x.com/simjp/status/2044062204232642918",
+    "https://github.com/jpsim"
+  ],
+  "service_board": null,
+  "language": "en"
+}
