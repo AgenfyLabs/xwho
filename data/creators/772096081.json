@@ -1,0 +1,34 @@
+{
+  "x_user_id": "772096081",
+  "handle": "heyuros",
+  "display_name": "Uros Nikolic",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "BloodQL",
+    "MCP",
+    "SQL"
+  ],
+  "summary": "开发开源数据库客户端 BloodQL，把表格浏览、关系图和智能体生成仪表盘放在同一工具里。",
+  "verified_works": [
+    {
+      "title": "BloodQL 数据库图形客户端",
+      "description": "发布演示展示如何浏览数据、查看表之间的关系，并通过描述需求让智能体生成仪表盘。",
+      "url": "https://x.com/heyuros/status/2136218581457310039"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T05:52:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/772096081",
+    "https://x.com/heyuros",
+    "https://x.com/heyuros/status/2136218581457310039"
+  ],
+  "service_board": null,
+  "language": "en"
+}

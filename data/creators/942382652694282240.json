@@ -1,0 +1,39 @@
+{
+  "x_user_id": "942382652694282240",
+  "handle": "MohakBajaj5",
+  "display_name": "Mohak Bajaj",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Jot",
+    "Markdown",
+    "AI coding"
+  ],
+  "summary": "开发本地笔记工具 Jot，并记录怎样用规格文件、计划和摘要在编程智能体之间交接工作。",
+  "verified_works": [
+    {
+      "title": "Jot 本地笔记工具",
+      "description": "演示从其他应用中选取文字，连按两次 Shift 将内容写入本地 Markdown 文件，便于编辑和供编程智能体检索。",
+      "url": "https://x.com/MohakBajaj5/status/2136087384714535158"
+    },
+    {
+      "title": "编程智能体之间的工作交接",
+      "description": "他讨论规格说明、计划文件和跨会话摘要各自承载的信息，以及交接质量对后续任务的影响。",
+      "url": "https://x.com/MohakBajaj5/status/2136581208159248675"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T05:53:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/942382652694282240",
+    "https://x.com/MohakBajaj5",
+    "https://x.com/MohakBajaj5/status/2136581208159248675"
+  ],
+  "service_board": null,
+  "language": "en"
+}

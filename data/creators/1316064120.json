@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1316064120",
+  "handle": "JainAI29",
+  "display_name": "Shashwat Jain",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "WebMCP",
+    "Speech recognition",
+    "智能体"
+  ],
+  "summary": "开发演讲练习和语音交互工具，用浏览器内的测量结果驱动反馈，也为智能体接入多语言语音服务。",
+  "verified_works": [
+    {
+      "title": "Rehearse 本地演讲练习",
+      "description": "网页在设备上测量语速、停顿和视线等表现，再通过 WebMCP 让 ChatGPT 根据测量数据提供练习建议。",
+      "url": "https://github.com/ShashwatJain29/rehearse"
+    },
+    {
+      "title": "Hermes 的 Sarvam 语音插件",
+      "description": "插件为 Hermes 接入语音识别与合成，面向印度多种语言以及印地语和英语混用的对话。",
+      "url": "https://github.com/ShashwatJain29/hermes-sarvam-voice"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-10T01:22:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1316064120",
+    "https://x.com/JainAI29",
+    "https://x.com/JainAI29/status/2108609155066130515",
+    "https://github.com/ShashwatJain29"
+  ],
+  "service_board": null,
+  "language": "en"
+}

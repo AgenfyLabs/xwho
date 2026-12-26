@@ -1,0 +1,35 @@
+{
+  "x_user_id": "960205532",
+  "handle": "itsagentic",
+  "display_name": "agentic",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "HMU",
+    "智能体",
+    "Social apps"
+  ],
+  "summary": "Intent 创始人，开发社交应用 HMU，探索智能体如何帮助人们找到附近愿意一起参加活动的人。",
+  "verified_works": [
+    {
+      "title": "HMU 线下活动助手",
+      "description": "用户描述想参加的活动，智能体根据计划向附近合适的人发出私下邀请，让双方决定是否见面。",
+      "url": "https://hmu.life/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T23:30:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/960205532",
+    "https://x.com/itsagentic",
+    "https://x.com/itsagentic/status/2136122226131046540",
+    "https://x.com/itsagentic/status/2135256870088581326"
+  ],
+  "service_board": null,
+  "language": "en"
+}

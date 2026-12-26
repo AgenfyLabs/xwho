@@ -1,0 +1,35 @@
+{
+  "x_user_id": "871750791706681345",
+  "handle": "jalaal_tweets",
+  "display_name": "$JRD!",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Claude Code",
+    "智能体",
+    "Automation"
+  ],
+  "summary": "开发开放源码的智能体技能，研究怎样将视频里的操作拆成工具能执行的步骤，以及如何发现仍需手工完成的环节。",
+  "verified_works": [
+    {
+      "title": "Video to Skill 教程转换工具",
+      "description": "从视频或逐字稿生成 SKILL.md，先评估步骤是否具体、完整，并提示依赖图形界面操作的环节。",
+      "url": "https://github.com/jalaalrd/video-to-skill"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T21:59:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/871750791706681345",
+    "https://x.com/jalaal_tweets",
+    "https://x.com/jalaal_tweets/status/2136824235272142868",
+    "https://github.com/jalaalrd"
+  ],
+  "service_board": null,
+  "language": "en"
+}

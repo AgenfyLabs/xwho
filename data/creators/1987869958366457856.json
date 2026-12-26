@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1987869958366457856",
+  "handle": "emaann28",
+  "display_name": "Emaan",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Creative coding",
+    "3D",
+    "AI coding"
+  ],
+  "summary": "用 AI 辅助编写浏览器里的三维场景，分享如何把旅途中的建筑和街景做成动态体验。",
+  "verified_works": [
+    {
+      "title": "穿过德国冬日景色的过山车",
+      "description": "作品用代码搭建沿轨道前进的视角，在浏览器中串起雪山、城堡和灯光下的集市。",
+      "url": "https://x.com/emaann28/status/2136784012488446249"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T19:19:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1987869958366457856",
+    "https://x.com/emaann28",
+    "https://x.com/emaann28/status/2136784012488446249"
+  ],
+  "service_board": null,
+  "language": "en"
+}

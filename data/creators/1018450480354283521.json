@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1018450480354283521",
+  "handle": "jainprayush9",
+  "display_name": "Prayush Jain",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "PDF",
+    "Browser tools",
+    "Web development"
+  ],
+  "summary": "开发 I Hate Tools 浏览器工具集，提供合并、压缩和拆分 PDF 等文档处理功能。",
+  "verified_works": [
+    {
+      "title": "I Hate Tools 的 PDF 合并工具",
+      "description": "用户可在浏览器内调整多个 PDF 的先后顺序，合并后下载为一份文档。",
+      "url": "https://ihate.tools/pdf/merge"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:31:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1018450480354283521",
+    "https://x.com/jainprayush9",
+    "https://x.com/jainprayush9/status/2136832370510843980",
+    "https://ihate.tools/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

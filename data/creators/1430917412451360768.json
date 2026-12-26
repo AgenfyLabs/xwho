@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1430917412451360768",
+  "handle": "itsayush__",
+  "display_name": "Ayush Gupta",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Greenwash",
+    "Codex",
+    "AI coding"
+  ],
+  "summary": "开发面向编程智能体的测试审查工具，也把个人视频剪辑流程制成可以复用的 Codex 技能。",
+  "verified_works": [
+    {
+      "title": "Greenwash 测试改动检查",
+      "description": "这个 GitHub 应用检查智能体提交的改动，标出跳过失败测试、放宽断言或直接写入预期答案的情况。",
+      "url": "https://github.com/ayushgml/greenwash-oss"
+    },
+    {
+      "title": "Rewind Director 年度短片剪辑技能",
+      "description": "他将个人素材的整理和剪辑步骤写成 Codex 技能，输出可预览的短片和可继续调整的时间线。",
+      "url": "https://github.com/ayushgml/rewind-director"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T12:46:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1430917412451360768",
+    "https://x.com/itsayush__",
+    "https://x.com/itsayush__/status/2136685043217256637",
+    "https://github.com/ayushgml",
+    "https://x.com/itsayush__/status/2136447841275154460"
+  ],
+  "service_board": null,
+  "language": "en"
+}

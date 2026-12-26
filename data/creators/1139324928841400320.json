@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1139324928841400320",
+  "handle": "ifeanyiakomas",
+  "display_name": "Ifeanyi Akomas",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Python",
+    "Flutter",
+    "Mobile development"
+  ],
+  "summary": "开发文档朗读工具和移动应用，公开 Python 文件转换项目以及 Flutter 商品展示与登录示例。",
+  "verified_works": [
+    {
+      "title": "PDF 转语音脚本",
+      "description": "用 Python 把 PDF 文档内容转换成可以收听的 MP3 文件。",
+      "url": "https://github.com/IfeanyiAkomas/PDF-to-mp3"
+    },
+    {
+      "title": "Flutter 商品列表与登录示例",
+      "description": "项目把商品列表和身份验证放进同一个移动端示例，展示购物应用的基础界面。",
+      "url": "https://github.com/IfeanyiAkomas/flutter_commerce"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:24:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1139324928841400320",
+    "https://x.com/ifeanyiakomas",
+    "https://x.com/ifeanyiakomas/status/2136830593597939904",
+    "https://github.com/IfeanyiAkomas"
+  ],
+  "service_board": null,
+  "language": "en"
+}

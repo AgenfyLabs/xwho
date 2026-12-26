@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1993565247639371781",
+  "handle": "Redfox_Bill",
+  "display_name": "Bill",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "RedFox Hub",
+    "智能体",
+    "开源"
+  ],
+  "summary": "创立 RedFox Hub，开发面向内容创作者的数据工具，并把视频转写和选题检索等操作整理成智能体技能。",
+  "verified_works": [
+    {
+      "title": "RedFox 智能体技能集",
+      "description": "团队把图像生成、文字识别和热点检索等功能做成多个编程助手可调用的技能。",
+      "url": "https://github.com/redfox-data/redfox-agent-plugins"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-18T18:03:38+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1993565247639371781",
+    "https://x.com/Redfox_Bill",
+    "https://x.com/Redfox_Bill/status/2100888470411436252",
+    "https://x.com/Redfox_Bill/status/2100417784245313913",
+    "https://redfox.hk/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

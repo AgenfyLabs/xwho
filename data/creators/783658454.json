@@ -1,0 +1,35 @@
+{
+  "x_user_id": "783658454",
+  "handle": "msohaibkhann",
+  "display_name": "Muhammad Sohaib Khan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Software architecture",
+    "AI agents",
+    "Education"
+  ],
+  "summary": "创立 SolnetInfo，参与航空考试学习平台的技术建设，也设计处理对话和业务流程的智能体系统。",
+  "verified_works": [
+    {
+      "title": "Airman’s Ground 航空学习平台",
+      "description": "作为平台技术合作方参与开发。平台为不同执照的学习者整理课程、备考路径和题库。",
+      "url": "https://www.airmansground.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T04:21:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/783658454",
+    "https://x.com/msohaibkhann",
+    "https://x.com/msohaibkhann/status/2136195492313022782",
+    "https://muhammadsohaib.si/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
