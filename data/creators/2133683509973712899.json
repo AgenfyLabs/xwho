@@ -1,0 +1,34 @@
+{
+  "x_user_id": "2133683509973712899",
+  "handle": "byjohnjoey",
+  "display_name": "John Joey",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Prototyping",
+    "Animation",
+    "AI 编程"
+  ],
+  "summary": "John Joey 公开记录独立产品试验，也测试模型能否用纯代码做出跨越不同空间尺度的连续动画。",
+  "verified_works": [
+    {
+      "title": "从星系到原子的连续镜头",
+      "description": "他要求 Opus 连续推进镜头，用程序绘制从星系到微观结构的旅程，途中不做剪切。",
+      "url": "https://x.com/byjohnjoey/status/2135159166553747950"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T21:17:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2133683509973712899",
+    "https://x.com/byjohnjoey",
+    "https://x.com/byjohnjoey/status/2136451320345219570"
+  ],
+  "service_board": null,
+  "language": "en"
+}

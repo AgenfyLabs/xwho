@@ -14,6 +14,9 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "评论跟进、消息收件箱、资料问答": "Comment follow-ups, shared inbox, answers from notes",
+  "记忆更新、技能差异、人工审核": "Memory updates, skill changes, human review",
+  "智能体凭据、访问策略、授权状态": "Agent credentials, access policies, authorization status",
   "语音命令、屏幕理解、桌面操作": "Spoken requests, screen understanding, desktop actions",
   "外部工具、账户连接、智能体调用": "External tools, account connections, agent requests",
   "商家评价、回复草稿、发布审核": "Business reviews, reply drafts, publication approval",

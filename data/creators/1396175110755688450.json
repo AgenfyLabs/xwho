@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1396175110755688450",
+  "handle": "samarthjaiswall",
+  "display_name": "SumEarth",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Animation",
+    "Model evaluation",
+    "AI 编程"
+  ],
+  "summary": "SumEarth 比较编程模型生成动画的方式，用同样的动态场景观察它们如何处理细小物件和运动。",
+  "verified_works": [
+    {
+      "title": "雪景球里的微型列车对照",
+      "description": "作者要求 Opus 和 Astra 仅用代码在雪景球中呈现小火车，展示摇动球体时各自的动画效果。",
+      "url": "https://x.com/samarthjaiswall/status/2135128867102921090"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T05:42:45+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1396175110755688450",
+    "https://x.com/samarthjaiswall",
+    "https://x.com/samarthjaiswall/status/2135128867102921090"
+  ],
+  "service_board": null,
+  "language": "en"
+}

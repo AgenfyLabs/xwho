@@ -1215,6 +1215,12 @@ const products: (Product & { ownerId: string })[] = [
     topics: "企业文档、上下文检索、内容权限", aliases: "Box Enterprise 企业文档智能检索" },
   { name: "Stately Agent", icon: "statelyagent", category: "编程工具", ownerId: "992126114",
     topics: "状态机、动作转换、智能体流程", aliases: "XState Agent 智能体状态机" },
+  { name: "HeySpring", icon: "heyspring", category: "AI 助手", ownerId: "1231267366262247425",
+    topics: "评论跟进、消息收件箱、资料问答", aliases: "Hey Spring 评论智能收件箱" },
+  { name: "Hermes Dreaming", icon: "hermesdreaming", category: "编程工具", ownerId: "1998221941300490241",
+    topics: "记忆更新、技能差异、人工审核", aliases: "HermesDreaming 记忆变更审核" },
+  { name: "Hermes Vault", icon: "hermesvault", category: "编程工具", ownerId: "1998221941300490241",
+    topics: "智能体凭据、访问策略、授权状态", aliases: "HermesVault 智能体凭据管理" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

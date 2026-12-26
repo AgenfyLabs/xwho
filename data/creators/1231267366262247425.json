@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1231267366262247425",
+  "handle": "himanshulabs",
+  "display_name": "Himanshu Agrawal",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Instagram",
+    "AI assistants",
+    "Automation"
+  ],
+  "summary": "Himanshu Agrawal 独立开发小型在线工具。他在 HeySpring 中把 Instagram 评论、消息收件箱和基于商家资料的 AI 回复接在一起。",
+  "verified_works": [
+    {
+      "title": "HeySpring 消息收件箱",
+      "description": "商家可以为特定评论设置自动回复规则，也可以给收件箱添加资料，供 AI 回答后续问题。",
+      "url": "https://getheyspring.com/"
+    },
+    {
+      "title": "从历史书切入的动画实验",
+      "description": "他以读者短暂移开视线为主题，展示一段由 Opus 生成的动画。",
+      "url": "https://x.com/himanshulabs/status/2135111035501895715"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T04:31:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1231267366262247425",
+    "https://x.com/himanshulabs",
+    "https://x.com/himanshulabs/status/2135111035501895715",
+    "https://x.com/himanshulabs/status/2131661726777053652"
+  ],
+  "service_board": null,
+  "language": "en"
+}

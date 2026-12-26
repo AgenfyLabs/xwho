@@ -1,0 +1,49 @@
+{
+  "x_user_id": "1998221941300490241",
+  "handle": "tonysimons",
+  "display_name": "Tony Simons",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "智能体",
+    "开源",
+    "Local inference"
+  ],
+  "summary": "Tony Simons 独立开发 Hermes 生态工具，为智能体的记忆变更和凭据访问设计审核流程。他也在个人电脑上测试本地模型。",
+  "verified_works": [
+    {
+      "title": "Hermes Dreaming 记忆更新审核",
+      "description": "插件将智能体建议的记忆和技能更新暂存，用户可以逐项查看差异，决定是否应用。",
+      "url": "https://github.com/asimons81/hermes-dreaming"
+    },
+    {
+      "title": "Hermes Vault 凭据管理",
+      "description": "他为编程智能体开发本地凭据管理工具，把访问策略和授权状态检查放在一起。",
+      "url": "https://github.com/asimons81/hermes-vault"
+    },
+    {
+      "title": "在 Mac mini 上离线测试 Qwen",
+      "description": "他在 Hermes 中运行本地模型，用小游戏、故事书和记忆任务检查模型处理不同工作的表现。",
+      "url": "https://x.com/tonysimons/status/2136844753119711478"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T23:21:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1998221941300490241",
+    "https://x.com/tonysimons",
+    "https://x.com/tonysimons/status/2136844753119711478",
+    "https://tonysimons.dev/",
+    "https://aiowa.dev/",
+    "https://github.com/asimons81/hermes-dreaming/commit/5ab2f30b779261589c8ca21bd1a8ad6b44c203e4",
+    "https://github.com/asimons81/hermes-vault/commit/3d468d160ea76b19dd243df873fd4561581a53a2"
+  ],
+  "service_board": null,
+  "language": "en"
+}

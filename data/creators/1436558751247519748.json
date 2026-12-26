@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1436558751247519748",
+  "handle": "localhostnomad",
+  "display_name": "Aaron",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Model evaluation",
+    "3D",
+    "AI 编程"
+  ],
+  "summary": "Aaron 独立开发软件，也用同一道三维场景任务比较编程模型，记录初次输出的效果与等待时间。",
+  "verified_works": [
+    {
+      "title": "不修改初稿的三维场景对照",
+      "description": "他给 Opus 和 Astra 相同的提示词，保留各自第一次运行的画面，展示出图速度和视觉细节之间的取舍。",
+      "url": "https://x.com/localhostnomad/status/2135124191557132393"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T05:24:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1436558751247519748",
+    "https://x.com/localhostnomad",
+    "https://x.com/localhostnomad/status/2135124191557132393"
+  ],
+  "service_board": null,
+  "language": "en"
+}

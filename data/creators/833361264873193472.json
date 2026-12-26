@@ -1,0 +1,35 @@
+{
+  "x_user_id": "833361264873193472",
+  "handle": "heyadeel",
+  "display_name": "Muhammad Adeel Nawaz",
+  "vertical": "general",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "iOS",
+    "Mobile apps",
+    "Document search"
+  ],
+  "summary": "Adeel 开发个人与家庭文档管理应用 Medfolio，围绕扫描、整理和查找检查报告改进移动端体验。",
+  "verified_works": [
+    {
+      "title": "Medfolio 报告检索应用",
+      "description": "用户可以扫描或导入报告，按家庭成员区分档案，再从搜索结果跳到原文件中匹配的文字。",
+      "url": "https://apps.apple.com/us/app/medfolio-medical-records/id6824190463"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:30:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/833361264873193472",
+    "https://x.com/heyadeel",
+    "https://x.com/heyadeel/status/2136529910801862789",
+    "https://x.com/heyadeel/status/2114227146583675251"
+  ],
+  "service_board": null,
+  "language": "en"
+}
