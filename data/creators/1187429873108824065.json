@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1187429873108824065",
+  "handle": "buraktuncdev",
+  "display_name": "Burak Tunc",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Plate",
+    "EmberFrost",
+    "iOS"
+  ],
+  "summary": "独立开发移动应用和游戏，作品包括能把手写菜谱整理成烹饪步骤的 Plate，以及围绕冬季村落重建的 EmberFrost。",
+  "verified_works": [
+    {
+      "title": "在 Plate 里把菜谱照片整理成烹饪步骤",
+      "description": "应用从手写菜谱、图片或链接整理配料和做法。烹饪时，用户可以逐步查看指引并使用内置计时器。",
+      "url": "https://apps.apple.com/tr/app/recipe-keeper-saver-plate/id6768266085"
+    },
+    {
+      "title": "在 EmberFrost 的冬季村落里守住火种",
+      "description": "玩家要在降温和风雪中维持火堆，安排村民采集资源、修复建筑并逐步扩大聚落。",
+      "url": "https://apps.apple.com/us/app/emberfrost-survival-tycoon/id6819582934"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-18T21:54:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1187429873108824065",
+    "https://x.com/buraktuncdev",
+    "https://x.com/buraktuncdev/status/2111818227366179279",
+    "https://fiosapps.com/",
+    "https://x.com/buraktuncdev/status/2110628353199747162"
+  ],
+  "service_board": null,
+  "language": "en"
+}

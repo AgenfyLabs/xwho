@@ -1,0 +1,33 @@
+{
+  "x_user_id": "826483881922723842",
+  "handle": "DevAfter5",
+  "display_name": "Paul",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "iOS",
+    "BookFinder"
+  ],
+  "summary": "在日常 IT 工作之余独自制作应用，尝试让读者在看到一本书时更快地查到书目信息。",
+  "verified_works": [
+    {
+      "title": "用 BookFinder 扫描条码或输入书名查书",
+      "description": "读者可以用相机扫描一本书的 ISBN 条码，手边没有实物时也能按书名或作者搜索。",
+      "url": "https://gallery.easysimplesmart.com/app/bookfinder"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T03:27:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/826483881922723842",
+    "https://x.com/DevAfter5",
+    "https://x.com/DevAfter5/status/2136544375932928311",
+    "https://x.com/DevAfter5/status/2134725965452554472",
+    "https://x.com/DevAfter5/status/2134725967264575789"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1349492944378728451",
+  "handle": "novotnycodes",
+  "display_name": "Alex Novotny",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Pydantic AI",
+    "Raspberry Pi",
+    "VectorAI DB"
+  ],
+  "summary": "在 Actian 从事开发者工作，撰写关于智能体如何保存、检索和更新跨会话记忆的技术教程。",
+  "verified_works": [
+    {
+      "title": "为 Pydantic AI 智能体加入跨会话记忆",
+      "description": "他把回答问题和提取新事实分成两个步骤，让记录模块只处理这次用户明确提供的信息，避免模型把旧记忆反复记入。",
+      "url": "https://www.actian.com/blog/developer/add-persistent-memory-to-a-pydantic-ai-agent-with-vectorai-db/"
+    },
+    {
+      "title": "在树莓派上搭建可以保留记忆的本地助手",
+      "description": "教程将 Ollama 与向量数据库接在一起，展示助手重启后如何找回记录，并分别观察检索和模型生成的耗时。",
+      "url": "https://www.actian.com/blog/developer/build-a-local-ai-agent-on-a-raspberry-pi-5-with-vectorai-db/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-04T09:49:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1349492944378728451",
+    "https://x.com/novotnycodes",
+    "https://x.com/novotnycodes/status/2128668074060685530"
+  ],
+  "service_board": null,
+  "language": "en"
+}

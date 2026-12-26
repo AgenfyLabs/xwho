@@ -1,0 +1,35 @@
+{
+  "x_user_id": "881456191896932352",
+  "handle": "SerotinyBuilds",
+  "display_name": "C. Roberts",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "AI",
+    "Video",
+    "Photography"
+  ],
+  "summary": "独立制作旅行照片日记应用，记录怎样把早年的手机照片变成带有镜头运动的短片。",
+  "verified_works": [
+    {
+      "title": "从河口湖的手机旧照模拟升空镜头",
+      "description": "他对比风景和人物照片生成的镜头，解释旧调色预设为何让富士山的雪顶和天空难以区分，以及如何在生成前检查照片。",
+      "url": "https://x.com/SerotinyBuilds/status/2108225909475987617"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-11T04:55:38+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/881456191896932352",
+    "https://x.com/SerotinyBuilds",
+    "https://x.com/SerotinyBuilds/status/2131130743023894638"
+  ],
+  "service_board": null,
+  "language": "en"
+}

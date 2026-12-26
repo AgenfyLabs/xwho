@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1463916166557184004",
+  "handle": "uriel_builds",
+  "display_name": "Uriel Bitton",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Buildside",
+    "SaaS"
+  ],
+  "summary": "独立创办 Buildside，为软件产品创始人制作验证想法、收集反馈和安排开发次序的工具。",
+  "verified_works": [
+    {
+      "title": "用 Buildside 的案例练习判断反馈优先级",
+      "description": "页面以虚构的日程产品为例，把已知事实、待验证的假设和可能改变决策的新证据分开，说明不同建议应当怎样跟进。",
+      "url": "https://www.buildside.app/solutions/prioritize-product-feedback"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T23:35:46+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1463916166557184004",
+    "https://x.com/uriel_builds",
+    "https://x.com/uriel_builds/status/2136486064541905355",
+    "https://buildside.app/",
+    "https://x.com/uriel_builds/status/2086077467278688748"
+  ],
+  "service_board": null,
+  "language": "en"
+}

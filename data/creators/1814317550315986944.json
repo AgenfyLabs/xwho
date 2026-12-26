@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1814317550315986944",
+  "handle": "gen2builds",
+  "display_name": "Ayhan Selek",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "StepKit",
+    "iOS",
+    "3D"
+  ],
+  "summary": "独立开发移动应用，制作 StepKit 记录步行路线，并用三维地图重现散步时经过的地方。",
+  "verified_works": [
+    {
+      "title": "用 StepKit 记录散步并回放路线",
+      "description": "用户可以用 iPhone 记录一次步行，在地图上回看路线，也可以按日、周或月整理步数卡片。",
+      "url": "https://apps.apple.com/tr/app/pedometer-stepkit/id6810707956"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-06T19:07:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1814317550315986944",
+    "https://x.com/gen2builds",
+    "https://x.com/gen2builds/status/2107427474929852468",
+    "https://gen2apps.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

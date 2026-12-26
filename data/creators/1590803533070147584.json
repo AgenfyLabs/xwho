@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1590803533070147584",
+  "handle": "SledgeDev",
+  "display_name": "Barrett",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Wanderskip",
+    "MCP",
+    "iOS"
+  ],
+  "summary": "开发 Wanderskip，让读者给自己使用的 AI 助手设定阅读主题，依据反馈调整下一次推荐。",
+  "verified_works": [
+    {
+      "title": "用 Wanderskip 设定阅读主题和调整推荐",
+      "description": "读者选定想持续了解的主题，助手按计划寻找资料。每条结果有推荐理由，读者可以收藏、评分或写下意见。",
+      "url": "https://wanderskip.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T03:17:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1590803533070147584",
+    "https://x.com/SledgeDev",
+    "https://x.com/SledgeDev/status/2133642866031464482"
+  ],
+  "service_board": null,
+  "language": "en"
+}
