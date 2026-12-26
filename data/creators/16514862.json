@@ -1,0 +1,33 @@
+{
+  "x_user_id": "16514862",
+  "handle": "KrisRChase",
+  "display_name": "Kris Chase",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "软件工程",
+    "Code review"
+  ],
+  "summary": "独立开发者，从交付周期、代码审查和上线后的故障观察 AI 编程对开发工作的影响。",
+  "verified_works": [
+    {
+      "title": "如何衡量 AI 编程对交付的影响",
+      "description": "拆开开发、自动化检查与等待审查的时间，再结合审查轮次和缺陷记录判断改动的质量。",
+      "url": "https://x.com/KrisRChase/status/2133632766231134585"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T02:37:47+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/16514862",
+    "https://x.com/KrisRChase",
+    "https://x.com/KrisRChase/status/2133632766231134585"
+  ],
+  "service_board": null,
+  "language": "en"
+}

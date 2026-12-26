@@ -1,0 +1,34 @@
+{
+  "x_user_id": "728271399379292160",
+  "handle": "nikhilmudholkar",
+  "display_name": "Nikhil Mudholkar",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Claude",
+    "计算机视觉",
+    "视频"
+  ],
+  "summary": "bryo 联合创始人兼 CTO，分享如何用编程助手从长时间海面录像中找到鲸鱼出水的瞬间。",
+  "verified_works": [
+    {
+      "title": "海面录像中的观鲸片段筛选",
+      "description": "他用 Claude 抽帧、查找音量变化、测试背鳍检测，再裁出地平线附近的画面检查候选片段。",
+      "url": "https://x.com/nikhilmudholkar/status/2130688657426166204"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-09T23:38:56+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/728271399379292160",
+    "https://x.com/nikhilmudholkar",
+    "https://x.com/nikhilmudholkar/status/2130688657426166204"
+  ],
+  "service_board": null,
+  "language": "en"
+}

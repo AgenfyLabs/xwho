@@ -373,6 +373,18 @@ const associations = [
   ["1417911033696505860", ["Podsqueeze", "Audio Enhancer", "Flarecut"]],
   ["1382736418930237441", ["Ottune", "PixelErase"]],
   ["1730972369253212160", ["gitmuse"]],
+  ["2010471638924722176", ["Dot for macOS", "Gistsmith", "Cognitive Codebase Matrix"]],
+  ["95311965", ["Capitaale"]],
+  ["1384930157136318465", ["Magnetic", "QuizPrep"]],
+  ["1908568694810087424", ["Besidka"]],
+  ["1991453673386573824", ["MarketHQ"]],
+  ["14007802", ["GoShipped", "Quothly"]],
+  ["2081775833056972801", ["Übungszeit"]],
+  ["16684495", ["Skillsight"]],
+  ["456421115", ["pi-fusion", "Buddy ESP32 Signal"]],
+  ["54013365", ["O2OBOTS"]],
+  ["1729907218487611392", ["Steward", "Fainance"]],
+  ["1305912725537783808", ["Notiky"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -792,6 +804,24 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Ottune GEO")).toEqual(["Ottune"]);
   expect(names("Pixel Erase")).toEqual(["PixelErase"]);
   expect(names("Git Muse")).toEqual(["gitmuse"]);
+  expect(names("Senol Dot")).toEqual(["Dot for macOS"]);
+  expect(names("Gist Smith")).toEqual(["Gistsmith"]);
+  expect(names("代码结构图")).toEqual(["Cognitive Codebase Matrix"]);
+  expect(names("塞尔维亚发票")).toEqual(["Capitaale"]);
+  expect(names("Magnetic Speech")).toEqual(["Magnetic"]);
+  expect(names("Quiz Prep")).toEqual(["QuizPrep"]);
+  expect(names("Besidka Chat")).toEqual(["Besidka"]);
+  expect(names("Market HQ")).toEqual(["MarketHQ"]);
+  expect(names("Go Shipped")).toEqual(["GoShipped"]);
+  expect(names("语录检索")).toEqual(["Quothly"]);
+  expect(names("Uebungszeit")).toEqual(["Übungszeit"]);
+  expect(names("Skill Sight")).toEqual(["Skillsight"]);
+  expect(names("Pi Fusion")).toEqual(["pi-fusion"]);
+  expect(names("tjansn Buddy")).toEqual(["Buddy ESP32 Signal"]);
+  expect(names("O2O Bots")).toEqual(["O2OBOTS"]);
+  expect(names("邮件任务原型")).toEqual(["Steward"]);
+  expect(names("F-AI-nance")).toEqual(["Fainance"]);
+  expect(names("Notiky MCP")).toEqual(["Notiky"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

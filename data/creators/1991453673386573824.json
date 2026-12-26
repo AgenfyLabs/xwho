@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1991453673386573824",
+  "handle": "manoj_surya_",
+  "display_name": "Manoj Surya",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "MarketHQ",
+    "GEO",
+    "AI search"
+  ],
+  "summary": "创办 MarketHQ，帮助团队追踪 AI 搜索何时提到品牌、引用哪些网页以及推荐了哪些竞品。",
+  "verified_works": [
+    {
+      "title": "MarketHQ 品牌可见性报告",
+      "description": "把不同模型的回答与引用来源放在一起，便于团队检查哪些品牌信息进入了回答。",
+      "url": "https://markethq.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:45:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1991453673386573824",
+    "https://x.com/manoj_surya_",
+    "https://x.com/manoj_surya_/status/2136835780672885038"
+  ],
+  "service_board": null,
+  "language": "en"
+}

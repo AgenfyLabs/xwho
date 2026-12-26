@@ -1,0 +1,40 @@
+{
+  "x_user_id": "2081775833056972801",
+  "handle": "rishabhnasa",
+  "display_name": "Rishabh Nasa",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Übungszeit",
+    "Post for Site",
+    "UX"
+  ],
+  "summary": "从首次使用者的角度研究界面设计，开发德语练习平台 Übungszeit 和网页文案工具 Post for Site。",
+  "verified_works": [
+    {
+      "title": "Übungszeit 德语练习平台",
+      "description": "正在开发的德语练习平台中，AI 导师 Helfen 会检查学习者自己写出的德语句子并指出语法问题。",
+      "url": "https://rishabhnasa.com/work/ubungszeit/"
+    },
+    {
+      "title": "Post for Site 发布文案工具",
+      "description": "读取用户指定的网页，再结合目标读者与语气要求，为 X 和 LinkedIn 起草不同版本的帖子。",
+      "url": "https://rishabhnasa.com/work/post-for-site/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T00:00:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2081775833056972801",
+    "https://x.com/rishabhnasa",
+    "https://x.com/rishabhnasa/status/2136854561503756769",
+    "https://rishabhnasa.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "456421115",
+  "handle": "thomasjansn",
+  "display_name": "Tom Jansen",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "pi-fusion",
+    "Buddy",
+    "ESP32"
+  ],
+  "summary": "开发 pi-fusion 多模型研究扩展，也用 ESP32 屏幕展示编程智能体的工作状态。",
+  "verified_works": [
+    {
+      "title": "pi-fusion 多模型研究扩展",
+      "description": "让多个智能体独立回答同一问题，经评审模型比较后，再由另一个模型综合成文。",
+      "url": "https://github.com/tjansn/pi-fusion"
+    },
+    {
+      "title": "Buddy 智能体状态屏",
+      "description": "通过 USB 或蓝牙把脚本与智能体的状态传到小屏幕，提示任务是否完成或在等待确认。",
+      "url": "https://github.com/tjansn/Buddy"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T20:50:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/456421115",
+    "https://x.com/thomasjansn",
+    "https://x.com/thomasjansn/status/2133545271715918232",
+    "https://tjansn.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

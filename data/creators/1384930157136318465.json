@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1384930157136318465",
+  "handle": "jack_mitchell01",
+  "display_name": "Jack Mitchell",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Magnetic",
+    "QuizPrep",
+    "iOS"
+  ],
+  "summary": "制作口语练习应用 Magnetic 和备考工具 QuizPrep，公开分享应用开发与首次销售过程。",
+  "verified_works": [
+    {
+      "title": "Magnetic 口语练习应用",
+      "description": "用户录下发言后可以查看对语速和表达方式的反馈，按练习进度调整后续训练。",
+      "url": "https://apps.apple.com/app/id6761497459"
+    },
+    {
+      "title": "QuizPrep 备考练习",
+      "description": "先用短测找出需要加强的考点，再针对答错的题目生成同类练习并解释选项。",
+      "url": "https://www.quizprep.co/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-06-07T03:11:24+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1384930157136318465",
+    "https://x.com/jack_mitchell01",
+    "https://x.com/jack_mitchell01/status/2063337983382577315",
+    "https://jackmitchell.space/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

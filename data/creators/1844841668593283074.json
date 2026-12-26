@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1844841668593283074",
+  "handle": "marcan_nico",
+  "display_name": "Nicolas Marcantonio",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Autonoma",
+    "LLM",
+    "Documentation"
+  ],
+  "summary": "曾参与创办 Autonoma，撰文探讨如何用语言模型帮助工程师理解旧项目的整体结构。",
+  "verified_works": [
+    {
+      "title": "从局部代码注释到系统文档",
+      "description": "从接手旧代码的经历出发，分析逐个解释函数为什么仍难以呈现整个系统的设计。",
+      "url": "https://nico-autonoma.medium.com/technical-documentation-in-the-gen-ai-era-5bf8fce50e01"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T07:29:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1844841668593283074",
+    "https://x.com/marcan_nico",
+    "https://x.com/marcan_nico/status/2134068546279703014",
+    "https://nico-autonoma.medium.com/my-journey-from-software-engineer-to-ai-engineer-6d07ffcadd22"
+  ],
+  "service_board": null,
+  "language": "en"
+}

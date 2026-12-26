@@ -1,0 +1,45 @@
+{
+  "x_user_id": "2010471638924722176",
+  "handle": "senoldoganx",
+  "display_name": "Senol Dogan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Dot",
+    "Gistsmith",
+    "macOS"
+  ],
+  "summary": "开发 Mac 智能体 Dot 和会议笔记应用 Gistsmith，也研究如何为编程助手维护代码结构图。",
+  "verified_works": [
+    {
+      "title": "Dot 桌面智能体",
+      "description": "用户用自然语言说明目标，Dot 在 Mac 的应用、文件和浏览器中执行操作，保留各步记录。",
+      "url": "https://github.com/senoldogan-labs/Dot"
+    },
+    {
+      "title": "Gistsmith 会议笔记",
+      "description": "通过设备采集会议声音，生成笔记、实时翻译和个人待办，无需把机器人加入通话。",
+      "url": "https://gistsmith.com/"
+    },
+    {
+      "title": "CCM 代码结构图",
+      "description": "使用 tree-sitter 解析项目，为编程助手维护随文件编辑更新的代码关系图。",
+      "url": "https://github.com/senoldogann/LLM-Context-Manager"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T07:11:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2010471638924722176",
+    "https://x.com/senoldoganx",
+    "https://x.com/senoldoganx/status/2135513610642153898",
+    "https://gistsmith.com/press"
+  ],
+  "service_board": null,
+  "language": "en"
+}

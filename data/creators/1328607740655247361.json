@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1328607740655247361",
+  "handle": "ianujvarshney",
+  "display_name": "Anuj Varshney",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "ClearCut.ai",
+    "Next.js",
+    "React"
+  ],
+  "summary": "开发 ClearCut.ai 的前端原型，设计拖放图片后对照查看处理效果的交互。",
+  "verified_works": [
+    {
+      "title": "ClearCut.ai 图片对比原型",
+      "description": "用 Next.js 实现本地图片预览和对比滑块，界面用计时器模拟去背景的等待过程。",
+      "url": "https://github.com/ianujvarshney/ClearCut.ai"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T19:22:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1328607740655247361",
+    "https://x.com/ianujvarshney",
+    "https://x.com/ianujvarshney/status/2136784735254843722",
+    "https://github.com/ianujvarshney",
+    "https://github.com/ianujvarshney/ClearCut.ai/blob/main/components/sections/uploader-studio.tsx"
+  ],
+  "service_board": null,
+  "language": "en"
+}

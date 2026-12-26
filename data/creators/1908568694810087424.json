@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1908568694810087424",
+  "handle": "serhiichernenko",
+  "display_name": "Serhii Chernenko",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Besidka",
+    "Nuxt",
+    "Cloudflare Workers"
+  ],
+  "summary": "独立开发开源对话应用 Besidka，用 Nuxt 和 Cloudflare Workers 连接多家模型服务。",
+  "verified_works": [
+    {
+      "title": "Besidka 多模型对话应用",
+      "description": "用户通过自有的模型服务账号切换对话模型，在桌面和手机上查看每条消息的费用。",
+      "url": "https://github.com/besidka/besidka"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-20T02:59:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1908568694810087424",
+    "https://x.com/serhiichernenko",
+    "https://x.com/serhiichernenko/status/2112257295564566895",
+    "https://besidka.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
