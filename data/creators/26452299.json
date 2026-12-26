@@ -1,0 +1,33 @@
+{
+  "x_user_id": "26452299",
+  "handle": "cmuratori",
+  "display_name": "Casey Muratori",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Performance",
+    "Computer architecture",
+    "教程"
+  ],
+  "summary": "Casey Muratori 在 Computer, Enhance! 开设编程课程，通过指令和硬件实验解释程序为什么有快有慢。",
+  "verified_works": [
+    {
+      "title": "面向性能的编程课程",
+      "description": "这套连载从短程序的运行差异出发，讲解处理器指令解码、并行计算和性能测量。",
+      "url": "https://www.computerenhance.com/p/table-of-contents"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T01:00:03+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/26452299",
+    "https://x.com/cmuratori",
+    "https://x.com/cmuratori/status/2133608170421682209",
+    "https://x.com/cmuratori/status/1619071026595500032"
+  ],
+  "service_board": null,
+  "language": "en"
+}

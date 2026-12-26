@@ -1,0 +1,40 @@
+{
+  "x_user_id": "291797158",
+  "handle": "ThePrimeagen",
+  "display_name": "ThePrimeagen",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Vim",
+    "Neovim",
+    "开源"
+  ],
+  "summary": "ThePrimeagen 开发编辑器插件，把常用文件切换做成快捷操作，也通过小游戏帮助用户练习 Vim 移动命令。",
+  "verified_works": [
+    {
+      "title": "Harpoon 文件导航插件",
+      "description": "用户把常用文件加入列表后，可以用少量按键在它们之间来回切换。",
+      "url": "https://github.com/ThePrimeagen/harpoon/tree/harpoon2"
+    },
+    {
+      "title": "Vim Be Good 移动练习",
+      "description": "这款插件用小游戏安排光标移动练习，帮助使用者熟悉相对行号等操作。",
+      "url": "https://github.com/ThePrimeagen/vim-be-good"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T21:33:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/291797158",
+    "https://x.com/ThePrimeagen",
+    "https://x.com/ThePrimeagen/status/2136455311959462388",
+    "https://github.com/ThePrimeagen"
+  ],
+  "service_board": null,
+  "language": "en"
+}

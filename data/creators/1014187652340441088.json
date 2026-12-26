@@ -1,0 +1,46 @@
+{
+  "x_user_id": "1014187652340441088",
+  "handle": "teej_dv",
+  "display_name": "TJ DeVries",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Neovim",
+    "Lua",
+    "开源"
+  ],
+  "summary": "Neovim 核心团队成员 TJ DeVries 参与编辑器和插件开发，也维护帮助用户理解配置过程的示例。",
+  "verified_works": [
+    {
+      "title": "把 Neovim 健康检查迁移到 Lua",
+      "description": "这次提交将编辑器的健康检查逻辑迁移到 Lua，可以对照源码查看实现前后的差异。",
+      "url": "https://github.com/neovim/neovim/commit/307efe4906de9f0b7d8611ea36bddb85493c1447"
+    },
+    {
+      "title": "kickstart.nvim 入门配置",
+      "description": "这份可修改的配置帮助新用户搭起 Neovim 环境。DeVries 参与整理了配置和文档。",
+      "url": "https://github.com/nvim-lua/kickstart.nvim"
+    },
+    {
+      "title": "修复 Telescope 插件测试框架",
+      "description": "他修复了 Neovim 搜索插件 Telescope 的测试框架，恢复插件测试运行。",
+      "url": "https://github.com/nvim-telescope/telescope.nvim/commit/4725867ec66b9a0f5e5ad95a1fd94c2f97fa2d2c"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T01:37:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1014187652340441088",
+    "https://x.com/teej_dv",
+    "https://x.com/teej_dv/status/2136516634051559917",
+    "https://github.com/tjdevries",
+    "https://github.com/nvim-lua/kickstart.nvim/commit/e79572c9e6978787af2bca164a85ab6821caeb7b"
+  ],
+  "service_board": null,
+  "language": "en"
+}

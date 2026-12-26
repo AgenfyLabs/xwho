@@ -525,6 +525,10 @@ const associations = [
   ["2015234942213783552", ["Miso One"]],
   ["706960089257787392", ["Ciridae"]],
   ["481229497", ["FormNX"]],
+  ["1459168397523140614", ["Freefall", "Looot"]],
+  ["1175747039390588928", ["EchoTrust AI"]],
+  ["914061", ["Box AI"]],
+  ["992126114", ["Stately Agent"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -1128,6 +1132,11 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Miso Labs")).toEqual(["Miso One"]);
   expect(names("Ciridae Business")).toEqual(["Ciridae"]);
   expect(names("FormNX AI")).toEqual(["FormNX"]);
+  expect(names("Freefall Desktop")).toEqual(["Freefall"]);
+  expect(names("Looot AI")).toEqual(["Looot"]);
+  expect(names("Echo Trust")).toEqual(["EchoTrust AI"]);
+  expect(names("Box Enterprise")).toEqual(["Box AI"]);
+  expect(names("XState Agent")).toEqual(["Stately Agent"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

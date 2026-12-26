@@ -1,0 +1,45 @@
+{
+  "x_user_id": "1459168397523140614",
+  "handle": "WalidBou07",
+  "display_name": "Walid Boulanouar",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "智能体",
+    "开源",
+    "Voice AI"
+  ],
+  "summary": "Walid Boulanouar 开发桌面智能体 Freefall，并参与制作 Looot，让智能体能连接日常使用的工具和账号。",
+  "verified_works": [
+    {
+      "title": "Freefall 语音桌面智能体",
+      "description": "用户说出操作要求，Freefall 结合当前屏幕内容执行桌面任务，并可切换使用的模型。",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "title": "Looot 智能体工具连接",
+      "description": "开发者通过一个连接为智能体接入所需的外部应用和账户。",
+      "url": "https://looot.ai/"
+    },
+    {
+      "title": "从房屋截图生成三维场景",
+      "description": "他给模型提供房屋截图，记录它如何用 Blender 重建房间并渲染成一段三维视频。",
+      "url": "https://x.com/WalidBou07/status/2120098817949212898"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-15T08:39:22+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1459168397523140614",
+    "https://x.com/WalidBou07",
+    "https://x.com/WalidBou07/status/2132636600739778992",
+    "https://github.com/walidboulanouar"
+  ],
+  "service_board": null,
+  "language": "en"
+}

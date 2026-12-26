@@ -1,0 +1,38 @@
+{
+  "x_user_id": "111217362",
+  "handle": "bdougieYO",
+  "display_name": "Brian Douglas",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "开源",
+    "GitHub Actions",
+    "教程"
+  ],
+  "summary": "Brian Douglas 撰写开源协作教程，也是 Open Source Ready 的主持人。他从维护者的日常工作出发介绍任务分类与自动化。",
+  "verified_works": [
+    {
+      "title": "Brian Douglas 的 GitHub 协作技巧",
+      "description": "他用实际协作流程说明怎样整理问题、复用常见回复，并帮助首次贡献者参与项目。",
+      "url": "https://github.blog/developer-skills/github/github-protips-tips-tricks-hacks-and-secrets-from-brian-douglas/"
+    },
+    {
+      "title": "开源维护者的 GitHub Actions 用法",
+      "description": "他从开源项目中挑选工作流实例，介绍如何自动处理重复的维护步骤。",
+      "url": "https://github.blog/enterprise-software/automation/github-actions-from-open-source-maintainers/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T06:11:30+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/111217362",
+    "https://x.com/bdougieYO",
+    "https://x.com/bdougieYO/status/2135860879979872474",
+    "https://github.com/bdougie"
+  ],
+  "service_board": null,
+  "language": "en"
+}

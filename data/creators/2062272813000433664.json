@@ -1,0 +1,37 @@
+{
+  "x_user_id": "2062272813000433664",
+  "handle": "maxt3chno",
+  "display_name": "Max",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Game prototypes",
+    "Model evaluation",
+    "3D"
+  ],
+  "summary": "Max 通过游戏画面和模拟器原型测试编程模型，比较不同提示策略对同一场景的影响。",
+  "verified_works": [
+    {
+      "title": "同一赛道的画面改进对照",
+      "description": "他让 Astra 修改同一款游戏，分别使用另一款模型和 Astra 自己给出的建议，对照两组画面。",
+      "url": "https://x.com/maxt3chno/status/2136824768326209884"
+    },
+    {
+      "title": "桥梁模拟器生成测试",
+      "description": "他让编程模型独立完成桥梁模拟器，再用演示录像记录生成的场景和运行结果。",
+      "url": "https://x.com/maxt3chno/status/2136583867670958498"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:01:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2062272813000433664",
+    "https://x.com/maxt3chno",
+    "https://x.com/maxt3chno/status/2136824768326209884"
+  ],
+  "service_board": null,
+  "language": "en"
+}

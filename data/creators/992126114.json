@@ -1,0 +1,48 @@
+{
+  "x_user_id": "992126114",
+  "handle": "DavidKPiano",
+  "display_name": "David Khourshid",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "State machines",
+    "TypeScript",
+    "开源"
+  ],
+  "summary": "Stately 创始人 David Khourshid 开发 XState 及配套工具，帮助团队把应用行为写成状态机、绘成图表并测试交互。",
+  "verified_works": [
+    {
+      "title": "XState 状态管理库",
+      "description": "开发者用状态机和事件描述 JavaScript 应用的运行逻辑。Khourshid 还为测试适配器加入了声明式事件处理。",
+      "url": "https://github.com/statelyai/xstate"
+    },
+    {
+      "title": "Stately Agent 智能体库",
+      "description": "该项目把语言模型与 XState 结合，用状态机描述智能体可执行的动作和转换。",
+      "url": "https://github.com/statelyai/agent"
+    },
+    {
+      "title": "快速创建 Stately 状态图",
+      "description": "他介绍通过简短网址直接打开状态图编辑器的方法。",
+      "url": "https://x.com/DavidKPiano/status/1652038443105394694"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T00:38:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/992126114",
+    "https://x.com/DavidKPiano",
+    "https://x.com/DavidKPiano/status/2135414594336403780",
+    "https://github.com/davidkpiano",
+    "https://github.com/statelyai/xstate/commit/b6b55c40df249661d4e6690fc999c945ff2bc32a",
+    "https://stately.ai/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

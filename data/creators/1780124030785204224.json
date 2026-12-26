@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1780124030785204224",
+  "handle": "aimikoda",
+  "display_name": "Kōda",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "视频",
+    "Animation",
+    "Prompt engineering"
+  ],
+  "summary": "Kōda 制作视频生成示例，把角色参考、色彩和材质变化写进分镜要求，并公开成片供对照。",
+  "verified_works": [
+    {
+      "title": "HappyWan 弹性材质变形实验",
+      "description": "示例从角色的配色出发，用一团有弹性的材质表现形态变化，原帖附完整提示和视频。",
+      "url": "https://x.com/aimikoda/status/2136820658948440190"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T21:45:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1780124030785204224",
+    "https://x.com/aimikoda",
+    "https://x.com/aimikoda/status/2136820658948440190"
+  ],
+  "service_board": null,
+  "language": "en"
+}

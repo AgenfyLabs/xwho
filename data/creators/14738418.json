@@ -1,0 +1,38 @@
+{
+  "x_user_id": "14738418",
+  "handle": "AlSweigart",
+  "display_name": "Al Sweigart",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Python",
+    "Automation",
+    "教程"
+  ],
+  "summary": "Al Sweigart 编写面向初学者的 Python 教材，也把生活中的小问题转化成可运行的编程实验。",
+  "verified_works": [
+    {
+      "title": "用 Python 自动处理日常事务",
+      "description": "从基础语法讲到批量整理文件、处理表格和提取文档文字，用日常任务说明程序能怎样节省重复劳动。",
+      "url": "https://automatetheboringstuff.com/"
+    },
+    {
+      "title": "用 Python 重现连续相同的骰子点数",
+      "description": "他用掷骰子的小程序演示如何通过固定随机种子重现一组罕见的结果。",
+      "url": "https://inventwithpython.com/blog/pythons-unluckiest-seed.html"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T22:05:05+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14738418",
+    "https://x.com/AlSweigart",
+    "https://x.com/AlSweigart/status/2135738467204190290",
+    "https://x.com/AlSweigart/status/2133963397654057460"
+  ],
+  "service_board": null,
+  "language": "en"
+}

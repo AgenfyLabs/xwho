@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1553153312802758657",
+  "handle": "jkeatn",
+  "display_name": "Jake Eaton",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Generative art",
+    "Python",
+    "Model evaluation"
+  ],
+  "summary": "Jake Eaton 用代码绘画测试生成模型，观察逐笔绘制的图像怎样接近照片，也讨论这种过程与扩散成像的差别。",
+  "verified_works": [
+    {
+      "title": "用模拟笔触接近摄影效果",
+      "description": "Eaton 要求 Fable 绘制一幅尽可能接近照片的画，公开了通过模拟笔触得到的结果。",
+      "url": "https://x.com/jkeatn/status/2119874018706874601"
+    },
+    {
+      "title": "代码绘画与扩散成像的差异",
+      "description": "他从 Python 绘画和扩散图像如何显示在屏幕上谈起，讨论生成过程本身的吸引力。",
+      "url": "https://x.com/jkeatn/status/2135108419178934433"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T04:56:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1553153312802758657",
+    "https://x.com/jkeatn",
+    "https://x.com/jkeatn/status/2136204476516335999",
+    "https://x.com/jkeatn/status/2135108419178934433"
+  ],
+  "service_board": null,
+  "language": "en"
+}

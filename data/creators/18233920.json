@@ -1,0 +1,39 @@
+{
+  "x_user_id": "18233920",
+  "handle": "ryolu_",
+  "display_name": "Ryo Lu",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Product design",
+    "AI 编程",
+    "Web graphics"
+  ],
+  "summary": "Ryo Lu 曾参与 Cursor 的产品设计，也用编程模型把自己为日月潭制作的屏保扩展成多人可探索的浏览器场景。",
+  "verified_works": [
+    {
+      "title": "Cursor Compile 产品设计演讲",
+      "description": "Lu 在演讲中讨论了 AI 工具怎样改变产品制作过程，以及哪些设计原则仍然适用。",
+      "url": "https://x.com/ryolu_/status/2069218497272717661"
+    },
+    {
+      "title": "从日月潭屏保到多人互动世界",
+      "description": "他给原来的屏保加入可驾驶的车辆、船只和实时天气，让玩家可以独自或结伴游览。",
+      "url": "https://x.com/ryolu_/status/2134499713105920390"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T12:02:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/18233920",
+    "https://x.com/ryolu_",
+    "https://x.com/ryolu_/status/2134499713105920390",
+    "https://x.com/ryolu_/status/2069218497272717661",
+    "https://lake.ryo.lu/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
