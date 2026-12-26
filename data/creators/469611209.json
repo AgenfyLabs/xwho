@@ -1,0 +1,40 @@
+{
+  "x_user_id": "469611209",
+  "handle": "alexjoverm",
+  "display_name": "Alex Jover Morales",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Vue",
+    "VueDose",
+    "Web performance"
+  ],
+  "summary": "VueDose 创办人和 Vue 组件作者，开发运行时模板渲染与按需加载图片的工具。",
+  "verified_works": [
+    {
+      "title": "v-runtime-template 运行时模板组件",
+      "description": "让 Vue 应用在运行时接收并渲染包含 Vue 语法的模板字符串。",
+      "url": "https://github.com/alexjoverm/v-runtime-template"
+    },
+    {
+      "title": "v-lazy-image 图片延迟加载",
+      "description": "用浏览器的交叉观察接口判断图片是否进入可视区域，再按需加载图片。",
+      "url": "https://github.com/alexjoverm/v-lazy-image"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-06-16T19:29:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/469611209",
+    "https://x.com/alexjoverm",
+    "https://x.com/alexjoverm/status/2066845535705690132",
+    "https://github.com/vuejs/docs/blob/main/src/about/team/members-partner.json"
+  ],
+  "service_board": null,
+  "language": "en"
+}

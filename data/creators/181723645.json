@@ -1,0 +1,47 @@
+{
+  "x_user_id": "181723645",
+  "handle": "posva",
+  "display_name": "Eduardo San Martin Morote",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Vue",
+    "Pinia",
+    "Vue Router"
+  ],
+  "summary": "Vue Router 和 Pinia 作者，负责前端路由、跨组件状态管理和 Firebase 数据绑定工具。",
+  "verified_works": [
+    {
+      "title": "Vue Router 路由库",
+      "description": "把网址路径映射到 Vue 组件，为单页应用提供嵌套路由和导航守卫。",
+      "url": "https://github.com/vuejs/router"
+    },
+    {
+      "title": "Pinia 状态管理库",
+      "description": "用带类型推断的状态仓库在多个 Vue 组件之间共享数据和操作。",
+      "url": "https://github.com/vuejs/pinia"
+    },
+    {
+      "title": "VueFire 数据绑定",
+      "description": "将 Firestore 和 Realtime Database 的数据同步到 Vue 与 Nuxt 应用中的响应式变量。",
+      "url": "https://github.com/vuejs/vuefire"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T01:12:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/181723645",
+    "https://x.com/posva",
+    "https://x.com/posva/status/2136148097482785252",
+    "https://github.com/vuejs/docs/blob/main/src/about/team/members-core.json",
+    "https://github.com/vuejs/router/commit/f405f64faaafee5966a83cbf9ab17b5e7d07eaea",
+    "https://github.com/vuejs/vuefire/commit/efec2403e6137fc3ad051ede1808e3b383b25710"
+  ],
+  "service_board": null,
+  "language": "en"
+}

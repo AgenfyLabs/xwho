@@ -1,0 +1,40 @@
+{
+  "x_user_id": "190610545",
+  "handle": "cortinico",
+  "display_name": "Nicola Corti",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "React Native",
+    "Android",
+    "Technical writing"
+  ],
+  "summary": "React Native 团队成员，撰写移动项目的框架选型指南与新架构升级说明。",
+  "verified_works": [
+    {
+      "title": "用框架搭建 React Native 应用",
+      "description": "以 Expo 为例，说明框架为新项目提供的工具，以及已有项目可以怎样使用这些能力。",
+      "url": "https://reactnative.dev/blog/2024/06/25/use-a-framework-to-build-react-native-apps"
+    },
+    {
+      "title": "React Native 0.82 新架构升级说明",
+      "description": "合写版本说明，介绍只支持新架构后的升级步骤，以及实验性的 Hermes V1 选项。",
+      "url": "https://reactnative.dev/blog/2025/10/08/react-native-0.82"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-06-11T17:30:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/190610545",
+    "https://x.com/cortinico",
+    "https://x.com/cortinico/status/2065003633809248318",
+    "https://react.dev/community/team"
+  ],
+  "service_board": null,
+  "language": "en"
+}

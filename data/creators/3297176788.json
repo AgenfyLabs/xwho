@@ -1,0 +1,40 @@
+{
+  "x_user_id": "3297176788",
+  "handle": "bencodezen",
+  "display_name": "Ben Hong",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Vue",
+    "TypeScript",
+    "Technical writing"
+  ],
+  "summary": "Vue 核心成员和技术教育者，编写组件风格指南和脚本类型声明示例。",
+  "verified_works": [
+    {
+      "title": "Vue 3 风格指南修订",
+      "description": "以 Vue 3 的组件写法为基准，更新风格指南中的说明与示例。",
+      "url": "https://github.com/vuejs/docs/commit/e5a057e27aed9c22ee62acb5ef889e8c41866771"
+    },
+    {
+      "title": "defineProps 外部类型说明",
+      "description": "在官方文档中澄清组件声明属性时如何引用从其他文件导入的类型。",
+      "url": "https://github.com/vuejs/docs/commit/04de0400be86582019b6f2c5d8599cf177949671"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T13:01:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3297176788",
+    "https://x.com/bencodezen",
+    "https://x.com/bencodezen/status/2136326483530723354",
+    "https://github.com/vuejs/docs/blob/main/src/about/team/members-core.json"
+  ],
+  "service_board": null,
+  "language": "en"
+}

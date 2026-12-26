@@ -1,0 +1,40 @@
+{
+  "x_user_id": "19206244",
+  "handle": "Eli_White",
+  "display_name": "Eli White",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "React Native",
+    "Cross-platform",
+    "软件工程"
+  ],
+  "summary": "参与 React Native 开发，撰文解释团队如何兼顾原生界面体验、跨平台支持和开发效率。",
+  "verified_works": [
+    {
+      "title": "React Native 团队设计原则",
+      "description": "用原生体验、大规模应用和声明式界面等具体目标，解释团队如何判断技术方案。",
+      "url": "https://reactnative.dev/blog/2020/07/17/react-native-principles"
+    },
+    {
+      "title": "从移动端走向多平台的 React Native",
+      "description": "合著跨平台实践文章，回顾把移动开发技术扩展到桌面与虚拟现实设备的经验。",
+      "url": "https://reactnative.dev/blog/2021/08/26/many-platform-vision"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-16T13:30:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/19206244",
+    "https://x.com/Eli_White",
+    "https://x.com/Eli_White/status/2110966528002896190",
+    "https://react.dev/community/team"
+  ],
+  "service_board": null,
+  "language": "en"
+}

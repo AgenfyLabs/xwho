@@ -995,6 +995,10 @@ const products: (Product & { ownerId: string })[] = [
     topics: "资料检索、规则计算、出处核对", aliases: "ExcerpoAI 企业资料问答" },
   { name: "seenode", icon: "seenodecloud", category: "编程工具", ownerId: "1107539185563590656",
     topics: "应用部署、数据库管理、编辑器连接", aliases: "seenode MCP 应用托管" },
+  { name: "Anthony Fu’s Skills", icon: "antfuskills", category: "编程工具", ownerId: "894590724322213888",
+    topics: "项目配置、测试约定、问题分拣", aliases: "Antfu Skills 安东尼编程技能" },
+  { name: "vue-skills", icon: "vueskills", category: "编程工具", ownerId: "1514266603080548357",
+    topics: "社区实验、组件编写、路由与状态管理", aliases: "VueJS AI Skills Vue社区技能" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

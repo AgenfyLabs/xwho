@@ -1,0 +1,43 @@
+{
+  "x_user_id": "15776502",
+  "handle": "notphanan",
+  "display_name": "An Phan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Koel",
+    "Laravel",
+    "Vue"
+  ],
+  "summary": "开源音乐播放器 Koel 的开发者，记录服务端移植实验，也参与 Vue 文档站的导航设计。",
+  "verified_works": [
+    {
+      "title": "Koel 自托管播放器",
+      "description": "通过网页管理和播放个人音乐库，前端使用 Vue，服务端使用 Laravel。",
+      "url": "https://github.com/koel/koel"
+    },
+    {
+      "title": "将 Koel 服务端移植到 Rust 的实验",
+      "description": "选取同一个音乐库，比较 Rust 实验版本与原有 PHP 服务处理请求时的速度和资源占用。",
+      "url": "https://x.com/notphanan/status/2130407169598312903"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T17:56:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15776502",
+    "https://x.com/notphanan",
+    "https://x.com/notphanan/status/2133501659737452768",
+    "https://x.com/notphanan/status/2130407169598312903",
+    "https://github.com/vuejs/docs/blob/main/src/about/team/members-core.json",
+    "https://github.com/koel/koel/commit/760b6ba05c5cbdfe5e802934e8464949cc92de46",
+    "https://github.com/vuejs/docs/commit/43e1197e4be4cce08f3b818fe123bed3808d7769"
+  ],
+  "service_board": null,
+  "language": "en"
+}

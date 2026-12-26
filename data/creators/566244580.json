@@ -1,0 +1,42 @@
+{
+  "x_user_id": "566244580",
+  "handle": "huntie",
+  "display_name": "Alex Hunt",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "React Native",
+    "Developer tools",
+    "reMarkable"
+  ],
+  "summary": "React Native 开发工具团队成员，独立开发把网页文章和 PDF 送到电子纸设备的 Send It。",
+  "verified_works": [
+    {
+      "title": "Send It 稍后阅读应用",
+      "description": "从手机分享网页文章或 PDF，转换为适合在 reMarkable 平板上阅读的文档。",
+      "url": "https://apps.apple.com/us/app/send-it-send-to-remarkable/id6819792322"
+    },
+    {
+      "title": "React Native 0.83 开发工具说明",
+      "description": "合写版本说明，介绍如何在开发工具里查看网络请求和追踪界面性能。",
+      "url": "https://reactnative.dev/blog/2025/12/10/react-native-0.83"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T00:36:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/566244580",
+    "https://x.com/huntie",
+    "https://x.com/huntie/status/2136501425794420993",
+    "https://react.dev/community/team",
+    "https://github.com/huntie"
+  ],
+  "service_board": null,
+  "language": "en"
+}

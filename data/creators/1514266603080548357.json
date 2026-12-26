@@ -1,0 +1,42 @@
+{
+  "x_user_id": "1514266603080548357",
+  "handle": "serkodev",
+  "display_name": "Vincent Ngai (SerKo)",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Vue",
+    "TypeScript",
+    "智能体"
+  ],
+  "summary": "Vue 核心成员，改进编辑器对组件代码的类型推断，参与维护社区的 Vue 编程智能体技能集。",
+  "verified_works": [
+    {
+      "title": "vue-skills 社区实验",
+      "description": "把 Vue 3 组件、路由守卫和 Pinia 状态管理中的常见问题整理成编程智能体可用的实验性技能。",
+      "url": "https://github.com/vuejs-ai/skills"
+    },
+    {
+      "title": "Vue 语言工具对象键推断修复",
+      "description": "修正对象键类型在不属于字符串类型时的推断方式，使语言工具按字符串处理这类键。",
+      "url": "https://github.com/vuejs/language-tools/commit/4ca24b66a2f91cf4742bac89c40cf771bd89fbb3"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T23:42:24+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1514266603080548357",
+    "https://x.com/serkodev",
+    "https://x.com/serkodev/status/2133226241331458528",
+    "https://github.com/vuejs/docs/blob/main/src/about/team/members-core.json",
+    "https://github.com/vuejs-ai/skills/commit/c9d355ff23f654309dd02006be671859df0a134c",
+    "https://github.com/vuejs/language-tools/commit/e76cf2e05246ff9e65bc974ed5021f028e922f83"
+  ],
+  "service_board": null,
+  "language": "en"
+}

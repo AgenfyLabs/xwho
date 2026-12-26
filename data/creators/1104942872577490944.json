@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1104942872577490944",
+  "handle": "sapphi_red",
+  "display_name": "sapphi-red",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Vite",
+    "JavaScript",
+    "Build tools"
+  ],
+  "summary": "Vite 核心成员，修复依赖扫描中的路径解析问题，也维护静态资源复制插件。",
+  "verified_works": [
+    {
+      "title": "Vite 静态资源复制插件",
+      "description": "配置文件匹配规则和目标目录，开发时提供静态资源，构建时将文件复制到输出目录。",
+      "url": "https://github.com/sapphi-red/vite-plugin-static-copy"
+    },
+    {
+      "title": "Vite 依赖扫描入口修复",
+      "description": "修正依赖优化器扫描入口时所用的基准目录，让相对路径以项目根目录为起点。",
+      "url": "https://github.com/vitejs/vite/commit/9722b0795b68602597ddd53e3d3c7ed9f00cb831"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T15:16:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1104942872577490944",
+    "https://x.com/sapphi_red",
+    "https://x.com/sapphi_red/status/2135635560324837472",
+    "https://github.com/vitejs/vite/blob/744c1c3c6a98234674b51a081467c4c17e16337f/docs/_data/team.js"
+  ],
+  "service_board": null,
+  "language": "en"
+}
