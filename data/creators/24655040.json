@@ -1,0 +1,45 @@
+{
+  "x_user_id": "24655040",
+  "handle": "TheRohanVarma",
+  "display_name": "Rohan Varma",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Product management",
+    "Developer tools",
+    "B2B"
+  ],
+  "summary": "Rohan Varma 曾联合创办会议记录工具 Clarity，后来加入 Greptile 负责产品，关注开发团队怎样协作审查代码。",
+  "verified_works": [
+    {
+      "title": "在 Linear 中分配 Cursor 任务",
+      "description": "Varma 介绍如何把工单交给编程智能体，并在 Linear 中查看代码差异和拉取请求。",
+      "url": "https://cursor.com/blog/linear"
+    },
+    {
+      "title": "Bugbot 代码审查工具发布说明",
+      "description": "他与两位同事共同介绍了团队如何用 Bugbot 检查待合并的改动，寻找逻辑错误和遗漏的边界条件。",
+      "url": "https://cursor.com/blog/bugbot-out-of-beta"
+    },
+    {
+      "title": "Clarity 创始人销售会议记录工具",
+      "description": "Varma 和 Austin Nick Piel 共同推出了面向早期企业的通话记录工具，帮助创始人把客户谈话带回产品讨论。",
+      "url": "https://www.linkedin.com/posts/rohannvarma_excited-to-introduce-clarity-to-the-world-activity-7224791088031547393-Ubdp"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-19T01:55:56+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/24655040",
+    "https://x.com/TheRohanVarma",
+    "https://x.com/TheRohanVarma/status/2123112987523502279",
+    "https://www.linkedin.com/posts/austinpiel_excited-to-announce-that-the-clarity-team-activity-7355647822756552704-KCmm"
+  ],
+  "service_board": null,
+  "language": "en"
+}

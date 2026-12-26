@@ -505,6 +505,20 @@ const associations = [
   ["2082391845338783744", ["SwarmPane"]],
   ["330942076", ["Bereah"]],
   ["305049198", ["BesTest"]],
+  ["3246815913", ["RoomGPT", "RestorePhotos", "LlamaCoder"]],
+  ["1215867524861943808", ["Crayon"]],
+  ["1450388034050879489", ["Cekura Bench"]],
+  ["82497649", ["Phonic"]],
+  ["1074448308578336768", ["Memo"]],
+  ["1870923516675289088", ["Jevmeter"]],
+  ["152108221", ["zerolang", "agent-browser", "json-render"]],
+  ["1728160536", ["Stitch SDK"]],
+  ["2606432720", ["Agentation", "Stageshow"]],
+  ["31032895", ["PaperQA"]],
+  ["970818500", ["Compound Writing"]],
+  ["2914778029", ["KRNL OS"]],
+  ["1658829246", ["Embo Cortex"]],
+  ["229021888", ["prompts.chat"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -1082,6 +1096,25 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Swarm Pane")).toEqual(["SwarmPane"]);
   expect(names("Bereah Study")).toEqual(["Bereah"]);
   expect(names("BesTest Jira")).toEqual(["BesTest"]);
+  expect(names("Room GPT")).toEqual(["RoomGPT"]);
+  expect(names("Restore Photos")).toEqual(["RestorePhotos"]);
+  expect(names("Llama Coder")).toEqual(["LlamaCoder"]);
+  expect(names("UseCrayon")).toEqual(["Crayon"]);
+  expect(names("Cekura Voice")).toEqual(["Cekura Bench"]);
+  expect(names("Phonic-1")).toEqual(["Phonic"]);
+  expect(names("Sunday Robotics")).toEqual(["Memo"]);
+  expect(names("Jev Meter")).toEqual(["Jevmeter"]);
+  expect(names("Zero Prove")).toEqual(["zerolang"]);
+  expect(names("Agent Browser CLI")).toEqual(["agent-browser"]);
+  expect(names("JSON Render")).toEqual(["json-render"]);
+  expect(names("Google Stitch")).toEqual(["Stitch SDK"]);
+  expect(names("Agentation UI")).toEqual(["Agentation"]);
+  expect(names("Stage Show")).toEqual(["Stageshow"]);
+  expect(names("Paper QA")).toEqual(["PaperQA"]);
+  expect(names("Every Compound")).toEqual(["Compound Writing"]);
+  expect(names("KRNL Studio")).toEqual(["KRNL OS"]);
+  expect(names("Cortex Humanoid")).toEqual(["Embo Cortex"]);
+  expect(names("FKA Prompts")).toEqual(["prompts.chat"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

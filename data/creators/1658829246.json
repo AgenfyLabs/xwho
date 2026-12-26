@@ -1,0 +1,44 @@
+{
+  "x_user_id": "1658829246",
+  "handle": "danijar",
+  "display_name": "Danijar Hafner",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "ai-exec",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "World models",
+    "Robotics",
+    "Reinforcement learning"
+  ],
+  "summary": "Embo CEO Danijar Hafner 研究如何让智能体利用世界模型学习动作，从虚拟环境中的控制任务延伸到人形机器人。",
+  "verified_works": [
+    {
+      "title": "DreamerV3 世界模型研究",
+      "description": "论文和演示展示同一套算法如何在多种环境中学习控制策略，并用预测的结果改进动作选择。",
+      "url": "https://danijar.com/project/dreamerv3/"
+    },
+    {
+      "title": "Embo Cortex 人形机器人模型",
+      "description": "Hafner 介绍团队首个模型如何通过连续的运动控制，让人形机器人执行包含多个步骤的任务。",
+      "url": "https://x.com/danijar/status/2127454824325410938"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-01T01:28:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1658829246",
+    "https://x.com/danijar",
+    "https://x.com/danijar/status/2127454824325410938",
+    "https://embo.com/cortex",
+    "https://danijar.com/",
+    "https://github.com/danijar/dreamerv3"
+  ],
+  "service_board": null,
+  "language": "en"
+}

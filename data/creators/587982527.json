@@ -1,0 +1,34 @@
+{
+  "x_user_id": "587982527",
+  "handle": "adityavg13",
+  "display_name": "Aditya",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Rust",
+    "开源",
+    "Parsing"
+  ],
+  "summary": "Aditya 开发 TensorAST，把不同编程语言的语法和查询规则打包成数据，交给同一个 Rust 引擎解析。",
+  "verified_works": [
+    {
+      "title": "TensorAST 语法解析引擎",
+      "description": "这个早期版本将语法、扫描规则和查询编译成可移植的 .tlang 文件，供运行时加载。",
+      "url": "https://github.com/AdityaVG13/TensorAST"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-09T13:05:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/587982527",
+    "https://x.com/adityavg13",
+    "https://x.com/adityavg13/status/2130529326382620753"
+  ],
+  "service_board": null,
+  "language": "en"
+}

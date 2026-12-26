@@ -1,0 +1,46 @@
+{
+  "x_user_id": "323128871",
+  "handle": "amos_gyamfi",
+  "display_name": "Amos Gyamfi",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "SwiftUI",
+    "iOS",
+    "开源"
+  ],
+  "summary": "Amos Gyamfi 用 SwiftUI 做动效和语音交互实验，公开动画源码，也演示怎样把语音模型接入 iOS 应用。",
+  "verified_works": [
+    {
+      "title": "SwiftUI 原生动画示例集",
+      "description": "这组可运行的示例展示了如何用 SwiftUI 制作适用于不同 Apple 设备的动画。",
+      "url": "https://github.com/amosgyamfi/open-swiftui-animations"
+    },
+    {
+      "title": "在 SwiftUI 中试用 Phonic-1",
+      "description": "他在 iOS 应用里演示了 Phonic-1 如何接收语音并用语音回答。",
+      "url": "https://x.com/amos_gyamfi/status/2116996316723318884"
+    },
+    {
+      "title": "Lyria 与 Stream Agents 的 iOS 集成",
+      "description": "他将 Lyria 4 接入 Stream Agents，在 iOS 端演示如何生成和编辑音频。",
+      "url": "https://x.com/amos_gyamfi/status/2136365124697137354"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T15:35:12+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/323128871",
+    "https://x.com/amos_gyamfi",
+    "https://x.com/amos_gyamfi/status/2136365124697137354",
+    "https://x.com/amos_gyamfi/status/2116996316723318884",
+    "https://github.com/amosgyamfi"
+  ],
+  "service_board": null,
+  "language": "en"
+}

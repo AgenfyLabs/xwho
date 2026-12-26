@@ -1,0 +1,46 @@
+{
+  "x_user_id": "3246815913",
+  "handle": "nutlope",
+  "display_name": "Hassan El Mghari",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "开源",
+    "Image generation",
+    "AI 编程"
+  ],
+  "summary": "Hassan El Mghari 在 Together AI 负责开发者体验。他把室内改造、旧照片修复和应用生成做成开源项目，供开发者拆解和改写。",
+  "verified_works": [
+    {
+      "title": "RoomGPT 开源版",
+      "description": "把一张房间照片交给图像模型，查看相同空间换成其他装修风格的效果。仓库保留了产品的早期实现。",
+      "url": "https://github.com/Nutlope/roomGPT"
+    },
+    {
+      "title": "RestorePhotos 人像修复",
+      "description": "这个应用将旧照片里的人脸交给修复模型处理，并展示处理前后的差别。",
+      "url": "https://github.com/Nutlope/restorePhotos"
+    },
+    {
+      "title": "LlamaCoder 应用生成器",
+      "description": "输入一段应用描述后，模型生成代码，浏览器在隔离环境中显示运行效果。",
+      "url": "https://github.com/Nutlope/llamacoder"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T03:20:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3246815913",
+    "https://x.com/nutlope",
+    "https://x.com/nutlope/status/2136180124420550708",
+    "https://x.com/nutlope/status/2132525640993702398",
+    "https://www.nutlope.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

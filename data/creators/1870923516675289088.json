@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1870923516675289088",
+  "handle": "chetaslua",
+  "display_name": "Chetas Lua",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "开源",
+    "视频",
+    "Graph algorithms"
+  ],
+  "summary": "Chetas Lua 把模型实验和算法做成开源项目，用动画解释视频文字评分和数独求解的过程。",
+  "verified_works": [
+    {
+      "title": "Jevmeter 视频逐句评分",
+      "description": "工具将视频中的话语逐句交给 Jev 模型评分，再把结果做成随画面变化的仪表和剪辑。",
+      "url": "https://github.com/ChetasLua/jevmeter"
+    },
+    {
+      "title": "用图着色演示数独求解",
+      "description": "把格子之间的约束画成图，逐步展示程序如何搜索一个可行的着色方案。",
+      "url": "https://github.com/ChetasLua/sudoku-graph-coloring"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:28:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1870923516675289088",
+    "https://x.com/chetaslua",
+    "https://x.com/chetaslua/status/2136831453707305115",
+    "https://github.com/ChetasLua"
+  ],
+  "service_board": null,
+  "language": "en"
+}

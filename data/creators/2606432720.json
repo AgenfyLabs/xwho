@@ -1,0 +1,46 @@
+{
+  "x_user_id": "2606432720",
+  "handle": "benjitaylor",
+  "display_name": "Benji Taylor",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author",
+    "founder"
+  ],
+  "sub_tags": [
+    "UI design",
+    "React",
+    "AI 编程"
+  ],
+  "summary": "Benji Taylor 负责 X 的设计工作，也开发能把网页批注转成编程智能体可读信息的工具和实时图表组件。",
+  "verified_works": [
+    {
+      "title": "Agentation 页面批注工具",
+      "description": "在网页上选中控件并添加批注，工具将元素位置和修改意见整理成编程智能体可读取的反馈。",
+      "url": "https://github.com/benjitaylor/agentation"
+    },
+    {
+      "title": "Stageshow 界面示意图技能",
+      "description": "这套技能指导智能体制作演示用的模拟界面，附有 Taylor 公开的设计示例。",
+      "url": "https://benji.org/stageshow"
+    },
+    {
+      "title": "Liveline 实时图表",
+      "description": "用 React 和 Canvas 绘制随数据更新的折线图、多序列图和蜡烛图。",
+      "url": "https://github.com/benjitaylor/liveline"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T12:51:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2606432720",
+    "https://x.com/benjitaylor",
+    "https://x.com/benjitaylor/status/2135961558954267094",
+    "https://benji.org/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

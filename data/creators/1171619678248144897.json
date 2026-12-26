@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1171619678248144897",
+  "handle": "Rasmic",
+  "display_name": "Micky",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Multiplayer games",
+    "开源"
+  ],
+  "summary": "Micky 把家里聚会时玩的竞速和问答游戏做成了手机可以加入的多人游戏，并公开了源码。",
+  "verified_works": [
+    {
+      "title": "扫码加入的家庭聚会游戏",
+      "description": "玩家扫描二维码即可用各自的手机加入同一场游戏，选择赛车或知识问答。",
+      "url": "https://x.com/Rasmic/status/2136490721959915777"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T00:08:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1171619678248144897",
+    "https://x.com/Rasmic",
+    "https://x.com/Rasmic/status/2136856796241244423",
+    "https://x.com/Rasmic/status/2136490721959915777"
+  ],
+  "service_board": null,
+  "language": "en"
+}

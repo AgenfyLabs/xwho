@@ -1,0 +1,35 @@
+{
+  "x_user_id": "2828462407",
+  "handle": "PeetuKupiainen",
+  "display_name": "Peetu Kupiainen",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "API",
+    "Data provenance",
+    "Coragrid"
+  ],
+  "summary": "Peetu Kupiainen 创办 Coragrid，整理非上市公司的登记和财务数据，演示如何从查询结果回到原始记录。",
+  "verified_works": [
+    {
+      "title": "Coragrid 董事信息溯源演示",
+      "description": "演示从一次接口调用取得董事信息，并逐项查看对应的登记来源和时间戳。",
+      "url": "https://x.com/PeetuKupiainen/status/2123723980599169125"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-20T18:23:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2828462407",
+    "https://x.com/PeetuKupiainen",
+    "https://x.com/PeetuKupiainen/status/2123723980599169125",
+    "https://coragrid.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

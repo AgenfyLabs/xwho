@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1935356916823408640",
+  "handle": "miki_code",
+  "display_name": "miki",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Game prototypes",
+    "AI 编程",
+    "Astra"
+  ],
+  "summary": "miki 用编程模型制作互动原型，分享怎样把一个抽象的游戏规则交给模型变成可试玩的界面。",
+  "verified_works": [
+    {
+      "title": "Astra 四维棋原型测试",
+      "description": "miki 请 Astra 生成可玩的四维棋，通过录像展示交互，并在原帖下给出试玩入口。",
+      "url": "https://x.com/miki_code/status/2096132455652549117"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T19:33:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1935356916823408640",
+    "https://x.com/miki_code",
+    "https://x.com/miki_code/status/2135700324597793150"
+  ],
+  "service_board": null,
+  "language": "en"
+}

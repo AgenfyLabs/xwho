@@ -1,0 +1,36 @@
+{
+  "x_user_id": "229021888",
+  "handle": "fkadev",
+  "display_name": "Fatih Kadir Akın",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "开源",
+    "Prompt engineering",
+    "智能体"
+  ],
+  "summary": "Fatih Kadir Akın 开发 prompts.chat，维护一个可共享和自行部署的提示词库，并把技能与工作流纳入其中。",
+  "verified_works": [
+    {
+      "title": "prompts.chat 开源提示词库",
+      "description": "项目提供多种模型可用的提示词、社区贡献流程和私有部署方式。",
+      "url": "https://github.com/f/prompts.chat"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T02:11:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/229021888",
+    "https://x.com/fkadev",
+    "https://x.com/fkadev/status/2136887592377581867",
+    "https://github.com/f",
+    "https://prompts.chat/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

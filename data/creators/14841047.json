@@ -1,0 +1,38 @@
+{
+  "x_user_id": "14841047",
+  "handle": "refikanadol",
+  "display_name": "Refik Anadol",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Generative art",
+    "Machine learning",
+    "Data visualization"
+  ],
+  "summary": "媒体艺术家 Refik Anadol 与工作室把博物馆档案和自然数据转化为沉浸式装置，也参与创建了洛杉矶的 DATALAND。",
+  "verified_works": [
+    {
+      "title": "Unsupervised 馆藏数据艺术",
+      "description": "工作室利用机器学习对纽约现代艺术博物馆的馆藏数据分类和聚合，探索作品之间的视觉联系。",
+      "url": "https://refikanadol.com/works/unsupervised/"
+    },
+    {
+      "title": "DATALAND 艺术空间",
+      "description": "Anadol 介绍了他与 Efsun 和工作室在洛杉矶共同建设的展览空间，以及从自然环境中取材的数据艺术。",
+      "url": "https://x.com/refikanadol/status/2047314659435577826"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-04-23T22:00:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14841047",
+    "https://x.com/refikanadol",
+    "https://x.com/refikanadol/status/2047314659435577826",
+    "https://www.dataland.art/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
