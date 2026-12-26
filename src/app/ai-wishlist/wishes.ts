@@ -14,6 +14,7 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "Rails 集成、工具调用、智能体评测": "Rails integration, tool calls, agent evaluation",
   "长文分析、文件问答、交互式内容": "Long documents, questions about files, Artifacts",
   "多语言生成、检索、来源引用": "Multilingual generation, retrieval, citations",
   "加载模型、分词器、模型微调": "Model loading, tokenizers, fine-tuning",

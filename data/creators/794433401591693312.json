@@ -1,0 +1,42 @@
+{
+  "x_user_id": "794433401591693312",
+  "handle": "arankomatsuzaki",
+  "display_name": "Aran Komatsuzaki",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "ex-bigtech"
+  ],
+  "sub_tags": [
+    "MoE",
+    "Transformer",
+    "大模型",
+    "应用研究"
+  ],
+  "summary": "研究语言模型的训练效率，探索如何利用已有模型参数训练混合专家模型，也撰文分析新发表的 AI 研究。",
+  "verified_works": [
+    {
+      "title": "用已有模型参数初始化混合专家模型",
+      "description": "与合作者提出复用稠密模型的训练结果来初始化稀疏模型，并在语言和图像任务中检验这种方法。",
+      "url": "https://arxiv.org/abs/2212.05055"
+    },
+    {
+      "title": "训练语言模型时如何取舍数据量和训练轮数",
+      "description": "比较在较小数据集上反复训练和在更大数据集上训练一轮两种做法，并讨论如何调整模型大小与迭代次数。",
+      "url": "https://arxiv.org/abs/1906.06669"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T21:58:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/794433401591693312",
+    "https://x.com/arankomatsuzaki",
+    "https://x.com/arankomatsuzaki/status/2136461624244687336",
+    "https://x.com/arankomatsuzaki/status/2134710426009252289"
+  ],
+  "service_board": null,
+  "language": "en"
+}

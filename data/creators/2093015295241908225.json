@@ -1,0 +1,40 @@
+{
+  "x_user_id": "2093015295241908225",
+  "handle": "kayvanza",
+  "display_name": "Kayvan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "SQLite",
+    "工作流",
+    "软件工程",
+    "开发者体验"
+  ],
+  "summary": "开发浏览器中的产品演示，记录示例自动加载和邮件表单的实现细节，以及用户实际使用时暴露的问题。",
+  "verified_works": [
+    {
+      "title": "让访客看得到演示页里的示例",
+      "description": "解释旧版为何会被任意点击取消自动加载，以及如何缩短等待时间、只在输入框获得焦点时取消加载。",
+      "url": "https://x.com/kayvanza/status/2136610310152954100"
+    },
+    {
+      "title": "邮件表单测试通过之后",
+      "description": "回顾表单只把请求写入 SQLite、仍需手动发信的实现，讨论应该在何时接入自动发信。",
+      "url": "https://x.com/kayvanza/status/2136654036594245635"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T10:43:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2093015295241908225",
+    "https://x.com/kayvanza",
+    "https://x.com/kayvanza/status/2136654036594245635"
+  ],
+  "service_board": null,
+  "language": "en"
+}

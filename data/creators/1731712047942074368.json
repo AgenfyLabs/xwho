@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1731712047942074368",
+  "handle": "petamarket",
+  "display_name": "Peta",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Hookova",
+    "视频",
+    "应用 AI",
+    "内容创作"
+  ],
+  "summary": "制作 AI 视频工具，开发 Hookova 的短视频开场分析功能，帮助创作者把参考片段拆成拍摄清单。",
+  "verified_works": [
+    {
+      "title": "从短视频开场提取拍摄清单",
+      "description": "介绍他开发的开场分析器，展示怎样提供一条短视频作为参考，获得可用于下一次拍摄的分镜清单。",
+      "url": "https://x.com/petamarket/status/2111254231327834423"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T17:22:05+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1731712047942074368",
+    "https://x.com/petamarket",
+    "https://x.com/petamarket/status/2135304862233739429",
+    "https://hookova.com/hook-analyzer"
+  ],
+  "service_board": null,
+  "language": "en"
+}

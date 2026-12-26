@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1454762245225951232",
+  "handle": "faruqi_mohammad",
+  "display_name": "Ahmad Faruqi",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "Chrome",
+    "AI 编程",
+    "软件工程"
+  ],
+  "summary": "业余开发 Chrome 扩展，创办 SupplyChainDisaster 和 SEODisaster，记录怎样把反复给 AI 的修改意见整理成项目规则。",
+  "verified_works": [
+    {
+      "title": "把重复的修改意见写进项目说明",
+      "description": "给出一份简短清单，说明如何记录可用命令、架构约束、设计约定和必须完成的检查。",
+      "url": "https://x.com/faruqi_mohammad/status/2109796257938223203"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-22T19:54:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1454762245225951232",
+    "https://x.com/faruqi_mohammad",
+    "https://x.com/faruqi_mohammad/status/2124471601140044170"
+  ],
+  "service_board": null,
+  "language": "en"
+}

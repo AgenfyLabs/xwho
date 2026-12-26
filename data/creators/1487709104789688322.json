@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1487709104789688322",
+  "handle": "alexgg_ai",
+  "display_name": "Alex GG",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Addys",
+    "Rena Labs",
+    "智能体",
+    "Agent 评测"
+  ],
+  "summary": "创办 Addys 和 Rena Labs，研究智能体怎样处理日常办公任务，并记录产品设计中的取舍。",
+  "verified_works": [
+    {
+      "title": "测试智能体怎样区分同名联系人和起草消息",
+      "description": "记录团队对包括自家 Addys 在内的智能体做的测试，覆盖区分同名联系人、准备邀请和检查已发记录，所有测试均在发送前停止。",
+      "url": "https://x.com/alexgg_ai/status/2134131653425385814"
+    },
+    {
+      "title": "把 Addys 的猫图标缩小到浏览器标签页",
+      "description": "介绍为何要在拥挤的标签栏里检查猫耳朵是否仍然容易辨认。",
+      "url": "https://x.com/alexgg_ai/status/2136634602257007100"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T09:26:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1487709104789688322",
+    "https://x.com/alexgg_ai",
+    "https://x.com/alexgg_ai/status/2136634602257007100"
+  ],
+  "service_board": null,
+  "language": "en"
+}

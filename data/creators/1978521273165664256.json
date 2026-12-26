@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1978521273165664256",
+  "handle": "jacehowe8",
+  "display_name": "JaceHowe",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "DevReel AI",
+    "SaaS",
+    "视频",
+    "应用 AI"
+  ],
+  "summary": "独立制作 DevReel AI，尝试把制作产品介绍短片的重复步骤交给软件处理。",
+  "verified_works": [
+    {
+      "title": "DevReel AI 的产品视频生成流程",
+      "description": "介绍自己做产品推广时遇到的剪辑负担，以及为此开发的自动生成视频工具。",
+      "url": "https://x.com/jacehowe8/status/2098816739446509685"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-03T07:25:36+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1978521273165664256",
+    "https://x.com/jacehowe8",
+    "https://x.com/jacehowe8/status/2106163720401637629"
+  ],
+  "service_board": null,
+  "language": "en"
+}
