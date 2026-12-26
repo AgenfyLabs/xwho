@@ -246,6 +246,10 @@ const associations = [
   ["864197593940844546", ["gymclaw"]],
   ["1160064457546113026", ["AI Canvas"]],
   ["1570889834876526595", ["WasItAIGenerated"]],
+  ["1917818664801206272", ["Rankdawn"]],
+  ["9550352", ["Mima"]],
+  ["1354758335720009728", ["TwinTone"]],
+  ["97205267", ["AI co-scientist", "AMIE"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -523,6 +527,11 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("组间计时")).toEqual(["gymclaw"]);
   expect(names("AICanvas")).toEqual(["AI Canvas"]);
   expect(names("多媒体检测")).toEqual(["WasItAIGenerated"]);
+  expect(names("Rank Dawn")).toEqual(["Rankdawn"]);
+  expect(names("Mima Social")).toEqual(["Mima"]);
+  expect(names("直播问答")).toEqual(["TwinTone"]);
+  expect(names("科研假设")).toEqual(["AI co-scientist"]);
+  expect(names("模拟问诊")).toEqual(["AMIE"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

@@ -1,0 +1,36 @@
+{
+  "x_user_id": "253654495",
+  "handle": "ravi_lsvp",
+  "display_name": "Ravi Mhatre",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "investor"
+  ],
+  "sub_tags": [
+    "Lightspeed",
+    "AI infrastructure",
+    "Chip design"
+  ],
+  "summary": "Lightspeed 联合创始人，撰写企业软件投资研究，讨论 AI 模型与芯片设计的相互影响。",
+  "verified_works": [
+    {
+      "title": "从 Ricursive 看模型和芯片设计的相互影响",
+      "description": "他与两位同事从芯片布局问题写起，解释为什么硬件设计周期可能影响模型团队试验新方案的速度。",
+      "url": "https://www.lsvp.com/stories/investing-in-ricursive-intelligence-ai-for-chip-design-and-chip-design-for-ai.md"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-09T23:48:58+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/253654495",
+    "https://x.com/ravi_lsvp",
+    "https://x.com/ravi_lsvp/status/2130691181050769691",
+    "https://www.lsvp.com/team/ravi-mhatre"
+  ],
+  "service_board": null,
+  "language": "en"
+}

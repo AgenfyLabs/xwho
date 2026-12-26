@@ -14,6 +14,11 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "买家问题、品牌提及、竞品差异": "Buyer questions, brand mentions, competitor gaps",
+  "社交动态、跨平台阅读、智能体上下文": "Social updates, cross-platform reading, agent context",
+  "虚拟主播、直播问答、对话记忆": "Virtual presenters, live Q&A, chat memory",
+  "科研假设、方案评议、文献线索": "Research hypotheses, proposal reviews, literature leads",
+  "模拟问诊、沟通评测、医学对话研究": "Simulated consultations, communication evaluation, dialogue research",
   "模型提及、引用来源、品牌对照": "Model mentions, citation sources, brand comparisons",
   "地点口碑、评论摘要、原文追溯": "Venue reputation, review summaries, original reviews",
   "项目会话、收藏管理、命令组合": "Project sessions, pinned chats, batch shortcuts",

@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1819779919032762368",
+  "handle": "nisxant",
+  "display_name": "Nish",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "OpenCode",
+    "Google Colab",
+    "AI coding"
+  ],
+  "summary": "用 OpenCode 和云端笔记本做模型小实验，记录从绘图指令到实际运行画面的过程。",
+  "verified_works": [
+    {
+      "title": "在 Colab 运行鹈鹕骑车的绘图实验",
+      "description": "他在 Google Colab 上用 OpenCode 测试绘图提示，录下模型生成的海边场景和骑车的鹈鹕。",
+      "url": "https://x.com/nisxant/status/2133636814523236641"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T21:08:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1819779919032762368",
+    "https://x.com/nisxant",
+    "https://x.com/nisxant/status/2135724103646826996"
+  ],
+  "service_board": null,
+  "language": "en"
+}
