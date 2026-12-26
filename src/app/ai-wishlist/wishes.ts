@@ -14,6 +14,13 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "网页摘要、翻译偏好、标签页问答": "Page summaries, translation preferences, questions about open tabs",
+  "会话配色、项目图标、待处理提醒": "Session colors, project icons, attention indicators",
+  "仓库分析、配置生成、审查习惯": "Repository analysis, configuration generation, review practices",
+  "工单关联、代码审查、修改反馈": "Ticket linking, code review, revision feedback",
+  "白板识别、训练记录、恢复提示": "Whiteboard recognition, workout logs, recovery guidance",
+  "类型提示、页面生成、智能体编程": "Type hints, page generation, agent-assisted coding",
+  "公司更新、指标整理、尽调报告": "Company updates, metric extraction, diligence reports",
   "会话记忆、技能复用、工具调用": "Session memory, skill reuse, tool calls",
   "模型切换、推理延迟、接口兼容": "Model switching, inference latency, API compatibility",
   "长期记忆、状态更新、跨会话检索": "Long-term memory, state updates, cross-session retrieval",

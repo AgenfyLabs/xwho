@@ -1,0 +1,41 @@
+{
+  "x_user_id": "16521996",
+  "handle": "fat",
+  "display_name": "Jacob Thornton",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Bootstrap",
+    "JavaScript",
+    "WebAssembly"
+  ],
+  "summary": "Bootstrap 联合创建者，分享前端组件实现以及给代码和差异视图加上语法高亮的方法。",
+  "verified_works": [
+    {
+      "title": "轻量图片缩放插件 zoom.js",
+      "description": "给网页图片添加点击放大的交互，用一个脚本和配套样式控制图片的展示。",
+      "url": "https://github.com/fat/zoom.js"
+    },
+    {
+      "title": "Pierre 的代码差异高亮库",
+      "description": "在发布帖中介绍团队的 Highlights 库，说明它怎样将 WebAssembly 用于代码高亮。",
+      "url": "https://x.com/fat/status/2112945837886394390"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-22T00:35:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/16521996",
+    "https://x.com/fat",
+    "https://x.com/fat/status/2112945837886394390",
+    "https://getbootstrap.com/docs/5.3/about/overview/",
+    "https://getbootstrap.com/docs/5.3/about/team/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

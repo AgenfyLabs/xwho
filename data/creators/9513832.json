@@ -1,0 +1,39 @@
+{
+  "x_user_id": "9513832",
+  "handle": "rstacruz",
+  "display_name": "Rico Sta. Cruz",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Devhints",
+    "Agent Skills",
+    "JavaScript"
+  ],
+  "summary": "维护开发者速查表 Devhints，也制作让智能体帮忙快速浏览长视频的工具。",
+  "verified_works": [
+    {
+      "title": "Devhints 的单页编程速查表",
+      "description": "把常用语言和工具的语法、命令和短例子整理到单页，方便写代码时查找。",
+      "url": "https://devhints.io/"
+    },
+    {
+      "title": "用智能体制作长视频导览",
+      "description": "展示他发布的技能如何把视频整理成可快速浏览的内容地图，帮助观众先找到感兴趣的段落。",
+      "url": "https://x.com/rstacruz/status/2053383540398768142"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-05-10T15:56:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/9513832",
+    "https://x.com/rstacruz",
+    "https://x.com/rstacruz/status/2053383540398768142"
+  ],
+  "service_board": null,
+  "language": "en"
+}

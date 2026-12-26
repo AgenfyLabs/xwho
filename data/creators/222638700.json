@@ -1,0 +1,34 @@
+{
+  "x_user_id": "222638700",
+  "handle": "toddmotto",
+  "display_name": "Todd Motto",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Fun Forms",
+    "Forms",
+    "Web development"
+  ],
+  "summary": "创办在线表单工具 Fun Forms，帮助用户通过拖放、模板和电子签名收集资料。",
+  "verified_works": [
+    {
+      "title": "Fun Forms 的可视化表单编辑器",
+      "description": "用户可以先选模板，再拖放字段、调整表单内容，并加入 PDF 或电子签名相关步骤。",
+      "url": "https://funforms.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-07T04:45:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/222638700",
+    "https://x.com/toddmotto",
+    "https://x.com/toddmotto/status/2118807117809258594"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "124797824",
+  "handle": "justmarkham",
+  "display_name": "Kevin Markham",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Data School",
+    "scikit-learn",
+    "pandas"
+  ],
+  "summary": "创办 Data School，把 Python 数据处理和机器学习实践拆成可直接运行的教学示例。",
+  "verified_works": [
+    {
+      "title": "从示例学习 scikit-learn",
+      "description": "视频系列提供配套的 Jupyter 笔记本，让读者能边看边尝试用 Python 解决机器学习问题。",
+      "url": "https://github.com/justmarkham/scikit-learn-videos"
+    },
+    {
+      "title": "用 pandas 练习数据处理",
+      "description": "把视频讲解、示例文件和原始数据整理在同一仓库，方便读者重复数据处理操作。",
+      "url": "https://github.com/justmarkham/pandas-videos"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T00:31:27+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/124797824",
+    "https://x.com/justmarkham",
+    "https://x.com/justmarkham/status/2132876198082719955",
+    "https://www.dataschool.io/about/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,41 @@
+{
+  "x_user_id": "2451223458",
+  "handle": "mxstbr",
+  "display_name": "Max Stoiber",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "ChatGPT",
+    "MCP",
+    "styled-components"
+  ],
+  "summary": "参与创建 styled-components，在 OpenAI 从事插件、MCP 和技能相关的开发工作。",
+  "verified_works": [
+    {
+      "title": "面向开发者的 ChatGPT 插件扩展",
+      "description": "在发布说明中介绍外部开发者如何使用与 ChatGPT 内置功能相同的扩展平台。",
+      "url": "https://x.com/mxstbr/status/2104992334438154414"
+    },
+    {
+      "title": "用 styled-components 为组件写样式",
+      "description": "他参与创建的项目让开发者在 JavaScript 里定义组件样式，并让样式随组件的属性变化。",
+      "url": "https://styled-components.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-30T01:50:56+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2451223458",
+    "https://x.com/mxstbr",
+    "https://x.com/mxstbr/status/2104992334438154414",
+    "https://mxstbr.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

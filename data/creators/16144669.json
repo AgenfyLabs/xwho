@@ -1,0 +1,35 @@
+{
+  "x_user_id": "16144669",
+  "handle": "rwaldron",
+  "display_name": "Rick Waldron",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Johnny-Five",
+    "JavaScript",
+    "Robotics"
+  ],
+  "summary": "创建 JavaScript 机器人和物联网编程框架 Johnny-Five，让开发者用熟悉的语言操控硬件。",
+  "verified_works": [
+    {
+      "title": "用 Johnny-Five 编写机器人控制程序",
+      "description": "框架为开发板和传感器提供 JavaScript 接口，项目示例展示了如何读入信号并控制硬件。",
+      "url": "https://johnny-five.io/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-24T10:20:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/16144669",
+    "https://x.com/rwaldron",
+    "https://x.com/rwaldron/status/2125052019992080789",
+    "https://github.com/rwaldron/johnny-five"
+  ],
+  "service_board": null,
+  "language": "en"
+}

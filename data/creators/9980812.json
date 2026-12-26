@@ -1,0 +1,37 @@
+{
+  "x_user_id": "9980812",
+  "handle": "igrigorik",
+  "display_name": "Ilya Grigorik",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Browser networking",
+    "Web performance",
+    "Shopify"
+  ],
+  "summary": "在 Shopify 从事工程工作，撰写浏览器网络性能教材，也分享诊断家用无线网络的工具。",
+  "verified_works": [
+    {
+      "title": "浏览器网络性能指南 High Performance Browser Networking",
+      "description": "从带宽、传播延迟等基础概念讲起，说明浏览器里的网络请求为何会影响页面性能。",
+      "url": "https://hpbn.co/"
+    },
+    {
+      "title": "用 uniscope 排查无线网络配置",
+      "description": "介绍用实测网络情况分析 UniFi 配置的思路，举例说明为什么调高发射功率未必改善体验。",
+      "url": "https://x.com/igrigorik/status/2135766920603349280"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T23:58:09+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/9980812",
+    "https://x.com/igrigorik",
+    "https://x.com/igrigorik/status/2135766920603349280"
+  ],
+  "service_board": null,
+  "language": "en"
+}

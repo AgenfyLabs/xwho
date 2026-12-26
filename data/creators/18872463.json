@@ -1,0 +1,39 @@
+{
+  "x_user_id": "18872463",
+  "handle": "chrisbanes",
+  "display_name": "Chris Banes",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Android",
+    "Kotlin",
+    "Compose"
+  ],
+  "summary": "开发 Kotlin 跨平台应用，撰文介绍怎样测量移动界面的渲染成本。",
+  "verified_works": [
+    {
+      "title": "怎样在 Android 上测量 GPU 功耗",
+      "description": "以 Haze 的玻璃效果为例，说明仅看帧时间可能遗漏哪些渲染成本，以及怎样观察实际功耗。",
+      "url": "https://chrisbanes.me/posts/gpu-power-not-just-jank/"
+    },
+    {
+      "title": "跨平台追剧应用 Tivi",
+      "description": "这款已结束开发的应用用 Kotlin 和 Compose 实现多个平台的界面，并与 Trakt 同步追剧信息。",
+      "url": "https://github.com/chrisbanes/tivi"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T19:33:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/18872463",
+    "https://x.com/chrisbanes",
+    "https://x.com/chrisbanes/status/2135700399973867727"
+  ],
+  "service_board": null,
+  "language": "en"
+}

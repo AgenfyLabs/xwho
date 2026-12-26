@@ -1,0 +1,34 @@
+{
+  "x_user_id": "768197",
+  "handle": "haacked",
+  "display_name": "Phil Haack",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Git",
+    "Developer tools",
+    "CLI"
+  ],
+  "summary": "开发简化 Git 操作的命令行工具，写作介绍怎样在同一仓库同时处理多个分支。",
+  "verified_works": [
+    {
+      "title": "tree-me 如何整理 Git 工作树",
+      "description": "给 Git 自带的工作树命令加上一层目录约定，让并行处理不同分支时更容易找到工作文件。",
+      "url": "https://haacked.com/archive/2025/11/21/tree-me/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T06:48:58+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/768197",
+    "https://x.com/haacked",
+    "https://x.com/haacked/status/2136595083709562891"
+  ],
+  "service_board": null,
+  "language": "en"
+}

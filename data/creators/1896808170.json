@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1896808170",
+  "handle": "typicode",
+  "display_name": "Typicode",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "JSON Server",
+    "Husky",
+    "Git"
+  ],
+  "summary": "开发 JSON Server 和 Husky，让开发者在本地搭建测试接口，并在代码提交前运行检查。",
+  "verified_works": [
+    {
+      "title": "用 JSON Server 快速建立测试接口",
+      "description": "用本地数据文件提供可调用的接口，方便前端在正式服务就绪前测试页面。",
+      "url": "https://github.com/typicode/json-server"
+    },
+    {
+      "title": "用 Husky 管理项目的 Git 钩子",
+      "description": "把测试或格式检查接到 Git 操作上，让参与同一个项目的开发者能复用这些检查。",
+      "url": "https://typicode.github.io/husky/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T05:28:05+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1896808170",
+    "https://x.com/typicode",
+    "https://x.com/typicode/status/2133675623876857901",
+    "https://x.com/typicode/status/2133549182031905176"
+  ],
+  "service_board": null,
+  "language": "en"
+}

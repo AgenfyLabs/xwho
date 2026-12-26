@@ -1,0 +1,38 @@
+{
+  "x_user_id": "18019422",
+  "handle": "joshlong",
+  "display_name": "Josh Long",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Patterns",
+    "Execute",
+    "Product design"
+  ],
+  "summary": "开发个人反思工具 Patterns 和团队分析工具 Execute，关注人和组织反复遇到的行为问题。",
+  "verified_works": [
+    {
+      "title": "用 Patterns 识别反复出现的生活主题",
+      "description": "个人可以写下正在思考的事情，回看多次记录中不断出现的主题和联系。",
+      "url": "https://www.patterns.co/"
+    },
+    {
+      "title": "用 Execute 分析团队反复遇到的问题",
+      "description": "帮助管理团队梳理一再出现的执行困难，讨论怎样改变日常的决策和协作方式。",
+      "url": "https://www.execute.co/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-31T08:26:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/18019422",
+    "https://x.com/joshlong",
+    "https://x.com/joshlong/status/2094220325684760643",
+    "https://joshlong.co/projects"
+  ],
+  "service_board": null,
+  "language": "en"
+}

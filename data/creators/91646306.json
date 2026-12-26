@@ -1,0 +1,35 @@
+{
+  "x_user_id": "91646306",
+  "handle": "barryvdh",
+  "display_name": "Barry vd. Heuvel",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Review Central",
+    "代码审查",
+    "MCP"
+  ],
+  "summary": "Fruitcake 联合创始人，开源结合工单和代码变更进行审查的 Review Central。",
+  "verified_works": [
+    {
+      "title": "让 Review Central 结合工单审查代码",
+      "description": "工具读取 GitHub 或 Bitbucket 上的变更和相关工单，把审查意见直接写回拉取请求。",
+      "url": "https://github.com/fruitcake/review-central"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-25T18:17:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/91646306",
+    "https://x.com/barryvdh",
+    "https://x.com/barryvdh/status/2125534389136437440"
+  ],
+  "service_board": null,
+  "language": "en"
+}

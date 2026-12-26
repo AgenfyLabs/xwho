@@ -1,0 +1,39 @@
+{
+  "x_user_id": "90625366",
+  "handle": "romainguy",
+  "display_name": "Romain Guy",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Kotlin",
+    "Graphics",
+    "Android"
+  ],
+  "summary": "曾负责 Android 工具包团队，开发用于图形计算、调色和跨平台界面的 Kotlin 库。",
+  "verified_works": [
+    {
+      "title": "让 Vibrance 像颜料一样混合颜色",
+      "description": "用减色混合模拟颜料调色，让开发者在 Kotlin 和 Compose 跨平台应用中插值计算颜色。",
+      "url": "https://github.com/romainguy/vibrance"
+    },
+    {
+      "title": "Kotlin 图形数学工具库",
+      "description": "提供一组面向图形开发的 Kotlin 接口，方便在渲染代码中表达常见数学运算。",
+      "url": "https://github.com/romainguy/kotlin-math"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-07-23T11:50:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/90625366",
+    "https://x.com/romainguy",
+    "https://x.com/romainguy/status/2080138336786960704"
+  ],
+  "service_board": null,
+  "language": "en"
+}

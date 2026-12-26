@@ -1,0 +1,35 @@
+{
+  "x_user_id": "208212889",
+  "handle": "brendangregg",
+  "display_name": "Brendan Gregg",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Flame graphs",
+    "Performance",
+    "eBPF"
+  ],
+  "summary": "创建火焰图，开发把程序采样结果转换成可视化调用栈的性能分析工具。",
+  "verified_works": [
+    {
+      "title": "用火焰图查看程序的调用栈",
+      "description": "工具把采样得到的调用栈折叠起来，按出现频率绘制宽度，便于定位常见的执行路径。",
+      "url": "https://github.com/brendangregg/FlameGraph"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-03-13T16:43:16+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/208212889",
+    "https://x.com/brendangregg",
+    "https://x.com/brendangregg/status/2032376939047240088",
+    "https://brendangregg.com/flamegraphs.html"
+  ],
+  "service_board": null,
+  "language": "en"
+}

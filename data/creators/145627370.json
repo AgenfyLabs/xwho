@@ -1,0 +1,39 @@
+{
+  "x_user_id": "145627370",
+  "handle": "bbatsov",
+  "display_name": "Bozhidar Batsov",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "RuboCop",
+    "Ruby",
+    "Emacs"
+  ],
+  "summary": "开发 Ruby 静态检查和格式化工具 RuboCop，也为 Emacs 用户维护预配置的开发环境。",
+  "verified_works": [
+    {
+      "title": "用 RuboCop 检查和整理 Ruby 代码",
+      "description": "工具按可配置的规则检查 Ruby 项目中的代码，并可自动修正部分格式问题。",
+      "url": "https://rubocop.org/"
+    },
+    {
+      "title": "Emacs Prelude 的预配置开发环境",
+      "description": "将常用的编辑设置和扩展整理为可复用的 Emacs 配置，方便用户在此基础上继续定制。",
+      "url": "https://github.com/bbatsov/prelude"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-26T00:26:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/145627370",
+    "https://x.com/bbatsov",
+    "https://x.com/bbatsov/status/2125627105736278447"
+  ],
+  "service_board": null,
+  "language": "en"
+}

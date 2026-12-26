@@ -1,0 +1,39 @@
+{
+  "x_user_id": "8207832",
+  "handle": "mdo",
+  "display_name": "Mark Otto",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Bootstrap",
+    "Web design",
+    "Icons"
+  ],
+  "summary": "与 Jacob Thornton 共同创建 Bootstrap，在 Pierre 从事产品设计，记录图标系统的绘制过程。",
+  "verified_works": [
+    {
+      "title": "Bootstrap 的早期界面组件",
+      "description": "和同事把团队共用的网页样式与组件发展成开源框架，项目沿革记录了最初的设计过程。",
+      "url": "https://getbootstrap.com/docs/5.3/about/overview/"
+    },
+    {
+      "title": "为 Pierre 绘制产品图标",
+      "description": "分享为开发工具绘制整套图标的经历，并给出记录创作细节的长文。",
+      "url": "https://x.com/mdo/status/2123473671084007566"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-20T01:49:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/8207832",
+    "https://x.com/mdo",
+    "https://x.com/mdo/status/2123473671084007566"
+  ],
+  "service_board": null,
+  "language": "en"
+}

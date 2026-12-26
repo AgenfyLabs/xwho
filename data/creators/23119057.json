@@ -1,0 +1,39 @@
+{
+  "x_user_id": "23119057",
+  "handle": "fatih",
+  "display_name": "Fatih Arslan",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Go",
+    "Vim",
+    "Terminal"
+  ],
+  "summary": "创建 vim-go，开发让 Go 程序员在编辑器和终端里处理日常工作的开源工具。",
+  "verified_works": [
+    {
+      "title": "在 Vim 中开发 Go 程序的 vim-go",
+      "description": "他创建的插件把 Go 语言支持放进 Vim，让开发者可以在编辑器内编译和测试程序。",
+      "url": "https://github.com/fatih/vim-go"
+    },
+    {
+      "title": "给 Go 终端输出加上颜色",
+      "description": "用简单的 Go 接口组合 ANSI 转义序列，让命令行程序可以给不同输出设置颜色。",
+      "url": "https://github.com/fatih/color"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T21:45:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/23119057",
+    "https://x.com/fatih",
+    "https://x.com/fatih/status/2136458306919276721"
+  ],
+  "service_board": null,
+  "language": "en"
+}

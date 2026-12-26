@@ -1,0 +1,40 @@
+{
+  "x_user_id": "9973082",
+  "handle": "kangax",
+  "display_name": "Juriy Zaytsev",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "PRzilla",
+    "AI coach",
+    "Fabric.js"
+  ],
+  "summary": "独立开发训练记录和 AI 教练应用 PRzilla，此前也参与开发网页绘图工具 Fabric.js。",
+  "verified_works": [
+    {
+      "title": "PRzilla 的日常训练记录与 AI 教练",
+      "description": "把白板上的训练内容转成记录，提供基准训练分析、恢复和训练负荷提示。",
+      "url": "https://przilla.app/"
+    },
+    {
+      "title": "用 Fabric.js 构建交互式画布",
+      "description": "他参与的 JavaScript 绘图库为网页画布提供可操作的图形对象，并支持与 SVG 互转。",
+      "url": "https://fabricjs.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-08T04:02:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/9973082",
+    "https://x.com/kangax",
+    "https://x.com/kangax/status/2130030159160062238"
+  ],
+  "service_board": null,
+  "language": "en"
+}

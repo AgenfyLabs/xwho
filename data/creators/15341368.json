@@ -1,0 +1,40 @@
+{
+  "x_user_id": "15341368",
+  "handle": "seldaek",
+  "display_name": "Jordi Boggiano",
+  "vertical": "general",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "PHP",
+    "Composer",
+    "Monolog"
+  ],
+  "summary": "参与开发 PHP 依赖管理器 Composer，联合创办 Packagist，也维护日志库 Monolog。",
+  "verified_works": [
+    {
+      "title": "PHP 依赖管理工具 Composer",
+      "description": "与合作者开发工具，让项目可以声明依赖的软件包，再由 Composer 安装匹配的版本。",
+      "url": "https://getcomposer.org/"
+    },
+    {
+      "title": "Monolog 的多目标日志处理",
+      "description": "应用可以通过一套 PHP 日志接口，把不同事件写入文件、数据库或其他接收端。",
+      "url": "https://github.com/Seldaek/monolog"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T00:49:24+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15341368",
+    "https://x.com/seldaek",
+    "https://x.com/seldaek/status/2133967880492368275"
+  ],
+  "service_board": null,
+  "language": "en"
+}

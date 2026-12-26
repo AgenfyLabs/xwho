@@ -1,0 +1,35 @@
+{
+  "x_user_id": "5502392",
+  "handle": "mojombo",
+  "display_name": "Tom Preston-Werner",
+  "vertical": "general",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Jekyll",
+    "GitHub",
+    "Web development"
+  ],
+  "summary": "GitHub 联合创始人，创建静态网站工具 Jekyll，写作介绍如何用纯文本和版本控制发布文章。",
+  "verified_works": [
+    {
+      "title": "Jekyll 诞生时的博客设计",
+      "description": "他在最早的发布文章中结合自己的博客，演示如何用模板和文本文件生成静态网页。",
+      "url": "https://tom.preston-werner.com/2008/11/17/blogging-like-a-hacker.html"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-09T02:57:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/5502392",
+    "https://x.com/mojombo",
+    "https://x.com/mojombo/status/2130376141840302340"
+  ],
+  "service_board": null,
+  "language": "en"
+}

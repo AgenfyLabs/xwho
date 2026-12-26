@@ -1,0 +1,34 @@
+{
+  "x_user_id": "7923242",
+  "handle": "romannurik",
+  "display_name": "Roman Nurik",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Android",
+    "Design tools",
+    "Icons"
+  ],
+  "summary": "产品设计工程师，开发过帮助 Android 作者准备图标和界面素材的网页工具。",
+  "verified_works": [
+    {
+      "title": "Android Asset Studio 图形素材工具",
+      "description": "这套已停止维护的网页工具用于生成 Android 应用需要的图形资源，代码仍可供参考。",
+      "url": "https://github.com/romannurik/AndroidAssetStudio"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-15T09:22:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/7923242",
+    "https://x.com/romannurik",
+    "https://x.com/romannurik/status/2121775727515238895"
+  ],
+  "service_board": null,
+  "language": "en"
+}

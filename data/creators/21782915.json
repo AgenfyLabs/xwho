@@ -1,0 +1,35 @@
+{
+  "x_user_id": "21782915",
+  "handle": "acdlite",
+  "display_name": "Andrew Clark",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "React",
+    "Rendering",
+    "JavaScript"
+  ],
+  "summary": "参与开发 React 核心，在公开技术文档中解释 Fiber 如何安排和分割渲染任务。",
+  "verified_works": [
+    {
+      "title": "React Fiber 的增量渲染设计",
+      "description": "以界面动画、布局和手势为例，说明如何将渲染工作拆小并分配到多个画面帧中。",
+      "url": "https://github.com/acdlite/react-fiber-architecture"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T04:52:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/21782915",
+    "https://x.com/acdlite",
+    "https://x.com/acdlite/status/2135116202456543592",
+    "https://github.com/acdlite"
+  ],
+  "service_board": null,
+  "language": "en"
+}

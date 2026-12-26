@@ -1,0 +1,34 @@
+{
+  "x_user_id": "14272162",
+  "handle": "jdalton",
+  "display_name": "John-David Dalton",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Lodash",
+    "JavaScript",
+    "Libraries"
+  ],
+  "summary": "创建 JavaScript 工具库 Lodash，把重复出现的数据处理操作整理成可单独使用的函数。",
+  "verified_works": [
+    {
+      "title": "Lodash 的模块化数据处理函数",
+      "description": "为数组、字符串和对象提供一组常用操作，开发者可以按项目需要引入单个函数。",
+      "url": "https://lodash.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-04-01T00:27:24+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14272162",
+    "https://x.com/jdalton",
+    "https://x.com/jdalton/status/2039016722724737386"
+  ],
+  "service_board": null,
+  "language": "en"
+}
