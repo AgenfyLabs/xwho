@@ -1,0 +1,32 @@
+{
+  "x_user_id": "779169",
+  "handle": "Caged",
+  "display_name": "3px Mafia",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "3D",
+    "Web graphics",
+    "AI design"
+  ],
+  "summary": "曾在 GitHub 做设计和开发，分享通过反复调整提示在浏览器中制作三维场景的实验。",
+  "verified_works": [
+    {
+      "title": "在浏览器里迭代客厅的三维布景",
+      "description": "他展示了模型生成的室内场景，画面里有木条墙、壁炉和橙色沙发，并记录如何接着初稿改进效果。",
+      "url": "https://x.com/Caged/status/2132931572575908177"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T04:11:29+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/779169",
+    "https://x.com/Caged",
+    "https://x.com/Caged/status/2132931572575908177"
+  ],
+  "service_board": null,
+  "language": "en"
+}

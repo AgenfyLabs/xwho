@@ -1,0 +1,35 @@
+{
+  "x_user_id": "11856352",
+  "handle": "wbond",
+  "display_name": "Will Bond",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Package Control",
+    "Sublime Text",
+    "Developer tools"
+  ],
+  "summary": "Package Control 作者，曾在 Sublime Text 团队工作，后来在 Uber 参与 AI 辅助代码审查工具的开发。",
+  "verified_works": [
+    {
+      "title": "Package Control 的扩展包管理",
+      "description": "这个项目让编辑器用户安装和管理扩展，也说明开发者如何发布自己的包。",
+      "url": "https://packagecontrol.io/docs"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-29T05:28:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/11856352",
+    "https://x.com/wbond",
+    "https://x.com/wbond/status/2126790294850937170",
+    "https://wbond.net/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,41 @@
+{
+  "x_user_id": "67653490",
+  "handle": "echen",
+  "display_name": "Edwin Chen",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Surge AI",
+    "GSM8K",
+    "HellaSwag"
+  ],
+  "summary": "Surge AI 创始人兼首席执行官，撰文介绍数学训练数据的制作过程和语言模型评测里的题目质量问题。",
+  "verified_works": [
+    {
+      "title": "团队如何制作 GSM8K 数学题",
+      "description": "他用样题说明团队怎样设计小学数学应用题、写下答案和解题过程，让模型练习多步推理。",
+      "url": "https://surgehq.ai/blog/how-we-built-it-openais-gsm8k-dataset-of-8500-math-problems"
+    },
+    {
+      "title": "逐题检查 HellaSwag 的答案",
+      "description": "他请读者先试做一道续写选择题，再对照数据集提供的答案，说明评测样本本身也需要复核。",
+      "url": "https://surgehq.ai/blog/hellaswag-or-hellabad-36-of-this-popular-llm-benchmark-contains-errors"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T07:08:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/67653490",
+    "https://x.com/echen",
+    "https://x.com/echen/status/2134063359075238025",
+    "https://edwinchen.ai/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "4243",
+  "handle": "jnunemaker",
+  "display_name": "John Nunemaker",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Flipper",
+    "Ruby",
+    "Code review"
+  ],
+  "summary": "开发 Ruby 软件并经营软件业务，维护功能开关库 Flipper，记录团队怎样让 AI 协助审阅小批量修改。",
+  "verified_works": [
+    {
+      "title": "用 Flipper 控制 Ruby 功能开放范围",
+      "description": "开发者可以决定哪些用户能看到新功能，逐步放开使用范围，并在需要时关闭功能。",
+      "url": "https://github.com/flippercloud/flipper"
+    },
+    {
+      "title": "让 AI 协助审阅小改动",
+      "description": "他把一轮审阅和修订拆成具体步骤，说明为什么给每个小改动配上测试，比一次提交大量代码更便于检查。",
+      "url": "https://www.johnnunemaker.com/dont-make-a-human-do-what-ai-is-amazing-at/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T00:00:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/4243",
+    "https://x.com/jnunemaker",
+    "https://x.com/jnunemaker/status/2136492171310035340",
+    "https://github.com/jnunemaker"
+  ],
+  "service_board": null,
+  "language": "en"
+}

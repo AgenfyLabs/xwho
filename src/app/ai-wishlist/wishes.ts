@@ -14,6 +14,13 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "目标追踪、计划调整、进度回顾": "Goal tracking, planning, progress reviews",
+  "提示模板、输入处理、工作流复用": "Prompt patterns, input processing, workflow reuse",
+  "任务状态、桌面提醒、设备支持": "Task status, desktop alerts, device support",
+  "本地记录、多智能体对话、记忆管理": "Local history, multi-agent chat, memory controls",
+  "评测集、标注质量、专家反馈": "Evaluation sets, labeling quality, expert feedback",
+  "三维布景、光照、浏览器预览": "3D scenes, lighting, browser previews",
+  "像素画风、调色板、角色比例": "Pixel art, color palettes, character proportions",
   "画风训练、游戏资产、三维素材": "Art style training, game assets, 3D content",
   "助手切换、本地会话、跨工具审查": "Agent switching, local sessions, cross-tool reviews",
   "需求拆解、验收条件、开发任务交接": "Requirements, acceptance criteria, development handoffs",

@@ -1,0 +1,39 @@
+{
+  "x_user_id": "349963",
+  "handle": "jasondavies",
+  "display_name": "Jason Davies",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Data visualization",
+    "d3-cloud",
+    "JavaScript"
+  ],
+  "summary": "程序员，开发网页词云排版工具，也在个人账号分享棋盘组合问题的研究。",
+  "verified_works": [
+    {
+      "title": "用 Word Cloud Generator 调整词云",
+      "description": "粘贴文本或导入两列 CSV 后，可以调整字体、配色和词数，再把图形导出为 SVG 或 PNG。",
+      "url": "https://www.jasondavies.com/wordcloud/"
+    },
+    {
+      "title": "d3-cloud 的文字排布算法",
+      "description": "这个 JavaScript 库借助画布和遮罩判断哪些位置已被字形占据，寻找能放下下一个单词的区域。",
+      "url": "https://github.com/jasondavies/d3-cloud"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T07:02:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/349963",
+    "https://x.com/jasondavies",
+    "https://x.com/jasondavies/status/2133336913054478429"
+  ],
+  "service_board": null,
+  "language": "en"
+}

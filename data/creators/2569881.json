@@ -1,0 +1,41 @@
+{
+  "x_user_id": "2569881",
+  "handle": "orta",
+  "display_name": "Orta Therox",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Puzzmo",
+    "TypeScript",
+    "Developer tools"
+  ],
+  "summary": "Puzzmo 联合创始人兼技术负责人，曾参与 TypeScript 在线编辑器和文档工具的开发。",
+  "verified_works": [
+    {
+      "title": "在 TypeScript Playground 分享可运行的例子",
+      "description": "他参与建设的在线编辑器让读者修改代码、查看编译结果并把示例链接发给其他人。",
+      "url": "https://www.typescriptlang.org/play/"
+    },
+    {
+      "title": "Puzzmo 每日谜题平台",
+      "description": "他与 Zach Gage 共同创办这个平台，负责技术实现，让读者在网页上游玩每天的谜题。",
+      "url": "https://www.puzzmo.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T01:16:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2569881",
+    "https://x.com/orta",
+    "https://x.com/orta/status/2134336966628147261",
+    "https://orta.io/",
+    "https://x.com/orta/status/1714997424870039849"
+  ],
+  "service_board": null,
+  "language": "en"
+}

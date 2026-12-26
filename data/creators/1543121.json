@@ -1,0 +1,46 @@
+{
+  "x_user_id": "1543121",
+  "handle": "DanielMiessler",
+  "display_name": "Daniel Miessler",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "LifeOS",
+    "Fabric",
+    "Surface"
+  ],
+  "summary": "开发 LifeOS、Fabric 和 Surface，尝试让 AI 帮助人们拆解个人目标、复用任务步骤和筛选阅读材料。",
+  "verified_works": [
+    {
+      "title": "LifeOS 的目标追踪",
+      "description": "把当前情况和希望达到的结果并排写下，系统据此整理下一步行动并跟踪变化。",
+      "url": "https://ourlifeos.ai/"
+    },
+    {
+      "title": "用 Fabric 复用 AI 任务模板",
+      "description": "他把常见任务的提示和操作方法组织成可复用的模板，让同一套处理步骤用于不同输入。",
+      "url": "https://github.com/danielmiessler/Fabric"
+    },
+    {
+      "title": "Surface 的分主题阅读列表",
+      "description": "他把自己原本分散的内容来源合到一个界面，按主题筛选新闻、观点和研究，展示每条内容的评分。",
+      "url": "https://thesurface.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T08:31:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1543121",
+    "https://x.com/DanielMiessler",
+    "https://x.com/DanielMiessler/status/2135533602343686589",
+    "https://danielmiessler.com/projects/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

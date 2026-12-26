@@ -1,0 +1,40 @@
+{
+  "x_user_id": "6490602",
+  "handle": "rmurphey",
+  "display_name": "Rebecca Murphey",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "JavaScript",
+    "Testing",
+    "Web education"
+  ],
+  "summary": "编写 JavaScript 自测题并分享可测试代码的设计思路，让开发者通过运行测试发现知识缺口。",
+  "verified_works": [
+    {
+      "title": "用 js-assessment 自测 JavaScript",
+      "description": "练习者对照已有测试补齐函数实现，再看哪些行为和预期不同，逐步修正答案。",
+      "url": "https://github.com/rmurphey/js-assessment"
+    },
+    {
+      "title": "如何写出便于测试的 JavaScript",
+      "description": "她在 FFConf 的演讲围绕 JavaScript 程序的可测试性展开，个人站保留了演讲录像。",
+      "url": "https://rmurphey.com/talks/writing-testable-javascript/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-06-14T05:48:03+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/6490602",
+    "https://x.com/rmurphey",
+    "https://x.com/rmurphey/status/2065914119031582781",
+    "https://rmurphey.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,35 @@
+{
+  "x_user_id": "14615235",
+  "handle": "jlongster",
+  "display_name": "James Long",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "SQLite",
+    "IndexedDB",
+    "Prettier"
+  ],
+  "summary": "发起过代码格式化工具 Prettier，也探索如何让浏览器里的 SQLite 数据库高效保存数据。",
+  "verified_works": [
+    {
+      "title": "用 absurd-sql 把 SQLite 数据存进 IndexedDB",
+      "description": "他把 IndexedDB 当作按块读写的磁盘使用，让网页里的 SQLite 可以只访问需要的数据块。",
+      "url": "https://github.com/jlongster/absurd-sql"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T09:10:58+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14615235",
+    "https://x.com/jlongster",
+    "https://x.com/jlongster/status/2135906040965161471",
+    "https://github.com/jlongster"
+  ],
+  "service_board": null,
+  "language": "en"
+}

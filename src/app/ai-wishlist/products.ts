@@ -615,6 +615,20 @@ const products: (Product & { ownerId: string })[] = [
     topics: "强化学习、仿真环境、训练性能", aliases: "PufferAI 强化学习仿真" },
   { name: "Talon", icon: "talonvoice", category: "编程工具", ownerId: "15780523",
     topics: "语音编程、口令识别、连续听写", aliases: "Talon Voice 语音编程指令" },
+  { name: "LifeOS", icon: "ourlifeos", category: "AI 助手", ownerId: "1543121",
+    topics: "目标追踪、计划调整、进度回顾", aliases: "OurLifeOS 个人目标追踪" },
+  { name: "Fabric", icon: "fabricai", category: "编程工具", ownerId: "1543121",
+    topics: "提示模板、输入处理、工作流复用", aliases: "Daniel Miessler Fabric AI 任务模板复用" },
+  { name: "Agent Buddy", icon: "agentbuddy", category: "编程工具", ownerId: "14057543",
+    topics: "任务状态、桌面提醒、设备支持", aliases: "GetAgentBuddy ESP32 桌面提醒" },
+  { name: "OKBrain Harness", icon: "okbrain", category: "AI 助手", ownerId: "34269907",
+    topics: "本地记录、多智能体对话、记忆管理", aliases: "OKBrain 本地对话记录" },
+  { name: "Surge AI", icon: "surgeai", category: "模型与 API", ownerId: "67653490",
+    topics: "评测集、标注质量、专家反馈", aliases: "SurgeAI 专家标注反馈" },
+  { name: "world-taste", icon: "worldtaste", category: "编程工具", ownerId: "900948658299953152",
+    topics: "三维布景、光照、浏览器预览", aliases: "WorldTaste Three.js 三维布景" },
+  { name: "pixel-taste", icon: "pixeltaste", category: "编程工具", ownerId: "900948658299953152",
+    topics: "像素画风、调色板、角色比例", aliases: "PixelTaste 像素画风" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

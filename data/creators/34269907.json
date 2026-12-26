@@ -1,0 +1,39 @@
+{
+  "x_user_id": "34269907",
+  "handle": "arunoda",
+  "display_name": "Arunoda Susiripala",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "OKBrain",
+    "Next.js",
+    "AI agents"
+  ],
+  "summary": "开发个人 AI 工具 OKBrain，关注数据如何留在用户手上，以及编程助手对开源协作方式的影响。",
+  "verified_works": [
+    {
+      "title": "OKBrain Harness 的本地对话工作区",
+      "description": "这个 Next.js 应用把记录放在本地数据库，用户能让多个智能体参与一次对话，并用内置工具制作小应用。",
+      "url": "https://okbrain.org/harness/"
+    },
+    {
+      "title": "编程助手普及后如何处理贡献请求",
+      "description": "他从维护者处理大量提交的困难出发，讨论让用户先在自己的版本上实现功能再交流经验的做法。",
+      "url": "https://arunoda.me/blog/lets-rethink-prs"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T03:45:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/34269907",
+    "https://x.com/arunoda",
+    "https://x.com/arunoda/status/2136548864652140819"
+  ],
+  "service_board": null,
+  "language": "en"
+}

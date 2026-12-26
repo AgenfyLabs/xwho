@@ -1,0 +1,36 @@
+{
+  "x_user_id": "12806822",
+  "handle": "SlexAxton",
+  "display_name": "Alex Sexton",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "JavaScript",
+    "Jed",
+    "Internationalization"
+  ],
+  "summary": "在 Pierre 从事工程工作，开发 JavaScript 国际化工具 Jed，让应用能按语言规则选择译文。",
+  "verified_works": [
+    {
+      "title": "用 Jed 处理多语言文案",
+      "description": "项目把 gettext 风格的消息查找带到 JavaScript，支持根据数量切换单复数译文。",
+      "url": "https://github.com/messageformat/Jed"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T06:01:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/12806822",
+    "https://x.com/SlexAxton",
+    "https://x.com/SlexAxton/status/2135495984440307908",
+    "https://alexsexton.com/",
+    "https://github.com/messageformat/Jed/blob/master/package.json"
+  ],
+  "service_board": null,
+  "language": "en"
+}

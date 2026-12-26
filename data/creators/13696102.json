@@ -1,0 +1,36 @@
+{
+  "x_user_id": "13696102",
+  "handle": "indexzero",
+  "display_name": "Charlie Robbins",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Winston",
+    "Node.js",
+    "Logging"
+  ],
+  "summary": "工程师和创业者，开发 Node.js 日志库 Winston，帮助应用把日志按需要送往不同位置。",
+  "verified_works": [
+    {
+      "title": "用 Winston 组织 Node.js 应用日志",
+      "description": "日志格式和输出目标可以分别配置，让同一个应用按不同规则向终端和文件写入记录。",
+      "url": "https://github.com/winstonjs/winston"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T14:26:30+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/13696102",
+    "https://x.com/indexzero",
+    "https://x.com/indexzero/status/2134898287450673194",
+    "https://github.com/winstonjs/winston/blob/master/package.json"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1463467434",
+  "handle": "jordwalke",
+  "display_name": "Jordan Walke",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "React",
+    "Reason",
+    "Replit"
+  ],
+  "summary": "创建 React 和 Reason，在 Replit 从事产品工作，分享移动网页交互的开发实验。",
+  "verified_works": [
+    {
+      "title": "连接 OCaml 和 JavaScript 生态的 Reason",
+      "description": "这个语言工具项目为 OCaml 提供另一套语法，让习惯 JavaScript 的开发者可以使用它的类型系统。",
+      "url": "https://github.com/reasonml/reason"
+    },
+    {
+      "title": "用 Replit Missions 试做移动网页交互",
+      "description": "他介绍自己怎样用 Missions 反复试验移动端网页的操作体验，探索过去难处理的交互问题。",
+      "url": "https://x.com/jordwalke/status/2122804602143924397"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-18T05:30:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1463467434",
+    "https://x.com/jordwalke",
+    "https://x.com/jordwalke/status/2122804602143924397",
+    "https://github.com/jordwalke"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,35 @@
+{
+  "x_user_id": "17607249",
+  "handle": "TheLarkInn",
+  "display_name": "Sean Larkin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "webpack",
+    "Angular",
+    "TypeScript"
+  ],
+  "summary": "webpack 核心团队成员，在微软参与 Rush Stack 开发，长期从事前端构建工具工作。",
+  "verified_works": [
+    {
+      "title": "让 webpack 处理 Angular 组件模板",
+      "description": "他参与开发的加载器会识别组件声明里的模板和样式地址，将它们改写成构建工具能处理的模块引用。",
+      "url": "https://github.com/TheLarkInn/angular2-template-loader"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T02:46:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/17607249",
+    "https://x.com/TheLarkInn",
+    "https://x.com/TheLarkInn/status/2136171555231347193",
+    "https://github.com/TheLarkInn"
+  ],
+  "service_board": null,
+  "language": "en"
+}

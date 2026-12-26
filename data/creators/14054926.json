@@ -1,0 +1,32 @@
+{
+  "x_user_id": "14054926",
+  "handle": "sjl",
+  "display_name": "Scott Loftesness",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AI adoption",
+    "Work",
+    "Writing"
+  ],
+  "summary": "长期写个人博客，从自己的 AI 使用经验出发讨论知识工作和职业起点的变化。",
+  "verified_works": [
+    {
+      "title": "AI 接手入门工作后，新人从哪里开始",
+      "description": "他用研究一家公司这个例子，讨论个人节省的时间和新人可能失去的练习机会之间的关系。",
+      "url": "https://sjl.us/2026/12/20/where-do-we-begin/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-08T08:10:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14054926",
+    "https://x.com/sjl",
+    "https://x.com/sjl/status/2119221062248632562"
+  ],
+  "service_board": null,
+  "language": "en"
+}

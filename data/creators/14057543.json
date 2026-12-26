@@ -1,0 +1,39 @@
+{
+  "x_user_id": "14057543",
+  "handle": "DanWahlin",
+  "display_name": "Dan Wahlin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Agent Buddy",
+    "ESP32",
+    "GitHub Copilot"
+  ],
+  "summary": "在微软从事 AI 开发者工具工作，制作能把编程助手的进度显示在桌面小设备上的 Agent Buddy。",
+  "verified_works": [
+    {
+      "title": "用 Agent Buddy 显示编程助手状态",
+      "description": "角色会随任务进度改变动作，让用户看到编程助手正在工作、等待输入还是已经完成。",
+      "url": "https://github.com/DanWahlin/agent-buddy"
+    },
+    {
+      "title": "为 Agent Buddy 制作角色动画",
+      "description": "他记录了从制作精灵图到补齐转向姿势和眨眼动作的过程，并说明如何让角色在小屏幕上活动。",
+      "url": "https://blog.codewithdan.com/building-agent-buddy-with-github-copilot/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-09T00:00:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14057543",
+    "https://x.com/DanWahlin",
+    "https://x.com/DanWahlin/status/2108225912412242137"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,36 @@
+{
+  "x_user_id": "15591045",
+  "handle": "tmm1",
+  "display_name": "Aman Karmani",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Ruby",
+    "Stackprof",
+    "Profiling"
+  ],
+  "summary": "开源软件开发者，参与 Ruby 性能分析工具的开发，关注程序运行时的调用开销。",
+  "verified_works": [
+    {
+      "title": "用 Stackprof 采样 Ruby 调用栈",
+      "description": "分析器在程序运行中反复记录调用栈，便于开发者找出频繁出现的执行路径。",
+      "url": "https://github.com/tmm1/stackprof"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-02-21T13:41:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15591045",
+    "https://x.com/tmm1",
+    "https://x.com/tmm1/status/2025083330987987124",
+    "https://github.com/tmm1",
+    "https://github.com/tmm1/stackprof/commit/b67f52a1d8808484635d0e21e033590ec6bf7453"
+  ],
+  "service_board": null,
+  "language": "en"
+}
