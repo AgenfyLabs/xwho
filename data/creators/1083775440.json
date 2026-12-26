@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1083775440",
+  "handle": "StatescuRazvan",
+  "display_name": "Razvan Statescu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Duskwatch",
+    "DigitalOcean",
+    "iOS",
+    "Apple 开发"
+  ],
+  "summary": "开发 iOS 应用和在线服务，分享如何将云服务器的日常监控搬到手机上。",
+  "verified_works": [
+    {
+      "title": "用 Duskwatch 在手机上监控云服务",
+      "description": "展示如何在 iPhone 上查看 DigitalOcean 实例、数据库、运行时间和实时日志。",
+      "url": "https://x.com/StatescuRazvan/status/2125580250880802999"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T23:03:22+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1083775440",
+    "https://x.com/StatescuRazvan",
+    "https://x.com/StatescuRazvan/status/2135753135083683933"
+  ],
+  "service_board": null,
+  "language": "en"
+}

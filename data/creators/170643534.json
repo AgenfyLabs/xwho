@@ -1,0 +1,41 @@
+{
+  "x_user_id": "170643534",
+  "handle": "Polymath_Codes",
+  "display_name": "Uxman",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "walkthroo",
+    "Claude",
+    "视频",
+    "工作流"
+  ],
+  "summary": "独立开发 walkthroo，让软件作者用一句话描述操作流程，生成带解说的产品演示。",
+  "verified_works": [
+    {
+      "title": "用 walkthroo 录制自己的产品演示",
+      "description": "用工具本身制作演示视频，展示一段文字如何生成操作指南、截图和短片。",
+      "url": "https://x.com/Polymath_Codes/status/2128100087788093482"
+    },
+    {
+      "title": "从 Claude 生成操作指南",
+      "description": "以注册流程为例，展示连接器怎样打开应用、编写脚本并录制实际操作画面。",
+      "url": "https://x.com/Polymath_Codes/status/2132569437764993132"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-15T04:12:29+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/170643534",
+    "https://x.com/Polymath_Codes",
+    "https://x.com/Polymath_Codes/status/2132569437764993132"
+  ],
+  "service_board": null,
+  "language": "en"
+}

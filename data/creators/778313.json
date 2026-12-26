@@ -1,0 +1,35 @@
+{
+  "x_user_id": "778313",
+  "handle": "dspillere",
+  "display_name": "Daniel Andrade",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "GPS",
+    "3D",
+    "数据分析",
+    "个人软件"
+  ],
+  "summary": "在金融科技公司负责工程工作，业余把运动时采集的 GPS 数据做成三维可视化。",
+  "verified_works": [
+    {
+      "title": "用 GPS 重建一场没能同场进行的比赛",
+      "description": "根据两名车手在不同时段记录的 GPS 数据重建卡丁车赛道，把两圈放进同一个三维场景里对比。",
+      "url": "https://x.com/dspillere/status/2134609665241878665"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T01:26:20+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/778313",
+    "https://x.com/dspillere",
+    "https://x.com/dspillere/status/2134701948909629801"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,37 @@
+{
+  "x_user_id": "17582442",
+  "handle": "mpaepper",
+  "display_name": "Marc Päpper",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Deep Q Learning",
+    "Python",
+    "应用机器学习"
+  ],
+  "summary": "独立开发 AI 产品，也用游戏演示如何让神经网络从反馈中学习决策。",
+  "verified_works": [
+    {
+      "title": "用深度 Q 学习训练游戏智能体",
+      "description": "开源代码库附有游戏示例，演示如何加载训练好的权重，观察智能体每一步的选择。",
+      "url": "https://github.com/mpaepper/dqn"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-22T00:24:30+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/17582442",
+    "https://x.com/mpaepper",
+    "https://x.com/mpaepper/status/2112943117691445354",
+    "https://www.paepper.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

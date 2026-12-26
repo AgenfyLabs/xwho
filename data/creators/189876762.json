@@ -1,0 +1,42 @@
+{
+  "x_user_id": "189876762",
+  "handle": "badlogicgames",
+  "display_name": "Mario Zechner",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Pi",
+    "编程智能体",
+    "机器人",
+    "开源"
+  ],
+  "summary": "开发开源编程智能体 Pi，也把语言模型和语音工具装进玩具机器人，写下动手制作的过程。",
+  "verified_works": [
+    {
+      "title": "开发轻量编程智能体 Pi 的取舍",
+      "description": "解释为什么要精简智能体可以调用的工具，以及不同任务之间怎样交接上下文。",
+      "url": "https://mariozechner.at/posts/2025-11-30-pi-coding-agent/"
+    },
+    {
+      "title": "把遥控玩具改造成能对话的机器人",
+      "description": "从拆开遥控玩具开始，记录怎样让机器人结合语音识别、语言模型和语音合成与人互动。",
+      "url": "https://mariozechner.at/posts/2026-05-30-shitty-robot/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T10:06:45+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/189876762",
+    "https://x.com/badlogicgames",
+    "https://x.com/badlogicgames/status/2136644856135012401",
+    "https://x.com/badlogicgames/status/2060901805433733520",
+    "https://mariozechner.at/posts/2026-04-08-ive-sold-out/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

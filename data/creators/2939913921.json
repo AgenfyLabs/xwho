@@ -1,0 +1,36 @@
+{
+  "x_user_id": "2939913921",
+  "handle": "natolambert",
+  "display_name": "Nathan Lambert",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "researcher"
+  ],
+  "sub_tags": [
+    "Trillium Labs",
+    "Olmo",
+    "RLHF",
+    "大模型"
+  ],
+  "summary": "创办 Trillium Labs，曾在 Ai2 共同负责 Olmo，撰写关于如何用人类反馈训练模型的教材。",
+  "verified_works": [
+    {
+      "title": "从人类反馈中学习的教材与代码",
+      "description": "教材配有训练奖励模型的示例，帮助读者理解如何把人类偏好变成模型训练信号。",
+      "url": "https://github.com/natolambert/rlhf-book"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T01:18:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2939913921",
+    "https://x.com/natolambert",
+    "https://x.com/natolambert/status/2136511994127937612"
+  ],
+  "service_board": null,
+  "language": "en"
+}

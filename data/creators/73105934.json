@@ -1,0 +1,35 @@
+{
+  "x_user_id": "73105934",
+  "handle": "skirano",
+  "display_name": "Pietro Schirano",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "MagicPath",
+    "Juice",
+    "交互设计",
+    "应用 AI"
+  ],
+  "summary": "担任 MagicPath 的 CEO，开发面向设计任务的 Juice 模型，研究如何让模型判断设计方案。",
+  "verified_works": [
+    {
+      "title": "让模型学习设计判断的 Juice-1",
+      "description": "介绍团队如何训练 Juice-1 模拟设计师的判断过程，以及如何用专门的评测检验它。",
+      "url": "https://x.com/skirano/status/2128907172826288167"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T01:49:40+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/73105934",
+    "https://x.com/skirano",
+    "https://x.com/skirano/status/2136157371999379947"
+  ],
+  "service_board": null,
+  "language": "en"
+}

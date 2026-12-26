@@ -1,0 +1,35 @@
+{
+  "x_user_id": "2037414923714678784",
+  "handle": "pranavctl",
+  "display_name": "Pranav Sharan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Aether",
+    "编程智能体",
+    "开发工具"
+  ],
+  "summary": "创办 Aether 并担任 CEO，开发在独立云端环境里执行任务的编程智能体。",
+  "verified_works": [
+    {
+      "title": "在云端接续编程任务",
+      "description": "演示如何把构建任务交给独立的云端机器，并在手机上接着查看进度。",
+      "url": "https://x.com/pranavctl/status/2118044065229132252"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T08:14:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2037414923714678784",
+    "https://x.com/pranavctl",
+    "https://x.com/pranavctl/status/2135529360572711081"
+  ],
+  "service_board": null,
+  "language": "en"
+}

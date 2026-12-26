@@ -1,0 +1,36 @@
+{
+  "x_user_id": "346640777",
+  "handle": "mattpocockuk",
+  "display_name": "Matt Pocock",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Total TypeScript",
+    "AI Hero",
+    "编程智能体",
+    "软件工程"
+  ],
+  "summary": "编写 Total TypeScript 和 AI Hero 教程，也把自己日常使用的编程智能体技能整理成开源项目。",
+  "verified_works": [
+    {
+      "title": "日常工程任务中的智能体技能",
+      "description": "把工程任务拆成可以单独使用和组合的技能，让开发者按自己的工作方式修改。",
+      "url": "https://github.com/mattpocock/skills"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-25T23:54:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/346640777",
+    "https://x.com/mattpocockuk",
+    "https://x.com/mattpocockuk/status/2125619044640592189",
+    "https://www.aihero.dev/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

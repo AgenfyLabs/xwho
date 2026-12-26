@@ -7,22 +7,38 @@
     "founder"
   ],
   "sub_tags": [
-    "AI",
-    "开发者"
+    "Dify",
+    "Dify Cloud",
+    "工作流",
+    "产品开发"
   ],
-  "summary": "AI / 开发方向的中文 X 创作者（AI、开发者）。本人 X 简介要点：「CEO&Founder of @dify_ai」",
-  "verified_works": [],
+  "summary": "创办 Dify 并担任 CEO，记录团队如何维护云端插件市场，也分享远程协作中的产品设计经验。",
+  "verified_works": [
+    {
+      "title": "Dify Cloud 插件市场问题复盘",
+      "description": "解释团队在插件访问管理上遇到的问题，以及采取了哪些修复和用户通知措施。",
+      "url": "https://x.com/goocarlos/status/2136186239938376184"
+    },
+    {
+      "title": "远程团队如何发现工作受阻",
+      "description": "讨论如何借助协作工具，让分散办公的同事及时发现彼此的工作卡在了哪里。",
+      "url": "https://x.com/goocarlos/status/2135567935032979465"
+    }
+  ],
   "quote": null,
   "followers_snapshot": {
     "count": 28809,
     "as_of": "2026-11-24T10:56:14+08:00"
   },
-  "verification_tier": "api-verified",
+  "verification_tier": "deep-verified",
   "claim_status": "unclaimed",
-  "last_post_at": "2026-11-19T18:56:56+08:00",
+  "last_post_at": "2026-12-25T03:44:22+08:00",
   "lead_sources": [
     "dennisthink-mit",
-    "xiaomingx-apache"
+    "xiaomingx-apache",
+    "https://x.com/i/user/14046502",
+    "https://x.com/goocarlos",
+    "https://x.com/goocarlos/status/2136186239938376184"
   ],
   "service_board": null
 }

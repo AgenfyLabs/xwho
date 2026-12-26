@@ -1,0 +1,35 @@
+{
+  "x_user_id": "55953210",
+  "handle": "koki7o",
+  "display_name": "Kyle",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "AI Cofounders",
+    "交互设计",
+    "产品开发"
+  ],
+  "summary": "白天做 IT 工作，晚上独自开发 AI Cofounders，通过每周开发记录展示产品的变化。",
+  "verified_works": [
+    {
+      "title": "AI Cofounders 的工作台改版",
+      "description": "记录重做应用界面的过程，包括怎样让用户收起聊天面板，腾出整个屏幕查看任务看板。",
+      "url": "https://x.com/koki7o/status/2136535947701576042"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:53:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/55953210",
+    "https://x.com/koki7o",
+    "https://x.com/koki7o/status/2136535947701576042",
+    "https://x.com/koki7o/status/2132116790578651152"
+  ],
+  "service_board": null,
+  "language": "en"
+}

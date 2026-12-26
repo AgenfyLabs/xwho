@@ -1,0 +1,41 @@
+{
+  "x_user_id": "25401953",
+  "handle": "steipete",
+  "display_name": "Peter Steinberger",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "OpenClaw",
+    "ClawLabs",
+    "智能体",
+    "开源"
+  ],
+  "summary": "发起开源项目 OpenClaw，关注团队如何使用智能体一起开发开源软件。",
+  "verified_works": [
+    {
+      "title": "OpenClaw 的设计与命名",
+      "description": "回顾项目几次更名的经过，并介绍如何从日常聊天应用使用运行在自己设备上的智能体。",
+      "url": "https://openclaw.ai/blog/introducing-openclaw"
+    },
+    {
+      "title": "ClawLabs 的开源协作实践",
+      "description": "在 OpenAI DevDay 的演讲中，分享他对团队如何与智能体合作的思考。",
+      "url": "https://x.com/steipete/status/2107911769767440832"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T03:40:27+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/25401953",
+    "https://x.com/steipete",
+    "https://x.com/steipete/status/2135460476347924791",
+    "https://steipete.me/posts/2026/openclaw"
+  ],
+  "service_board": null,
+  "language": "en"
+}

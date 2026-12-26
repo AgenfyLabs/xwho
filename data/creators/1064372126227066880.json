@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1064372126227066880",
+  "handle": "tcarambat",
+  "display_name": "Tim Carambat",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "AnythingLLM",
+    "Mintplex Labs",
+    "桌面应用",
+    "模型接入"
+  ],
+  "summary": "创办 Mintplex Labs，参与开发 AnythingLLM，分享桌面端如何集成本地语言模型。",
+  "verified_works": [
+    {
+      "title": "AnythingLLM 桌面端更换模型运行方式",
+      "description": "介绍桌面版 1.18.0 如何调整内置模型的运行方式，移除对 Ollama 的依赖。",
+      "url": "https://x.com/tcarambat/status/2110060340717457611"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T07:09:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1064372126227066880",
+    "https://x.com/tcarambat",
+    "https://x.com/tcarambat/status/2135513161088544979",
+    "https://docs.anythingllm.com/introduction",
+    "https://github.com/Mintplex-Labs/anything-llm"
+  ],
+  "service_board": null,
+  "language": "en"
+}

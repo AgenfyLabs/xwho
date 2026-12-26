@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1442906958",
+  "handle": "RichardSocher",
+  "display_name": "Richard Socher",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "ai-exec",
+    "researcher"
+  ],
+  "sub_tags": [
+    "Recursive",
+    "You.com",
+    "Flint",
+    "应用研究"
+  ],
+  "summary": "担任 Recursive 和 You.com 的 CEO，介绍团队如何把自动化研究用于本地编程模型。",
+  "verified_works": [
+    {
+      "title": "用自动化研究系统开发 Flint",
+      "description": "介绍 Recursive 团队如何利用 Eureka Machine 开发在本地运行的编程模型 Flint。",
+      "url": "https://x.com/RichardSocher/status/2112944385415426249"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-11T05:28:12+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1442906958",
+    "https://x.com/RichardSocher",
+    "https://x.com/RichardSocher/status/2131138938576515397",
+    "https://you.com/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -5,7 +5,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { afterEach, expect, it, vi } from "vitest";
 import WishlistPage from "../src/app/ai-wishlist/page";
 import { wishlistEntries } from "../src/app/ai-wishlist/products";
-import { filterWishes, wishIntent } from "../src/app/ai-wishlist/wishes";
+import { englishTopics, filterWishes, wishIntent } from "../src/app/ai-wishlist/wishes";
 import * as data from "../src/lib/data";
 import { creator } from "./fixtures";
 
@@ -22,35 +22,72 @@ const associations = [
   ["1730196507758886912", ["StepFun"]],
   ["72390247", ["Mistral Vibe"]],
   ["44196397", ["Grok"]],
+  ["25401953", ["OpenClaw"]],
+  ["14046502", ["Dify"]],
+  ["811160412901117952", ["LobeHub"]],
+  ["759894532649545732", ["Perplexity"]],
+  ["166138615", ["Replit"]],
+  ["786375418685165568", ["T3 Code"]],
+  ["2728439146", ["LangChain", "LangSmith"]],
+  ["717359704226172928", ["Unsloth"]],
+  ["3300401027", ["llama.cpp"]],
+  ["369777416", ["LlamaIndex"]],
+  ["4823778449", ["LocalAI"]],
+  ["7016592", ["Open Notebook"]],
+  ["1064372126227066880", ["AnythingLLM"]],
+  ["73105934", ["MagicPath"]],
+  ["1284436941803606016", ["FASHN AI"]],
+  ["1442906958", ["You.com"]],
+  ["189876762", ["Pi"]],
+  ["17203692", ["Instructor"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
-  x_user_id, handle: `Maker_${index}`, display_name: `Person ${index}`, language: "en",
+  x_user_id, handle: `Maker_${index}`, display_name: `Person ${String(index).padStart(2, "0")}`, language: "en",
 }));
 const entries = wishlistEntries(people);
 
-it("只为名单中的 10 名公开创作者生成 12 个独立产品入口，保持原始 ID 精度", () => {
+it("只为名单中的公开创作者生成独立产品入口，保持原始 ID 精度", () => {
   const others = [creator(), creator({ x_user_id: "1953337039510003713", handle: "Other" })];
   expect(wishlistEntries(others)).toEqual([]);
-  expect(entries).toHaveLength(12);
-  expect(new Set(entries.map(item => item.name)).size).toBe(12);
+  const count = associations.flatMap(([, products]) => products).length;
+  expect(entries).toHaveLength(count);
+  expect(new Set(entries.map(item => item.name)).size).toBe(count);
   associations.forEach(([, products], index) => {
     expect(entries.filter(item => item.handle === people[index].handle).map(item => item.name)).toEqual(products);
   });
   for (const entry of entries) {
     expect(existsSync(`public/ai-products/${entry.icon}.svg`)).toBe(true);
+    expect(englishTopics[entry.topics]).toMatch(/^[^\p{Script=Han}]+$/u);
+    expect(entry).not.toHaveProperty("ownerId");
     expect(entry).not.toHaveProperty("x_user_id");
     expect(entry).not.toHaveProperty("service_board");
   }
 });
 
+it("隐藏负责人时同时撤下该账号的所有产品，保留其他产品", () => {
+  const owner = entries.find(item => item.name === "LangChain")!.handle;
+  const remaining = wishlistEntries(people.map(person =>
+    person.handle === owner ? { ...person, claim_status: "hidden" as const } : person
+  ));
+  expect(remaining.map(item => item.name)).toEqual(
+    entries.map(item => item.name).filter(name => !["LangChain", "LangSmith"].includes(name)),
+  );
+});
+
 it("按产品、公司别名、账号和建议方向搜索，可与分类组合", () => {
   const names = (q: string) => filterWishes(entries, q, "全部").map(item => item.name);
   expect(names("  ｃｌＡｕＤｅ-code  ")).toEqual(["Claude Code"]);
+  expect(names("龙虾")).toEqual(["OpenClaw"]);
+  expect(names("Dify 插件市场")).toEqual(["Dify"]);
+  expect(names("Lobe Chat")).toEqual(["LobeHub"]);
+  expect(names("virtual try-on")).toEqual(["FASHN AI"]);
+  expect(names("llama.cpp")).toEqual(["llama.cpp"]);
+  expect(names("LlamaParse")).toEqual(["LlamaIndex"]);
   expect(names("智谱")).toEqual(["GLM"]);
   expect(names("智谱GLM")).toEqual(["GLM"]);
   expect(names("谷歌 api")).toEqual(["Gemini API"]);
   expect(names("@MAKER_3")).toEqual(["Google AI Studio", "Gemini API"]);
-  expect(names("Person 1")).toEqual(["Claude Code"]);
+  expect(names("Person 01")).toEqual(["Claude Code"]);
   expect(names("usage limits")).toEqual(["Codex"]);
   expect(names("用量限制")).toEqual(["Codex"]);
   expect(filterWishes(entries, "Gemini", "AI 助手").map(item => item.name)).toEqual(["Gemini App"]);

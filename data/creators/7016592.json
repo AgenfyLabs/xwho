@@ -1,0 +1,40 @@
+{
+  "x_user_id": "7016592",
+  "handle": "lfnovo",
+  "display_name": "Luis Novo",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Open Notebook",
+    "NotebookLM",
+    "自托管",
+    "大模型"
+  ],
+  "summary": "开发开源研究笔记工具 Open Notebook，让用户在本地整理资料，自行选择语言模型。",
+  "verified_works": [
+    {
+      "title": "Open Notebook 开源代码",
+      "description": "提供自行部署研究笔记工具的代码和使用说明，支持接入不同模型。",
+      "url": "https://github.com/lfnovo/open-notebook"
+    },
+    {
+      "title": "为什么要做 Open Notebook",
+      "description": "首次介绍这个开源笔记项目，说明自己为何把模型选择权和资料隐私放在首位。",
+      "url": "https://x.com/lfnovo/status/1849103867025191214"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-26T22:56:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/7016592",
+    "https://x.com/lfnovo",
+    "https://x.com/lfnovo/status/2114732890537746891"
+  ],
+  "service_board": null,
+  "language": "en"
+}

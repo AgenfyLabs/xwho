@@ -1,0 +1,37 @@
+{
+  "x_user_id": "4473952878",
+  "handle": "JustinLin610",
+  "display_name": "Junyang Lin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "researcher"
+  ],
+  "sub_tags": [
+    "Pragmatik Labs",
+    "Qwen3",
+    "智能体",
+    "大模型"
+  ],
+  "summary": "创办语用科技，研究在数字和物理环境中行动的智能体，曾参与撰写 Qwen3 技术报告。",
+  "verified_works": [
+    {
+      "title": "Qwen3 技术报告",
+      "description": "与合作者介绍稠密模型和混合专家模型的设计，以及多语言、编程和推理任务的评测结果。",
+      "url": "https://arxiv.org/abs/2505.09388"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T21:06:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/4473952878",
+    "https://x.com/JustinLin610",
+    "https://x.com/JustinLin610/status/2136086120287133849",
+    "https://x.com/JustinLin610/status/2087214239643730227"
+  ],
+  "service_board": null,
+  "language": "en"
+}

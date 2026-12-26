@@ -1,0 +1,35 @@
+{
+  "x_user_id": "759894532649545732",
+  "handle": "AravSrinivas",
+  "display_name": "Aravind Srinivas",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Perplexity",
+    "多 Agent",
+    "应用 AI"
+  ],
+  "summary": "联合创办 Perplexity 并担任 CEO，用具体案例展示多个智能体怎样协作完成模拟任务。",
+  "verified_works": [
+    {
+      "title": "用多智能体模拟北极狼的毛发运动",
+      "description": "展示 Perplexity Computer 中的智能体如何一起搭建三维场景，用来测试毛发的物理效果。",
+      "url": "https://x.com/AravSrinivas/status/2136510272278008137"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T07:53:36+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/759894532649545732",
+    "https://x.com/AravSrinivas",
+    "https://x.com/AravSrinivas/status/2136611350755598739"
+  ],
+  "service_board": null,
+  "language": "en"
+}

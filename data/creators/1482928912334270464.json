@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1482928912334270464",
+  "handle": "china_saparbek",
+  "display_name": "Shynggys Saparbek",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "LocalGen",
+    "iOS",
+    "Stable Diffusion",
+    "Apple 开发"
+  ],
+  "summary": "开发离线绘图应用 LocalGen，公开记录这款 iPhone 应用从开发到上架后的日常运营。",
+  "verified_works": [
+    {
+      "title": "LocalGen 离线图像生成应用",
+      "description": "在设备上运行图像生成模型，让用户离线输入文字、生成图像并保存到相册。",
+      "url": "https://apps.apple.com/us/app/localgen-ai-art-playground/id6754815804"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T20:03:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1482928912334270464",
+    "https://x.com/china_saparbek",
+    "https://x.com/china_saparbek/status/2136432600386560457",
+    "https://www.aina.tech/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

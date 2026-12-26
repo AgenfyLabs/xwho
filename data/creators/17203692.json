@@ -1,0 +1,36 @@
+{
+  "x_user_id": "17203692",
+  "handle": "jxnlco",
+  "display_name": "Jason Liu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Instructor",
+    "Pydantic",
+    "Python",
+    "数据校验"
+  ],
+  "summary": "创建 Python 库 Instructor，帮助开发者从语言模型的回答中提取字段并校验数据。",
+  "verified_works": [
+    {
+      "title": "用 Instructor 校验模型输出",
+      "description": "示例用 Pydantic 定义所需的字段，逐项检查模型的回答，并在校验失败时重试。",
+      "url": "https://github.com/567-labs/instructor"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T06:03:46+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/17203692",
+    "https://x.com/jxnlco",
+    "https://x.com/jxnlco/status/2136583707347800131",
+    "https://jxnl.co/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

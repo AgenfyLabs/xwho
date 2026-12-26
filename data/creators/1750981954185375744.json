@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1750981954185375744",
+  "handle": "corolladev",
+  "display_name": "Luka Korolija",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Profilis",
+    "Apple 开发",
+    "交互设计",
+    "应用 AI"
+  ],
+  "summary": "独立开发 AI 简历工具 Profilis，分享从界面动效到 App Store 审核的开发细节。",
+  "verified_works": [
+    {
+      "title": "用像素动效显示助手的思考状态",
+      "description": "展示如何让 Profilis 标志在助手处理请求时分解成像素，让用户看见等待状态。",
+      "url": "https://x.com/corolladev/status/2107902665430802614"
+    },
+    {
+      "title": "Profilis 首次提交为何被退回",
+      "description": "回顾提交时遗漏订阅项目的经过，说明构建成功后仍需核对哪些发布设置。",
+      "url": "https://x.com/corolladev/status/2115181112183943229"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-28T04:37:29+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1750981954185375744",
+    "https://x.com/corolladev",
+    "https://x.com/corolladev/status/2115181112183943229"
+  ],
+  "service_board": null,
+  "language": "en"
+}
