@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1273327266957688832",
+  "handle": "markchen90",
+  "display_name": "Mark Chen",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "OpenAI",
+    "Codex",
+    "HumanEval",
+    "AI 编程"
+  ],
+  "summary": "OpenAI 首席研究官，参与早期 Codex 研究和 HumanEval 评测，关注模型生成的代码能否按要求运行。",
+  "verified_works": [
+    {
+      "title": "用功能测试评估语言模型生成的代码",
+      "description": "与合作者介绍早期 Codex 和 HumanEval，让模型根据函数说明生成 Python 代码，再用测试检查功能。",
+      "url": "https://arxiv.org/abs/2107.03374"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T12:46:12+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1273327266957688832",
+    "https://x.com/markchen90",
+    "https://x.com/markchen90/status/2134510655688577043"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,37 @@
+{
+  "x_user_id": "2221807658",
+  "handle": "verbove",
+  "display_name": "Martijn Verbove",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Gymlab",
+    "Doczen",
+    "应用 AI",
+    "交互设计"
+  ],
+  "summary": "参与开发企业 AI 产品 Doczen 和健身应用 Gymlab，分享从零开始设计产品的经历。",
+  "verified_works": [
+    {
+      "title": "Gymlab 如何组织单个动作的训练信息",
+      "description": "以 A-March 详情页为例，展示他参与开发的应用怎样把动作步骤、肌群信息和带有原作者署名的演示视频放在同一页。",
+      "url": "https://www.gymlab.ai/exercises/a-march"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T01:49:40+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2221807658",
+    "https://x.com/verbove",
+    "https://x.com/verbove/status/2136157374490562986",
+    "https://x.com/verbove/status/2104254519982928220",
+    "https://gymlab.ai/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,35 @@
+{
+  "x_user_id": "86481377",
+  "handle": "percyliang",
+  "display_name": "Percy Liang",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Stanford",
+    "HELM",
+    "LLM 评测",
+    "应用研究"
+  ],
+  "summary": "斯坦福大学计算机科学教授，参与创建语言模型评测框架 HELM，研究如何说明测试覆盖了哪些场景、遗漏了哪些能力。",
+  "verified_works": [
+    {
+      "title": "用 HELM 系统评估语言模型",
+      "description": "与合作者整理模型应用场景和评价指标，在同一套框架下比较不同模型的表现和局限。",
+      "url": "https://arxiv.org/abs/2211.09110"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T15:36:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/86481377",
+    "https://x.com/percyliang",
+    "https://x.com/percyliang/status/2133828860185878807"
+  ],
+  "service_board": null,
+  "language": "en"
+}

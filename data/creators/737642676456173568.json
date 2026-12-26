@@ -1,0 +1,38 @@
+{
+  "x_user_id": "737642676456173568",
+  "handle": "jamescalam",
+  "display_name": "James Briggs",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Pinecone",
+    "SpaceSheep",
+    "信息检索",
+    "教程"
+  ],
+  "summary": "撰写语义搜索和自然语言处理教程，也展示如何把智能体输出的长篇文字做成交互式说明。",
+  "verified_works": [
+    {
+      "title": "面向语义搜索的自然语言处理课程",
+      "description": "系列教程介绍怎样把文字表示为向量，再根据含义找出与查询相近的内容。",
+      "url": "https://www.pinecone.io/learn/series/nlp/"
+    },
+    {
+      "title": "把智能体的长篇输出变成交互说明",
+      "description": "用多张界面示例展示 SpaceSheep 如何把智能体生成的大段文字整理成交互式说明。",
+      "url": "https://x.com/jamescalam/status/2135675538274758925"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T07:44:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/737642676456173568",
+    "https://x.com/jamescalam",
+    "https://x.com/jamescalam/status/2135884184317313109"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "39547749",
+  "handle": "yoavgo",
+  "display_name": "Yoav Goldberg",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "NLP",
+    "大模型",
+    "教程"
+  ],
+  "summary": "自然语言处理研究者，写作神经网络入门资料，公开分享语言模型课程和教学设计。",
+  "verified_works": [
+    {
+      "title": "自然语言处理中的神经网络入门",
+      "description": "面向熟悉自然语言处理、希望了解神经网络的读者，介绍文本表示和常见网络结构。",
+      "url": "https://arxiv.org/abs/1510.00726"
+    },
+    {
+      "title": "首次开设语言模型课后公开课程材料",
+      "description": "发布上一轮短学期课程的材料，说明希望在改版前收集对授课内容的反馈。",
+      "url": "https://x.com/yoavgo/status/2135428596466352139"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T04:32:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/39547749",
+    "https://x.com/yoavgo",
+    "https://x.com/yoavgo/status/2136198431534370824",
+    "https://github.com/yoavg"
+  ],
+  "service_board": null,
+  "language": "en"
+}

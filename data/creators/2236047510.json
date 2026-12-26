@@ -1,0 +1,36 @@
+{
+  "x_user_id": "2236047510",
+  "handle": "giffmana",
+  "display_name": "Lucas Beyer",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Meta",
+    "ViT",
+    "计算机视觉",
+    "教程"
+  ],
+  "summary": "在 Meta 从事 AI 研究，参与视觉 Transformer 的规模研究，也公开分享 Transformer 教程。",
+  "verified_works": [
+    {
+      "title": "扩大视觉 Transformer 的训练规模",
+      "description": "与合作者研究训练数据、模型大小和计算预算对视觉 Transformer 表现的影响。",
+      "url": "https://arxiv.org/abs/2106.04560"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T18:54:45+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2236047510",
+    "https://x.com/giffmana",
+    "https://x.com/giffmana/status/2136415343237345619",
+    "https://x.com/giffmana/status/1570152923233144832"
+  ],
+  "service_board": null,
+  "language": "en"
+}

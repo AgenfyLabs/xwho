@@ -1,0 +1,35 @@
+{
+  "x_user_id": "4558314927",
+  "handle": "srush_nlp",
+  "display_name": "Sasha Rush",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "NLP",
+    "语言模型",
+    "应用研究"
+  ],
+  "summary": "研究自然语言处理的程序员，参与探索怎样让神经网络读入句子并用更短的文字概括内容。",
+  "verified_works": [
+    {
+      "title": "用神经注意力模型生成句子摘要",
+      "description": "与合作者研究模型在生成简短摘要时，怎样选择当前最相关的输入片段。",
+      "url": "https://arxiv.org/abs/1509.00685"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-24T06:58:47+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/4558314927",
+    "https://x.com/srush_nlp",
+    "https://x.com/srush_nlp/status/2125001143776633314",
+    "https://rush-nlp.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,35 @@
+{
+  "x_user_id": "3333052551",
+  "handle": "hugo_larochelle",
+  "display_name": "Hugo Larochelle",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Mila",
+    "Adaption",
+    "应用研究",
+    "计算机视觉"
+  ],
+  "summary": "Mila 科学主任，研究如何用少量标注样本训练分类器，以及额外的未标注数据能起什么作用。",
+  "verified_works": [
+    {
+      "title": "让少样本分类器利用无标签数据",
+      "description": "与合作者研究在每个类别只有少量标注样本时，怎样利用同一任务中的未标注样本辅助分类。",
+      "url": "https://arxiv.org/abs/1803.00676"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-08T07:20:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3333052551",
+    "https://x.com/hugo_larochelle",
+    "https://x.com/hugo_larochelle/status/2130079971792371823"
+  ],
+  "service_board": null,
+  "language": "en"
+}

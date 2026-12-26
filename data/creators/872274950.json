@@ -1,0 +1,43 @@
+{
+  "x_user_id": "872274950",
+  "handle": "Tim_Dettmers",
+  "display_name": "Tim Dettmers",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author",
+    "researcher"
+  ],
+  "sub_tags": [
+    "bitsandbytes",
+    "QLoRA",
+    "大模型",
+    "开源"
+  ],
+  "summary": "创建 bitsandbytes，研究如何降低大模型推理和微调时的显存开销。",
+  "verified_works": [
+    {
+      "title": "用 QLoRA 微调量化后的大模型",
+      "description": "与合作者介绍如何固定量化后的预训练模型权重，只训练低秩适配器以减少微调所需的显存。",
+      "url": "https://arxiv.org/abs/2305.14314"
+    },
+    {
+      "title": "降低 Transformer 推理的显存需求",
+      "description": "与合作者研究如何把低精度矩阵乘法用于大模型，并单独处理数值异常大的特征。",
+      "url": "https://arxiv.org/abs/2208.07339"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T02:51:16+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/872274950",
+    "https://x.com/Tim_Dettmers",
+    "https://x.com/Tim_Dettmers/status/2135448100978201016",
+    "https://x.com/Tim_Dettmers/status/1818282778057941042",
+    "https://github.com/bitsandbytes-foundation/bitsandbytes"
+  ],
+  "service_board": null,
+  "language": "en"
+}

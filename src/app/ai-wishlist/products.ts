@@ -77,6 +77,16 @@ const products: (Product & { ownerId: string })[] = [
     topics: "加载模型、分词器、模型微调", aliases: "Hugging Face Transformers HF" },
   { name: "RubyLLM", icon: "rubyllm", category: "编程工具", ownerId: "85328138",
     topics: "Rails 集成、工具调用、智能体评测", aliases: "Ruby LLM Ruby on Rails" },
+  { name: "Devin", icon: "devin", category: "编程工具", ownerId: "967200699896352768",
+    topics: "任务规划、本地与云端智能体、合并请求", aliases: "Cognition Devin Desktop Devin AI" },
+  { name: "Microsoft Copilot", icon: "copilot", category: "AI 助手", ownerId: "2314443930",
+    topics: "对话体验、个性化、内容推荐", aliases: "Microsoft AI 微软 Copilot" },
+  { name: "Tinker", icon: "tinker", category: "模型与 API", ownerId: "180115578",
+    topics: "微调接口、训练数据、评测", aliases: "Thinking Machines Lab TinkerBench" },
+  { name: "MLX-VLM", icon: "mlxvlm", category: "模型与 API", ownerId: "726009698",
+    topics: "Mac 本地推理、图像输入、模型微调", aliases: "Neywa Labs MLX VLM Apple Silicon" },
+  { name: "Aura", icon: "aurabuild", category: "编程工具", ownerId: "5797422",
+    topics: "网页生成、页面布局、视觉设计", aliases: "Aura.build Aura Build AI 建站" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

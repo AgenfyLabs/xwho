@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1202267633049100291",
+  "handle": "mervenoyann",
+  "display_name": "merve",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Hugging Face",
+    "llama.cpp",
+    "specbench",
+    "评测"
+  ],
+  "summary": "在 Hugging Face 参与开源开发，制作 specbench，用不同任务测试推测解码配置对推理速度的影响。",
+  "verified_works": [
+    {
+      "title": "用 specbench 比较推测解码参数",
+      "description": "根据草稿模型类型和配置选择要测试的草稿长度，比较 llama.cpp 在不同任务中的吞吐量。",
+      "url": "https://github.com/merveenoyan/specbench"
+    },
+    {
+      "title": "用推理文档解释预填充和解码",
+      "description": "分享团队发布的推理概念文档，介绍预填充、解码和键值缓存等环节。",
+      "url": "https://x.com/mervenoyann/status/2135021176766570999"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T15:14:54+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1202267633049100291",
+    "https://x.com/mervenoyann",
+    "https://x.com/mervenoyann/status/2135997628005368244",
+    "https://x.com/mervenoyann/status/2128469517894373484"
+  ],
+  "service_board": null,
+  "language": "en"
+}

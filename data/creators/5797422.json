@@ -1,0 +1,37 @@
+{
+  "x_user_id": "5797422",
+  "handle": "MengTo",
+  "display_name": "Meng To",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Design+Code",
+    "Aura",
+    "Three.js",
+    "交互设计"
+  ],
+  "summary": "创办 Design+Code 和 Aura，教设计师写代码、教开发者做设计，开源三维网页组件库 ThreeUI。",
+  "verified_works": [
+    {
+      "title": "可定制的三维网页组件库 ThreeUI",
+      "description": "介绍开源的 Three.js 组件、图标和动态网页示例，说明如何用源代码或提示词调整灯光和动效。",
+      "url": "https://x.com/MengTo/status/2090817187900780961"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T23:04:30+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/5797422",
+    "https://x.com/MengTo",
+    "https://x.com/MengTo/status/2136478194568188283",
+    "https://www.aura.build/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

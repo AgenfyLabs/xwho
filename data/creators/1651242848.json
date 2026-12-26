@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1651242848",
+  "handle": "denny_zhou",
+  "display_name": "Denny Zhou",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Meta",
+    "Google DeepMind",
+    "大模型",
+    "应用研究"
+  ],
+  "summary": "在 Meta 的 TBD Lab 研究大模型推理，曾带领 Google 的推理研究团队，关注如何比较多次推理产生的答案。",
+  "verified_works": [
+    {
+      "title": "比较多条推理路径得到的答案",
+      "description": "与合作者研究让语言模型尝试不同解题路径，再依据多个结果的一致程度选取答案的方法。",
+      "url": "https://arxiv.org/abs/2203.11171"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T09:09:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1651242848",
+    "https://x.com/denny_zhou",
+    "https://x.com/denny_zhou/status/2133006645890601036"
+  ],
+  "service_board": null,
+  "language": "en"
+}

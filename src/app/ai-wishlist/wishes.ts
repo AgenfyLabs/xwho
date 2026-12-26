@@ -14,6 +14,11 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "任务规划、本地与云端智能体、合并请求": "Task planning, local and cloud agents, pull requests",
+  "对话体验、个性化、内容推荐": "Conversations, personalization, recommendations",
+  "微调接口、训练数据、评测": "Fine-tuning API, training data, evaluations",
+  "Mac 本地推理、图像输入、模型微调": "Local inference on Mac, image inputs, fine-tuning",
+  "网页生成、页面布局、视觉设计": "Website generation, page layouts, visual design",
   "Rails 集成、工具调用、智能体评测": "Rails integration, tool calls, agent evaluation",
   "长文分析、文件问答、交互式内容": "Long documents, questions about files, Artifacts",
   "多语言生成、检索、来源引用": "Multilingual generation, retrieval, citations",

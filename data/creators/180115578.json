@@ -1,0 +1,43 @@
+{
+  "x_user_id": "180115578",
+  "handle": "miramurati",
+  "display_name": "Mira Murati",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Thinking Machines",
+    "Tinker",
+    "智能体",
+    "评测"
+  ],
+  "summary": "Thinking Machines 联合创始人兼 CEO，曾任 OpenAI 首席技术官，介绍团队如何测试智能体微调模型的能力。",
+  "verified_works": [
+    {
+      "title": "用 TinkerBench 观察智能体微调模型的能力",
+      "description": "介绍团队希望用 TinkerBench 跟踪的任务，即智能体怎样通过微调让小模型学会指定工作。",
+      "url": "https://x.com/miramurati/status/2134056624490938423"
+    },
+    {
+      "title": "训练中出现意外行为时如何开展协作研究",
+      "description": "说明团队为何公开评测方法和工具，让更多研究者能够参与模型对齐研究。",
+      "url": "https://x.com/miramurati/status/2135861340644221309"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T06:13:20+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/180115578",
+    "https://x.com/miramurati",
+    "https://x.com/miramurati/status/2135861340644221309",
+    "https://thinkingmachines.ai/news/nvidia-partnership/",
+    "https://thinkingmachines.ai/blog/announcing-tinker/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

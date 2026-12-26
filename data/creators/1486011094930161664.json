@@ -1,0 +1,42 @@
+{
+  "x_user_id": "1486011094930161664",
+  "handle": "whysumancode",
+  "display_name": "Suman",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "SwiftUI",
+    "iOS",
+    "Hairover",
+    "AI 编程"
+  ],
+  "summary": "独立开发移动应用，制作试发型工具 Hairover 和面向 AI 编程助手的 iOS 开发工具 ios-app-forge。",
+  "verified_works": [
+    {
+      "title": "用 ios-app-forge 规划和制作 SwiftUI 应用",
+      "description": "开源项目将应用构想拆成界面设计、组件选择、新手引导、付费界面和商店截图等步骤。",
+      "url": "https://github.com/iam8uman/ios-app-forge"
+    },
+    {
+      "title": "在剪发前预览发型的 Hairover",
+      "description": "介绍他在 Google Play 发布的 Hairover，用户可以在剪发前先尝试不同发型的视觉效果。",
+      "url": "https://x.com/whysumancode/status/2100456212068434228"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T00:54:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1486011094930161664",
+    "https://x.com/whysumancode",
+    "https://x.com/whysumancode/status/2133606648958632102",
+    "https://x.com/whysumancode/status/2133590646120419442"
+  ],
+  "service_board": null,
+  "language": "en"
+}

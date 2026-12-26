@@ -44,6 +44,11 @@ const associations = [
   ["610552974", ["Cohere Command"]],
   ["246939962", ["Transformers"]],
   ["85328138", ["RubyLLM"]],
+  ["967200699896352768", ["Devin"]],
+  ["2314443930", ["Microsoft Copilot"]],
+  ["180115578", ["Tinker"]],
+  ["726009698", ["MLX-VLM"]],
+  ["5797422", ["Aura"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(2, "0")}`, display_name: `Person ${String(index).padStart(2, "0")}`, language: "en",
@@ -90,6 +95,12 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Hugging Face")).toEqual(["Transformers"]);
   expect(names("Ruby LLM")).toEqual(["RubyLLM"]);
   expect(names("Rails 评测")).toEqual(["RubyLLM"]);
+  expect(names("Cognition Desktop")).toEqual(["Devin"]);
+  expect(names("微软")).toEqual(["Microsoft Copilot"]);
+  expect(names("GitHub Copilot")).toEqual([]);
+  expect(names("TinkerBench")).toEqual(["Tinker"]);
+  expect(names("mlx_vlm")).toEqual(["MLX-VLM"]);
+  expect(names("Aura.build")).toEqual(["Aura"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

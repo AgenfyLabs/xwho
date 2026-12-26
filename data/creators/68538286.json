@@ -1,0 +1,34 @@
+{
+  "x_user_id": "68538286",
+  "handle": "hendrycks",
+  "display_name": "Dan Hendrycks",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Center for AI Safety",
+    "MMLU",
+    "LLM 评测"
+  ],
+  "summary": "担任 Center for AI Safety 主任，参与设计 MMLU 基准，研究如何跨学科测试语言模型掌握的知识。",
+  "verified_works": [
+    {
+      "title": "跨学科语言模型测试 MMLU",
+      "description": "与合作者结合数学、历史和计算机科学等学科的问题，测试模型对不同领域知识的掌握和运用。",
+      "url": "https://arxiv.org/abs/2009.03300"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T08:08:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/68538286",
+    "https://x.com/hendrycks",
+    "https://x.com/hendrycks/status/2135527841467121957"
+  ],
+  "service_board": null,
+  "language": "en"
+}

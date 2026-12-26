@@ -1,0 +1,39 @@
+{
+  "x_user_id": "967200699896352768",
+  "handle": "ScottWu46",
+  "display_name": "Scott Wu",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Cognition",
+    "Devin",
+    "编程智能体",
+    "软件工程"
+  ],
+  "summary": "在 Cognition 开发编程智能体 Devin，撰文演示智能体怎样拆解软件任务、编写代码和部署应用。",
+  "verified_works": [
+    {
+      "title": "用 Devin 从需求逐步搭建应用",
+      "description": "在发布文章中通过交互式网站等实例，展示 Devin 怎样按用户反馈逐步增加功能并部署应用。",
+      "url": "https://cognition.com/blog/introducing-devin"
+    },
+    {
+      "title": "在 Devin Desktop 里管理本地和云端任务",
+      "description": "与 Jeff Wang 共同介绍如何在编辑器里跟踪不同智能体的任务、上下文和代码合并请求。",
+      "url": "https://cognition.com/blog/introducing-devin-desktop"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T01:58:45+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/967200699896352768",
+    "https://x.com/ScottWu46",
+    "https://x.com/ScottWu46/status/2135434882679525673",
+    "https://cognition.com/blog/one-year-of-building-together"
+  ],
+  "service_board": null,
+  "language": "en"
+}

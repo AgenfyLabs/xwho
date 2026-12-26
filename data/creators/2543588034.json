@@ -1,0 +1,36 @@
+{
+  "x_user_id": "2543588034",
+  "handle": "clattner_llvm",
+  "display_name": "Chris Lattner",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "LLVM",
+    "Qualcomm",
+    "Modular",
+    "开发工具"
+  ],
+  "summary": "参与创建 LLVM，在高通负责软件和 AI 软件，关注编译器怎样支持不同硬件上的计算任务。",
+  "verified_works": [
+    {
+      "title": "LLVM 的程序分析和优化框架",
+      "description": "与 Vikram Adve 介绍如何用统一的中间表示，在编译、链接和运行等阶段分析和优化程序。",
+      "url": "https://llvm.org/pubs/2004-01-30-CGO-LLVM.html"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T05:54:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2543588034",
+    "https://x.com/clattner_llvm",
+    "https://x.com/clattner_llvm/status/2134044591720747216"
+  ],
+  "service_board": null,
+  "language": "en"
+}

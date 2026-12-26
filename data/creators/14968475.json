@@ -1,0 +1,35 @@
+{
+  "x_user_id": "14968475",
+  "handle": "jurafsky",
+  "display_name": "Dan Jurafsky",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Stanford",
+    "NLP",
+    "语音 AI",
+    "教程"
+  ],
+  "summary": "斯坦福大学语言学和计算机科学教授，与 James H. Martin 合著《语音与语言处理》，持续更新在线教材。",
+  "verified_works": [
+    {
+      "title": "《语音与语言处理》在线书稿",
+      "description": "教材把自然语言处理、计算语言学和语音识别放在同一体系下讲解，提供按章阅读的在线书稿。",
+      "url": "https://web.stanford.edu/~jurafsky/slp3/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-20T10:42:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14968475",
+    "https://x.com/jurafsky",
+    "https://x.com/jurafsky/status/2090268280959426699"
+  ],
+  "service_board": null,
+  "language": "en"
+}

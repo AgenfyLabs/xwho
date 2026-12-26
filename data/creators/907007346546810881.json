@@ -1,0 +1,36 @@
+{
+  "x_user_id": "907007346546810881",
+  "handle": "gordic_aleksa",
+  "display_name": "Aleksa Gordić",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Nemotron",
+    "TPU",
+    "GPU",
+    "大模型"
+  ],
+  "summary": "参与 Nemotron 的规模化工作，撰写技术文章讲解大模型训练和推理时，数据怎样在多台计算设备之间传递。",
+  "verified_works": [
+    {
+      "title": "图解 TPU 和 GPU 集群中的集合通信",
+      "description": "结合示意图说明集合通信如何在不同连接结构中运行，以及混合专家模型如何把词元分发给相应的专家。",
+      "url": "https://www.aleksagordic.com/blog/collective-operations"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T07:50:47+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/907007346546810881",
+    "https://x.com/gordic_aleksa",
+    "https://x.com/gordic_aleksa/status/2136610639707840987",
+    "https://x.com/gordic_aleksa/status/2077075070233846125"
+  ],
+  "service_board": null,
+  "language": "en"
+}

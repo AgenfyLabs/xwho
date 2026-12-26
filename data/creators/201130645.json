@@ -1,0 +1,41 @@
+{
+  "x_user_id": "201130645",
+  "handle": "matei_zaharia",
+  "display_name": "Matei Zaharia",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Databricks",
+    "Spark",
+    "Omnigent",
+    "多 Agent"
+  ],
+  "summary": "Databricks 首席技术官、加州大学伯克利分校教授，参与开发 Spark 和智能体协作工具 Omnigent。",
+  "verified_works": [
+    {
+      "title": "Spark 如何在集群中复用数据",
+      "description": "与合作者讨论多次计算需要复用同一组数据时，集群计算框架该如何组织这些数据和任务。",
+      "url": "https://www.usenix.org/conference/hotcloud-10/spark-cluster-computing-working-sets"
+    },
+    {
+      "title": "用 Omnigent 组合不同的编程智能体",
+      "description": "介绍如何在同一个项目中组合 Claude Code、Codex 和 Pi 等工具，并设置协作和控制规则。",
+      "url": "https://x.com/matei_zaharia/status/2065827057624605146"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T09:51:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/201130645",
+    "https://x.com/matei_zaharia",
+    "https://x.com/matei_zaharia/status/2134104314029420955"
+  ],
+  "service_board": null,
+  "language": "en"
+}
