@@ -1,0 +1,46 @@
+{
+  "x_user_id": "227512407",
+  "handle": "JessePeplinski",
+  "display_name": "Jesse Peplinski",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Applied AI",
+    "macOS",
+    "Product development"
+  ],
+  "summary": "在本职工作之外开发 Postede 和 PortDeck，分别处理社交内容排期与本地开发服务管理。",
+  "verified_works": [
+    {
+      "title": "Postede 内容起草与排期",
+      "description": "依据网站资料和过往文章生成符合写作风格的草稿，用户审阅后再按渠道安排发布。",
+      "url": "https://postede.com/"
+    },
+    {
+      "title": "PortDeck 菜单栏开发工具",
+      "description": "在 macOS 菜单栏查看本地开发服务和部署运行状态，减少切换终端和控制台的次数。",
+      "url": "https://portdeck.app/"
+    },
+    {
+      "title": "Dead Air 驾驶游戏",
+      "description": "为游戏创作活动制作的驾驶作品，玩家在两个世界中切换并追踪一辆卡车。",
+      "url": "https://dead-air.peplinski-jesse.workers.dev/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T02:09:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/227512407",
+    "https://x.com/JessePeplinski",
+    "https://x.com/JessePeplinski/status/2136162403297669468",
+    "https://jessepeplinski.com/projects",
+    "https://jessepeplinski.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

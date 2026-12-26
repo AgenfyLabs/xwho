@@ -1,0 +1,50 @@
+{
+  "x_user_id": "2059511261872656386",
+  "handle": "kovsmakesapps",
+  "display_name": "KovsMakesApps",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "iOS",
+    "MCP",
+    "智能体"
+  ],
+  "summary": "以 Kovacs Software 名义独立开发 iPhone 应用和在线工具，作品涉及饮食记录、文档阅读和广告分析。",
+  "verified_works": [
+    {
+      "title": "Meali 饮食日记",
+      "description": "从文字、照片或语音记录一餐，用户可以复核和修改 AI 生成的营养估算。",
+      "url": "https://apps.apple.com/gh/app/meali-food-journal/id6811576374"
+    },
+    {
+      "title": "AdPilot MCP 广告分析工具",
+      "description": "通过托管的 MCP 服务，让获授权的 AI 助手结合 Apple Ads 活动数据和 RevenueCat 结果分析广告表现。",
+      "url": "https://adpilotmcp.com/"
+    },
+    {
+      "title": "Contract Analyzer 条款阅读工具",
+      "description": "从租约和工作协议等文件中提取条款，生成带有对应原文引句的阅读报告。",
+      "url": "https://contract-analyzer.app/"
+    },
+    {
+      "title": "SleepLink 设备数据报告",
+      "description": "将兼容呼吸机记录的夜间数据整理成图表，提供跨夜趋势和可选的 AI 文字解释。",
+      "url": "https://sleeplink.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-01T02:56:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2059511261872656386",
+    "https://x.com/kovsmakesapps",
+    "https://x.com/kovsmakesapps/status/2105371241687482737",
+    "https://kovacssoftware.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

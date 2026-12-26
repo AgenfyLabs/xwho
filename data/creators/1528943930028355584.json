@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1528943930028355584",
+  "handle": "jfontech",
+  "display_name": "Juan Carlos Fontecha",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Video production",
+    "YouTube",
+    "Design"
+  ],
+  "summary": "视频创作工具 Slate 创办人，开发从选题、封面设计到脚本与拍摄规划的工具。",
+  "verified_works": [
+    {
+      "title": "Slate 视频策划工作区",
+      "description": "参考已有视频与脚本生成标题和封面方案，把文稿段落对应到拍摄清单与补充镜头。",
+      "url": "https://useslate.app/"
+    },
+    {
+      "title": "使用 Unreal 5 制作动画的短期实验",
+      "description": "记录从软件开发回到数字动画创作的实验，展示用 Unreal 5 和 AI 工具完成的阶段成果。",
+      "url": "https://x.com/jfontech/status/2132379217606386106"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-14T15:36:37+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1528943930028355584",
+    "https://x.com/jfontech",
+    "https://x.com/jfontech/status/2132379217606386106",
+    "https://x.com/jfontech/status/2115692812058722670"
+  ],
+  "service_board": null,
+  "language": "en"
+}

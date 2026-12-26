@@ -1,0 +1,43 @@
+{
+  "x_user_id": "101198215",
+  "handle": "Kikobeats",
+  "display_name": "Kiko Beats",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Web APIs",
+    "智能体",
+    "开源"
+  ],
+  "summary": "Microlink 创办人和开源库作者，把网页截图、结构化资料和可供智能体阅读的正文整理成统一接口。",
+  "verified_works": [
+    {
+      "title": "Microlink 网页处理接口",
+      "description": "从指定网页生成截图、文档和结构化元数据，也可为智能体输出 Markdown 格式的页面内容。",
+      "url": "https://microlink.io/"
+    },
+    {
+      "title": "metascraper 元数据解析库",
+      "description": "把 Open Graph、JSON-LD 和 HTML 等来源的页面信息解析为结构一致的字段。",
+      "url": "https://github.com/microlinkhq/metascraper"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T20:17:38+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/101198215",
+    "https://x.com/Kikobeats",
+    "https://x.com/Kikobeats/status/2136798589011763476",
+    "https://github.com/Kikobeats",
+    "https://microlink.io/ai",
+    "https://kikobeats.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

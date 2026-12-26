@@ -1,0 +1,46 @@
+{
+  "x_user_id": "1143105513699196928",
+  "handle": "firacloudtech",
+  "display_name": "YP",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Go",
+    "PostgreSQL",
+    "gRPC"
+  ],
+  "summary": "后端开发者，公开 Go 服务与数据库示例，分享如何测试支付回调遗漏后订单能否恢复。",
+  "verified_works": [
+    {
+      "title": "Go 服务网关与接口文档示例",
+      "description": "用 gRPC、Buf 和 Swagger 组织服务接口，给出搭建网关和进行基准测试的步骤。",
+      "url": "https://github.com/yogenpoonudurai/gRPC-gateway-with-swagger-and-buf"
+    },
+    {
+      "title": "Go 与 PostgreSQL 后端示例",
+      "description": "演示在 Go 项目中访问 PostgreSQL 数据库，并用联表查询组合多张表中的记录。",
+      "url": "https://github.com/yogenpoonudurai/backend-go-postgres"
+    },
+    {
+      "title": "支付回调缺失的对账测试",
+      "description": "提出在沙箱中模拟付款成功但未收到回调，检查对账任务能否从原交易恢复订单状态。",
+      "url": "https://x.com/firacloudtech/status/2136446871941828908"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T21:00:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1143105513699196928",
+    "https://x.com/firacloudtech",
+    "https://x.com/firacloudtech/status/2136809253121761663",
+    "https://github.com/yogenpoonudurai",
+    "https://github.com/yogenpoonudurai/backend-go-postgres/commit/2cb145ec36476072ed5f40674b178f36ed87793d"
+  ],
+  "service_board": null,
+  "language": "en"
+}

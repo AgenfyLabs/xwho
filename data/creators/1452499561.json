@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1452499561",
+  "handle": "jonaswagnr",
+  "display_name": "Jonas Wagner",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "macOS",
+    "OCR",
+    "Personal software"
+  ],
+  "summary": "为个人无纸化工作流开发 Mac 扫描应用，也给自用的健康应用加入饮食记录功能。",
+  "verified_works": [
+    {
+      "title": "ScanSnap iX500 自用扫描应用",
+      "description": "原配软件停止正常工作后，开发支持无线扫描、硬件按键和文字识别的 Mac 应用。",
+      "url": "https://x.com/jonaswagnr/status/2110647905027604700"
+    },
+    {
+      "title": "基于 Open Food Facts 的饮食记录",
+      "description": "使用开放食品数据库，在自己的健康应用中增加记录日常饮食的功能。",
+      "url": "https://x.com/jonaswagnr/status/2103453721636028566"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-15T16:24:09+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1452499561",
+    "https://x.com/jonaswagnr",
+    "https://x.com/jonaswagnr/status/2110647905027604700"
+  ],
+  "service_board": null,
+  "language": "en"
+}

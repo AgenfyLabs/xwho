@@ -1,0 +1,37 @@
+{
+  "x_user_id": "2050978524995981312",
+  "handle": "jrleonr",
+  "display_name": "José León",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Personal essays",
+    "Coffee",
+    "Writing"
+  ],
+  "summary": "用英文写生活随笔，从手冲咖啡、旅途习惯和选择定居地等日常问题展开观察。",
+  "verified_works": [
+    {
+      "title": "把手冲咖啡带上旅途",
+      "description": "从早晨使用的钢制滤杯和滤纸写起，讲述旅行时如何保留冲咖啡的习惯。",
+      "url": "https://x.com/jrleonr/status/2135022594814341575"
+    },
+    {
+      "title": "可以住在任何地方时怎样选择",
+      "description": "讨论当出生地不再决定居住地时，人们如何重新面对在哪里生活这个问题。",
+      "url": "https://x.com/jrleonr/status/2134975569246695461"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T19:36:15+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2050978524995981312",
+    "https://x.com/jrleonr",
+    "https://x.com/jrleonr/status/2135338625411748112"
+  ],
+  "service_board": null,
+  "language": "en"
+}

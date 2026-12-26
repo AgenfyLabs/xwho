@@ -1,0 +1,44 @@
+{
+  "x_user_id": "1809072881709821952",
+  "handle": "JonahDevs",
+  "display_name": "Jonah",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "AI testing",
+    "Personal CRM",
+    "Software development"
+  ],
+  "summary": "独立开发个人关系记录工具 OldMate，撰文复盘 AI 生成的测试遗漏了哪些真实使用场景。",
+  "verified_works": [
+    {
+      "title": "OldMate 个人关系笔记",
+      "description": "从用户输入的谈话笔记中整理人物近况，为下次见面准备可以跟进的话题。",
+      "url": "https://askoldmate.com/"
+    },
+    {
+      "title": "自动测试通过后仍出现的问题",
+      "description": "用自己开发的应用举例，分析模拟测试为什么没有覆盖真实网络延迟和用户操作。",
+      "url": "https://jonahdevs.com/posts/ai-tests-passed-code-broken/"
+    },
+    {
+      "title": "Microgrind 排行榜回放验证",
+      "description": "介绍如何让服务端重放玩家的输入记录，用相同的模拟逻辑核对排行榜成绩。",
+      "url": "https://microgrind.io/guides/verifying-runs/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-09T12:56:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1809072881709821952",
+    "https://x.com/JonahDevs",
+    "https://x.com/JonahDevs/status/2130526962569596983"
+  ],
+  "service_board": null,
+  "language": "en"
+}

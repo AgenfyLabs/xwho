@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1045146504",
+  "handle": "jithin_k_jose",
+  "display_name": "Jithin K Jose",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Android",
+    "Habit tracking",
+    "Mobile apps"
+  ],
+  "summary": "Habit Card 开发者，用简洁的卡片和方格图展示每日习惯的完成记录。",
+  "verified_works": [
+    {
+      "title": "Habit Card 习惯记录应用",
+      "description": "为习惯选择图标与颜色，用连续的方格展示各天的完成状态。",
+      "url": "https://play.google.com/store/apps/details?id=habit.tracker.habitcard"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T00:02:03+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1045146504",
+    "https://x.com/jithin_k_jose",
+    "https://x.com/jithin_k_jose/status/2136492680377241916"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,45 @@
+{
+  "x_user_id": "1531753697436368896",
+  "handle": "m_zokov",
+  "display_name": "Martin Zokov",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "iOS",
+    "Travel",
+    "Podcasting"
+  ],
+  "summary": "独立开发移动应用，分别用 AI 整理目的地活动和制作按个人兴趣编排的每日播客。",
+  "verified_works": [
+    {
+      "title": "Funizy 旅行规划应用",
+      "description": "根据目的地推荐附近的活动，并将多个去处组织成一日行程。",
+      "url": "https://apps.apple.com/gb/app/funizy-ai-travel-planner/id6760907353"
+    },
+    {
+      "title": "OwnPod 个性化播客",
+      "description": "按照听众选择的话题、收听目标和时间生成每日节目，并用 AI 朗读。",
+      "url": "https://apps.apple.com/app/ownpod-ai-daily-podcast/id6769395473"
+    },
+    {
+      "title": "ShipHappens 移动应用项目模板",
+      "description": "以 Expo 为基础接入账户认证、用户引导、Convex 后端和 RevenueCat 订阅界面。",
+      "url": "https://shiphappens.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T00:16:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1531753697436368896",
+    "https://x.com/m_zokov",
+    "https://x.com/m_zokov/status/2136858658445402576",
+    "https://x.com/m_zokov/status/2102683515183620260"
+  ],
+  "service_board": null,
+  "language": "en"
+}

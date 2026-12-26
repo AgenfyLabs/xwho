@@ -439,6 +439,18 @@ const associations = [
   ["1107539185563590656", ["seenode"]],
   ["894590724322213888", ["Anthony Fu’s Skills"]],
   ["1514266603080548357", ["vue-skills"]],
+  ["1783584819735343106", ["Walnut AI"]],
+  ["1925532009725571072", ["Picmim"]],
+  ["2059511261872656386", ["Meali", "AdPilot MCP", "Contract Analyzer", "SleepLink"]],
+  ["1531753697436368896", ["Funizy", "OwnPod"]],
+  ["1546431284041469952", ["FarmerBench", "skillenv"]],
+  ["1599526746117722112", ["FAST/OS"]],
+  ["1242311710960021505", ["Ampere"]],
+  ["1528943930028355584", ["Slate"]],
+  ["1809072881709821952", ["OldMate"]],
+  ["101198215", ["Microlink"]],
+  ["887701094884880385", ["One Design"]],
+  ["227512407", ["Postede"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -939,6 +951,23 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("seenode MCP")).toEqual(["seenode"]);
   expect(names("Antfu Skills")).toEqual(["Anthony Fu’s Skills"]);
   expect(names("VueJS AI Skills")).toEqual(["vue-skills"]);
+  expect(names("Walnut Network")).toEqual(["Walnut AI"]);
+  expect(names("Picmim MCP")).toEqual(["Picmim"]);
+  expect(names("Meali Food Journal")).toEqual(["Meali"]);
+  expect(names("AdPilotMCP")).toEqual(["AdPilot MCP"]);
+  expect(names("ContractAnalyzer")).toEqual(["Contract Analyzer"]);
+  expect(names("Sleep Link CPAP")).toEqual(["SleepLink"]);
+  expect(names("Funizy AI Travel")).toEqual(["Funizy"]);
+  expect(names("Own Pod")).toEqual(["OwnPod"]);
+  expect(names("Farmer Bench")).toEqual(["FarmerBench"]);
+  expect(names("skillenv CLI")).toEqual(["skillenv"]);
+  expect(names("Swenson FAST")).toEqual(["FAST/OS"]);
+  expect(names("Ampere.sh")).toEqual(["Ampere"]);
+  expect(names("UseSlate")).toEqual(["Slate"]);
+  expect(names("AskOldMate")).toEqual(["OldMate"]);
+  expect(names("Microlink.io")).toEqual(["Microlink"]);
+  expect(names("OneDesign Studio")).toEqual(["One Design"]);
+  expect(names("Postede AI")).toEqual(["Postede"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

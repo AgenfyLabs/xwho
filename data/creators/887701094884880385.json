@@ -1,0 +1,37 @@
+{
+  "x_user_id": "887701094884880385",
+  "handle": "alexmarin",
+  "display_name": "Alex",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Browser tools",
+    "Design",
+    "计算机视觉"
+  ],
+  "summary": "One Design 创作者，把应用商店截图制作、图像处理和本地抠图集成到浏览器工具箱中。",
+  "verified_works": [
+    {
+      "title": "One Design 浏览器设计工具箱",
+      "description": "提供截图排版、设备样机和社交图片制作等工具，在浏览器内处理素材。",
+      "url": "https://one.design/"
+    },
+    {
+      "title": "Cutout 本地背景移除工具",
+      "description": "用设备上的模型将主体从背景中分离，导出透明图片或换成选定的背景色。",
+      "url": "https://one.design/cutout"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T21:09:20+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/887701094884880385",
+    "https://x.com/alexmarin",
+    "https://x.com/alexmarin/status/2136811601785213381"
+  ],
+  "service_board": null,
+  "language": "en"
+}
