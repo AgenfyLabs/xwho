@@ -501,6 +501,8 @@ const products: (Product & { ownerId: string })[] = [
     topics: "技能组合、调用时机、开发流程", aliases: "Super Powers 技能组合" },
   { name: "Rinhelp", icon: "rinhelp", category: "AI 助手", ownerId: "88450167",
     topics: "帮助中心、网页对话、共享收件箱", aliases: "Rin Help 共享收件箱" },
+  { name: "Physical Intelligence π", icon: "physicalpi", category: "模型与 API", ownerId: "14647871",
+    topics: "机器人控制、动作训练、多步任务", aliases: "Physical Intelligence Pi π0 π1 Pi0 Pi1 机器人控制" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

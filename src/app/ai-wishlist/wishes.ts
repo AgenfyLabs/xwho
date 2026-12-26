@@ -14,6 +14,7 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "机器人控制、动作训练、多步任务": "Robot control, action training, multi-step tasks",
   "文件定位、代码修改、测试反馈": "File search, code edits, test feedback",
   "程序重建、行为对照、评测任务": "Program reconstruction, behaviour comparison, evaluation tasks",
   "自拍输入、人像风格、成片效果": "Selfie input, portrait styles, image quality",

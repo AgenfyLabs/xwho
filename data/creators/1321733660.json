@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1321733660",
+  "handle": "BornsteinMatt",
+  "display_name": "Matt Bornstein",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "LLM",
+    "AI infrastructure",
+    "Software architecture"
+  ],
+  "summary": "撰写大语言模型应用架构和生成式 AI 产业分析，梳理开发者如何组合模型、数据与基础设施。",
+  "verified_works": [
+    {
+      "title": "从数据管道到缓存的大语言模型应用架构",
+      "description": "他与 Rajko Radovanovic 梳理嵌入模型、向量数据库、调用编排和缓存如何组合，并列出各环节的工具。",
+      "url": "https://a16z.com/emerging-architectures-for-llm-applications/"
+    },
+    {
+      "title": "生成式 AI 平台中的价值分配",
+      "description": "他和 Guido Appenzeller、Martin Casado 比较基础模型、应用和基础设施提供方各自的角色与竞争优势。",
+      "url": "https://a16z.com/who-owns-the-generative-ai-platform/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T06:42:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1321733660",
+    "https://x.com/BornsteinMatt",
+    "https://x.com/BornsteinMatt/status/2135868785622134996"
+  ],
+  "service_board": null,
+  "language": "en"
+}

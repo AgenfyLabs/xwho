@@ -1,0 +1,40 @@
+{
+  "x_user_id": "70513915",
+  "handle": "d0m96",
+  "display_name": "Dominik Picheta",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Nim",
+    "Nimble",
+    "教程"
+  ],
+  "summary": "Nim 语言开发者和 Nimble 包管理器作者，撰写应用开发指南 Nim in Action。",
+  "verified_works": [
+    {
+      "title": "从语言特性到应用开发的 Nim in Action",
+      "description": "他把 Nim 的语法和结构与其他编程语言作比较，带读者了解用它构建应用时可以采用的不同编程方式。",
+      "url": "https://www.manning.com/books/nim-in-action"
+    },
+    {
+      "title": "Nim 的包管理工具 Nimble",
+      "description": "他创建的包管理工具可用于安装已有软件包、创建新包以及在本地开发依赖项。",
+      "url": "https://github.com/nim-lang/nimble"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T00:51:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/70513915",
+    "https://x.com/d0m96",
+    "https://x.com/d0m96/status/2136505041209156091",
+    "https://x.com/d0m96/status/896840572266328064"
+  ],
+  "service_board": null,
+  "language": "en"
+}

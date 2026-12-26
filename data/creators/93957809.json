@@ -1,0 +1,38 @@
+{
+  "x_user_id": "93957809",
+  "handle": "ericschmidt",
+  "display_name": "Eric Schmidt",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AI",
+    "Technology policy",
+    "Books"
+  ],
+  "summary": "合著多部人工智能主题图书，探讨技术变化对人类知识、社会制度和决策的影响。",
+  "verified_works": [
+    {
+      "title": "Genesis 对人工智能与人类选择的讨论",
+      "description": "他与 Henry Kissinger 和 Craig Mundie 一起讨论人工智能带来的能力变化，以及个人与社会如何作出选择。",
+      "url": "https://genesisbook.ai/"
+    },
+    {
+      "title": "The Age of AI 中的知识与社会制度",
+      "description": "他与 Henry Kissinger、Daniel Huttenlocher 探讨人工智能怎样改变知识获取，以及这些变化对经济和社会秩序的影响。",
+      "url": "https://ageofaibook.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-09T05:19:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/93957809",
+    "https://x.com/ericschmidt",
+    "https://x.com/ericschmidt/status/2130411846913917285",
+    "https://ericschmidt.com/books/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
