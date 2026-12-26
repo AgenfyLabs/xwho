@@ -1,0 +1,41 @@
+{
+  "x_user_id": "258280288",
+  "handle": "SmartFoxDev",
+  "display_name": "Valerii Kuznietsov",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Glint",
+    "Apple 开发",
+    "iOS",
+    "个人软件"
+  ],
+  "summary": "独立开发移动应用，记录驾驶应用 Glint 的功能设计，以及第一次提交 App Store 的准备工作。",
+  "verified_works": [
+    {
+      "title": "为 Glint 首次审核精简应用能力",
+      "description": "介绍首版为何只启用 App Groups，暂缓登录和推送等功能以减少审核环节。",
+      "url": "https://x.com/SmartFoxDev/status/2130621480270807238"
+    },
+    {
+      "title": "多人同行的交互流程",
+      "description": "用视频演示新版应用中一起驾车出行的操作流程。",
+      "url": "https://x.com/SmartFoxDev/status/2136133804888838639"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T00:16:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/258280288",
+    "https://x.com/SmartFoxDev",
+    "https://x.com/SmartFoxDev/status/2136133804888838639",
+    "https://x.com/SmartFoxDev/status/2130621475937825101"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,35 @@
+{
+  "x_user_id": "631225262",
+  "handle": "chaosengineerr",
+  "display_name": "Wahab Khan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Claude",
+    "3D",
+    "AI 编程",
+    "视频"
+  ],
+  "summary": "业余开发在线工具和 AI 视频工作室，也用代码生成三维物件，展示模型能还原哪些机械细节。",
+  "verified_works": [
+    {
+      "title": "用 Claude 写代码搭建键盘模型",
+      "description": "用视频展示代码生成的键盘结构，放大观察弹簧、开关和螺丝等部件。",
+      "url": "https://x.com/chaosengineerr/status/2136609183177064763"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T11:01:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/631225262",
+    "https://x.com/chaosengineerr",
+    "https://x.com/chaosengineerr/status/2136658552676667525"
+  ],
+  "service_board": null,
+  "language": "en"
+}

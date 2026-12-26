@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1726624878042959872",
+  "handle": "soham_nayak04",
+  "display_name": "Soham",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Focus Orbit",
+    "macOS",
+    "桌面应用",
+    "交互设计"
+  ],
+  "summary": "开发 Mac 专注工具 Focus Orbit，尝试让桌面只保留与当前任务有关的应用。",
+  "verified_works": [
+    {
+      "title": "按任务切换 Mac 工作环境",
+      "description": "演示选定任务后如何只在相关应用之间切换，查看剩余时间，并在稍后恢复工作。",
+      "url": "https://x.com/soham_nayak04/status/2136442073876455678"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:21:20+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1726624878042959872",
+    "https://x.com/soham_nayak04",
+    "https://x.com/soham_nayak04/status/2136527732750307397",
+    "https://x.com/soham_nayak04/status/2136134436765028600"
+  ],
+  "service_board": null,
+  "language": "en"
+}

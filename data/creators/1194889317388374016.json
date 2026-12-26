@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1194889317388374016",
+  "handle": "mattshumer_",
+  "display_name": "Matt Shumer",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "investor"
+  ],
+  "sub_tags": [
+    "AI 编程",
+    "软件工程",
+    "投资"
+  ],
+  "summary": "投资 AI 公司，也从自己编写软件的经历出发，讨论编程工具如何改变日常工作。",
+  "verified_works": [
+    {
+      "title": "从自己的编程工作看 AI 变化",
+      "description": "从自己开发软件的方式变化谈起，讨论为什么他认为编程模型的进步也会影响其他职业。",
+      "url": "https://x.com/mattshumer_/status/2021256989876109403"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T04:46:58+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1194889317388374016",
+    "https://x.com/mattshumer_",
+    "https://x.com/mattshumer_/status/2136201993408655837",
+    "https://somethingbig.ai/something-big-is-happening"
+  ],
+  "service_board": null,
+  "language": "en"
+}

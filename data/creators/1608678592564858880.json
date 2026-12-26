@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1608678592564858880",
+  "handle": "MrBrjan",
+  "display_name": "Brjan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Screenify",
+    "视频",
+    "语音 AI",
+    "交互设计"
+  ],
+  "summary": "独立开发录屏编辑工具 Screenify，关注配音、画面缩放和标注导出时的使用体验。",
+  "verified_works": [
+    {
+      "title": "Screenify 如何引导用户完成第一次编辑",
+      "description": "介绍新版引导如何串起设备样机、缩放、AI 配音和关键帧操作，也说明了标注导出的改进。",
+      "url": "https://x.com/MrBrjan/status/2100454195094507599"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T18:46:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1608678592564858880",
+    "https://x.com/MrBrjan",
+    "https://x.com/MrBrjan/status/2136050898388537507"
+  ],
+  "service_board": null,
+  "language": "en"
+}

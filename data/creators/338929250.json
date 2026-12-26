@@ -1,0 +1,34 @@
+{
+  "x_user_id": "338929250",
+  "handle": "yannickfe",
+  "display_name": "Yannick Feige",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Ora DJ",
+    "交互设计",
+    "产品开发"
+  ],
+  "summary": "创办 Ora DJ，开发帮助 DJ 整理曲库、规划曲目和排练的工具，分享如何改进乐句识别和界面操作。",
+  "verified_works": [
+    {
+      "title": "Ora DJ 的乐句识别与显示改版",
+      "description": "介绍团队如何调整乐句分析算法，并让用户更容易在界面上辨别不同段落。",
+      "url": "https://x.com/yannickfe/status/2128802868488507811"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T05:56:56+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/338929250",
+    "https://x.com/yannickfe",
+    "https://x.com/yannickfe/status/2133682884384874779"
+  ],
+  "service_board": null,
+  "language": "en"
+}

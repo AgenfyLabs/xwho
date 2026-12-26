@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1390379993960701960",
+  "handle": "Konrad_Talik",
+  "display_name": "Konrad Talik",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Treacherous Toads",
+    "游戏",
+    "大模型",
+    "开源"
+  ],
+  "summary": "软件工程师，开发开源游戏 Treacherous Toads，让语言模型参与社交推理游戏。",
+  "verified_works": [
+    {
+      "title": "让语言模型参与社交推理游戏",
+      "description": "用视频介绍游戏的最初版本，说明为什么想通过一场推理游戏观察模型行为。",
+      "url": "https://x.com/Konrad_Talik/status/2099462533543322074"
+    },
+    {
+      "title": "Treacherous Toads 游戏源码",
+      "description": "代码库展示如何让多个语言模型扮演阵营不同的玩家，再用等距视角回放整场游戏。",
+      "url": "https://github.com/ktalik/treacheroustoads"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T19:17:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1390379993960701960",
+    "https://x.com/Konrad_Talik",
+    "https://x.com/Konrad_Talik/status/2133521913955950746",
+    "https://x.com/Konrad_Talik/status/2133235967733510634"
+  ],
+  "service_board": null,
+  "language": "en"
+}

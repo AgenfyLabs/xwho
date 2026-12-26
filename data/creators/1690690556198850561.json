@@ -1,0 +1,42 @@
+{
+  "x_user_id": "1690690556198850561",
+  "handle": "st0yanov",
+  "display_name": "Veselin Stoyanov",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "LibreOutbox",
+    "MCP",
+    "开源",
+    "工作流"
+  ],
+  "summary": "独立开发开源邮件平台 LibreOutbox，公开记录如何迁移旧项目和配置邮件链接。",
+  "verified_works": [
+    {
+      "title": "通过 MCP 迁移邮件项目",
+      "description": "记录通过 MCP 服务器迁移旧项目的过程，包含联系人、邮件模板和发送序列。",
+      "url": "https://x.com/st0yanov/status/2134448957191283140"
+    },
+    {
+      "title": "自定义邮件链接和回调地址",
+      "description": "介绍为邮件平台加入的配置选项，涵盖退订链接、打开和点击追踪以及服务商反馈回调。",
+      "url": "https://x.com/st0yanov/status/2135182195945820167"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T01:48:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1690690556198850561",
+    "https://x.com/st0yanov",
+    "https://x.com/st0yanov/status/2136519562749239359",
+    "https://github.com/LibreOutbox/libreoutbox"
+  ],
+  "service_board": null,
+  "language": "en"
+}

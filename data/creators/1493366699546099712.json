@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1493366699546099712",
+  "handle": "Tibbzzee",
+  "display_name": "Steven Tibbs",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Pascal",
+    "Home Designer",
+    "交互设计",
+    "产品开发"
+  ],
+  "summary": "用建筑设计实例演示 Pascal 工作流，关注图纸修改与造价估算如何保持同步。",
+  "verified_works": [
+    {
+      "title": "移动墙体时如何同步更新造价",
+      "description": "在 Home Designer 插件中演示移动墙体后报价如何变化，以及如何单独编辑各项费用。",
+      "url": "https://x.com/Tibbzzee/status/2133640303886147994"
+    },
+    {
+      "title": "在 Pascal 中使用已有图纸",
+      "description": "回应用户关于图纸导入的问题，展示如何上传自己的设计图。",
+      "url": "https://x.com/Tibbzzee/status/2135815150968222166"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T01:35:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1493366699546099712",
+    "https://x.com/Tibbzzee",
+    "https://x.com/Tibbzzee/status/2136153737240457242"
+  ],
+  "service_board": null,
+  "language": "en"
+}

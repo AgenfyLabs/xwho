@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1293105854389133312",
+  "handle": "ngxson",
+  "display_name": "Xuan-Son Nguyen",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "wllama",
+    "llama.cpp",
+    "WebAssembly",
+    "WebGPU"
+  ],
+  "summary": "开发 wllama，把 llama.cpp 带到浏览器中，也分享如何在内存受限的设备上运行大模型。",
+  "verified_works": [
+    {
+      "title": "通过 WebAssembly 在浏览器中运行 llama.cpp",
+      "description": "提供 wllama 的代码和示例，展示网页如何通过 WebAssembly 调用 llama.cpp。",
+      "url": "https://github.com/ngxson/wllama"
+    },
+    {
+      "title": "从硬盘按需加载混合专家模型",
+      "description": "介绍 llama.cpp 如何将混合专家模型的部分参数从硬盘送入 GPU，降低一次装载整个模型的内存要求。",
+      "url": "https://x.com/ngxson/status/2130053247599804927"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T23:10:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1293105854389133312",
+    "https://x.com/ngxson",
+    "https://x.com/ngxson/status/2136117394364150031",
+    "https://github.com/ngxson"
+  ],
+  "service_board": null,
+  "language": "en"
+}

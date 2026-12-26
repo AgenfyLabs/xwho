@@ -1,0 +1,41 @@
+{
+  "x_user_id": "22962075",
+  "handle": "pobidowski",
+  "display_name": "Piotr Obidowski",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Visualizee",
+    "应用 AI",
+    "设计",
+    "产品开发"
+  ],
+  "summary": "业余独立开发面向建筑师和室内设计师的 AI 渲染工具 Visualizee，也尝试制作节日视频应用。",
+  "verified_works": [
+    {
+      "title": "全职工作之外开发 Visualizee",
+      "description": "回顾在工作之余制作建筑渲染工具的经历，以及早期增长缓慢时如何继续开发。",
+      "url": "https://x.com/pobidowski/status/2060344185987703182"
+    },
+    {
+      "title": "节日视频应用的广告投放复盘",
+      "description": "记录制作 Santa’s Been Here 后第一次尝试 Meta 广告时碰到的问题和调整过程。",
+      "url": "https://x.com/pobidowski/status/2136466581513240613"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T22:18:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/22962075",
+    "https://x.com/pobidowski",
+    "https://x.com/pobidowski/status/2136466581513240613"
+  ],
+  "service_board": null,
+  "language": "en"
+}

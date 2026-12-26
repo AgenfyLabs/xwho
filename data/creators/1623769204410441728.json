@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1623769204410441728",
+  "handle": "zsh89821970",
+  "display_name": "Alex Echo",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "macclear",
+    "macOS",
+    "开源",
+    "桌面应用"
+  ],
+  "summary": "开发开源 Mac 卸载工具 macclear，研究移除应用时如何处理残留的偏好设置、缓存和容器。",
+  "verified_works": [
+    {
+      "title": "macclear 的卸载工具源码",
+      "description": "提供原生 macOS 工具的实现，将应用和相关文件一起移到废纸篓，让用户有机会恢复。",
+      "url": "https://github.com/alex-zz7/macclear"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-26T12:42:29+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1623769204410441728",
+    "https://x.com/zsh89821970",
+    "https://x.com/zsh89821970/status/2103706753783472461"
+  ],
+  "service_board": null,
+  "language": "en"
+}

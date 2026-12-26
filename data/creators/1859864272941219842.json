@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1859864272941219842",
+  "handle": "khalil__ghalem",
+  "display_name": "Khalil Ghalem",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Claude",
+    "iOS",
+    "视频",
+    "产品开发"
+  ],
+  "summary": "开发移动应用和在线工具，尝试用 Claude 为自己的应用制作发布视频。",
+  "verified_works": [
+    {
+      "title": "用 Claude 生成应用发布视频",
+      "description": "展示如何在一次对话中生成界面点击、图表动画、转场和字幕出现的节奏。",
+      "url": "https://x.com/khalil__ghalem/status/2135129538770124958"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T05:45:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1859864272941219842",
+    "https://x.com/khalil__ghalem",
+    "https://x.com/khalil__ghalem/status/2135129538770124958"
+  ],
+  "service_board": null,
+  "language": "en"
+}

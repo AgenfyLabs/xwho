@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1315333191016742912",
+  "handle": "ne0gi02",
+  "display_name": "Bishakh Neogi",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "VectorDrop",
+    "SVG",
+    "开发工具",
+    "个人软件"
+  ],
+  "summary": "业余开发矢量图工具 VectorDrop，分享把纸上手绘转成可用于切割或雕刻的 SVG 的方法。",
+  "verified_works": [
+    {
+      "title": "从纸上手绘到可雕刻的 SVG",
+      "description": "以手绘驯鹿为例，说明拍摄角度、光线和线条深浅如何影响轮廓提取。",
+      "url": "https://x.com/ne0gi02/status/2136303421644853744"
+    },
+    {
+      "title": "用代码重现自己的工作间",
+      "description": "用视频展示自己编程重现的日常工作空间。",
+      "url": "https://x.com/ne0gi02/status/2135001901515374770"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T11:30:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1315333191016742912",
+    "https://x.com/ne0gi02",
+    "https://x.com/ne0gi02/status/2136665807379943467"
+  ],
+  "service_board": null,
+  "language": "en"
+}

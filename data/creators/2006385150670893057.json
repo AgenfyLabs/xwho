@@ -1,0 +1,36 @@
+{
+  "x_user_id": "2006385150670893057",
+  "handle": "RahmanMahbub71",
+  "display_name": "RahmanMahbubur",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "n8n",
+    "Google Sheets",
+    "OpenAI",
+    "工作流"
+  ],
+  "summary": "软件工程师，独立制作应用和 AI 工具，尝试把自动化工作流接入自己开发的网页应用。",
+  "verified_works": [
+    {
+      "title": "把 n8n 接入自建网页应用",
+      "description": "用视频演示如何把地图搜索、模型生成的摘要和电子表格串成一个信息整理流程。",
+      "url": "https://x.com/RahmanMahbub71/status/2126925042743435375"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-29T14:23:41+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2006385150670893057",
+    "https://x.com/RahmanMahbub71",
+    "https://x.com/RahmanMahbub71/status/2126925042743435375"
+  ],
+  "service_board": null,
+  "language": "en"
+}
