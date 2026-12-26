@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1788241314938601473",
+  "handle": "larsbuilds",
+  "display_name": "Lars",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "tweet.md",
+    "Markdown",
+    "PostCapture"
+  ],
+  "summary": "开发 tweet.md 和 PostCapture，让同一条社交帖子可以整理成结构化文本，也可以制作成保留署名的图片。",
+  "verified_works": [
+    {
+      "title": "用 tweet.md 将帖子整理成 Markdown",
+      "description": "工具为单条帖子、串帖和文章提供不同的输出格式，内置示例可以比较正文、作者和媒体如何排列。",
+      "url": "https://tweet.md/"
+    },
+    {
+      "title": "在 PostCapture 中制作带署名的帖子截图",
+      "description": "用户提供一条帖子链接后，工具将原文排成可分享的图片，并保留作者、日期和互动数据。",
+      "url": "https://postcapture.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-28T04:48:41+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1788241314938601473",
+    "https://x.com/larsbuilds",
+    "https://x.com/larsbuilds/status/2093078268618362885"
+  ],
+  "service_board": null,
+  "language": "en"
+}

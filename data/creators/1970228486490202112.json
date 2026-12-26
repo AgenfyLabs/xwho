@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1970228486490202112",
+  "handle": "arielships",
+  "display_name": "Ariel",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Supaflo",
+    "BeatPhase"
+  ],
+  "summary": "开发网站制作工具 Supaflo 和节拍交易平台 BeatPhase，把网页编辑和音乐作品展示放进两个独立产品。",
+  "verified_works": [
+    {
+      "title": "用 Supaflo 编辑网站与发布素材",
+      "description": "用户用可视化编辑器制作适配手机的网页，在同一工作区处理图片、视频和商品结账页面。",
+      "url": "https://supaflo.cc/"
+    },
+    {
+      "title": "在 BeatPhase 按曲风挑选节拍",
+      "description": "平台把制作人的节拍按风格整理，听众可以切换曲风、查看创作者，再把选中的作品加入购物车。",
+      "url": "https://beatphase.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-10T22:23:40+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1970228486490202112",
+    "https://x.com/arielships",
+    "https://x.com/arielships/status/2131032102636257504"
+  ],
+  "service_board": null,
+  "language": "en"
+}

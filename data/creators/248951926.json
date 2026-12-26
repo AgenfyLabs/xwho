@@ -1,0 +1,35 @@
+{
+  "x_user_id": "248951926",
+  "handle": "TheAhmadOsman",
+  "display_name": "Ahmad M. Osman",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Osmantic",
+    "ODS",
+    "开源"
+  ],
+  "summary": "创办并担任 Osmantic 首席执行官，推动团队把本地模型推理、对话和智能体服务纳入开源部署系统 ODS。",
+  "verified_works": [
+    {
+      "title": "用 Osmantic Deployment System 部署本地模型",
+      "description": "安装程序识别可用的图形处理器，选择适合的模型，并提供管理服务、模型和智能体的界面。",
+      "url": "https://github.com/Osmantic/ODS"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-04T03:37:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/248951926",
+    "https://x.com/TheAhmadOsman",
+    "https://x.com/TheAhmadOsman/status/2128574319035035711",
+    "https://osmantic.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

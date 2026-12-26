@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1648699406760255488",
+  "handle": "DavidOndrej1",
+  "display_name": "David Ondrej",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Cloudroom",
+    "Codex",
+    "Claude Code",
+    "Pi Agent"
+  ],
+  "summary": "创办云端编程工作区 Cloudroom，让开发者把不同编程智能体的任务分开放到独立环境中运行。",
+  "verified_works": [
+    {
+      "title": "在 Cloudroom 中分开运行多个编程智能体",
+      "description": "开发者可以为 Codex、Pi Agent 和 Claude Code 分配各自的云端沙箱，在本机休眠后继续运行任务。",
+      "url": "https://www.cloudroom.dev/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T05:15:54+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1648699406760255488",
+    "https://x.com/DavidOndrej1",
+    "https://x.com/DavidOndrej1/status/2136571662472749463",
+    "https://www.cloudroom.dev/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

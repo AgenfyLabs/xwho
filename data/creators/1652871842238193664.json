@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1652871842238193664",
+  "handle": "mike__builds",
+  "display_name": "Mike",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Eventlayer",
+    "TypeScript",
+    "Apple Wallet"
+  ],
+  "summary": "独立开发者，借助活动票务的开发示例，讲解如何在举办地点变化后更新已经存进手机钱包的票。",
+  "verified_works": [
+    {
+      "title": "用 Eventlayer 更新 Apple Wallet 活动票的场地",
+      "description": "他在 TypeScript 示例中把活动标识和新场地传给更新方法，说明怎样给已保存的票面同步地点变化。",
+      "url": "https://x.com/mike__builds/status/2099709794458231028"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-25T11:54:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1652871842238193664",
+    "https://x.com/mike__builds",
+    "https://x.com/mike__builds/status/2125437833389474027"
+  ],
+  "service_board": null,
+  "language": "en"
+}

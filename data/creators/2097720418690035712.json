@@ -1,0 +1,31 @@
+{
+  "x_user_id": "2097720418690035712",
+  "handle": "mclarebuildsaas",
+  "display_name": "Mclaren",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "TimeVP",
+    "SaaS"
+  ],
+  "summary": "参与开发团队工时工具 TimeVP，展示如何把工作时段和项目记录整理成工时表。",
+  "verified_works": [
+    {
+      "title": "用 TimeVP 汇总项目工时",
+      "description": "产品演示用界面设计、编写代码和线上会议等场景说明，工作时段如何归入项目并形成工时记录。",
+      "url": "https://timevp.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-09T15:42:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2097720418690035712",
+    "https://x.com/mclarebuildsaas",
+    "https://x.com/mclarebuildsaas/status/2130568630597558723"
+  ],
+  "service_board": null,
+  "language": "en"
+}

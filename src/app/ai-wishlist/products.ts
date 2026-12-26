@@ -141,6 +141,18 @@ const products: (Product & { ownerId: string })[] = [
     topics: "短帖草稿、个人语气、想法整理", aliases: "Snibet AI 短帖写作" },
   { name: "Zevari", icon: "zevari", category: "AI 助手", ownerId: "1467908975056330759",
     topics: "受众筛选、信号识别、消息审批", aliases: "Zevari AI 销售触达" },
+  { name: "Gojiberry AI", icon: "gojiberry", category: "AI 助手", ownerId: "1893653481858433024",
+    topics: "意向信号、客户匹配、反馈跟进", aliases: "Gojiberry 销售线索" },
+  { name: "AI Errand", icon: "aierrand", category: "AI 助手", ownerId: "2087806997911474176",
+    topics: "电话交办、任务回拨、故障说明", aliases: "AI Errand 电话智能体" },
+  { name: "Osmantic ODS", icon: "osmantic", category: "编程工具", ownerId: "248951926",
+    topics: "硬件识别、本地推理、服务管理", aliases: "Osmantic Deployment System 本地模型部署" },
+  { name: "PDF Vector", icon: "pdfvector", category: "模型与 API", ownerId: "1163045996755951619",
+    topics: "论文查询、引用图谱、元数据字段", aliases: "PDFVector Academic Search Paper Graph 学术检索" },
+  { name: "Cloudroom", icon: "cloudroom", category: "编程工具", ownerId: "1648699406760255488",
+    topics: "云端沙箱、任务隔离、会话延续", aliases: "Cloudroom 编程工作区" },
+  { name: "TimeVP", icon: "timevp", category: "AI 助手", ownerId: "2097720418690035712",
+    topics: "工时汇总、项目归类、时段修正", aliases: "Time VP 项目工时" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

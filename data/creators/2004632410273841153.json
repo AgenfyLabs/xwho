@@ -1,0 +1,33 @@
+{
+  "x_user_id": "2004632410273841153",
+  "handle": "shippedbytim",
+  "display_name": "Tim",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Commune",
+    "SaaS"
+  ],
+  "summary": "独立开发面向创作者的协作社区 Commune，让开发者记录产品进度并在同一周集中发布项目。",
+  "verified_works": [
+    {
+      "title": "用 Commune 组织每周项目发布和反馈",
+      "description": "开发者可以更新项目进度，选择发布周次，并在发布后收集其他成员的投票和反馈。",
+      "url": "https://commune.build/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T23:57:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2004632410273841153",
+    "https://x.com/shippedbytim",
+    "https://x.com/shippedbytim/status/2134317153201672555"
+  ],
+  "service_board": null,
+  "language": "en"
+}

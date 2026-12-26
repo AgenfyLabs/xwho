@@ -1,0 +1,32 @@
+{
+  "x_user_id": "249795230",
+  "handle": "AmirMushich",
+  "display_name": "Amir Mušić",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Astra",
+    "3D",
+    "视频"
+  ],
+  "summary": "将日常物件用作三维场景的交互输入，通过实拍和渲染并排展示 AI 辅助设计实验。",
+  "verified_works": [
+    {
+      "title": "用手电筒控制三维场景中的光线",
+      "description": "画面左侧的光束扫过桌面上的小球，右侧渲染瓶身的亮部随之移动，展示现实光源和虚拟灯光的联动。",
+      "url": "https://x.com/AmirMushich/status/2136602431362576801"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T07:18:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/249795230",
+    "https://x.com/AmirMushich",
+    "https://x.com/AmirMushich/status/2136602431362576801"
+  ],
+  "service_board": null,
+  "language": "en"
+}

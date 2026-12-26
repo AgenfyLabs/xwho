@@ -1,0 +1,32 @@
+{
+  "x_user_id": "2087806997911474176",
+  "handle": "buildWithJishan",
+  "display_name": "Jishan",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AI Errand",
+    "Codex",
+    "Voice AI"
+  ],
+  "summary": "在伦敦黑客松参与制作电话智能体 AI Errand，演示如何通过语音交代任务并接听结果回电。",
+  "verified_works": [
+    {
+      "title": "AI Errand 如何打电话回报应用故障的修复方案",
+      "description": "演示应用出现故障后，智能体通过电话回拨，把 Codex 给出的修复方案讲给开发者听。",
+      "url": "https://x.com/buildWithJishan/status/2117901415725384168"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-04T16:47:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2087806997911474176",
+    "https://x.com/buildWithJishan",
+    "https://x.com/buildWithJishan/status/2117901415725384168"
+  ],
+  "service_board": null,
+  "language": "en"
+}

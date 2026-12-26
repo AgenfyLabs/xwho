@@ -73,6 +73,12 @@ const associations = [
   ["81074209", ["Sectio"]],
   ["1921809000175169536", ["Snibet"]],
   ["1467908975056330759", ["Zevari"]],
+  ["1893653481858433024", ["Gojiberry AI"]],
+  ["2087806997911474176", ["AI Errand"]],
+  ["248951926", ["Osmantic ODS"]],
+  ["1163045996755951619", ["PDF Vector"]],
+  ["1648699406760255488", ["Cloudroom"]],
+  ["2097720418690035712", ["TimeVP"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(2, "0")}`, display_name: `Person ${String(index).padStart(2, "0")}`, language: "en",
@@ -155,6 +161,12 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Sectio 网页区块")).toEqual(["Sectio"]);
   expect(names("Snibet")).toEqual(["Snibet"]);
   expect(names("Zevari")).toEqual(["Zevari"]);
+  expect(names("Gojiberry")).toEqual(["Gojiberry AI"]);
+  expect(names("电话交办")).toEqual(["AI Errand"]);
+  expect(names("Osmantic Deployment")).toEqual(["Osmantic ODS"]);
+  expect(names("PDFVector")).toEqual(["PDF Vector"]);
+  expect(names("Cloudroom")).toEqual(["Cloudroom"]);
+  expect(names("Time VP")).toEqual(["TimeVP"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);
