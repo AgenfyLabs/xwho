@@ -14,6 +14,19 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "网页监测、搜索任务、品牌表现": "Page monitoring, search tasks, brand visibility",
+  "线索预览、消息草稿、发送审批": "Prospect previews, message drafts, send approvals",
+  "会议需求、用户故事、待办审核": "Meeting requirements, user stories, backlog review",
+  "发票跟进、逾期提醒、回款预估": "Invoice follow-up, late payment alerts, payment forecasts",
+  "品牌引用、问题分组、竞品分析": "Brand citations, prompt groups, competitor analysis",
+  "点击变化、关键词研究、页面修改": "Click trends, keyword research, page edits",
+  "职位匹配、简历编排、文档导出": "Job matching, résumé layout, document export",
+  "团队空间、提示词共享、项目对话": "Team spaces, prompt sharing, project chats",
+  "互动教学、作业辅导、适应性测试": "Interactive lessons, homework help, adaptive tests",
+  "硬件需求、设计变更、测试追踪": "Hardware requirements, design changes, test traceability",
+  "语音交互、对话流程、助手嵌入": "Voice interactions, conversation flows, embedded assistants",
+  "合同日期、期限提醒、交易问答": "Contract dates, deadline reminders, transaction questions",
+  "商品参考图、多角度图片、客户反馈": "Product references, alternate angles, client feedback",
   "桌面操作、文件任务、步骤记录": "Desktop actions, file tasks, activity log",
   "会议记录、实时翻译、个人待办": "Meeting notes, live translation, personal tasks",
   "代码关系图、增量更新、项目上下文": "Code graphs, incremental updates, project context",

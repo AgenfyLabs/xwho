@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1991205418094456832",
+  "handle": "ShawnZhouAI",
+  "display_name": "Shawn",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Claude Code",
+    "Word",
+    "Resume"
+  ],
+  "summary": "维护 Claude Code 简历工具，研究如何让求职者按职位要求整理已有的工作经历。",
+  "verified_works": [
+    {
+      "title": "按岗位整理简历的 Claude Code 技能",
+      "description": "读取完整简历与目标岗位说明，把相关内容整理成可以继续编辑的 Word 文档。",
+      "url": "https://github.com/SankaiAI/ats-optimized-resume-agent-skill"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-09T07:08:15+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1991205418094456832",
+    "https://x.com/ShawnZhouAI",
+    "https://x.com/ShawnZhouAI/status/2130439344347627706",
+    "https://github.com/SankaiAI"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,35 @@
+{
+  "x_user_id": "102020985",
+  "handle": "MaksymRybak",
+  "display_name": "Maksym Rybak",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "React",
+    "Next.js",
+    "Prisma"
+  ],
+  "summary": "软件工程师，编写 React 数据处理示例，展示会议网站中的讲者与参会者数据如何分开管理。",
+  "verified_works": [
+    {
+      "title": "React 会议数据示例",
+      "description": "使用 Next.js、Prisma 和 SQLite，为讲者信息设置独立的数据上下文，同时实现参会者接口。",
+      "url": "https://github.com/MaksymRybak/react-working-with-data"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-13T18:33:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/102020985",
+    "https://x.com/MaksymRybak",
+    "https://x.com/MaksymRybak/status/2087850106074681576",
+    "https://github.com/MaksymRybak",
+    "https://github.com/MaksymRybak/react-working-with-data/commit/27327c53f68573f8bf8f8887c266e0f90fffd710",
+    "https://github.com/MaksymRybak/react-working-with-data/commit/0992f4d279064dc4d6001666613d3c155fda6220"
+  ],
+  "service_board": null,
+  "language": "en"
+}

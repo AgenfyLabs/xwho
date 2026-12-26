@@ -1,0 +1,33 @@
+{
+  "x_user_id": "775253730165944321",
+  "handle": "musiol_martin",
+  "display_name": "Martin Musiol",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Generative AI",
+    "Transformers"
+  ],
+  "summary": "GenerativeAI.net 创始人，撰写生成式 AI 入门书，介绍模型原理和应用方法。",
+  "verified_works": [
+    {
+      "title": "生成式 AI 原理与应用读本",
+      "description": "从语言模型、扩散模型与 Transformer 讲起，再讨论提示设计和创意工作中的使用场景。",
+      "url": "https://agipath.net/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T09:05:45+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/775253730165944321",
+    "https://x.com/musiol_martin",
+    "https://x.com/musiol_martin/status/2134455178254536823"
+  ],
+  "service_board": null,
+  "language": "en"
+}

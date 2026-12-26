@@ -385,6 +385,18 @@ const associations = [
   ["54013365", ["O2OBOTS"]],
   ["1729907218487611392", ["Steward", "Fainance"]],
   ["1305912725537783808", ["Notiky"]],
+  ["1350384906766061568", ["RankBuddy"]],
+  ["2793230414", ["Aetrix"]],
+  ["2019393542938918913", ["Spectr", "Resolut"]],
+  ["2068453732434513920", ["ChatBakers"]],
+  ["1298240486273101827", ["ChatSEO"]],
+  ["1991205418094456832", ["Build Tailored Resume"]],
+  ["923584860", ["AICamp"]],
+  ["338266323", ["Tuton AI"]],
+  ["1131253583658323968", ["Tensol"]],
+  ["1828743658994040833", ["VOKS"]],
+  ["456966378", ["RealtyOps"]],
+  ["3159091102", ["Dezygn"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -822,6 +834,19 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("邮件任务原型")).toEqual(["Steward"]);
   expect(names("F-AI-nance")).toEqual(["Fainance"]);
   expect(names("Notiky MCP")).toEqual(["Notiky"]);
+  expect(names("Rank Buddy")).toEqual(["RankBuddy"]);
+  expect(names("Aetrix MCP")).toEqual(["Aetrix"]);
+  expect(names("Spectr PM")).toEqual(["Spectr"]);
+  expect(names("Resolut AI")).toEqual(["Resolut"]);
+  expect(names("Chat Bakers")).toEqual(["ChatBakers"]);
+  expect(names("Chat SEO")).toEqual(["ChatSEO"]);
+  expect(names("Sankai Resume")).toEqual(["Build Tailored Resume"]);
+  expect(names("AICamp Teamspace")).toEqual(["AICamp"]);
+  expect(names("Vaaryan")).toEqual(["Tuton AI"]);
+  expect(names("硬件需求追踪")).toEqual(["Tensol"]);
+  expect(names("Voks Voice")).toEqual(["VOKS"]);
+  expect(names("Realty Ops")).toEqual(["RealtyOps"]);
+  expect(names("Dezygn Awa")).toEqual(["Dezygn"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

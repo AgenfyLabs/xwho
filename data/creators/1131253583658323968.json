@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1131253583658323968",
+  "handle": "pratik_satija",
+  "display_name": "Pratik Satija",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Tensol",
+    "Hardware",
+    "智能体"
+  ],
+  "summary": "创办 Tensol，开发帮助硬件团队跟踪需求变更、设计和测试之间关系的工程工具。",
+  "verified_works": [
+    {
+      "title": "Tensol 硬件工程协作工具",
+      "description": "借助智能体关联需求、设计与测试，在迭代时保留需求版本及其与验证工作的对应关系。",
+      "url": "https://www.tensol.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T09:29:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1131253583658323968",
+    "https://x.com/pratik_satija",
+    "https://x.com/pratik_satija/status/2136273134659756227",
+    "https://www.tensol.com/company",
+    "https://x.com/pratik_satija/status/2135838670364238058"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1065966769",
+  "handle": "ivanboroja",
+  "display_name": "Ivan Boroja",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Artasaka",
+    "Interaction design"
+  ],
+  "summary": "创办 Artasaka，用短视频展示界面转场与 AI 聊天框的交互设计。",
+  "verified_works": [
+    {
+      "title": "AI 聊天框交互演示",
+      "description": "在一段聊天框交互视频中展示连续动效，并附上同一设计中转场效果的独立演示。",
+      "url": "https://x.com/ivanboroja/status/2132492938915778795"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-14T23:08:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1065966769",
+    "https://x.com/ivanboroja",
+    "https://x.com/ivanboroja/status/2132492938915778795",
+    "https://x.com/ivanboroja/status/2132486781241282925"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,39 @@
+{
+  "x_user_id": "476749129",
+  "handle": "vladimirsiedykh",
+  "display_name": "Vladimir Siedykh",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "RAG",
+    "Claude Code",
+    "MCP"
+  ],
+  "summary": "独立开发者，研究如何根据业务流程选择检索、自动化或对话助手，也分享编程工具的接入方法。",
+  "verified_works": [
+    {
+      "title": "业务流程中的 AI 方案选择",
+      "description": "通过任务目标、交接环节和错误成本判断工作流更需要检索知识、执行动作还是辅助决策。",
+      "url": "https://vladimirsiedykh.com/blog/rag-vs-automation-vs-ai-assistant-decision-framework"
+    },
+    {
+      "title": "Claude Code 跨工具开发流程",
+      "description": "用 MCP 串联设计、问题跟踪、数据操作和浏览器测试，说明各个工具在开发流程中的位置。",
+      "url": "https://vladimirsiedykh.com/blog/claude-code-mcp-workflow-playwright-supabase-figma-linear-integration"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T21:46:22+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/476749129",
+    "https://x.com/vladimirsiedykh",
+    "https://x.com/vladimirsiedykh/status/2136458533055172976"
+  ],
+  "service_board": null,
+  "language": "en"
+}

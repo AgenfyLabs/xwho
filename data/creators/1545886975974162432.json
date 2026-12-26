@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1545886975974162432",
+  "handle": "mattblake_uk",
+  "display_name": "Matt Blake",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Bubble",
+    "Claude",
+    "Markdown"
+  ],
+  "summary": "教授无代码开发，也用 Claude 制作邮件客户端原型，探索在不同设备间同步提词稿。",
+  "verified_works": [
+    {
+      "title": "用 Claude 制作邮件客户端",
+      "description": "发布自己用 Claude 和 T3 Code 编写邮件客户端的视频，展示原型界面。",
+      "url": "https://x.com/mattblake_uk/status/2128089978475360740"
+    },
+    {
+      "title": "Take Toucan 提词器",
+      "description": "用 iCloud 在设备间同步 Markdown 文稿，拍摄时可以回退到前面的句子并重新录制。",
+      "url": "https://apps.apple.com/gb/app/teleprompter-take-toucan/id6767582931"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-02T19:32:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1545886975974162432",
+    "https://x.com/mattblake_uk",
+    "https://x.com/mattblake_uk/status/2128089978475360740",
+    "https://www.taketoucan.com/help/claude-code"
+  ],
+  "service_board": null,
+  "language": "en"
+}

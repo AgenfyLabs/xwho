@@ -1,0 +1,35 @@
+{
+  "x_user_id": "19864256",
+  "handle": "snorripall",
+  "display_name": "Snorri Páll",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Proton Buddy",
+    "Linux",
+    "Steam"
+  ],
+  "summary": "开发开源 Linux 工具 Proton Buddy，为不同硬件上的 Steam 游戏整理启动配置。",
+  "verified_works": [
+    {
+      "title": "Proton Buddy 游戏配置工具",
+      "description": "识别本机安装的游戏，参考同类硬件的社区配置，同时保留逐项检查和调整启动选项的入口。",
+      "url": "https://github.com/snorripall/protonbuddy"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T18:21:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/19864256",
+    "https://x.com/snorripall",
+    "https://x.com/snorripall/status/2136769460086141264",
+    "https://protonbuddy.app/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
