@@ -14,6 +14,14 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "本地照片搜索、视频缩略图、Mac 素材库": "On-device photo search, video thumbnails, Mac media libraries",
+  "搜索词分析、页面调整、流量跟踪": "Search queries, page edits, traffic tracking",
+  "企业知识、业务流程、智能体权限": "Enterprise knowledge, business processes, agent permissions",
+  "竞品广告研究、商品视频、广告审阅": "Ad research, product videos, creative review",
+  "邮件分流、团队通知、工单同步": "Email triage, team notifications, ticket sync",
+  "搜索选题、文章审阅、发布跟踪": "Topic research, article review, publication tracking",
+  "文字转界面、线框图、交互原型": "Text to UI, wireframes, interactive prototypes",
+  "运动员数据、训练趋势、球队分析": "Athlete data, training trends, team analysis",
   "工单分析、日志核对、案例整理": "Ticket investigation, log checks, case notes",
   "备份查询、测试站、日志查看": "Backup checks, staging sites, log review",
   "产品网页、短片生成、内容排期": "Product pages, short video generation, scheduling",

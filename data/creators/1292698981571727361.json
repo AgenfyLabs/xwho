@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1292698981571727361",
+  "handle": "bengincet",
+  "display_name": "Bengin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "SEO",
+    "数据分析",
+    "Google Search Console"
+  ],
+  "summary": "Rank-Hub 的独立创办者，用搜索词和页面表现帮助站长决定先修改哪些内容。",
+  "verified_works": [
+    {
+      "title": "Rank-Hub 搜索数据分析",
+      "description": "读取 Google Search Console 中的页面和搜索词，给出具体修改建议，发布后再追踪流量变化。",
+      "url": "https://rank-hub.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T16:33:29+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1292698981571727361",
+    "https://x.com/bengincet",
+    "https://x.com/bengincet/status/2136379791745884286"
+  ],
+  "service_board": null,
+  "language": "en"
+}

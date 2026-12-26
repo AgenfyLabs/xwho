@@ -1,0 +1,40 @@
+{
+  "x_user_id": "795141243252523008",
+  "handle": "rohangotwal",
+  "display_name": "Rohan Gotwal",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "SaaS",
+    "SEO",
+    "Distribution"
+  ],
+  "summary": "ProductsFarm 的独立开发者，写下早期网站建设和寻找首批用户的经验。",
+  "verified_works": [
+    {
+      "title": "ProductsFarm 的搜索优化实践",
+      "description": "回顾上线初期为搜索发现加入的五项功能，并附上用于辅助实现的提示词。",
+      "url": "https://medium.com/@rohangotwal/the-5-things-your-saas-needs-so-your-seo-starts-compounding-484b0a522dd6"
+    },
+    {
+      "title": "从电商到软件的分发经验",
+      "description": "结合销售实物商品和开发软件的经历，比较两种产品如何找到潜在用户。",
+      "url": "https://medium.com/@rohangotwal/learn-distribution-by-2027-or-your-product-is-dead-92a67fd085f5"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T01:32:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/795141243252523008",
+    "https://x.com/rohangotwal",
+    "https://x.com/rohangotwal/status/2136877908467810507",
+    "https://productsfarm.com/portfolios/rohangotwal"
+  ],
+  "service_board": null,
+  "language": "en"
+}

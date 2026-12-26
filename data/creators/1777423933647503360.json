@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1777423933647503360",
+  "handle": "Niki_Amatra",
+  "display_name": "Niki Penev",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Sports analytics",
+    "数据分析",
+    "Performance tracking"
+  ],
+  "summary": "Amatra 联合创办人，围绕运动员数据分析开发工具，并采访一线运动表现专家。",
+  "verified_works": [
+    {
+      "title": "Amatra 运动数据分析平台",
+      "description": "汇集球队已有的运动员数据，帮助工作人员观察变化并整理需要跟进的模式。",
+      "url": "https://amatra.ai/"
+    },
+    {
+      "title": "与 Rick Cost 谈运动表现数据",
+      "description": "与 Rick Cost 讨论足球和奥运团队如何在日常工作中理解运动表现数据。",
+      "url": "https://www.linkedin.com/posts/amatra-ai_our-co-founder-niki-penev-sat-down-for-a-activity-7478454396599672832-JKtz"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-17T01:06:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1777423933647503360",
+    "https://x.com/Niki_Amatra",
+    "https://x.com/Niki_Amatra/status/2100270056903000480",
+    "https://www.amatra.health/",
+    "https://www.amatra.health/athlete"
+  ],
+  "service_board": null,
+  "language": "en"
+}

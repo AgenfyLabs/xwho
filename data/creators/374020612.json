@@ -1,0 +1,41 @@
+{
+  "x_user_id": "374020612",
+  "handle": "ronakndaga",
+  "display_name": "Ronak Daga",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "AI search",
+    "Product design",
+    "Prototyping"
+  ],
+  "summary": "参与开发 Ferrel，曾创办界面设计工具 UXMagic，关注从选题到发布和从原型到交付的产品流程。",
+  "verified_works": [
+    {
+      "title": "Ferrel 搜索内容工作流",
+      "description": "把选题研究、初稿撰写、人工审阅、发布和后续搜索表现跟踪放在同一套工具中。",
+      "url": "https://ferrel.ai/"
+    },
+    {
+      "title": "UXMagic 界面原型工具",
+      "description": "把文字描述的产品想法转成线框图、界面稿和可交互原型。",
+      "url": "https://uxmagic.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-20T01:28:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/374020612",
+    "https://x.com/ronakndaga",
+    "https://x.com/ronakndaga/status/2112234418643591186",
+    "https://ferrel.ai/blog/author/ronak-daga",
+    "https://x.com/ronakndaga/status/2109855862479311037"
+  ],
+  "service_board": null,
+  "language": "en"
+}

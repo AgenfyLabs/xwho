@@ -1053,6 +1053,22 @@ const products: (Product & { ownerId: string })[] = [
     topics: "智能体邮箱、来信筛选、发信确认", aliases: "MoltedEmail 智能体收件箱" },
   { name: "SavedHub", icon: "savedhub", category: "AI 助手", ownerId: "630182011",
     topics: "测试演示、链接收藏、自动标签", aliases: "Saved Hub 链接整理演示" },
+  { name: "Lathe", icon: "lathemac", category: "AI 助手", ownerId: "8781682",
+    topics: "本地照片搜索、视频缩略图、Mac 素材库", aliases: "LatheApp Lathe 照片管理" },
+  { name: "Rank-Hub", icon: "rankhub", category: "AI 助手", ownerId: "1292698981571727361",
+    topics: "搜索词分析、页面调整、流量跟踪", aliases: "RankHub Rank-Hub 搜索分析" },
+  { name: "Morphic", icon: "morphicio", category: "AI 助手", ownerId: "802798065761406976",
+    topics: "企业知识、业务流程、智能体权限", aliases: "Morphic.io Morphic 企业工作流" },
+  { name: "Avocado AI", icon: "avocadoai", category: "AI 助手", ownerId: "270428735",
+    topics: "竞品广告研究、商品视频、广告审阅", aliases: "AvocadoAI 牛油果广告智能体" },
+  { name: "MailBridge", icon: "usemailbridge", category: "AI 助手", ownerId: "2013369544639684608",
+    topics: "邮件分流、团队通知、工单同步", aliases: "UseMailbridge 客服邮件桥" },
+  { name: "Ferrel", icon: "ferrelse", category: "AI 助手", ownerId: "374020612",
+    topics: "搜索选题、文章审阅、发布跟踪", aliases: "Ferrel.ai Ferrel 搜索写作" },
+  { name: "UXMagic", icon: "uxmagic", category: "AI 助手", ownerId: "374020612",
+    topics: "文字转界面、线框图、交互原型", aliases: "UXMagic.ai UXMagic 原型" },
+  { name: "Amatra", icon: "amatra", category: "AI 助手", ownerId: "1777423933647503360",
+    topics: "运动员数据、训练趋势、球队分析", aliases: "Amatra.ai Amatra 运动分析" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

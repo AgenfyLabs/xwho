@@ -1,0 +1,44 @@
+{
+  "x_user_id": "270428735",
+  "handle": "jackson99ai",
+  "display_name": "Wanderson Jackson",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "E-commerce",
+    "智能体",
+    "视频"
+  ],
+  "summary": "Avocado AI 创办人，开发面向电商品牌的广告智能体，并撰写商品视频制作教程。",
+  "verified_works": [
+    {
+      "title": "Avocado AI 电商广告工作台",
+      "description": "从同类广告中整理创意方向，生成视频或静态广告，在发布前供团队审核。",
+      "url": "https://www.avocadoai.co/"
+    },
+    {
+      "title": "从商品照片制作视频广告",
+      "description": "按步骤讲解如何选择素材、编写动作提示和比较不同视频工具的成本。",
+      "url": "https://www.avocadoai.co/blog/how-to/ai-product-video-ads-from-images-2026"
+    },
+    {
+      "title": "营销团队如何评估 AI 创意工作台",
+      "description": "从营销团队的日常流程出发，列出评估创意工具时要检查的协作和制作功能。",
+      "url": "https://www.avocadoai.co/blog/educational/ai-creative-studio-marketers-2026"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-26T15:49:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/270428735",
+    "https://x.com/jackson99ai",
+    "https://x.com/jackson99ai/status/2103753832698356047"
+  ],
+  "service_board": null,
+  "language": "en"
+}

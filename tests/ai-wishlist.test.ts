@@ -460,6 +460,13 @@ const associations = [
   ["17650681", ["Moonstone"]],
   ["829651460795277312", ["Molted Email"]],
   ["630182011", ["SavedHub"]],
+  ["8781682", ["Lathe"]],
+  ["1292698981571727361", ["Rank-Hub"]],
+  ["802798065761406976", ["Morphic"]],
+  ["270428735", ["Avocado AI"]],
+  ["2013369544639684608", ["MailBridge"]],
+  ["374020612", ["Ferrel", "UXMagic"]],
+  ["1777423933647503360", ["Amatra"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -987,6 +994,14 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Moonstone Chat")).toEqual(["Moonstone"]);
   expect(names("MoltedEmail")).toEqual(["Molted Email"]);
   expect(names("Saved Hub")).toEqual(["SavedHub"]);
+  expect(names("LatheApp")).toEqual(["Lathe"]);
+  expect(names("RankHub")).toEqual(["Rank-Hub"]);
+  expect(names("Morphic.io")).toEqual(["Morphic"]);
+  expect(names("AvocadoAI")).toEqual(["Avocado AI"]);
+  expect(names("UseMailbridge")).toEqual(["MailBridge"]);
+  expect(names("Ferrel.ai")).toEqual(["Ferrel"]);
+  expect(names("UXMagic.ai")).toEqual(["UXMagic"]);
+  expect(names("Amatra.ai")).toEqual(["Amatra"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

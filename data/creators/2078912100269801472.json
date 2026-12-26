@@ -1,0 +1,37 @@
+{
+  "x_user_id": "2078912100269801472",
+  "handle": "itsryanlenk",
+  "display_name": "Ryan Lenk",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AI search",
+    "SEO",
+    "数据分析"
+  ],
+  "summary": "为小型商家撰写搜索实操指南，讲解如何检查商品信息能否被 AI 读取以及怎样衡量引荐流量。",
+  "verified_works": [
+    {
+      "title": "网店商品信息的可读性检查",
+      "description": "引导店主比较搜索回答与网站内容，检查抓取规则，并选一个商品页验证信息是否完整。",
+      "url": "https://www.ryanlenk.com/pages/can-ai-read-your-store"
+    },
+    {
+      "title": "给独立网店配置搜索分析工具",
+      "description": "依次讲解 Search Console、Bing、Clarity 和 GA4 的配置，包括如何单独观察来自 AI 的引荐流量。",
+      "url": "https://www.ryanlenk.com/pages/measurement-stack"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T22:30:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2078912100269801472",
+    "https://x.com/itsryanlenk",
+    "https://x.com/itsryanlenk/status/2135744816478568913"
+  ],
+  "service_board": null,
+  "language": "en"
+}

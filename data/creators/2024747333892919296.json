@@ -1,0 +1,40 @@
+{
+  "x_user_id": "2024747333892919296",
+  "handle": "ryanwyl1",
+  "display_name": "Ryan Wu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Three.js",
+    "Interaction design",
+    "WebGL"
+  ],
+  "summary": "设计工程师，制作浏览器里的三维场景和编程智能体界面交互实验。",
+  "verified_works": [
+    {
+      "title": "用 Three.js 制作水族箱场景",
+      "description": "通过视频展示使用 Three.js 构建的水下场景和其中的动态效果。",
+      "url": "https://x.com/ryanwyl1/status/2128357520653820063"
+    },
+    {
+      "title": "编程智能体的交互背景实验",
+      "description": "演示把编程界面的背景变成可操作区域的设计想法。",
+      "url": "https://x.com/ryanwyl1/status/2121686152814239908"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-03T13:15:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2024747333892919296",
+    "https://x.com/ryanwyl1",
+    "https://x.com/ryanwyl1/status/2128357520653820063",
+    "https://x.com/ryanwyl1/status/2124704074830598220"
+  ],
+  "service_board": null,
+  "language": "en"
+}

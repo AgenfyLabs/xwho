@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1810943567227228160",
+  "handle": "IamYashKapoor",
+  "display_name": "Yash Kapoor",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "开源",
+    "WordPress",
+    "Billing"
+  ],
+  "summary": "WordPress 插件开发者，也是开源项目 OpenPromoter 的开发者，研究如何把推荐来源和支付事件对应起来。",
+  "verified_works": [
+    {
+      "title": "OpenPromoter 自托管归因工具",
+      "description": "将 Stripe、Paddle 等系统的订单与来源记录关联，供软件团队在自有环境中核对。",
+      "url": "https://github.com/openpromoter/openpromoter"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T02:03:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1810943567227228160",
+    "https://x.com/IamYashKapoor",
+    "https://x.com/IamYashKapoor/status/2136885637437382867"
+  ],
+  "service_board": null,
+  "language": "en"
+}
