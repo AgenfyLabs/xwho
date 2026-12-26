@@ -1,0 +1,42 @@
+{
+  "x_user_id": "2050651096226349057",
+  "handle": "indierob_",
+  "display_name": "Indie Rob",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "researcher"
+  ],
+  "sub_tags": [
+    "Scribora",
+    "SaaS",
+    "应用 AI",
+    "工作流"
+  ],
+  "summary": "机器学习研究者，独立开发内容编辑工具和网站检查工具，关注产品上线后容易忽略的细节。",
+  "verified_works": [
+    {
+      "title": "网站证书、域名与索引状态检查",
+      "description": "介绍自己开发的网站检查工具，说明证书过期、域名未续费或遗留的 noindex 标签会带来哪些问题。",
+      "url": "https://x.com/indierob_/status/2128781593216991373"
+    },
+    {
+      "title": "用 Scribora 把视频资料整理成电子书",
+      "description": "展示他加入 Scribora 的写作流程，先把视频素材整理成电子书，再由同一份资料衍生文章。",
+      "url": "https://x.com/indierob_/status/2125988199092654240"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-04T17:20:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2050651096226349057",
+    "https://x.com/indierob_",
+    "https://x.com/indierob_/status/2128781593216991373",
+    "https://scribora.ai/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

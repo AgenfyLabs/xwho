@@ -75,6 +75,8 @@ const products: (Product & { ownerId: string })[] = [
     topics: "多语言生成、检索、来源引用", aliases: "Cohere Command A RAG" },
   { name: "Transformers", icon: "huggingface", category: "编程工具", ownerId: "246939962",
     topics: "加载模型、分词器、模型微调", aliases: "Hugging Face Transformers HF" },
+  { name: "RubyLLM", icon: "rubyllm", category: "编程工具", ownerId: "85328138",
+    topics: "Rails 集成、工具调用、智能体评测", aliases: "Ruby LLM Ruby on Rails" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

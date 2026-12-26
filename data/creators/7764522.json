@@ -1,0 +1,35 @@
+{
+  "x_user_id": "7764522",
+  "handle": "diodo_e",
+  "display_name": "Diodoe",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Beatable",
+    "SaaS",
+    "信息检索"
+  ],
+  "summary": "开发企业研究工具 Beatable，帮助使用者从公司名称或网址入手，了解潜在客户与竞品。",
+  "verified_works": [
+    {
+      "title": "用 Beatable 研究公司与竞品",
+      "description": "介绍他开发这款工具时想解决的问题，使用者可以从一家公司的信息开始寻找同类企业。",
+      "url": "https://x.com/diodo_e/status/2127647919721640158"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-05T18:47:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/7764522",
+    "https://x.com/diodo_e",
+    "https://x.com/diodo_e/status/2129165655337468146",
+    "https://beatable.co/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

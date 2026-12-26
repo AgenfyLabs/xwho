@@ -1,0 +1,49 @@
+{
+  "x_user_id": "85328138",
+  "handle": "paolino",
+  "display_name": "Carmine Paolino",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "RubyLLM",
+    "Ruby",
+    "Rails",
+    "开发工具"
+  ],
+  "summary": "RubyLLM 作者，开发面向 Ruby 和 Rails 的 AI 工具，也在尝试把采用 Ruby 风格语法的新语言编译成 Rust。",
+  "verified_works": [
+    {
+      "title": "在 Ruby 和 Rails 应用中接入 AI 的 RubyLLM",
+      "description": "开源框架提供统一的模型调用方式，示例涵盖对话、工具调用、结构化输出和智能体评测。",
+      "url": "https://github.com/crmne/ruby_llm"
+    },
+    {
+      "title": "从 Ruby 风格的语法到 Rust 代码",
+      "description": "展示开发中的编程语言 Emery，介绍如何把熟悉的 Ruby 风格写法转换成 Rust 代码。",
+      "url": "https://x.com/paolino/status/2135314404740583825"
+    },
+    {
+      "title": "Spotifast 的快捷跳转与播放控制",
+      "description": "介绍新版播放器的快捷跳转、定时停止播放和把专辑拖入播放列表等功能。",
+      "url": "https://x.com/paolino/status/2136396218892726673"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T17:38:45+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/85328138",
+    "https://x.com/paolino",
+    "https://x.com/paolino/status/2136396218892726673",
+    "https://github.com/crmne/ruby_llm/blob/HEAD/ruby_llm.gemspec",
+    "https://rubyllm.com/",
+    "https://paolino.me/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

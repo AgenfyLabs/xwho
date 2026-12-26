@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1556157835830259713",
+  "handle": "sujal_twt",
+  "display_name": "Sujal Garg",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Scenara",
+    "多 Agent",
+    "应用 AI"
+  ],
+  "summary": "开发 Scenara，让不同角色的 AI 智能体讨论产品构想，整理团队在真正接触用户时需要验证的问题。",
+  "verified_works": [
+    {
+      "title": "用 Scenara 模拟对产品构想的质疑",
+      "description": "介绍如何把产品构想或推广计划交给模拟角色讨论，整理潜在异议和下一步要核实的假设。",
+      "url": "https://x.com/sujal_twt/status/2136522608980209694"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:00:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1556157835830259713",
+    "https://x.com/sujal_twt",
+    "https://x.com/sujal_twt/status/2136522608980209694",
+    "https://scenara.is-a.si/",
+    "https://x.com/sujal_twt/status/2134598828145979463"
+  ],
+  "service_board": null,
+  "language": "en"
+}
