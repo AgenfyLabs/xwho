@@ -1,0 +1,39 @@
+{
+  "x_user_id": "2096303689585610757",
+  "handle": "QuentinPayre",
+  "display_name": "Quentin Payre",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Flutter",
+    "Firebase",
+    "软件工程"
+  ],
+  "summary": "Flutter 开发者，分享移动应用接入推送通知和测试界面变化的具体做法。",
+  "verified_works": [
+    {
+      "title": "Flutter 推送从权限申请到点击跳转",
+      "description": "结合 firebase_messaging 梳理何时请求授权、怎样处理令牌、应用在前台如何显示消息及点击后的跳转。",
+      "url": "https://x.com/QuentinPayre/status/2135745744891969600"
+    },
+    {
+      "title": "用 flutty_test 对照不同主题的界面",
+      "description": "说明如何让同一个组件或页面在深浅两套主题和多个屏幕尺寸下生成测试截图。",
+      "url": "https://x.com/QuentinPayre/status/2136108132099375122"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T22:34:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2096303689585610757",
+    "https://x.com/QuentinPayre",
+    "https://x.com/QuentinPayre/status/2136108132099375122",
+    "https://x.com/QuentinPayre/status/2135745744891969600",
+    "https://pub.dev/packages/flutty_test"
+  ],
+  "service_board": null,
+  "language": "en"
+}

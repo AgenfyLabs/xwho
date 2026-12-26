@@ -1,0 +1,38 @@
+{
+  "x_user_id": "802798065761406976",
+  "handle": "joshsum_",
+  "display_name": "Josh Sum",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Enterprise AI",
+    "智能体",
+    "Knowledge management"
+  ],
+  "summary": "参与发布企业 AI 平台 Morphic，写作关注团队怎样保留业务经验，以及银行引入 AI 时的顾虑。",
+  "verified_works": [
+    {
+      "title": "Morphic 企业工作流平台",
+      "description": "将已有文档和系统记录关联到人员和流程，供智能体在指定范围内执行工作。",
+      "url": "https://morphic.io/"
+    },
+    {
+      "title": "从银行视角看 AI 采用节奏",
+      "description": "记录与银行 AI 负责人交流后的思考，讨论跨地区监管和引入新工具的动力。",
+      "url": "https://x.com/joshsum_/status/2133121623498559895"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T16:46:41+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/802798065761406976",
+    "https://x.com/joshsum_",
+    "https://x.com/joshsum_/status/2133121623498559895",
+    "https://x.com/joshsum_/status/2099901844017590378"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1447157662651752450",
+  "handle": "PeterEsser_",
+  "display_name": "Peter Esser",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "iOS",
+    "Household planning",
+    "Scheduling"
+  ],
+  "summary": "独立开发 ChoreDivider，让共同生活的人按各自对家务的感受分担任务。",
+  "verified_works": [
+    {
+      "title": "ChoreDivider 家务分配应用",
+      "description": "每名成员为家务打分。应用排出分工表，点开一项任务就能看到分配理由。",
+      "url": "https://apps.apple.com/us/app/chores-tracker-choredivider/id6766110457"
+    },
+    {
+      "title": "装修后的家务分工问题",
+      "description": "从装修结束后如何分担日常劳动，讲起开发这款应用的缘由。",
+      "url": "https://x.com/PeterEsser_/status/2130632833550995732"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T18:17:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1447157662651752450",
+    "https://x.com/PeterEsser_",
+    "https://x.com/PeterEsser_/status/2136768231347978445",
+    "https://x.com/PeterEsser_/status/2130632833550995732"
+  ],
+  "service_board": null,
+  "language": "en"
+}

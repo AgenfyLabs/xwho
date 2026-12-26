@@ -1,0 +1,41 @@
+{
+  "x_user_id": "2023027069702090752",
+  "handle": "machineculpa",
+  "display_name": "Jakub Charvát",
+  "vertical": "general",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "AI governance",
+    "智能体",
+    "Criminal law"
+  ],
+  "summary": "研究人工智能与刑事责任的法律学者，关注能够自主支付费用的智能体给责任认定带来的问题。",
+  "verified_works": [
+    {
+      "title": "专著《人工智能的刑事责任》",
+      "description": "在捷克刑法框架内讨论人工智能的刑事责任，对照国际研究和技术发展。",
+      "url": "https://obchod.wolterskluwer.cz/cz/trestni-odpovednost-umele-inteligence.p9489.html"
+    },
+    {
+      "title": "能自主支付算力费用的智能体",
+      "description": "以自行支付算力费用的智能体为例，提出关于经济自主权和责任归属的研究问题。",
+      "url": "https://x.com/machineculpa/status/2100300697338331345"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-25T04:54:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2023027069702090752",
+    "https://x.com/machineculpa",
+    "https://x.com/machineculpa/status/2114098163841991117",
+    "https://www.machineculpability.com/en/about/",
+    "https://www.machineculpability.com/en/book/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

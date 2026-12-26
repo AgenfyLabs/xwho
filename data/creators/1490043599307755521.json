@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1490043599307755521",
+  "handle": "nathan_tarbert",
+  "display_name": "Nathan Tarbert",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Next.js",
+    "Cloud development",
+    "教程"
+  ],
+  "summary": "开发者和创办人，用可运行的示例讲解如何搭建大模型聊天界面、部署云函数。",
+  "verified_works": [
+    {
+      "title": "用 Next.js 和 Wing 搭建聊天客户端",
+      "description": "从聊天界面到云端部署，逐步演示如何把前端和模型请求接起来。",
+      "url": "https://dev.to/winglang/building-your-own-chatgpt-graphical-client-with-nextjs-and-wing-29jj"
+    },
+    {
+      "title": "五种工具实现同一个 Lambda 函数",
+      "description": "用相同的云函数任务比较 Wing、Pulumi、Terraform 等工具的配置和代码。",
+      "url": "https://dev.to/winglang/5-ways-to-write-a-simple-function-in-your-cloud-app-1jgl"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T05:41:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1490043599307755521",
+    "https://x.com/nathan_tarbert",
+    "https://x.com/nathan_tarbert/status/2136578058115232158"
+  ],
+  "service_board": null,
+  "language": "en"
+}

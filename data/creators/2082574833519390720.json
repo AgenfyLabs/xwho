@@ -1,0 +1,40 @@
+{
+  "x_user_id": "2082574833519390720",
+  "handle": "pfernan95dev",
+  "display_name": "Pablo",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "macOS",
+    "SwiftUI",
+    "File management"
+  ],
+  "summary": "独立开发 Mac 菜单栏应用 Attic，为截图和下载文件设计可以撤销的归档规则。",
+  "verified_works": [
+    {
+      "title": "Attic 菜单栏归档应用",
+      "description": "将旧截图和下载文件移到本地文件夹，保留原文件并允许用户撤回移动操作。",
+      "url": "https://atticmac.com/"
+    },
+    {
+      "title": "Attic 的文件归档演示",
+      "description": "演示根据文件类型和保存时间移动截图、录屏与安装包，用户可以排除指定文件并撤销操作。",
+      "url": "https://www.reddit.com/comments/1x6pywz/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T00:56:51+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2082574833519390720",
+    "https://x.com/pfernan95dev",
+    "https://x.com/pfernan95dev/status/2136868859001065875",
+    "https://www.reddit.com/comments/1xbq55h/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
