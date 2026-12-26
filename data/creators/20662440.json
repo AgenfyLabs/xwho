@@ -1,0 +1,32 @@
+{
+  "x_user_id": "20662440",
+  "handle": "philsturgeon",
+  "display_name": "Phil Sturgeon",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "OpenAPI",
+    "JavaScript",
+    "API design"
+  ],
+  "summary": "写作讨论 API 设计和 JavaScript 工具，尤其关注如何组织和分发接口文档。",
+  "verified_works": [
+    {
+      "title": "在 JavaScript 中打包 OpenAPI 文档",
+      "description": "解释跨文件引用怎样影响文档的可移植性，讨论将分散的定义合并为一份文档时会遇到的问题。",
+      "url": "https://philsturgeon.com/bundling-openapi-with-javascript/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-05T06:08:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/20662440",
+    "https://x.com/philsturgeon",
+    "https://x.com/philsturgeon/status/2128974700311347473"
+  ],
+  "service_board": null,
+  "language": "en"
+}

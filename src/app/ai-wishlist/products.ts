@@ -583,6 +583,20 @@ const products: (Product & { ownerId: string })[] = [
     topics: "三维预览、素材署名、授权说明", aliases: "IDOL 3D 高斯泼溅" },
   { name: "Lovable", icon: "lovable", category: "编程工具", ownerId: "79957442",
     topics: "网页生成、移动应用、发布配置", aliases: "Lovable.dev 原生应用开发" },
+  { name: "Brave Leo", icon: "braveleo", category: "AI 助手", ownerId: "9533042",
+    topics: "网页摘要、翻译偏好、标签页问答", aliases: "Brave AI Leo AI 标签页问答" },
+  { name: "Peacock for Claude", icon: "peacockclaude", category: "编程工具", ownerId: "14660297",
+    topics: "会话配色、项目图标、待处理提醒", aliases: "Claude Peacock 会话配色" },
+  { name: "AI Ready", icon: "aiready", category: "编程工具", ownerId: "14660297",
+    topics: "仓库分析、配置生成、审查习惯", aliases: "AI-Ready 仓库配置生成" },
+  { name: "Review Central", icon: "reviewcentral", category: "编程工具", ownerId: "91646306",
+    topics: "工单关联、代码审查、修改反馈", aliases: "Fruitcake Review Central 工单关联" },
+  { name: "PRzilla", icon: "przilla", category: "AI 助手", ownerId: "9973082",
+    topics: "白板识别、训练记录、恢复提示", aliases: "PR zilla CrossFit 白板识别" },
+  { name: "Air", icon: "airweb", category: "编程工具", ownerId: "14835908",
+    topics: "类型提示、页面生成、智能体编程", aliases: "Air Web Framework Feldroy 框架类型提示" },
+  { name: "Signed", icon: "signed", category: "AI 助手", ownerId: "11322372",
+    topics: "公司更新、指标整理、尽调报告", aliases: "Signed.com 投资组合更新" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

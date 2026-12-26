@@ -1,0 +1,32 @@
+{
+  "x_user_id": "15029296",
+  "handle": "zedshaw",
+  "display_name": "Zed A. Shaw",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Painting",
+    "Portraits",
+    "Art"
+  ],
+  "summary": "使用油画、粉彩和炭笔作画，分享重新练习自画像的过程和作品选择。",
+  "verified_works": [
+    {
+      "title": "重新开始画自画像",
+      "description": "在年底分享自己从一组练习中选出的自画像，回顾时隔多年再画自己的感受。",
+      "url": "https://x.com/zedshaw/status/2135922803983475169"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T10:17:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15029296",
+    "https://x.com/zedshaw",
+    "https://x.com/zedshaw/status/2135922803983475169"
+  ],
+  "service_board": null,
+  "language": "en"
+}

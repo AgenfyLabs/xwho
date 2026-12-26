@@ -1,0 +1,39 @@
+{
+  "x_user_id": "2475171",
+  "handle": "rsms",
+  "display_name": "Rasmus Andersson",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Inter",
+    "Playbit",
+    "Design"
+  ],
+  "summary": "设计 Inter 字体，创办 Playbit，探索以个人使用和本地数据为中心的软件开发方式。",
+  "verified_works": [
+    {
+      "title": "为屏幕阅读设计的 Inter 字体",
+      "description": "在字体项目中展示字形细节和可调节的样式，便于设计者针对不同界面选择字体设置。",
+      "url": "https://rsms.me/inter/"
+    },
+    {
+      "title": "本地优先的 Playbit 测试版",
+      "description": "发布面向 macOS 的测试版，说明如何为个人使用的软件提供本地优先的开发基础。",
+      "url": "https://x.com/rsms/status/2125300004114035103"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-25T02:46:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2475171",
+    "https://x.com/rsms",
+    "https://x.com/rsms/status/2125300004114035103"
+  ],
+  "service_board": null,
+  "language": "en"
+}

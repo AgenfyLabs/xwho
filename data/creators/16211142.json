@@ -1,0 +1,35 @@
+{
+  "x_user_id": "16211142",
+  "handle": "benbalter",
+  "display_name": "Ben Balter",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Open source",
+    "Remote work",
+    "GitHub"
+  ],
+  "summary": "曾维护 Jekyll，写作总结开源协作经验，关注分布式团队如何用文字记录决策。",
+  "verified_works": [
+    {
+      "title": "分布式团队协作手册 Open and Async",
+      "description": "书中结合在 GitHub 的工作经历，解释如何把任务背景、讨论和决定留在团队可以查找的地方。",
+      "url": "https://open-and-async.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-07-23T04:59:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/16211142",
+    "https://x.com/benbalter",
+    "https://x.com/benbalter/status/2080034954679841025",
+    "https://ben.balter.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

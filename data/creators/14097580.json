@@ -1,0 +1,35 @@
+{
+  "x_user_id": "14097580",
+  "handle": "jcjohnson",
+  "display_name": "Jason Johnson",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "August Home",
+    "IoT",
+    "Smart home"
+  ],
+  "summary": "August Home 联合创始人，参与打造面向家庭的联网门锁和智能家居产品。",
+  "verified_works": [
+    {
+      "title": "August Home 团队的联网门锁",
+      "description": "他参与创办的团队把无线连接集成进家用门锁，让住户能通过手机管理开门权限。",
+      "url": "https://august.com/products/august-wifi-smart-lock"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-28T22:55:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14097580",
+    "https://x.com/jcjohnson",
+    "https://x.com/jcjohnson/status/2115457508810858509",
+    "https://august.com/blogs/home/founder-bios"
+  ],
+  "service_board": null,
+  "language": "en"
+}

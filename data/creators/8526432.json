@@ -1,0 +1,34 @@
+{
+  "x_user_id": "8526432",
+  "handle": "wycats",
+  "display_name": "Yehuda Katz",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Handlebars",
+    "JavaScript",
+    "Templates"
+  ],
+  "summary": "开源前端开发者，参与开发用模板把数据转换为页面内容的 Handlebars。",
+  "verified_works": [
+    {
+      "title": "Handlebars 的页面模板语法",
+      "description": "用模板表达式指定数据放在哪些位置，再通过辅助函数和可复用片段组织页面。",
+      "url": "https://handlebarsjs.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-10T01:36:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/8526432",
+    "https://x.com/wycats",
+    "https://x.com/wycats/status/2108612462820175995"
+  ],
+  "service_board": null,
+  "language": "en"
+}

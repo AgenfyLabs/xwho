@@ -272,6 +272,12 @@ const associations = [
   ["89538466", ["Spellbook"]],
   ["91159914", ["IDOL Commons"]],
   ["79957442", ["Lovable"]],
+  ["9533042", ["Brave Leo"]],
+  ["14660297", ["Peacock for Claude", "AI Ready"]],
+  ["91646306", ["Review Central"]],
+  ["9973082", ["PRzilla"]],
+  ["14835908", ["Air"]],
+  ["11322372", ["Signed"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -312,7 +318,7 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Le Chat")).toEqual(["Mistral Vibe"]);
   expect(names("  LE   cHaT ")).toEqual(["Mistral Vibe"]);
   expect(filterWishes(entries, "Le Chat", "AI 助手")).toEqual([]);
-  expect(names("Claude")).toEqual(["Claude Code", "Claude"]);
+  expect(names("Claude")).toEqual(["Claude Code", "Claude", "Peacock for Claude"]);
   expect(names("Anthropic Artifacts")).toEqual(["Claude"]);
   expect(names("Command A")).toEqual(["Cohere Command"]);
   expect(names("Hugging Face")).toEqual(["Transformers"]);
@@ -576,6 +582,13 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("合同批注")).toEqual(["Spellbook"]);
   expect(names("高斯泼溅")).toEqual(["IDOL Commons"]);
   expect(names("Lovable.dev")).toEqual(["Lovable"]);
+  expect(names("标签页问答")).toEqual(["Brave Leo"]);
+  expect(names("会话配色")).toEqual(["Peacock for Claude"]);
+  expect(names("仓库配置生成")).toEqual(["AI Ready"]);
+  expect(names("工单关联")).toEqual(["Review Central"]);
+  expect(names("白板识别")).toEqual(["PRzilla"]);
+  expect(names("Feldroy")).toEqual(["Air"]);
+  expect(names("投资组合更新")).toEqual(["Signed"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

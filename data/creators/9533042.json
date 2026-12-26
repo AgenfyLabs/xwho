@@ -1,0 +1,41 @@
+{
+  "x_user_id": "9533042",
+  "handle": "BrendanEich",
+  "display_name": "Brendan Eich",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Brave",
+    "JavaScript",
+    "Browser AI"
+  ],
+  "summary": "Brave 联合创始人兼首席执行官，也是 JavaScript 的创造者，分享浏览器界面与内置工具的设计取舍。",
+  "verified_works": [
+    {
+      "title": "Brave Origin 的精简浏览器界面",
+      "description": "他在发布帖中介绍团队如何保留 Brave 的防护功能，同时减少浏览器默认界面中的附加组件。",
+      "url": "https://x.com/BrendanEich/status/2064020484073939264"
+    },
+    {
+      "title": "Brave 浏览器里的 Leo 助手",
+      "description": "他领导的团队把摘要、翻译和文本分析放进浏览器，让用户在阅读网页时直接提问。",
+      "url": "https://brave.com/leo/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-06-09T00:23:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/9533042",
+    "https://x.com/BrendanEich",
+    "https://x.com/BrendanEich/status/2064020484073939264",
+    "https://brave.com/origin/",
+    "https://brave.com/blog/browser-ai-e2ee/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

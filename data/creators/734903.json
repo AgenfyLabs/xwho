@@ -1,0 +1,36 @@
+{
+  "x_user_id": "734903",
+  "handle": "mjackson",
+  "display_name": "Michael Jackson",
+  "vertical": "general",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Remix",
+    "React Router",
+    "Web development"
+  ],
+  "summary": "参与创建 React Router 和 Remix，分享网页框架在数据请求、页面布局和部署上的选择。",
+  "verified_works": [
+    {
+      "title": "Remix 首个正式版的设计思路",
+      "description": "他在首版发布文章中解释团队为何关注靠近用户运行的服务端代码，以及嵌套布局如何影响页面加载。",
+      "url": "https://remix.run/blog/remix-v1"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T11:40:41+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/734903",
+    "https://x.com/mjackson",
+    "https://x.com/mjackson/status/2136306108218388964",
+    "https://remix.run/blog/rr-governance"
+  ],
+  "service_board": null,
+  "language": "en"
+}

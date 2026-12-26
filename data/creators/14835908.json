@@ -1,0 +1,40 @@
+{
+  "x_user_id": "14835908",
+  "handle": "pydanny",
+  "display_name": "Daniel Roy Greenfeld",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Air",
+    "Python",
+    "Django"
+  ],
+  "summary": "参与开发 Python 网页框架 Air，与 Audrey Roy Greenfeld 合著 Django 工程实践指南。",
+  "verified_works": [
+    {
+      "title": "用 Air 构建 Python 网页应用",
+      "description": "框架结合 FastAPI、Pydantic 与 HTMX，让开发者用带有类型信息的 Python 代码组织页面和应用逻辑。",
+      "url": "https://github.com/feldroy/air"
+    },
+    {
+      "title": "Django 工程实践手册 Two Scoops of Django",
+      "description": "与合作者整理 Django 项目的常见开发选择，讨论怎样组织代码并保持项目可维护。",
+      "url": "https://feldroy.com/two-scoops-of-django"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T10:11:54+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14835908",
+    "https://x.com/pydanny",
+    "https://x.com/pydanny/status/2133022276186755364",
+    "https://www.feldroy.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

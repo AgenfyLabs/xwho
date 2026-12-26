@@ -1,0 +1,36 @@
+{
+  "x_user_id": "54793",
+  "handle": "robbyrussell",
+  "display_name": "Robby Russell",
+  "vertical": "general",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Oh My Zsh",
+    "Shell",
+    "Terminal"
+  ],
+  "summary": "创建终端配置框架 Oh My Zsh，联合创办 Planet Argon，长期关注软件维护。",
+  "verified_works": [
+    {
+      "title": "用 Oh My Zsh 管理终端配置",
+      "description": "他发起的开源框架通过插件和主题管理 Zsh 环境，用户可以按使用习惯选择要启用的功能。",
+      "url": "https://ohmyz.sh/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T06:23:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/54793",
+    "https://x.com/robbyrussell",
+    "https://x.com/robbyrussell/status/2133327082013036887",
+    "https://www.planetargon.com/about/robby-russell"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,39 @@
+{
+  "x_user_id": "178817640",
+  "handle": "mgechev",
+  "display_name": "Minko Gechev",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Angular",
+    "Web performance",
+    "UI generation"
+  ],
+  "summary": "编写 Angular 性能优化指南，也试验根据用户当下行为生成不同的操作界面。",
+  "verified_works": [
+    {
+      "title": "Angular 性能优化清单",
+      "description": "从服务端预渲染、打包到运行时的变更检测和画面更新，分阶段列出可检查的性能问题。",
+      "url": "https://github.com/mgechev/angular-performance-checklist"
+    },
+    {
+      "title": "按照用户行为生成界面",
+      "description": "展示一个根据当前操作模式调整界面生成方式的框架，区分探索性任务与需要仔细分析的任务。",
+      "url": "https://x.com/mgechev/status/2136619574774862292"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T08:26:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/178817640",
+    "https://x.com/mgechev",
+    "https://x.com/mgechev/status/2136619574774862292"
+  ],
+  "service_board": null,
+  "language": "en"
+}

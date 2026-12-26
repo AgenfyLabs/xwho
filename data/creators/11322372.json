@@ -1,0 +1,41 @@
+{
+  "x_user_id": "11322372",
+  "handle": "holman",
+  "display_name": "Zach Holman",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "investor"
+  ],
+  "sub_tags": [
+    "Signed",
+    "AI workflows",
+    "投资"
+  ],
+  "summary": "创办 Signed，把投资人收到的公司更新整理成可追踪的记录，并用 AI 辅助尽职调查。",
+  "verified_works": [
+    {
+      "title": "Signed 如何整理投资组合更新",
+      "description": "产品从公司发来的更新中提取关键指标和变化，也提供辅助整理新项目资料的研究功能。",
+      "url": "https://signed.com/"
+    },
+    {
+      "title": "按主题管理开发环境配置",
+      "description": "他把终端和工具的配置按主题分开，展示如何把个性化设置迁移到另一台电脑。",
+      "url": "https://github.com/holman/dotfiles"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T04:43:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/11322372",
+    "https://x.com/holman",
+    "https://x.com/holman/status/2136563545043337304",
+    "https://zachholman.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

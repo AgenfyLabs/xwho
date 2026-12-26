@@ -1,0 +1,39 @@
+{
+  "x_user_id": "14660297",
+  "handle": "John_Papa",
+  "display_name": "John Papa",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Claude Code",
+    "AI coding",
+    "Agent Skills"
+  ],
+  "summary": "开发帮助编程智能体理解仓库的工具，也用不同的视觉标记区分多个 Claude Code 会话。",
+  "verified_works": [
+    {
+      "title": "用 Peacock for Claude 区分编程会话",
+      "description": "为每个项目设置专属颜色和图标，帮助同时打开几个窗口的开发者辨认当前会话和等待处理的任务。",
+      "url": "https://x.com/John_Papa/status/2136121757342011491"
+    },
+    {
+      "title": "AI Ready 的仓库配置生成工具",
+      "description": "这项技能分析 GitHub 仓库中的项目说明和代码审查习惯，生成供编程助手读取的配置。",
+      "url": "https://github.com/johnpapa/ai-ready"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T23:28:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14660297",
+    "https://x.com/John_Papa",
+    "https://x.com/John_Papa/status/2136121757342011491"
+  ],
+  "service_board": null,
+  "language": "en"
+}
