@@ -1,0 +1,40 @@
+{
+  "x_user_id": "2090692569902784512",
+  "handle": "cheapbutworks",
+  "display_name": "Ngoc Son Tran",
+  "vertical": "general",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "iOS",
+    "Nomodoro",
+    "macOS"
+  ],
+  "summary": "独立开发专注计时器 Nomodoro 和用于上架前检查的 macOS 工具 ShipCheck。",
+  "verified_works": [
+    {
+      "title": "Nomodoro 专注计时器",
+      "description": "锁屏界面用逐渐填满的罐子显示专注进度，小角色会随用户坚持或提前结束而改变反应。",
+      "url": "https://apps.apple.com/no/app/nomodoro-cute-focus-timer/id6799465659"
+    },
+    {
+      "title": "ShipCheck 上架检查工具",
+      "description": "对照 Xcode 项目与 App Store Connect，检查内购配置、隐私清单和审核资料是否有遗漏。",
+      "url": "https://github.com/tnson1307/shipcheck"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-11T10:32:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2090692569902784512",
+    "https://x.com/cheapbutworks",
+    "https://x.com/cheapbutworks/status/2131215610508173443",
+    "https://github.com/tnson1307"
+  ],
+  "service_board": null,
+  "language": "en"
+}

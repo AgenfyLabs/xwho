@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1864353928001015809",
+  "handle": "im_vaayu",
+  "display_name": "Vishal Patidar",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "HiringAnt",
+    "RentPrompts"
+  ],
+  "summary": "开发 HiringAnt 和 RentPrompts，分别探索职位匹配、面试和多模型创作工具。",
+  "verified_works": [
+    {
+      "title": "HiringAnt 职位搜索助手",
+      "description": "求职者可以设置搜索助手、查看匹配职位，并使用简历编辑工具。",
+      "url": "https://hiringant.ai/"
+    },
+    {
+      "title": "RentPrompts 多模型创作工具",
+      "description": "用户可切换文本、图像、视频和音频工具，尝试不同模型的生成结果。",
+      "url": "https://rentprompts.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T05:01:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1864353928001015809",
+    "https://x.com/im_vaayu",
+    "https://x.com/im_vaayu/status/2136205597196587480"
+  ],
+  "service_board": null,
+  "language": "en"
+}

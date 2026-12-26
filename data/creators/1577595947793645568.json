@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1577595947793645568",
+  "handle": "bekamakhar",
+  "display_name": "Beka Makharoblishvili",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "BoringOnePage",
+    "Web design"
+  ],
+  "summary": "创立设计与工程工作室 DAASP，分享用 AI 将一组链接编排成单页网站的开发实践。",
+  "verified_works": [
+    {
+      "title": "BoringOnePage 开发手记",
+      "description": "他从一组链接的展示问题出发，介绍如何让生成器归纳内容、区分层次并安排版面。",
+      "url": "https://dev.to/beka_makharoblishvili_f9e/i-was-tired-of-link-in-bio-tools-so-i-built-an-ai-one-page-website-generator-3k1h"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T22:44:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1577595947793645568",
+    "https://x.com/bekamakhar",
+    "https://x.com/bekamakhar/status/2133936551864459606",
+    "https://daasp.co/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

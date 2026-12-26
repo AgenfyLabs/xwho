@@ -1,0 +1,31 @@
+{
+  "x_user_id": "1700303619235487744",
+  "handle": "y_automates",
+  "display_name": "Youssef",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Local AI",
+    "Model evaluation"
+  ],
+  "summary": "软件工程师，使用消费级显卡测试本地模型生成软件界面和完整应用框架的能力。",
+  "verified_works": [
+    {
+      "title": "同一提示词下的全栈应用生成对照",
+      "description": "他用同一提示词让本地量化模型和 Claude 分别生成应用，录屏对照渲染效果并逐项检查功能。",
+      "url": "https://x.com/y_automates/status/2128156593128640670"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T05:03:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1700303619235487744",
+    "https://x.com/y_automates",
+    "https://x.com/y_automates/status/2136568494430802414"
+  ],
+  "service_board": null,
+  "language": "en"
+}

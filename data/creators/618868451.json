@@ -1,0 +1,40 @@
+{
+  "x_user_id": "618868451",
+  "handle": "EmmerichMarcelo",
+  "display_name": "Marcelo Emmerich",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "KaneLoop",
+    "Prompt testing",
+    "智能体"
+  ],
+  "summary": "开发提示词测试和浏览器验收工具，检查编程智能体生成的应用能否完成预期任务。",
+  "verified_works": [
+    {
+      "title": "promptman-test 本地测试工具",
+      "description": "开发者在 YAML 中写出助手在多轮对话和工具调用中的预期行为，再用真实模型逐条测试。",
+      "url": "https://github.com/MarceloEmmerich/promptman-test"
+    },
+    {
+      "title": "KaneLoop 浏览器验收工具",
+      "description": "为示例应用设置浏览器任务，记录运行情况，把失败步骤转换成供编程助手修复的提示。",
+      "url": "https://github.com/MarceloEmmerich/KaneLoop"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:50:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/618868451",
+    "https://x.com/EmmerichMarcelo",
+    "https://x.com/EmmerichMarcelo/status/2136836934186229982",
+    "https://github.com/MarceloEmmerich"
+  ],
+  "service_board": null,
+  "language": "en"
+}

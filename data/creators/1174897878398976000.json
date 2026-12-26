@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1174897878398976000",
+  "handle": "uzair__afridi",
+  "display_name": "Uzair Afridi",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "MCP",
+    "RecallAI",
+    "ChromaDB"
+  ],
+  "summary": "AI 工程师，开发面向语言模型的记忆服务和简历反馈工具。",
+  "verified_works": [
+    {
+      "title": "RecallAI 向量记忆服务",
+      "description": "通过 MCP 向模型提供存储和语义检索历史交互的能力，底层使用 ChromaDB。",
+      "url": "https://github.com/uzairafridi00/RecallAI"
+    },
+    {
+      "title": "AI CV Critic 简历反馈工具",
+      "description": "这款工具从格式、内容和关键词等角度给出简历修改建议。",
+      "url": "https://github.com/uzairafridi00/AI-CV-Critic"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-14T22:51:36+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1174897878398976000",
+    "https://x.com/uzair__afridi",
+    "https://x.com/uzair__afridi/status/2132488685438501109",
+    "https://github.com/uzairafridi00"
+  ],
+  "service_board": null,
+  "language": "en"
+}

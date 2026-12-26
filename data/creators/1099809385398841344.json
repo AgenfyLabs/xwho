@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1099809385398841344",
+  "handle": "aiwithadb",
+  "display_name": "A.D. Barry",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Loura AI",
+    "视频",
+    "Image editing"
+  ],
+  "summary": "参与开发 Loura AI，把图片生成、局部编辑和视频创作放在同一工作区。",
+  "verified_works": [
+    {
+      "title": "Loura AI 图像与视频工作室",
+      "description": "用户可以生成图片、移除背景、修复画面，也可以把静态图像转换为视频。",
+      "url": "https://louraai.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T18:38:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1099809385398841344",
+    "https://x.com/aiwithadb",
+    "https://x.com/aiwithadb/status/2136411128309882933"
+  ],
+  "service_board": null,
+  "language": "en"
+}

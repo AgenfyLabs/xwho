@@ -14,6 +14,22 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "语义找回、语音笔记、收藏标签": "Semantic retrieval, voice notes, collection tags",
+  "向量记忆、历史对话检索、MCP 接入": "Vector memory, past conversation search, MCP integration",
+  "简历格式、内容反馈、关键词提示": "Résumé formatting, content feedback, keyword suggestions",
+  "收藏内容检索、引用笔记、保存权限": "Searching saved items, note references, save permissions",
+  "文档问答、站内引用、访客问题": "Documentation Q&A, on-site citations, visitor questions",
+  "故事设计、三维机位预演、视频生成": "Story development, 3D camera previews, video generation",
+  "链接分组、单页生成、版面层次": "Link grouping, one-page sites, layout hierarchy",
+  "实时转写、会议待办、办公文档": "Live transcripts, meeting tasks, office documents",
+  "订单核对、报价草稿、人工复核": "Order checks, draft quotes, human review",
+  "图像修复、移除背景、图片转视频": "Image restoration, background removal, image-to-video generation",
+  "多轮提示、工具调用、YAML 用例": "Multi-turn prompts, tool calls, YAML cases",
+  "浏览器任务、运行记录、修复提示": "Browser tasks, run logs, repair prompts",
+  "短剧创作、分镜确认、视频制作": "Short dramas, storyboard review, video production",
+  "职位搜索、岗位匹配、简历编辑": "Job search, role matching, résumé editing",
+  "多模型创作、提示词、音视频生成": "Multi-model creation, prompts, audio and video generation",
+  "本地会议记录、转写检索、决策摘要": "Local meeting notes, transcript search, decision summaries",
   "品牌搜索、竞品比较、主题覆盖": "Brand search, competitor comparisons, topic coverage",
   "工作动态、帖子起草、跨平台排程": "Work updates, post drafts, cross-platform scheduling",
   "品牌配色与字体、轮播图、动画排期": "Brand colors and fonts, carousels, animated posts",

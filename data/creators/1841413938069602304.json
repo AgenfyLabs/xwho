@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1841413938069602304",
+  "handle": "wassimbs2",
+  "display_name": "Wassim Ben Salem",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Maniza",
+    "Enterprise AI",
+    "ERP"
+  ],
+  "summary": "担任 Maniza 首席技术官，为制造商和分销商开发辅助处理客户订单的 AI 工具。",
+  "verified_works": [
+    {
+      "title": "Maniza 订单工作流",
+      "description": "系统整理客户请求、准备报价草稿并核对订单数据，再交给业务团队确认。",
+      "url": "https://maniza.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-08T00:20:15+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1841413938069602304",
+    "https://x.com/wassimbs2",
+    "https://x.com/wassimbs2/status/2119102641623974270"
+  ],
+  "service_board": null,
+  "language": "en"
+}

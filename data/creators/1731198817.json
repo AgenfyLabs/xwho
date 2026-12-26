@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1731198817",
+  "handle": "fraxool",
+  "display_name": "Axel Hardy",
+  "vertical": "general",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Shopify",
+    "Webhooks",
+    "E-commerce"
+  ],
+  "summary": "独立开发和维护 Shopify 商户应用，也记录跨服务器排查通知故障的过程。",
+  "verified_works": [
+    {
+      "title": "EDP 数字商品交付",
+      "description": "商户可通过 Shopify 订单交付下载文件和软件许可密钥。",
+      "url": "https://apps.shopify.com/easy-digital-products"
+    },
+    {
+      "title": "两个 Shopify 应用的回调异常",
+      "description": "他对照部署在不同服务器上的两个应用，记录相同的回调地址错误和投递失败现象。",
+      "url": "https://x.com/fraxool/status/2132858493711405229"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T00:08:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1731198817",
+    "https://x.com/fraxool",
+    "https://x.com/fraxool/status/2133957486008812012"
+  ],
+  "service_board": null,
+  "language": "en"
+}
