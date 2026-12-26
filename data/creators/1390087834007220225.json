@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1390087834007220225",
+  "handle": "meetarno",
+  "display_name": "Arno",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Windows",
+    "CleanUp",
+    "Desktop apps"
+  ],
+  "summary": "为 Windows 制作 CleanUp，把清理工具将要做的修改先列给用户查看。",
+  "verified_works": [
+    {
+      "title": "CleanUp 如何展示等待确认的系统整理项目",
+      "description": "发布视频展示了临时文件和开机启动项等分类。使用者先查看计划中的操作，再分别决定要批准哪些。",
+      "url": "https://x.com/meetarno/status/2108695183193723309"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-10T07:04:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1390087834007220225",
+    "https://x.com/meetarno",
+    "https://x.com/meetarno/status/2108695183193723309"
+  ],
+  "service_board": null,
+  "language": "en"
+}

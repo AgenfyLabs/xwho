@@ -1,0 +1,35 @@
+{
+  "x_user_id": "967295060097339392",
+  "handle": "pranitmodi_",
+  "display_name": "Pranit Modi",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Savor",
+    "Food discovery",
+    "Mobile apps"
+  ],
+  "summary": "开发美食发现应用 Savor，把朋友推荐的餐厅、自己尝过的菜和想去的地方放在一起。",
+  "verified_works": [
+    {
+      "title": "在 Savor 里按朋友的口味找餐厅",
+      "description": "使用者可以浏览朋友和口味相似的人喜欢的食物，把感兴趣的地方存起来，用餐后再记下自己的体验。",
+      "url": "https://mysavor.in/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T16:25:05+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/967295060097339392",
+    "https://x.com/pranitmodi_",
+    "https://x.com/pranitmodi_/status/2136740069587423404",
+    "https://x.com/pranitmodi_/status/2100631421262176396"
+  ],
+  "service_board": null,
+  "language": "en"
+}

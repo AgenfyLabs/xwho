@@ -407,6 +407,20 @@ const products: (Product & { ownerId: string })[] = [
     topics: "远程项目、技能匹配、职位重排", aliases: "Gig Scout 职位重排" },
   { name: "Bold Video", icon: "boldvideo", category: "AI 助手", ownerId: "5408192",
     topics: "视频资料库、课程问答、内容检索", aliases: "BoldVideo 课程问答" },
+  { name: "MarsClip", icon: "marsclip", category: "AI 助手", ownerId: "1277184830590070785",
+    topics: "分镜修改、配音调整、竖屏排期", aliases: "Mars Clip 竖屏排期" },
+  { name: "GainFrame", icon: "gainframe", category: "AI 助手", ownerId: "172021389",
+    topics: "训练照片、并排对照、变化描述", aliases: "Gain Frame 训练照片" },
+  { name: "OrbitAgents", icon: "orbitagents", category: "AI 助手", ownerId: "1938575194144038912",
+    topics: "工作区、共享记忆、日历联动", aliases: "Orbit Agents 日历联动" },
+  { name: "Local Bakery", icon: "localbakery", category: "AI 助手", ownerId: "110022253",
+    topics: "桌面创作、本机显卡、云端模型", aliases: "LocalBakery 本机显卡" },
+  { name: "Perked", icon: "perked", category: "编程工具", ownerId: "2018226141304070145",
+    topics: "任务监测、休眠控制、电量门槛", aliases: "Perked Mac 休眠控制" },
+  { name: "VideoTranslatorAI", icon: "videotranslatorai", category: "AI 助手", ownerId: "1680742316213141509",
+    topics: "实时口译、会议转录、摘要格式", aliases: "Video Translator AI 摘要格式" },
+  { name: "ResumeGeni", icon: "resumegeni", category: "AI 助手", ownerId: "14754929",
+    topics: "招聘系统、简历解析、写作辅助", aliases: "Resume Geni 简历解析" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

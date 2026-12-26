@@ -1,0 +1,33 @@
+{
+  "x_user_id": "701793779699884032",
+  "handle": "mkupiniak",
+  "display_name": "Mateusz",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Shopify",
+    "InPost",
+    "E-commerce"
+  ],
+  "summary": "开发 Shopify 配送应用，帮助商店在结账和订单处理过程中加入自提点选择。",
+  "verified_works": [
+    {
+      "title": "在 Shopify 地图上选择包裹自提点",
+      "description": "应用把 InPost 和 Orlen 等服务的取件地点标在地图上，方便买家选择位置，也让商家处理运单和标签。",
+      "url": "https://apps.shopify.com/inpost-paczkomaty-1"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T07:09:09+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/701793779699884032",
+    "https://x.com/mkupiniak",
+    "https://x.com/mkupiniak/status/2136600164513009961",
+    "https://codie.pl/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

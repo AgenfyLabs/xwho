@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1021405533364981760",
+  "handle": "Peter_Soida",
+  "display_name": "Peter Soida",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "NewPoint",
+    "Reading",
+    "Product research"
+  ],
+  "summary": "联合创办阅读平台 NewPoint，用公开实验记录读者如何发现文章，以及什么情况下会主动回来阅读。",
+  "verified_works": [
+    {
+      "title": "NewPoint 的文章发现与个性化阅读界面",
+      "description": "界面把精选文章、读者熟悉的作者和不同主题集中展示，让用户从单篇文章进入持续更新的阅读列表。",
+      "url": "https://landing.newpoint.press/"
+    },
+    {
+      "title": "没有邮件提醒，读者还会回来吗",
+      "description": "他把读者是否会主动回访列为需要优先验证的问题，展示观察周期开始时的记录方式，并说明之前的测量缺口。",
+      "url": "https://x.com/Peter_Soida/status/2116954858343510374"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-02T02:05:44+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1021405533364981760",
+    "https://x.com/Peter_Soida",
+    "https://x.com/Peter_Soida/status/2116954858343510374",
+    "https://x.com/Peter_Soida/status/2036493985812771320"
+  ],
+  "service_board": null,
+  "language": "en"
+}

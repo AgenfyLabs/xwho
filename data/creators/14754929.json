@@ -1,0 +1,41 @@
+{
+  "x_user_id": "14754929",
+  "handle": "BlakeC",
+  "display_name": "Blake Crosley",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "941 Apps",
+    "ResumeGeni",
+    "SwiftUI"
+  ],
+  "summary": "创办 941 Apps，设计和开发求职与日常生活工具，写作分享软件如何处理简历和跨设备购物清单。",
+  "verified_works": [
+    {
+      "title": "ResumeGeni 如何兼顾简历排版与招聘系统解析",
+      "description": "他介绍了不同招聘系统提取字段时的差异，以及如何结合这些限制与 AI 辅助写作，设计简历编辑流程。",
+      "url": "https://941apps.com/resumegeni"
+    },
+    {
+      "title": "Get Bananas 的手写风格家庭清单",
+      "description": "他用 SwiftUI 为手机、平板和手表呈现同一张清单。未完成的条目配空心圆，勾选后会出现手绘风格的划线。",
+      "url": "https://941apps.com/get-bananas"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T07:38:44+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14754929",
+    "https://x.com/BlakeC",
+    "https://x.com/BlakeC/status/2136607605359362257",
+    "https://blakecrosley.com/",
+    "https://941apps.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
