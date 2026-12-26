@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1189755271",
+  "handle": "markcifral",
+  "display_name": "Mark Cifral",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Industrial software",
+    "Sales operations",
+    "Automation"
+  ],
+  "summary": "Cifral 创办人，把工业项目的需求整理、成本计算和技术方案撰写串联成报价流程。",
+  "verified_works": [
+    {
+      "title": "Quote Fast 工业报价工具",
+      "description": "读取询价需求，按供应商的成本与定价规则生成报价文档，交由工程师复核。",
+      "url": "https://www.cifral.io/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T23:53:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1189755271",
+    "https://x.com/markcifral",
+    "https://x.com/markcifral/status/2136490535451824570",
+    "https://www.cifral.io/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

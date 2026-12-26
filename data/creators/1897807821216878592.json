@@ -1,0 +1,47 @@
+{
+  "x_user_id": "1897807821216878592",
+  "handle": "martin_valchev_",
+  "display_name": "Martin Valchev",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "WordPress",
+    "WooCommerce",
+    "智能体"
+  ],
+  "summary": "开发 WordPress 插件和浏览器自动化工具，作品涉及站点备份、商品视频展示与创业项目提交。",
+  "verified_works": [
+    {
+      "title": "Revertix 备份与测试站工具",
+      "description": "为 WordPress 提供备份和测试站功能，可选接入 AI 助手查询日志，并将读取和执行权限分开。",
+      "url": "https://nitramix.com/projects/revertix"
+    },
+    {
+      "title": "WooCommerce 商品视频画廊",
+      "description": "从媒体库选择视频，与商品图片一起显示在 WooCommerce 商品详情页上。",
+      "url": "https://wordpress.org/plugins/video-wc-gallery/"
+    },
+    {
+      "title": "浏览器内的项目提交助手原型",
+      "description": "展示在用户自己的浏览器中运行、协助将创业项目提交到目录的智能体原型。",
+      "url": "https://x.com/martin_valchev_/status/2132877563168981143"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:59:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1897807821216878592",
+    "https://x.com/martin_valchev_",
+    "https://x.com/martin_valchev_/status/2136839200960086199",
+    "https://x.com/martin_valchev_/status/2132877563168981143",
+    "https://martinvalchev.com/portfolio",
+    "https://profiles.wordpress.org/martinvalchev/",
+    "https://wordpress.org/plugins/revertix/",
+    "https://nitramix.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

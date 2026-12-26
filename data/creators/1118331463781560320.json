@@ -1,0 +1,42 @@
+{
+  "x_user_id": "1118331463781560320",
+  "handle": "m1keastwood",
+  "display_name": "Michael Pulgar",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "iOS",
+    "Infrastructure",
+    "Habit tracking"
+  ],
+  "summary": "原站点可靠性工程师，开发习惯记录应用 Hazlo，也记录自动化部署中状态不一致的问题。",
+  "verified_works": [
+    {
+      "title": "Hazlo 习惯热图",
+      "description": "用每日记录和热图呈现习惯的完成情况，支持按习惯查看当天进度。",
+      "url": "https://apps.apple.com/us/app/hazlo-habit-tracker-heatmap/id6762054255"
+    },
+    {
+      "title": "OpenTofu 创建资源后的状态遗漏",
+      "description": "记录创建 Sentry 项目后某个步骤失败，导致实际存在的项目没有出现在部署状态中的问题。",
+      "url": "https://x.com/m1keastwood/status/2121972115716899090"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-13T20:59:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1118331463781560320",
+    "https://x.com/m1keastwood",
+    "https://x.com/m1keastwood/status/2132098189318623639",
+    "https://x.com/m1keastwood/status/2121972115716899090",
+    "https://x.com/m1keastwood/status/2120865336182349944",
+    "https://github.com/mikeastwoody"
+  ],
+  "service_board": null,
+  "language": "en"
+}

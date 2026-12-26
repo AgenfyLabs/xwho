@@ -1,0 +1,45 @@
+{
+  "x_user_id": "953420111305760769",
+  "handle": "Mike_Andreuzza",
+  "display_name": "Michael Andreuzza",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Product design",
+    "Astro",
+    "macOS"
+  ],
+  "summary": "产品设计师和独立开发者，制作网站主题、网页分析工具和 Mac 取色应用。",
+  "verified_works": [
+    {
+      "title": "Lexington Themes 网站主题集",
+      "description": "以 Astro 和 Tailwind CSS 制作站点主题，为开发者提供现成的页面结构与样式。",
+      "url": "https://lexingtonthemes.com/"
+    },
+    {
+      "title": "Kobbe 网站分析工具",
+      "description": "把网页和访问来源与收入数据关联，帮助开发者了解不同页面带来的业务结果。",
+      "url": "https://kobbe.io/"
+    },
+    {
+      "title": "Dabbit 屏幕取色器",
+      "description": "从屏幕取色并复制适合代码使用的色值，将选中的颜色组织成调色板和色阶。",
+      "url": "https://dabbit.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T01:47:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/953420111305760769",
+    "https://x.com/Mike_Andreuzza",
+    "https://x.com/Mike_Andreuzza/status/2136881708054040778",
+    "https://michaelandreuzza.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1412380177703702528",
+  "handle": "tarini_axory",
+  "display_name": "Tarini Sai Padmanabhuni",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Voice AI",
+    "Audio analysis",
+    "Deepfake detection"
+  ],
+  "summary": "Detectif.ai 创办人，围绕电话、录音与语音智能体开发合成语音检测和说话人核验工具。",
+  "verified_works": [
+    {
+      "title": "Detectif.ai 语音分析工具",
+      "description": "分别分析一段语音是否可能由模型合成，以及说话人与预期身份是否相符。",
+      "url": "https://detectif.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T19:19:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1412380177703702528",
+    "https://x.com/tarini_axory",
+    "https://x.com/tarini_axory/status/2136059191362015575"
+  ],
+  "service_board": null,
+  "language": "en"
+}

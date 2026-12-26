@@ -1,0 +1,34 @@
+{
+  "x_user_id": "829651460795277312",
+  "handle": "moonfarm_dev",
+  "display_name": "Moonfarm",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "智能体",
+    "Email",
+    "Developer tools"
+  ],
+  "summary": "独立开发智能体邮件工具 Molted Email，围绕收件筛选和发信前的人工确认设计流程。",
+  "verified_works": [
+    {
+      "title": "Molted Email 智能体邮箱",
+      "description": "将可能干扰智能体的来信隔离供人工审核，用户还可以选择哪些外发邮件需要先确认。",
+      "url": "https://molted.email/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:04:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/829651460795277312",
+    "https://x.com/moonfarm_dev",
+    "https://x.com/moonfarm_dev/status/2136825428954214512"
+  ],
+  "service_board": null,
+  "language": "en"
+}
