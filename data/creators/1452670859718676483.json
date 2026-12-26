@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1452670859718676483",
+  "handle": "jules_granier",
+  "display_name": "Jules Granier",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Kalent",
+    "Recruiting software",
+    "智能体"
+  ],
+  "summary": "联合创办 Kalent，面向招聘团队开发从职位需求整理到候选人搜索的 AI 工具。",
+  "verified_works": [
+    {
+      "title": "把招聘需求转为 Kalent 的搜索任务",
+      "description": "招聘团队可以在平台里输入职位需求，查看助手找到的资料，并在一个工作区里跟进相关回复。",
+      "url": "https://kalent.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-12T23:38:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1452670859718676483",
+    "https://x.com/jules_granier",
+    "https://x.com/jules_granier/status/2131775806787772544",
+    "https://x.com/jules_granier/status/2101809531106005232",
+    "https://kalent.ai/fr/auteurs/jules-granier"
+  ],
+  "service_board": null,
+  "language": "en"
+}

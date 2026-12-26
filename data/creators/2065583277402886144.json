@@ -1,0 +1,44 @@
+{
+  "x_user_id": "2065583277402886144",
+  "handle": "_asifsyed",
+  "display_name": "Asif Syed",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "RankX AI",
+    "Voice AI Portal",
+    "Ecommerce"
+  ],
+  "summary": "创办 RankX AI 和 Voice AI Portal，分别帮助网店查看商品在 AI 回答中的呈现情况、让客户复核语音助手处理过的任务。",
+  "verified_works": [
+    {
+      "title": "核对 AI 购物回答里出现的店铺和商品",
+      "description": "RankX AI 从电商团队提出的购物问题入手，把回答中出现的品牌和产品与搜索排名、网站检查结果放在一起查看。",
+      "url": "https://rankxai.com/about"
+    },
+    {
+      "title": "用 Voice AI Portal 向客户展示助手处理的通话",
+      "description": "他把原来内部使用的报告工具做成客户门户，让每个客户都能查看自己助手的通话记录、录音、文字转写和处理结果。",
+      "url": "https://voiceaiportal.com/about/"
+    },
+    {
+      "title": "拆解从提出问题到答案引用来源的过程",
+      "description": "他结合开发 RankX 的经历，提出一套分析框架，区分模型理解问题、检索候选材料、选择证据和生成引用等环节。",
+      "url": "https://x.com/_asifsyed/status/2074479535379100093"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-23T18:42:30+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2065583277402886144",
+    "https://x.com/_asifsyed",
+    "https://x.com/_asifsyed/status/2113581826610811012"
+  ],
+  "service_board": null,
+  "language": "en"
+}

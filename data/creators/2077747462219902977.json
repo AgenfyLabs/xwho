@@ -1,0 +1,46 @@
+{
+  "x_user_id": "2077747462219902977",
+  "handle": "David_cbolt",
+  "display_name": "David",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "ContextBolt",
+    "SEO",
+    "智能体"
+  ],
+  "summary": "独立开发 ContextBolt 系列工具，把网站搜索数据、团队计划和保存的阅读材料分别接入 AI 工作流程。",
+  "verified_works": [
+    {
+      "title": "把搜索数据和内容计划接到 ContextBolt SEO",
+      "description": "使用者可以接入 Search Console，在对话中询问具体页面的搜索情况，再把选出的修改任务保存到网站计划中。",
+      "url": "https://contextbolt.com/seo/"
+    },
+    {
+      "title": "在 Context Board 上共同更新项目进展",
+      "description": "白板把指标、笔记和计划放在一起，使用者和接入的 AI 助手可以在同一个地方更新项目内容。",
+      "url": "https://contextbolt.com/board/"
+    },
+    {
+      "title": "按主题找回保存在不同平台上的书签",
+      "description": "ContextBolt Bookmarks 把用户保存的网页、X 和 Reddit 帖子放进同一资料库，提供主题整理和跨来源搜索。",
+      "url": "https://contextbolt.com/bookmarks/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T01:31:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2077747462219902977",
+    "https://x.com/David_cbolt",
+    "https://x.com/David_cbolt/status/2136152730070630605",
+    "https://contextbolt.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

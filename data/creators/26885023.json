@@ -1,0 +1,32 @@
+{
+  "x_user_id": "26885023",
+  "handle": "digitalix",
+  "display_name": "Alex Ziskind",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Local AI",
+    "LLM",
+    "Video"
+  ],
+  "summary": "软件工程师和视频作者，用实机演示开发设备和本地大模型的不同使用方式。",
+  "verified_works": [
+    {
+      "title": "用手机遥控本地大模型的实机演示",
+      "description": "Alex 把手机和电脑屏幕放在同一个画面里，演示怎样通过手中的设备操作桌面上的本地语言模型界面。",
+      "url": "https://x.com/digitalix/status/2135731225696608309"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T21:36:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/26885023",
+    "https://x.com/digitalix",
+    "https://x.com/digitalix/status/2135731225696608309"
+  ],
+  "service_board": null,
+  "language": "en"
+}

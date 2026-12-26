@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1654077919",
+  "handle": "hoerl_t",
+  "display_name": "Anton Hörl",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "SAGLY",
+    "Mountain biking",
+    "Mobile apps"
+  ],
+  "summary": "联合创办山地车应用 SAGLY，负责软件开发，与熟悉避震调校的搭档 Mario 一起设计骑行设置工具。",
+  "verified_works": [
+    {
+      "title": "在 SAGLY 中记录山地车前叉与后避震设置",
+      "description": "应用让骑手选择自行车型号、填写个人骑行资料，并在 AI Lazy Setup 中查看前叉和后避震的起始设置建议及回弹示例。",
+      "url": "https://sagly.at/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T01:17:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1654077919",
+    "https://x.com/hoerl_t",
+    "https://x.com/hoerl_t/status/2135424410387697741",
+    "https://sagly.at/suspension-setup/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

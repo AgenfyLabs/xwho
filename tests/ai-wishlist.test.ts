@@ -151,6 +151,18 @@ const associations = [
   ["17432774", ["Agent Action Firewall", "Vitly"]],
   ["1366404877", ["Melso"]],
   ["2092362966889111552", ["Acquire Scout"]],
+  ["2065583277402886144", ["RankX AI", "Voice AI Portal"]],
+  ["1704089904983007232", ["ChatView"]],
+  ["2071556456487550976", ["Selka"]],
+  ["1259873865909616640", ["Nems"]],
+  ["433930822", ["August"]],
+  ["2077747462219902977", ["ContextBolt SEO", "Context Board", "ContextBolt Bookmarks"]],
+  ["1604780066612908032", ["meetergo"]],
+  ["1899108087169974272", ["Wysera"]],
+  ["1452670859718676483", ["Kalent"]],
+  ["1026782631441166336", ["ReleaseRocket"]],
+  ["1654077919", ["SAGLY"]],
+  ["390289138", ["Rainfrog"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -321,6 +333,21 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("会面选址")).toEqual(["Vitly"]);
   expect(names("Melso AI")).toEqual(["Melso"]);
   expect(names("AcquireScout")).toEqual(["Acquire Scout"]);
+  expect(names("RankXAI")).toEqual(["RankX AI"]);
+  expect(names("VoiceAIPortal")).toEqual(["Voice AI Portal"]);
+  expect(names("手机审阅")).toEqual(["ChatView"]);
+  expect(names("Selka AI")).toEqual(["Selka"]);
+  expect(names("Nems Terminal")).toEqual(["Nems"]);
+  expect(names("MeetAugust")).toEqual(["August"]);
+  expect(names("Context Bolt SEO")).toEqual(["ContextBolt SEO"]);
+  expect(names("ContextBoard")).toEqual(["Context Board"]);
+  expect(names("书签整理")).toEqual(["ContextBolt Bookmarks"]);
+  expect(names("Meeter Go")).toEqual(["meetergo"]);
+  expect(names("PostWyse")).toEqual(["Wysera"]);
+  expect(names("Kalent AI")).toEqual(["Kalent"]);
+  expect(names("Release Rocket")).toEqual(["ReleaseRocket"]);
+  expect(names("AI Lazy Setup")).toEqual(["SAGLY"]);
+  expect(names("Rainfrog AI")).toEqual(["Rainfrog"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

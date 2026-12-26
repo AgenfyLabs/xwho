@@ -1,0 +1,32 @@
+{
+  "x_user_id": "70672550",
+  "handle": "ayteksokmen",
+  "display_name": "Aytek Sökmen",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Web apps",
+    "Music discovery"
+  ],
+  "summary": "开发歌单交换网站 tapefor.fun，把选歌、留言和收到陌生人推荐的过程做成一次简短的网页互动。",
+  "verified_works": [
+    {
+      "title": "为陌生人选歌，再换回一份歌单",
+      "description": "他的演示用磁带和手写标签呈现歌单。参与者选择五首歌、留下一段话，再收到另一位参与者选出的曲目。",
+      "url": "https://x.com/ayteksokmen/status/2133255384890548306"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T01:38:12+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/70672550",
+    "https://x.com/ayteksokmen",
+    "https://x.com/ayteksokmen/status/2133255384890548306",
+    "https://x.com/ayteksokmen/status/2133255387059204434"
+  ],
+  "service_board": null,
+  "language": "en"
+}
