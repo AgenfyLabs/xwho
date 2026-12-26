@@ -1,0 +1,38 @@
+{
+  "x_user_id": "55964332",
+  "handle": "twostraws",
+  "display_name": "Paul Hudson",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "SwiftUI",
+    "Kickstart",
+    "iOS"
+  ],
+  "summary": "编写 Hacking with Swift 系列教程，开发为应用作者整理商店数据和本地化内容的 Mac 工具。",
+  "verified_works": [
+    {
+      "title": "用一百天练习 SwiftUI",
+      "description": "课程按天安排视频、阅读、编程任务和小测验，带读者逐步用 SwiftUI 制作应用。",
+      "url": "https://www.hackingwithswift.com/100/swiftui"
+    },
+    {
+      "title": "Kickstart 的 Mac 应用管理工具",
+      "description": "发布的桌面工具把下载与订阅数据、商店关键词和多语言商品页放在一处管理。",
+      "url": "https://apps.apple.com/us/app/kickstart-app-accelerator/id6758355178?mt=12"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-05-15T21:34:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/55964332",
+    "https://x.com/twostraws",
+    "https://x.com/twostraws/status/2055280786786443376",
+    "https://www.hackingwithswift.com/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

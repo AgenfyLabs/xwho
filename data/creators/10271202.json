@@ -1,0 +1,36 @@
+{
+  "x_user_id": "10271202",
+  "handle": "siavashg",
+  "display_name": "Siavash Ghorbani",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Stilla",
+    "智能体",
+    "Collaboration"
+  ],
+  "summary": "参与创办 Stilla，研究怎样让协作软件中的项目背景随时更新，供同事和智能体共同使用。",
+  "verified_works": [
+    {
+      "title": "Stilla 的团队共享上下文设计",
+      "description": "与联合创始人介绍如何把会议和开发工具中的变化交给同一套系统整理，减少向助手反复解释任务的次数。",
+      "url": "https://stilla.ai/blog/announcing-our-seed-funding"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T04:13:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/10271202",
+    "https://x.com/siavashg",
+    "https://x.com/siavashg/status/2135831062521745820",
+    "https://stilla.ai/press",
+    "https://x.com/siavashg/status/2097737226650083340"
+  ],
+  "service_board": null,
+  "language": "en"
+}

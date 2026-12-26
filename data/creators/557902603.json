@@ -1,0 +1,38 @@
+{
+  "x_user_id": "557902603",
+  "handle": "wightmanr",
+  "display_name": "Ross Wightman",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author",
+    "researcher"
+  ],
+  "sub_tags": [
+    "timm",
+    "PyTorch",
+    "计算机视觉"
+  ],
+  "summary": "开发 PyTorch Image Models，维护视觉模型训练和推理工具，也参与开放图文数据集的研究。",
+  "verified_works": [
+    {
+      "title": "timm 的图像模型与训练脚本",
+      "description": "仓库汇集多种视觉模型实现和预训练权重，并提供训练、验证和推理脚本。",
+      "url": "https://github.com/huggingface/pytorch-image-models"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T10:25:54+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/557902603",
+    "https://x.com/wightmanr",
+    "https://x.com/wightmanr/status/2135200125089906896",
+    "https://github.com/rwightman",
+    "https://huggingface.co/docs/timm/index",
+    "https://arxiv.org/abs/2210.08402"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,32 @@
+{
+  "x_user_id": "21829724",
+  "handle": "karenxcheng",
+  "display_name": "Karen X. Cheng",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "智能体",
+    "视频",
+    "Creative coding"
+  ],
+  "summary": "制作创意短片和日常生活实验，试着用自动打印的私人晨报替代起床刷手机。",
+  "verified_works": [
+    {
+      "title": "让智能体在夜间制作纸质晨报",
+      "description": "她把日历与邮件接入智能体，在夜里整理第二天要读的信息，起床后直接看纸质版。",
+      "url": "https://x.com/karenxcheng/status/2097383854923538770"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-09T01:57:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/21829724",
+    "https://x.com/karenxcheng",
+    "https://x.com/karenxcheng/status/2097383854923538770"
+  ],
+  "service_board": null,
+  "language": "en"
+}

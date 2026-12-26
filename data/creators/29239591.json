@@ -1,0 +1,40 @@
+{
+  "x_user_id": "29239591",
+  "handle": "doodlestein",
+  "display_name": "Jeffrey Emanuel",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "MCP",
+    "Rust",
+    "智能体"
+  ],
+  "summary": "开发开源编程智能体工具，让多个助手能共享消息、分配文件和跟踪工作进度。",
+  "verified_works": [
+    {
+      "title": "MCP Agent Mail 的 Rust 实现",
+      "description": "为编程智能体提供消息收发和文件预约，按项目保留通信记录，便于协作时查看。",
+      "url": "https://github.com/Dicklesworthstone/mcp_agent_mail_rust"
+    },
+    {
+      "title": "用 Beads Rust 跟踪代码仓库任务",
+      "description": "用 Rust 实现命令行问题跟踪工具，让开发者在 Git 仓库中记录待办工作。",
+      "url": "https://github.com/Dicklesworthstone/beads_rust"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T04:34:56+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/29239591",
+    "https://x.com/doodlestein",
+    "https://x.com/doodlestein/status/2136561353020305738",
+    "https://agent-flywheel.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

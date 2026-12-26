@@ -1,0 +1,35 @@
+{
+  "x_user_id": "713094195955830785",
+  "handle": "m1guelpf",
+  "display_name": "Miguel Piedrafita",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Whisper",
+    "FFmpeg",
+    "视频"
+  ],
+  "summary": "制作开源自动化工具，用语音识别和视频处理程序为影片生成字幕。",
+  "verified_works": [
+    {
+      "title": "auto-subtitle 自动配字幕工具",
+      "description": "项目用 Whisper 转写语音，再调用 FFmpeg 把生成的字幕叠加到视频画面。",
+      "url": "https://github.com/m1guelpf/auto-subtitle"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T08:24:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/713094195955830785",
+    "https://x.com/m1guelpf",
+    "https://x.com/m1guelpf/status/2133357740357464519",
+    "https://github.com/m1guelpf"
+  ],
+  "service_board": null,
+  "language": "en"
+}

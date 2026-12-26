@@ -1,0 +1,39 @@
+{
+  "x_user_id": "2975528695",
+  "handle": "ethanCaballero",
+  "display_name": "Ethan Caballero",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Scaling laws",
+    "Neural networks",
+    "AI evaluation"
+  ],
+  "summary": "研究神经网络的规模变化规律，分析怎样用较小实验预测扩大训练规模后的表现。",
+  "verified_works": [
+    {
+      "title": "神经网络的分段缩放规律",
+      "description": "论文提出在不同增长区间之间平滑过渡的幂律形式，用来拟合和外推网络的表现。",
+      "url": "https://arxiv.org/abs/2210.14891"
+    },
+    {
+      "title": "多变量神经网络缩放规律",
+      "description": "介绍团队如何把多种训练变量放进一个表达式，研究它们一起变化时的模型表现。",
+      "url": "https://x.com/ethanCaballero/status/2059686905105563907"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-05-28T01:23:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2975528695",
+    "https://x.com/ethanCaballero",
+    "https://x.com/ethanCaballero/status/2059686905105563907"
+  ],
+  "service_board": null,
+  "language": "en"
+}

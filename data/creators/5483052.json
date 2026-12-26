@@ -1,0 +1,36 @@
+{
+  "x_user_id": "5483052",
+  "handle": "fabianstelzer",
+  "display_name": "Fabian Stelzer",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Glif",
+    "视频",
+    "智能体"
+  ],
+  "summary": "Glif 联合创始人兼首席执行官，开发可以调用多种生成模型来制作创意内容的智能体。",
+  "verified_works": [
+    {
+      "title": "让 Glif V2 制作自己的发布短片",
+      "description": "用产品自己的发布影片展示如何描述想要的效果，再由智能体调动不同模型完成制作。",
+      "url": "https://x.com/fabianstelzer/status/2047359946702880920"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-04-24T01:00:24+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/5483052",
+    "https://x.com/fabianstelzer",
+    "https://x.com/fabianstelzer/status/2047359946702880920",
+    "https://glif.app/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

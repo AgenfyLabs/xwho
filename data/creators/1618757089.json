@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1618757089",
+  "handle": "TomLikesRobots",
+  "display_name": "TomLikesRobots",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "视频",
+    "Three.js",
+    "VR"
+  ],
+  "summary": "影像创作者，用实际片段测试视频模型处理文字的能力，也用生成式工具尝试互动视觉效果。",
+  "verified_works": [
+    {
+      "title": "Muse Video 2 的画面文字实验",
+      "description": "用演示片段检查模型在动态画面里呈现文字的效果，以及文字细节对真实感的影响。",
+      "url": "https://x.com/TomLikesRobots/status/2133331937053835608"
+    },
+    {
+      "title": "用 Three.js 试做声音驱动的 VR 画面",
+      "description": "回顾早年体验过的音乐可视化效果，说明自己怎样用 Gemini 辅助实现浏览器里的互动版本。",
+      "url": "https://x.com/TomLikesRobots/status/2134651163446333517"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T22:04:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1618757089",
+    "https://x.com/TomLikesRobots",
+    "https://x.com/TomLikesRobots/status/2134651163446333517"
+  ],
+  "service_board": null,
+  "language": "en"
+}

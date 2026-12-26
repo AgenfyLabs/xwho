@@ -1,0 +1,34 @@
+{
+  "x_user_id": "2785337469",
+  "handle": "seb_ruder",
+  "display_name": "Sebastian Ruder",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "NLP",
+    "Optimization",
+    "Multilingual AI"
+  ],
+  "summary": "研究多语言模型和神经网络优化，也撰文解释训练算法之间的差异。",
+  "verified_works": [
+    {
+      "title": "梯度下降优化算法导读",
+      "description": "从梯度下降的常见困难讲起，对照动量法、Adagrad 和 Adam 怎样更新参数。",
+      "url": "https://www.ruder.io/optimizing-gradient-descent/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-08T00:27:27+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2785337469",
+    "https://x.com/seb_ruder",
+    "https://x.com/seb_ruder/status/2129976089095385266"
+  ],
+  "service_board": null,
+  "language": "en"
+}

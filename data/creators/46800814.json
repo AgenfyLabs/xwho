@@ -1,0 +1,40 @@
+{
+  "x_user_id": "46800814",
+  "handle": "_DavidSmith",
+  "display_name": "David Smith",
+  "vertical": "general",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Widgetsmith",
+    "iOS",
+    "Podcast"
+  ],
+  "summary": "独立开发 Widgetsmith 等 iOS 应用，也在播客里讨论自己开发和维护软件的日常取舍。",
+  "verified_works": [
+    {
+      "title": "Widgetsmith 的个性化小组件",
+      "description": "用户可以选择照片、天气或倒计时作为小组件内容，再调整字体、边框和配色。",
+      "url": "https://widgetsmith.app/"
+    },
+    {
+      "title": "重启独立开发播客的缘由",
+      "description": "回顾早期短播客怎样记录自己成为独立开发者的过程，以及今天还有哪些变化值得谈。",
+      "url": "https://david-smith.org/blog/2026/10/01/re-developing-perspective/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T02:30:45+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/46800814",
+    "https://x.com/_DavidSmith",
+    "https://x.com/_DavidSmith/status/2133993387229610482",
+    "https://david-smith.org/apps/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

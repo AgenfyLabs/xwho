@@ -1,0 +1,38 @@
+{
+  "x_user_id": "35963991",
+  "handle": "jenlooper",
+  "display_name": "Jen Looper",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Machine learning",
+    "教程",
+    "Web development"
+  ],
+  "summary": "编写面向初学者的机器学习和网页开发课程，也尝试用故事给中学生讲计算机科学。",
+  "verified_works": [
+    {
+      "title": "面向初学者的机器学习课程",
+      "description": "她在微软参与设计并撰写了课程的大量内容，帮助初学者通过练习理解机器学习基础。",
+      "url": "https://github.com/microsoft/ML-For-Beginners"
+    },
+    {
+      "title": "用故事讲计算机科学",
+      "description": "面向中学生的教材用故事组织计算机科学课程，配有教学活动和可供下载的材料。",
+      "url": "https://www.jenlooper.com/books/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T03:56:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/35963991",
+    "https://x.com/jenlooper",
+    "https://x.com/jenlooper/status/2135464601554747795",
+    "https://www.jenlooper.com/curricula/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

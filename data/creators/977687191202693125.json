@@ -1,0 +1,40 @@
+{
+  "x_user_id": "977687191202693125",
+  "handle": "woj_zaremba",
+  "display_name": "Wojciech Zaremba",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "researcher"
+  ],
+  "sub_tags": [
+    "OpenAI",
+    "Robotics",
+    "LSTM"
+  ],
+  "summary": "OpenAI 联合创始人，参与研究机器人如何操纵物体，以及怎样减少循环神经网络的过拟合。",
+  "verified_works": [
+    {
+      "title": "让机械手在掌中转动物体",
+      "description": "参与的研究在仿真中随机改变摩擦力和物体外观，再把学到的转动策略迁移到实体机械手。",
+      "url": "https://arxiv.org/abs/1808.00177"
+    },
+    {
+      "title": "循环网络中的 Dropout 正则化",
+      "description": "与合作者研究在长短期记忆网络中如何使用随机失活来缓解过拟合。",
+      "url": "https://arxiv.org/abs/1409.2329"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T19:31:09+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/977687191202693125",
+    "https://x.com/woj_zaremba",
+    "https://x.com/woj_zaremba/status/2136786892674785617"
+  ],
+  "service_board": null,
+  "language": "en"
+}

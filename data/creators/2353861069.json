@@ -1,0 +1,36 @@
+{
+  "x_user_id": "2353861069",
+  "handle": "skalskip92",
+  "display_name": "Piotr Skalski",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "计算机视觉",
+    "Make Sense",
+    "Roboflow"
+  ],
+  "summary": "在 Roboflow 负责开源项目，创办图像标注工具 Make Sense，也制作物体检测与跟踪教程。",
+  "verified_works": [
+    {
+      "title": "用 Make Sense 在浏览器中标注图片",
+      "description": "这个开源工具让用户在网页里给照片中的物体添加标记，为计算机视觉项目准备训练样本。",
+      "url": "https://github.com/SkalskiP/make-sense"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T03:14:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2353861069",
+    "https://x.com/skalskip92",
+    "https://x.com/skalskip92/status/2135453917165277465",
+    "https://github.com/SkalskiP"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,35 @@
+{
+  "x_user_id": "884406703",
+  "handle": "picocreator",
+  "display_name": "Eugene Cheah",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Featherless.ai",
+    "RWKV",
+    "Inference"
+  ],
+  "summary": "创办模型推理服务 Featherless.ai，参与领导 RWKV 开源项目，关注如何让开发者调用开放模型。",
+  "verified_works": [
+    {
+      "title": "Featherless.ai 的开放模型推理服务",
+      "description": "他创办的平台把多种开放模型接入同一套接口，应用开发者可以切换模型而无需自己管理推理服务器。",
+      "url": "https://featherless.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-05-01T00:34:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/884406703",
+    "https://x.com/picocreator",
+    "https://x.com/picocreator/status/2049890153335075103",
+    "https://featherless.ai/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

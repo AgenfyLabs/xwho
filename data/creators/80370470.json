@@ -1,0 +1,40 @@
+{
+  "x_user_id": "80370470",
+  "handle": "filiphracek",
+  "display_name": "Filip Hráček",
+  "vertical": "general",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Flutter",
+    "Game development",
+    "WebAssembly"
+  ],
+  "summary": "独立游戏开发者，用模拟系统为文字冒险生成战斗细节，也分享把 Flutter 游戏搬到浏览器的经验。",
+  "verified_works": [
+    {
+      "title": "文字冒险 Knights of San Francisco",
+      "description": "这款移动角色扮演游戏逐个部位模拟战斗，以文字描述角色行动造成的后果。",
+      "url": "https://egamebook.com/knights/"
+    },
+    {
+      "title": "开发中的机甲战术游戏 GIANT ROBOT GAME",
+      "description": "玩家在实时战斗中操纵机甲，设置炮塔、利用地形火势应对其他机器人。",
+      "url": "https://store.steampowered.com/app/2538440/GIANT_ROBOT_GAME/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T04:40:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/80370470",
+    "https://x.com/filiphracek",
+    "https://x.com/filiphracek/status/2134025918813237665",
+    "https://filiph.net/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

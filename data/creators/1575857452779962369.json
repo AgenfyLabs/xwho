@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1575857452779962369",
+  "handle": "JJitsev",
+  "display_name": "Jenia Jitsev",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "researcher"
+  ],
+  "sub_tags": [
+    "LAION",
+    "Multimodal AI",
+    "Datasets"
+  ],
+  "summary": "LAION 联合创始人和科研负责人，参与建设供视觉与语言模型训练使用的开放图文数据集。",
+  "verified_works": [
+    {
+      "title": "LAION-5B 图文数据集的构建",
+      "description": "与合作者介绍如何整理多语言图像与描述配对，以及研究者怎样用这批数据训练视觉语言模型。",
+      "url": "https://arxiv.org/abs/2210.08402"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T16:07:46+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1575857452779962369",
+    "https://x.com/JJitsev",
+    "https://x.com/JJitsev/status/2135286159001727399"
+  ],
+  "service_board": null,
+  "language": "en"
+}

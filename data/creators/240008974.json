@@ -1,0 +1,33 @@
+{
+  "x_user_id": "240008974",
+  "handle": "GregKamradt",
+  "display_name": "Greg Kamradt",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "ARC-AGI",
+    "智能体",
+    "AI evaluation"
+  ],
+  "summary": "担任 ARC Prize 基金会主席，参与设计让智能体边探索边学习规则的交互式评测。",
+  "verified_works": [
+    {
+      "title": "ARC-AGI-3 交互式评测",
+      "description": "他参与发布的测试让智能体在陌生的游戏环境中尝试操作，从反馈中推断目标和规则。",
+      "url": "https://arcprize.org/arc-agi/3"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-03-26T01:37:58+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/240008974",
+    "https://x.com/GregKamradt",
+    "https://x.com/GregKamradt/status/2036860153837084735",
+    "https://arcprize.org/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,42 @@
+{
+  "x_user_id": "4389158909",
+  "handle": "fernandorojo",
+  "display_name": "Fernando Rojo",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Solito",
+    "React Native",
+    "v0"
+  ],
+  "summary": "创办跨平台开发项目 Solito，曾负责 Vercel 的 v0，记录团队怎样把网页版产品带到 iOS。",
+  "verified_works": [
+    {
+      "title": "v0 iOS 客户端的技术选择",
+      "description": "与团队回顾尝试多种方案后，如何用 React Native 和 Expo 实现原生应用体验。",
+      "url": "https://vercel.com/blog/how-we-built-the-v0-ios-app"
+    },
+    {
+      "title": "用 Solito 连接移动端和网页导航",
+      "description": "以共享组件为起点，介绍如何在 React Native 与 Next.js 项目之间共用导航代码。",
+      "url": "https://solito.dev/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-15T06:27:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/4389158909",
+    "https://x.com/fernandorojo",
+    "https://x.com/fernandorojo/status/2132603424248369656",
+    "https://github.com/nandorojo/solito",
+    "https://vercel.com/go/ama-announcing-chat-sdk"
+  ],
+  "service_board": null,
+  "language": "en"
+}
