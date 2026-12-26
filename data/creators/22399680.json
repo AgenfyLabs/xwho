@@ -1,0 +1,42 @@
+{
+  "x_user_id": "22399680",
+  "handle": "AntWilson",
+  "display_name": "Ant Wilson",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Supabase",
+    "PostgreSQL",
+    "数据分析"
+  ],
+  "summary": "Supabase 联合创办人兼首席技术官，写过用 Metabase 分析数据库的教程，也记录了分布式团队的协作方式。",
+  "verified_works": [
+    {
+      "title": "用 Metabase 展示 Supabase 数据",
+      "description": "从连接数据库开始，演示怎样把查询结果做成图表。",
+      "url": "https://supabase.com/blog/visualizing-supabase-data-using-metabase"
+    },
+    {
+      "title": "Supabase 为何继续远程工作",
+      "description": "回顾团队从成立起采用远程协作的原因，以及跨地域招聘的取舍。",
+      "url": "https://supabase.com/blog/why-supabase-remote"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T12:26:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/22399680",
+    "https://x.com/AntWilson",
+    "https://x.com/AntWilson/status/2135592898947362928",
+    "https://x.com/antwilson/status/2127565981505798304",
+    "https://github.com/supabase/supabase/blob/HEAD/apps/www/data/Team.tsx",
+    "https://supabase.com/blog/authors/ant_wilson"
+  ],
+  "service_board": null,
+  "language": "en"
+}

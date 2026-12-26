@@ -1089,6 +1089,16 @@ const products: (Product & { ownerId: string })[] = [
     topics: "企业后训练、专用模型、部署评估", aliases: "GydeAI 企业模型后训练" },
   { name: "Captureze", icon: "captureze", category: "编程工具", ownerId: "1421843768475533315",
     topics: "网页截图、变化比对、历史记录", aliases: "Captureze.com 网页变化对比" },
+  { name: "Scribetape", icon: "scribetape", category: "AI 助手", ownerId: "986522701580984320",
+    topics: "音频转写、说话人区分、字幕导出", aliases: "Scribetape Transcripts 直播录像转写" },
+  { name: "DodoPrep", icon: "dodoprep", category: "AI 助手", ownerId: "2056747633725804544",
+    topics: "讲义整理、随堂测验、自适应复习", aliases: "DodoPrep Study 讲义记忆卡" },
+  { name: "Alokai", icon: "alokai", category: "编程工具", ownerId: "961932682493091840",
+    topics: "对话式购物、商品发现、购物车组件", aliases: "Alokai Commerce Apps 电商应用框架" },
+  { name: "Flowbite MCP", icon: "flowbite-mcp", category: "编程工具", ownerId: "1151425052942000128",
+    topics: "界面组件、主题生成、Tailwind CSS", aliases: "Flowbite Components 界面组件服务" },
+  { name: "Supabase Assistant", icon: "supabase-assistant", category: "编程工具", ownerId: "905338848447627264",
+    topics: "表结构设计、SQL 调试、行级安全策略", aliases: "Supabase AI Assistant 数据库查询助手" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1802433129980006400",
+  "handle": "BlendiByl",
+  "display_name": "Blendi",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Game development",
+    "Open world",
+    "Web games"
+  ],
+  "summary": "Patch 联合创办人，制作了开放世界游戏 Manhattan，把载客、送货和划船设计成探索街区的不同方式。",
+  "verified_works": [
+    {
+      "title": "Manhattan 城市探索游戏",
+      "description": "分享可玩的城市地图和 MIT 许可下的源码，玩家可以换交通工具接任务。",
+      "url": "https://x.com/BlendiByl/status/2136870348020683240"
+    },
+    {
+      "title": "Patchwork Quilt 拼布游戏",
+      "description": "在 Patch 上发布的另一款互动游戏，以拼布为主题。",
+      "url": "https://patch.gg/blendi/patchwork-quilt"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T01:02:46+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1802433129980006400",
+    "https://x.com/BlendiByl",
+    "https://x.com/BlendiByl/status/2136870345030377703",
+    "https://patch.gg/play/blendi/manhattan",
+    "https://patch.gg/games/blendi/manhattan/source"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -14,6 +14,11 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "音频转写、说话人区分、字幕导出": "Audio transcription, speaker labels, subtitle export",
+  "讲义整理、随堂测验、自适应复习": "Lecture notes, practice questions, adaptive review",
+  "对话式购物、商品发现、购物车组件": "Conversational shopping, product discovery, cart components",
+  "界面组件、主题生成、Tailwind CSS": "UI components, theme generation, Tailwind CSS",
+  "表结构设计、SQL 调试、行级安全策略": "Schema design, SQL debugging, row-level security policies",
   "博物馆照片、档案说明、图像描述": "Museum photographs, archive captions, image descriptions",
   "MCP 调用、模型用量、本地分析": "MCP calls, model usage, local analysis",
   "贡献者问答、文档检索、Matrix 机器人": "Contributor questions, document search, Matrix bot",

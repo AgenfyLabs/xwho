@@ -1,0 +1,40 @@
+{
+  "x_user_id": "986522701580984320",
+  "handle": "vovalukashov",
+  "display_name": "Luka Shaw",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "iOS",
+    "Transcription",
+    "SaaS"
+  ],
+  "summary": "独立开发单用途的网页和 iOS 工具，在周记中比较音频转写、暖通负荷计算和机械加工计算器的使用情况。",
+  "verified_works": [
+    {
+      "title": "Scribetape 音频转文字",
+      "description": "把音频文件转成带时间信息的文字，支持导出字幕。",
+      "url": "https://scribetape.com/audio-to-text"
+    },
+    {
+      "title": "独立应用开发周记第 22 周",
+      "description": "对比按次转写与订阅的使用场景，回看不同计算器应用的试用反馈。",
+      "url": "https://x.com/vovalukashov/status/2136404837168472449"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T18:13:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/986522701580984320",
+    "https://x.com/vovalukashov",
+    "https://x.com/vovalukashov/status/2136404837168472449",
+    "https://scribetape.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

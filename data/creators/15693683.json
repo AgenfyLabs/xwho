@@ -1,0 +1,40 @@
+{
+  "x_user_id": "15693683",
+  "handle": "KateKayeReports",
+  "display_name": "Kate Kaye",
+  "vertical": "general",
+  "role_tags": [
+    "media-editor"
+  ],
+  "sub_tags": [
+    "AI policy",
+    "Journalism",
+    "播客"
+  ],
+  "summary": "独立记者，跟踪地方政府采用 AI 和监控技术的决策过程，制作了探讨信任问题的播客 Trust Control。",
+  "verified_works": [
+    {
+      "title": "波特兰警方的 AI 使用计划调查",
+      "description": "调查警方在现有市政限制下如何讨论引入 AI，并梳理相关会议记录。",
+      "url": "https://www.streetroots.org/news-stories/2026/10/28/portland-police-are-banned-from-using-ai-theyve-planned-to-use-it-anyway/"
+    },
+    {
+      "title": "Trust Control 播客创作访谈",
+      "description": "在俄勒冈公共广播的访谈中，讲述如何通过采访研究人与 AI 之间的信任。",
+      "url": "https://www.opb.org/article/2026/08/27/think-out-loud-independent-journalist-new-podcast-trust-ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T01:19:44+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15693683",
+    "https://x.com/KateKayeReports",
+    "https://x.com/KateKayeReports/status/2133613127963185502",
+    "https://redtailmedia.org/about-redtail/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

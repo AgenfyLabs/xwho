@@ -1,0 +1,40 @@
+{
+  "x_user_id": "2056747633725804544",
+  "handle": "naveedahmeddev",
+  "display_name": "Naveed Ahmed",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "AI",
+    "Education",
+    "Gemini"
+  ],
+  "summary": "创办学习工具 DodoPrep，把讲义和视频转成测验与记忆卡，再依据答题情况安排复习。",
+  "verified_works": [
+    {
+      "title": "DodoPrep 自适应复习工具",
+      "description": "把课堂录音、文档或视频整理成笔记，再为答错的知识点生成练习。",
+      "url": "https://dodoprep.com/"
+    },
+    {
+      "title": "DodoPrep 的 Gemini 项目复盘",
+      "description": "与团队共同记录开发动机和现场演示，解释为什么把复习反馈做进产品。",
+      "url": "https://dodoprep.com/blog/dodoprep-5th-place-build-with-gemini-xprize"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T22:38:37+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2056747633725804544",
+    "https://x.com/naveedahmeddev",
+    "https://x.com/naveedahmeddev/status/2133572578593939853"
+  ],
+  "service_board": null,
+  "language": "en"
+}

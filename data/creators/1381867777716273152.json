@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1381867777716273152",
+  "handle": "abc3erl",
+  "display_name": "Stanislav Muzhy",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Supabase",
+    "Docker",
+    "开源"
+  ],
+  "summary": "开发了托管在 Supabase 上的视频库 Supaflix，也为自托管部署补充过数据库连接池配置。",
+  "verified_works": [
+    {
+      "title": "Supaflix 视频库",
+      "description": "公开基于 Supabase 搭建视频展示应用的代码。",
+      "url": "https://github.com/abc3/supaflix"
+    },
+    {
+      "title": "在 Supabase 部署中配置连接池容量",
+      "description": "将连接池大小作为环境变量引入 Docker Compose 配置。",
+      "url": "https://github.com/supabase/supabase/commit/13b1b580a99dbf2a42c0a400d975695a3038413b"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T04:09:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1381867777716273152",
+    "https://x.com/abc3erl",
+    "https://x.com/abc3erl/status/2133293360580284569",
+    "https://github.com/supabase/supabase/blob/HEAD/apps/www/data/Team.tsx"
+  ],
+  "service_board": null,
+  "language": "en"
+}

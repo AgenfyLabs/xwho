@@ -1,0 +1,41 @@
+{
+  "x_user_id": "832817861844275200",
+  "handle": "kiwicopple",
+  "display_name": "Paul Copplestone",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Supabase",
+    "PostgreSQL",
+    "Vector search"
+  ],
+  "summary": "Supabase 联合创办人兼首席执行官，合写了用 pgvector 检索文档的教程，也解释过 Postgres 和 SQLite 在不同产品中的分工。",
+  "verified_works": [
+    {
+      "title": "用 Postgres 给检索插件提供文档",
+      "description": "与合作者展示如何把 Postgres 文档写入数据库，再用向量检索为问答提供依据。",
+      "url": "https://supabase.com/blog/chatgpt-plugins-support-postgres"
+    },
+    {
+      "title": "Supabase 与 Turso 的数据库路线",
+      "description": "在收购公告中解释团队为不同应用保留 Postgres 和 SQLite 两条路线的理由。",
+      "url": "https://supabase.com/blog/supabase-is-acquiring-turso"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T15:18:47+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/832817861844275200",
+    "https://x.com/kiwicopple",
+    "https://x.com/kiwicopple/status/2134911444894523629",
+    "https://github.com/supabase/supabase/blob/HEAD/apps/www/data/Team.tsx",
+    "https://supabase.com/blog/authors/paul_copplestone"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1151425052942000128",
+  "handle": "zoltanszogyenyi",
+  "display_name": "Zoltán Szőgyényi",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Tailwind CSS",
+    "MCP",
+    "开源"
+  ],
+  "summary": "参与维护 Flowbite 的开源界面组件及其 MCP 服务，让编程助手能利用现有组件生成页面和主题。",
+  "verified_works": [
+    {
+      "title": "Flowbite 界面组件库",
+      "description": "为 Tailwind CSS 项目提供可组合的界面元素和交互组件。",
+      "url": "https://github.com/themesberg/flowbite"
+    },
+    {
+      "title": "Flowbite MCP 组件服务",
+      "description": "让 AI 编程助手查找界面组件并生成主题，参与修复客户端调用问题。",
+      "url": "https://github.com/themesberg/flowbite-mcp"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T20:58:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1151425052942000128",
+    "https://x.com/zoltanszogyenyi",
+    "https://x.com/zoltanszogyenyi/status/2134634597183066358",
+    "https://github.com/themesberg/flowbite-mcp/commit/c9e26aecc419baba96f9b4e29f7ea1e09c61e71c",
+    "https://flowbite.com/docs/getting-started/mcp/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

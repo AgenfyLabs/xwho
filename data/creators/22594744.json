@@ -1,0 +1,40 @@
+{
+  "x_user_id": "22594744",
+  "handle": "philwalton",
+  "display_name": "Phil Walton",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Web performance",
+    "Chrome",
+    "开源"
+  ],
+  "summary": "Chrome 开发者关系负责人，参与维护 web-vitals 测量库，讲解怎样衡量真实用户的网页体验。",
+  "verified_works": [
+    {
+      "title": "Web Vitals 指标指南",
+      "description": "讲解页面加载、交互响应和布局稳定性指标的用途与生命周期。",
+      "url": "https://web.dev/articles/vitals"
+    },
+    {
+      "title": "为 web-vitals 定制归因目标",
+      "description": "为测量库的归因版本增加自定义目标的能力，便于定位影响性能的元素。",
+      "url": "https://github.com/GoogleChrome/web-vitals/commit/dc31a21d9fe3e6cd1169f18c129429ba3fbbdb2a"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-05-22T14:33:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/22594744",
+    "https://x.com/philwalton",
+    "https://x.com/philwalton/status/2057711347098624277",
+    "https://github.com/GoogleChrome/web-vitals"
+  ],
+  "service_board": null,
+  "language": "en"
+}

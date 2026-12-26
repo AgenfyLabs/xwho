@@ -1,0 +1,38 @@
+{
+  "x_user_id": "2013374421939953664",
+  "handle": "Andrew_Blumson",
+  "display_name": "Andrew Blumson",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "WebGPU",
+    "Three.js",
+    "Game development"
+  ],
+  "summary": "制作可在网页上玩的竞速游戏，公开演示用 Three.js 和 WebGPU 编写的赛道，也做过从山顶滑到山谷的单板滑雪游戏。",
+  "verified_works": [
+    {
+      "title": "Zero G 反重力竞速",
+      "description": "让玩家在未来城市的高楼间驾驶飞行器，侧倾过弯并加速追赶对手。",
+      "url": "https://andrewblumson.com/games/zero-g"
+    },
+    {
+      "title": "Powder Rush 单板滑雪",
+      "description": "玩家选择滑手和雪场光线，从山顶一路滑向山谷。",
+      "url": "https://andrewblumson.com/games/powder-rush"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T02:01:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2013374421939953664",
+    "https://x.com/Andrew_Blumson",
+    "https://x.com/Andrew_Blumson/status/2136885091326361756",
+    "https://x.com/Andrew_Blumson/status/2120599812512833557"
+  ],
+  "service_board": null,
+  "language": "en"
+}
