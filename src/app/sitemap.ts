@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const creators = readDataset().creators;
   return [
     { url: `${origin}/` },
+    { url: `${origin}/ai-wishlist` },
     { url: `${origin}/events` },
     { url: `${origin}/developers` },
     { url: `${origin}${tracksPath}` },
