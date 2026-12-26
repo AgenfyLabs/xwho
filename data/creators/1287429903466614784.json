@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1287429903466614784",
+  "handle": "abolbuild",
+  "display_name": "Abol",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Bawzi",
+    "Web apps",
+    "Games"
+  ],
+  "summary": "在业余时间制作网页应用，尝试通过一起下棋或玩小游戏让陌生人自然展开对话。",
+  "verified_works": [
+    {
+      "title": "在 Bawzi 选一局游戏认识对手",
+      "description": "玩家先选井字棋、国际象棋等游戏，再由网站找到另一位玩家。两人可以在对局过程中聊天。",
+      "url": "https://bawzi.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-13T22:34:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1287429903466614784",
+    "https://x.com/abolbuild",
+    "https://x.com/abolbuild/status/2132121868828127470"
+  ],
+  "service_board": null,
+  "language": "en"
+}

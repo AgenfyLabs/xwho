@@ -1,0 +1,36 @@
+{
+  "x_user_id": "3422985071",
+  "handle": "JoaoRochaOnX",
+  "display_name": "João Rocha de Carvalho",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "TimeOffCalendar",
+    "Design systems",
+    "CSS"
+  ],
+  "summary": "软件工程师，独立开发 TimeOffCalendar，记录逐页改版时如何让视觉设置在不同页面保持一致。",
+  "verified_works": [
+    {
+      "title": "改版前先把颜色和间距整理成语义变量",
+      "description": "他把颜色、圆角、阴影和间距按用途命名，集中放到一份文件里。后续调整视觉方案时，使用同一变量的页面会一起更新。",
+      "url": "https://x.com/JoaoRochaOnX/status/2136021309746258220"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T16:49:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3422985071",
+    "https://x.com/JoaoRochaOnX",
+    "https://x.com/JoaoRochaOnX/status/2136021309746258220",
+    "https://x.com/JoaoRochaOnX/status/2134726918490538258"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,41 @@
+{
+  "x_user_id": "26382714",
+  "handle": "galovargas",
+  "display_name": "Galo A. V.",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "Inkspired",
+    "Chrome",
+    "Comics"
+  ],
+  "summary": "独立创办创作平台 Inkspired，也连载漫画 The Inkverse，从作者的角度制作跟踪读者反馈的工具。",
+  "verified_works": [
+    {
+      "title": "在 Chrome 中查看 Inkspired 读者的章节反馈",
+      "description": "他演示自己开发的 Inkspired 扩展。作者可以切换到作品通知栏，查看读者对章节的评论、点赞和对整部作品的评价。",
+      "url": "https://x.com/galovargas/status/2111821726619463770"
+    },
+    {
+      "title": "漫画 The Inkverse 的《The Nothing》一集",
+      "description": "他发布了连载漫画的新一集，用紫色光带和漂浮的碎片串联画面，展示人物穿过不断变化的空间。",
+      "url": "https://x.com/galovargas/status/2135205301699711056"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T00:44:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/26382714",
+    "https://x.com/galovargas",
+    "https://x.com/galovargas/status/2135416304068931641",
+    "https://x.com/galovargas/status/2118330637094457463"
+  ],
+  "service_board": null,
+  "language": "en"
+}

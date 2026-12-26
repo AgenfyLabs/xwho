@@ -1,0 +1,33 @@
+{
+  "x_user_id": "385012386",
+  "handle": "Tbakjensen",
+  "display_name": "Thorbjørn Bak Jensen",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Segl",
+    "Data engineering",
+    "Mobile apps"
+  ],
+  "summary": "数据工程师，开发行程记录应用 Segl，关注怎样用日常到访的地点整理出行记录。",
+  "verified_works": [
+    {
+      "title": "用 Segl 把到访地点整理成里程记录",
+      "description": "使用者先保存常去的地点，手机识别到访后记录行程。应用据此整理距离和行程明细，方便之后查看。",
+      "url": "https://segl.bona.city/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-25T17:31:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/385012386",
+    "https://x.com/Tbakjensen",
+    "https://x.com/Tbakjensen/status/2125522862828138520",
+    "https://slothanalytics.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

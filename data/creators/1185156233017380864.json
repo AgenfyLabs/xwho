@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1185156233017380864",
+  "handle": "afonsocrg",
+  "display_name": "afonsocrg",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Uni Feedback",
+    "Web apps",
+    "Product design"
+  ],
+  "summary": "开发课程反馈平台 Uni Feedback 和运动记录应用，把学生访谈和自己的训练经历整理成产品改进记录。",
+  "verified_works": [
+    {
+      "title": "用 Uni Feedback 对照课程评价和学习负担",
+      "description": "平台把匿名学生评价、课程名称和工作量放在一起供选课参考。作者还记录了访谈中学生希望区分不同就读经历的意见。",
+      "url": "https://uni-feedback.com/"
+    },
+    {
+      "title": "把运动计时器改成能回看训练记录的应用",
+      "description": "他展示了首页新增的训练统计。另一次更新加入连续运动记录和手动补录，方便把跑步或冲浪也记进同一个应用。",
+      "url": "https://x.com/afonsocrg/status/2131714697523085564"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T02:05:58+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1185156233017380864",
+    "https://x.com/afonsocrg",
+    "https://x.com/afonsocrg/status/2135436701375836424",
+    "https://x.com/afonsocrg/status/2129703818522742931",
+    "https://x.com/afonsocrg/status/2131447404813558177"
+  ],
+  "service_board": null,
+  "language": "en"
+}
