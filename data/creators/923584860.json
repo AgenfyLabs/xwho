@@ -1,0 +1,40 @@
+{
+  "x_user_id": "923584860",
+  "handle": "shreya_gr",
+  "display_name": "Shreya",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "AICamp",
+    "Product Hunt",
+    "Collaboration"
+  ],
+  "summary": "联合创办 AICamp，撰文介绍团队如何共享 AI 对话，也复盘了产品首发遇到的问题。",
+  "verified_works": [
+    {
+      "title": "AICamp 团队空间设计",
+      "description": "说明如何按项目或部门划分工作区，把相关对话、提示词和资源集中给团队使用。",
+      "url": "https://aicamp.so/blog/teamspace-ai-collaboration-in-aicamp/"
+    },
+    {
+      "title": "AICamp 首发复盘",
+      "description": "记录产品首发时未出现在预期栏目后的排查过程，以及团队如何与平台沟通。",
+      "url": "https://aicamp.so/blog/the-unfiltered-story-of-aicamp-producthunt-launch/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-20T12:22:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/923584860",
+    "https://x.com/shreya_gr",
+    "https://x.com/shreya_gr/status/2123632971542639039",
+    "https://aicamp.so/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

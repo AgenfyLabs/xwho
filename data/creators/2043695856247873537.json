@@ -1,0 +1,31 @@
+{
+  "x_user_id": "2043695856247873537",
+  "handle": "ioprashant",
+  "display_name": "Prashant Chaurasiya",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Aryabhatt AI",
+    "教程"
+  ],
+  "summary": "开发面向初学者的 Aryabhatt AI，把大模型基础知识和动手制作网页的练习编进短课。",
+  "verified_works": [
+    {
+      "title": "Aryabhatt AI 入门课程",
+      "description": "网页版提供互动课程，从理解 AI 术语开始，逐步练习制作网站、小游戏和演示文稿。",
+      "url": "https://aryabhatt-ai.pages.dev/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T14:28:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2043695856247873537",
+    "https://x.com/ioprashant",
+    "https://x.com/ioprashant/status/2135261084462522757"
+  ],
+  "service_board": null,
+  "language": "en"
+}

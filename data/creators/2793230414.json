@@ -1,0 +1,34 @@
+{
+  "x_user_id": "2793230414",
+  "handle": "gowthamshankaar",
+  "display_name": "GowthamShankar",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Aetrix",
+    "MCP",
+    "Claude"
+  ],
+  "summary": "负责 Aetrix 的产品和工程，介绍如何在 AI 助手里查看潜在客户和审阅消息草稿。",
+  "verified_works": [
+    {
+      "title": "Aetrix 的 Claude 接入",
+      "description": "通过 MCP 在 Claude 里预览匹配结果、查看活动进度并审阅草稿，发送前需要人工确认。",
+      "url": "https://www.aetrixhq.com/mcp/claude"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T21:11:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2793230414",
+    "https://x.com/gowthamshankaar",
+    "https://x.com/gowthamshankaar/status/2136449773095813572"
+  ],
+  "service_board": null,
+  "language": "en"
+}

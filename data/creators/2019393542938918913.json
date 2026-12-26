@@ -1,0 +1,42 @@
+{
+  "x_user_id": "2019393542938918913",
+  "handle": "arammelkoumov",
+  "display_name": "Aram Melkoumov",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Spectr",
+    "Resolut",
+    "Product operations"
+  ],
+  "summary": "联合创办 Crowdlinker，参与开发把会议内容整理成需求的 Spectr 和跟进应收账款的 Resolut。",
+  "verified_works": [
+    {
+      "title": "Spectr 需求整理工具",
+      "description": "从会议记录中提取需求、用户故事和待办草稿，供产品团队审核后同步到项目工具。",
+      "url": "https://spectr.pm/"
+    },
+    {
+      "title": "Resolut 发票跟进工具",
+      "description": "将发票跟进记录、逾期风险提示和预计回款时间放在同一个工作区。",
+      "url": "https://www.resolutai.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-06T22:30:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2019393542938918913",
+    "https://x.com/arammelkoumov",
+    "https://x.com/arammelkoumov/status/2129584146338938921",
+    "https://x.com/arammelkoumov/status/2126310618642661445",
+    "https://www.crowdlinker.com/who-we-are",
+    "https://www.crowdlinker.com/ventures"
+  ],
+  "service_board": null,
+  "language": "en"
+}

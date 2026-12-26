@@ -1,0 +1,34 @@
+{
+  "x_user_id": "2068453732434513920",
+  "handle": "janjezekcom",
+  "display_name": "Jan Jezek",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "ChatBakers",
+    "GEO",
+    "AI search"
+  ],
+  "summary": "联合创办 ChatBakers，研究品牌在 AI 搜索回答里出现的方式和背后的引用来源。",
+  "verified_works": [
+    {
+      "title": "ChatBakers 品牌引用分析",
+      "description": "按问题追踪多个模型的回答，比较品牌与竞品的表现并查看被引用的网页。",
+      "url": "https://chatbakers.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-25T22:21:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2068453732434513920",
+    "https://x.com/janjezekcom",
+    "https://x.com/janjezekcom/status/2125595709197922372"
+  ],
+  "service_board": null,
+  "language": "en"
+}
