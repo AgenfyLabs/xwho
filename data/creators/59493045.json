@@ -1,0 +1,34 @@
+{
+  "x_user_id": "59493045",
+  "handle": "JuanArreguin",
+  "display_name": "Juan Arreguin",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Panols",
+    "iOS",
+    "Photography"
+  ],
+  "summary": "Panols 创始人和设计工程师，开发 iPhone 图片工具，让全景摄影作品能在方形网格中连贯展示。",
+  "verified_works": [
+    {
+      "title": "Panols 的全景照片切分",
+      "description": "用户从相册选择一幅宽幅照片，设定切分数量。分出的方形图片可以按顺序排列，在个人作品网格中拼回全景。",
+      "url": "https://apps.apple.com/us/app/panols/id1061408978"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-15T06:18:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/59493045",
+    "https://x.com/JuanArreguin",
+    "https://x.com/JuanArreguin/status/2132601052138701018"
+  ],
+  "service_board": null,
+  "language": "en"
+}

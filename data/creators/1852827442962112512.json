@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1852827442962112512",
+  "handle": "hello_amani",
+  "display_name": "Sharzil Alve",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Astro",
+    "Brand design",
+    "Motion design"
+  ],
+  "summary": "创办 Amani Studio，负责网站设计与前端实现，展示图形标志从曲线草图到动态呈现的过程。",
+  "verified_works": [
+    {
+      "title": "用曲线网格拆解渐变标志",
+      "description": "他在黑色背景上演示几何标志的构造，叠加网格、弧线和控制点，让观众看清转角和字标如何配合。",
+      "url": "https://x.com/hello_amani/status/2134890635547287559"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T03:02:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1852827442962112512",
+    "https://x.com/hello_amani",
+    "https://x.com/hello_amani/status/2135813217343672408",
+    "https://x.com/hello_amani/status/2125968153562001891"
+  ],
+  "service_board": null,
+  "language": "en"
+}

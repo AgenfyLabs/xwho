@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1253785522331365376",
+  "handle": "IamMLeclercq",
+  "display_name": "Mathieu Leclercq",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Repo-st",
+    "GitHub",
+    "Developer tools"
+  ],
+  "summary": "AI 工程师和独立开发者，制作 Repo-st，让开发者用真实的代码改动写出面向用户的更新说明。",
+  "verified_works": [
+    {
+      "title": "Repo-st 从代码差异起草更新说明",
+      "description": "工具读取提交记录、代码差异和拉取请求，提炼改动的用途，分别写成版本日志片段、发布帖和开发进展。",
+      "url": "https://repo-st.xyz/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T21:51:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1253785522331365376",
+    "https://x.com/IamMLeclercq",
+    "https://x.com/IamMLeclercq/status/2136097491149844536",
+    "https://x.com/IamMLeclercq/status/2135723231382491203"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -14,6 +14,19 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "应用诊断、日志读取、操作批准": "App diagnosis, log access, operator approval",
+  "资料检索、内容核实、发布后检查": "Research, fact checking, live page checks",
+  "本地任务、智能体协作、状态记录": "Local tasks, agent collaboration, saved state",
+  "提交记录、版本日志、发布草稿": "Commits, changelogs, launch drafts",
+  "回答引用、竞品比较、站点检查": "Answer citations, competitor comparisons, site checks",
+  "光标动画、语音提问、屏幕标注": "Cursor animation, spoken questions, screen annotations",
+  "本机助手、模型连接、操作确认": "Local agents, model connections, manual confirmation",
+  "榜单初稿、排序选择、交互设计": "Ranking drafts, manual ordering, interaction design",
+  "会议转录、讨论画布、待办提取": "Meeting transcripts, canvas, action items",
+  "网页校对、修改建议、智能体接口": "Website proofreading, corrections, agent access",
+  "终端会话、工具执行、状态保存": "Terminal sessions, tool execution, saved state",
+  "线程状态、批准提醒、跨窗口队列": "Thread status, approval alerts, cross-window queue",
+  "片段选择、字幕制作、竖屏构图": "Clip selection, captions, vertical framing",
   "引用跟踪、关键词对照、页面起草": "Citation tracking, keyword comparisons, page drafts",
   "理发店来电、预约登记、日历同步": "Salon calls, bookings, calendar sync",
   "穿搭预览、衣物质感、照片光影": "Outfit previews, fabric texture, photo lighting",

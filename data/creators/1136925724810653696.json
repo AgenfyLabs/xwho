@@ -1,0 +1,44 @@
+{
+  "x_user_id": "1136925724810653696",
+  "handle": "georgevibing",
+  "display_name": "George Kal",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "C++",
+    "RaySynapse",
+    "3D"
+  ],
+  "summary": "开发开源 C++ 渲染器 RaySynapse，用自己的动作游戏原型 Lift 9 试验镜头运动与近身战斗的表现。",
+  "verified_works": [
+    {
+      "title": "RaySynapse 新相机系统的推拉变焦",
+      "description": "他用渲染片段演示镜头参数、焦点转移与推拉变焦怎样改变观众对场景纵深的感受。",
+      "url": "https://x.com/georgevibing/status/2136391638020723058"
+    },
+    {
+      "title": "Lift 9 中重武器的三段动作",
+      "description": "首个战斗片段里，角色先用燃烧的重刀横扫两次，再从头顶劈下。三次攻击的方向和节奏让人感受到武器的重量。",
+      "url": "https://x.com/georgevibing/status/2136537066750226833"
+    },
+    {
+      "title": "Conch 在本机配置个人智能体",
+      "description": "他为自己制作了这个开源助手，让使用者连接已有模型服务，在本机配置智能体，并在需要人做决定时请求确认。",
+      "url": "https://conchagent.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:58:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1136925724810653696",
+    "https://x.com/georgevibing",
+    "https://x.com/georgevibing/status/2136537066750226833"
+  ],
+  "service_board": null,
+  "language": "en"
+}

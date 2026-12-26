@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1352883189556137985",
+  "handle": "rubs_murga",
+  "display_name": "Rubs",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Grammar",
+    "Transcription",
+    "Meeting notes"
+  ],
+  "summary": "软件工程师、Grammar 创始人，把会议录音、文字记录和讨论时的图示放进同一份可回看的文档。",
+  "verified_works": [
+    {
+      "title": "在 Grammar 中对照会议转录和讨论画布",
+      "description": "参会者在画布上补充图示，AI 从转录中提取决定和待办。会后可以回到同一页核对笔记和原话。",
+      "url": "https://app.grammar.so/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T15:10:40+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1352883189556137985",
+    "https://x.com/rubs_murga",
+    "https://x.com/rubs_murga/status/2136358952267092247"
+  ],
+  "service_board": null,
+  "language": "en"
+}

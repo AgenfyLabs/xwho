@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1885670320880922625",
+  "handle": "nhrdev",
+  "display_name": "Nowshad",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Krawlup",
+    "MCP",
+    "Rust"
+  ],
+  "summary": "开发 Krawlup，跟踪 AI 回答提到哪些产品，也实测浏览器工具怎样把页面呈现给智能体。",
+  "verified_works": [
+    {
+      "title": "Krawlup 的 AI 推荐与站点检查",
+      "description": "站点作者可以对照 ChatGPT 和 Gemini 回答中出现的竞品，查看引用来源，并排查自己网站的技术问题。",
+      "url": "https://krawlup.com/"
+    },
+    {
+      "title": "用 Flashbrowse 对照两种浏览器的页面输出",
+      "description": "他使用相同的 MCP 工具对照 Blood Browser 和 Chrome，分别检查页面结构、打开耗时和大型页面的表现。",
+      "url": "https://x.com/nhrdev/status/2136746225777230181"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T16:49:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1885670320880922625",
+    "https://x.com/nhrdev",
+    "https://x.com/nhrdev/status/2136746225777230181",
+    "https://x.com/nhrdev/status/2134939571037278531"
+  ],
+  "service_board": null,
+  "language": "en"
+}
