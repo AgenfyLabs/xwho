@@ -1,0 +1,47 @@
+{
+  "x_user_id": "1074448308578336768",
+  "handle": "tonyzzhao",
+  "display_name": "Tony Zhao",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec",
+    "researcher"
+  ],
+  "sub_tags": [
+    "Robotics",
+    "Imitation learning",
+    "ALOHA"
+  ],
+  "summary": "Sunday 联合创始人兼 CEO Tony Zhao 研究机器人如何从示范中学习精细动作。他参与设计双臂遥操作系统，也记录家用机器人 Memo 的实际测试。",
+  "verified_works": [
+    {
+      "title": "ALOHA 双臂遥操作系统",
+      "description": "团队用一套双臂硬件收集人类操作者的动作示范，展示了穿线等精细操作的学习过程。",
+      "url": "https://tonyzhaozh.github.io/aloha/"
+    },
+    {
+      "title": "ACT 机器人动作分块实现",
+      "description": "开源代码展示如何让模型根据演示数据一次预测一段连续动作。",
+      "url": "https://github.com/tonyzhaozh/act"
+    },
+    {
+      "title": "Memo 家庭环境测试",
+      "description": "Zhao 分享了 Memo 在真实居住环境中执行精细动作的进展，并说明团队如何部署模型。",
+      "url": "https://x.com/tonyzzhao/status/2128554320526537122"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T07:31:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1074448308578336768",
+    "https://x.com/tonyzzhao",
+    "https://x.com/tonyzzhao/status/2132981992895766610",
+    "https://www.sunday.ai/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

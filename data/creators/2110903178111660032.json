@@ -1,0 +1,32 @@
+{
+  "x_user_id": "2110903178111660032",
+  "handle": "FutureFlynn5",
+  "display_name": "Future Flynn",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Three.js",
+    "Game prototypes",
+    "AI 编程"
+  ],
+  "summary": "Future Flynn 对比不同模型生成游戏的能力，录下自己试玩原型时看到的战斗机制和画面效果。",
+  "verified_works": [
+    {
+      "title": "Three.js 剑术游戏试玩",
+      "description": "他用一段需求让 Fable 生成剑术游戏，再亲自测试战斗、护甲与闪电效果。原帖说明程序由模型编写。",
+      "url": "https://x.com/FutureFlynn5/status/2120162204871958687"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-04T12:27:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2110903178111660032",
+    "https://x.com/FutureFlynn5",
+    "https://x.com/FutureFlynn5/status/2128707867364524368"
+  ],
+  "service_board": null,
+  "language": "en"
+}

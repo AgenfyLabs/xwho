@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1593536473428623361",
+  "handle": "rewind02",
+  "display_name": "rewind",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Blender",
+    "MCP",
+    "教程"
+  ],
+  "summary": "rewind 用 Blender 演示 AI 辅助建模，记录同一段场景描述在不同推理设置下的变化。",
+  "verified_works": [
+    {
+      "title": "Blender 浮岛建模对比",
+      "description": "教程通过 MCP 连接 Blender，保持场景描述不变，对照两档推理设置生成的低多边形浮岛。",
+      "url": "https://x.com/rewind02/status/2120498751773057186"
+    },
+    {
+      "title": "可复用的 Blender 角色骨架",
+      "description": "作者展示怎样从多个角度的参考图出发制作基础人形，再绑定骨骼并演示行走动作。",
+      "url": "https://x.com/rewind02/status/2119035947211685947"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-11T20:47:54+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1593536473428623361",
+    "https://x.com/rewind02",
+    "https://x.com/rewind02/status/2120498751773057186"
+  ],
+  "service_board": null,
+  "language": "en"
+}

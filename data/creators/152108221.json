@@ -1,0 +1,46 @@
+{
+  "x_user_id": "152108221",
+  "handle": "ctatedev",
+  "display_name": "Chris Tate",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "智能体",
+    "开源",
+    "Developer tools"
+  ],
+  "summary": "Chris Tate 为编程智能体开发开源工具，涵盖浏览器操作、界面生成和机器码验证。",
+  "verified_works": [
+    {
+      "title": "zerolang 机器码工具链",
+      "description": "开发者可以把预期行为写成形式化规范，再检查智能体生成的机器码是否符合要求。",
+      "url": "https://github.com/vercel-labs/zerolang"
+    },
+    {
+      "title": "agent-browser 命令行浏览器",
+      "description": "工具把网页结构以无障碍树的形式交给智能体，供它选择并操作具体控件。",
+      "url": "https://github.com/vercel-labs/agent-browser"
+    },
+    {
+      "title": "json-render 界面渲染框架",
+      "description": "开发者先规定可用的界面组件，模型生成 JSON 描述，框架据此绘制界面。",
+      "url": "https://github.com/vercel-labs/json-render"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T04:31:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/152108221",
+    "https://x.com/ctatedev",
+    "https://x.com/ctatedev/status/2135111060508254699",
+    "https://ctate.dev/",
+    "https://github.com/ctate"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,36 @@
+{
+  "x_user_id": "960273380",
+  "handle": "dshukertjr",
+  "display_name": "Tyler Shukert",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Flutter",
+    "Supabase",
+    "Testing"
+  ],
+  "summary": "Tyler Shukert 参与 Supabase 的 Flutter 客户端开发，给客户端及相关组件补充自动化测试。",
+  "verified_works": [
+    {
+      "title": "Supabase Flutter 测试覆盖改进",
+      "description": "这次提交为 supabase_flutter 软件包补充了测试用例，可以直接查看改动和相关讨论。",
+      "url": "https://github.com/supabase/supabase-flutter/commit/fb58bcde523c9e2668a1330e60b86483b2ee5e90"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T22:43:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/960273380",
+    "https://x.com/dshukertjr",
+    "https://x.com/dshukertjr/status/2136472831768903880",
+    "https://github.com/dshukertjr",
+    "https://github.com/supabase/supabase-flutter"
+  ],
+  "service_board": null,
+  "language": "en"
+}

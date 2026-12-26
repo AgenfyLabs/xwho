@@ -1,0 +1,32 @@
+{
+  "x_user_id": "747221928612507648",
+  "handle": "techfren",
+  "display_name": "Tech Friend AJ",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Qwen",
+    "Fine-tuning",
+    "Tinker"
+  ],
+  "summary": "AJ 记录自己动手训练模型的过程，关注小模型如何适应视频脚本等具体写作任务。",
+  "verified_works": [
+    {
+      "title": "用 Tinker 微调视频脚本模型",
+      "description": "在原实验没有提供权重的情况下，AJ 参考公开的训练方法，用 Tinker 自己微调了 Qwen。",
+      "url": "https://x.com/techfren/status/2136643163301310689"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T10:00:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/747221928612507648",
+    "https://x.com/techfren",
+    "https://x.com/techfren/status/2136643163301310689"
+  ],
+  "service_board": null,
+  "language": "en"
+}

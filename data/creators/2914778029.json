@@ -1,0 +1,36 @@
+{
+  "x_user_id": "2914778029",
+  "handle": "rohit3a",
+  "display_name": "rohit",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "智能体",
+    "Developer tools",
+    "Project management"
+  ],
+  "summary": "Rohit 创办 KRNL Studio，开发人和编程智能体共同使用的 KRNL OS，把聊天、工单和项目资料放在一处。",
+  "verified_works": [
+    {
+      "title": "KRNL OS 团队协作空间",
+      "description": "团队可以在看板里分配任务，让编程智能体与成员使用相同的项目文档和任务信息。",
+      "url": "https://krnl.studio/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T04:07:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2914778029",
+    "https://x.com/rohit3a",
+    "https://x.com/rohit3a/status/2136916845177520534",
+    "https://krnl.studio/about/",
+    "https://x.com/rohit3a/status/2136852872147227100"
+  ],
+  "service_board": null,
+  "language": "en"
+}

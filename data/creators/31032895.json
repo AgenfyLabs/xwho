@@ -1,0 +1,43 @@
+{
+  "x_user_id": "31032895",
+  "handle": "andrewwhite01",
+  "display_name": "Andrew White",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "researcher",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "AI for science",
+    "RAG",
+    "Post-training"
+  ],
+  "summary": "Edison Scientific 联合创始人兼 CTO Andrew White 研究科学文献检索和模型后训练，曾带领团队开发文献问答工具 PaperQA。",
+  "verified_works": [
+    {
+      "title": "只用参考答案进行模型后训练",
+      "description": "White 参与的研究分析了如何让生成模型和评判模型共同训练，并用参考答案为推理任务提供反馈。",
+      "url": "https://arxiv.org/abs/2610.38851"
+    },
+    {
+      "title": "PaperQA 文献问答",
+      "description": "从论文和其他文档中检索与问题相关的片段，结合原文组织回答并给出引用。",
+      "url": "https://github.com/Future-House/paper-qa"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-12T02:41:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/31032895",
+    "https://x.com/andrewwhite01",
+    "https://x.com/andrewwhite01/status/2120587615745474703",
+    "https://edisonscientific.com/teams",
+    "https://edisonscientific.com/news/announcing-edison-scientific"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1728160536",
+  "handle": "_davideast",
+  "display_name": "David East",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "AI 编程",
+    "UI design",
+    "SDK"
+  ],
+  "summary": "David East 开发 Google 的设计工具，参与 Stitch SDK 的发布和维护，让开发者能从代码中生成和读取界面。",
+  "verified_works": [
+    {
+      "title": "Stitch SDK 界面生成工具包",
+      "description": "开发者可用文本描述生成应用界面，并在程序中取回 HTML 和屏幕截图。",
+      "url": "https://github.com/google-labs-code/stitch-sdk"
+    },
+    {
+      "title": "为 Stitch SDK 加入 Design.md 工作流",
+      "description": "East 为工具包添加了用 Design.md 创建设计系统的工作流。",
+      "url": "https://github.com/google-labs-code/stitch-sdk/commit/575a9fb6319bd9d1ce8175e4a89e5958e024bbfd"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-03-17T06:43:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1728160536",
+    "https://x.com/_davideast",
+    "https://x.com/_davideast/status/2033675516964663318",
+    "https://github.com/davideast"
+  ],
+  "service_board": null,
+  "language": "en"
+}

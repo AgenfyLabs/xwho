@@ -1,0 +1,38 @@
+{
+  "x_user_id": "970818500",
+  "handle": "kplikethebird",
+  "display_name": "Katie Parrott",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AI writing",
+    "教程",
+    "Model evaluation"
+  ],
+  "summary": "Every 撰稿人 Katie Parrott 把采访、构思和修订整理成写作插件，也通过自己反复使用的任务比较模型表现。",
+  "verified_works": [
+    {
+      "title": "Compound Writing 写作插件",
+      "description": "Parrott 拆解了自己从采访到改稿的工作流程，并介绍如何把每一步做成能重复调用的 AI 技能。",
+      "url": "https://every.to/working-overtime/compound-writing-how-i-turned-my-process-into-a-plugin"
+    },
+    {
+      "title": "用三维城市场景测试 Fable",
+      "description": "她公布了用于生成耶路撒冷历史场景的提示和三维结果，把同一任务用作观察模型变化的样例。",
+      "url": "https://x.com/kplikethebird/status/2119900775727902732"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T05:07:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/970818500",
+    "https://x.com/kplikethebird",
+    "https://x.com/kplikethebird/status/2135119949433598045",
+    "https://every.to/vibe-check/vibe-check-anthropic-s-new-opus-closes-in-on-fable"
+  ],
+  "service_board": null,
+  "language": "en"
+}

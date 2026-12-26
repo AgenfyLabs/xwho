@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1450388034050879489",
+  "handle": "tarush_agarwal_",
+  "display_name": "Tarush Agarwal",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Voice AI",
+    "Model evaluation",
+    "Cekura"
+  ],
+  "summary": "Cekura 联合创始人兼 CEO Tarush Agarwal 研究语音智能体的测试方法，发布了用来比较语音模型的 Cekura Bench。",
+  "verified_works": [
+    {
+      "title": "Cekura Bench 语音评测",
+      "description": "团队将自然度、运行表现和成本放在同一份评测中，让开发者能按应用需求比较语音模型。",
+      "url": "https://x.com/tarush_agarwal_/status/2118389517082349883"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-06T01:06:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1450388034050879489",
+    "https://x.com/tarush_agarwal_",
+    "https://x.com/tarush_agarwal_/status/2118389517082349883",
+    "https://www.cekura.ai/blogs/fundraise",
+    "https://www.ycombinator.com/companies/cekura-ai"
+  ],
+  "service_board": null,
+  "language": "en"
+}

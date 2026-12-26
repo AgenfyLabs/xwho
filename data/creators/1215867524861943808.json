@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1215867524861943808",
+  "handle": "TusharXo",
+  "display_name": "Tushar",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Game development",
+    "计算机视觉",
+    "Crayon"
+  ],
+  "summary": "独立游戏开发者 Tushar 参与开发 Crayon，公开展示手势控制玩法和可定制角色工具的制作进展。",
+  "verified_works": [
+    {
+      "title": "Crayon 摄像头拳击实验",
+      "description": "他用 Crayon 和 Fable 制作了一款拳击原型，摄像头追踪双手，把现实里的挥拳动作映射到游戏中。",
+      "url": "https://x.com/TusharXo/status/2120409025707995230"
+    },
+    {
+      "title": "可编辑的游戏角色与骨骼动画",
+      "description": "开发中的角色工具把外观编辑、骨骼和动作预览放在一起。",
+      "url": "https://x.com/TusharXo/status/2136463814333981103"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T22:07:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1215867524861943808",
+    "https://x.com/TusharXo",
+    "https://x.com/TusharXo/status/2136463814333981103",
+    "https://usecrayon.ai/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
