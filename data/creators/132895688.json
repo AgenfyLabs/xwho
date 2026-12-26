@@ -1,0 +1,33 @@
+{
+  "x_user_id": "132895688",
+  "handle": "avkashk",
+  "display_name": "Avkash K",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Fencio",
+    "智能体"
+  ],
+  "summary": "共同创办 Fencio，研究智能体在实际执行任务时如何遵守团队事先设定的权限和规则。",
+  "verified_works": [
+    {
+      "title": "在智能体执行操作前用 Fencio 核对规则",
+      "description": "工具在操作发生前检查团队设定的规则，记录被阻止的动作和对应的规则，供团队事后复查。",
+      "url": "https://fencio.dev/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T06:49:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/132895688",
+    "https://x.com/avkashk",
+    "https://x.com/avkashk/status/2136595199082352744"
+  ],
+  "service_board": null,
+  "language": "en"
+}

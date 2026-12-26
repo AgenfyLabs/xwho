@@ -1,0 +1,36 @@
+{
+  "x_user_id": "15411204",
+  "handle": "lisarussellfilm",
+  "display_name": "Lisa Russell",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "REPPED",
+    "ArtsEnvoy"
+  ],
+  "summary": "从电影制作转向独立开发，创办艺术家助手 REPPED，记录怎样把创作者提交的经历和公开资料对应起来。",
+  "verified_works": [
+    {
+      "title": "在 REPPED 中区分同名艺术家的经历",
+      "description": "她在开发记录中介绍如何用作品、节展和媒体报道补充艺术家档案，并指出资料更新时需要防止混入同名者的经历。",
+      "url": "https://x.com/lisarussellfilm/status/2085005751680970840"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-05T22:11:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15411204",
+    "https://x.com/lisarussellfilm",
+    "https://x.com/lisarussellfilm/status/2085005751680970840",
+    "https://x.com/lisarussellfilm/status/2083157495296463190",
+    "https://x.com/lisarussellfilm/status/2083484031853732045"
+  ],
+  "service_board": null,
+  "language": "en"
+}

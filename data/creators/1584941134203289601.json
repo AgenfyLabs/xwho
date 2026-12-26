@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1584941134203289601",
+  "handle": "itsPaulAi",
+  "display_name": "Paul Couvert",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Couvert Systems",
+    "MiniCPM"
+  ],
+  "summary": "创办 Couvert Systems，分享怎样把 AI 工具开发和日常运行分开，探索个人电脑能承担哪些工作。",
+  "verified_works": [
+    {
+      "title": "让本地模型接手重复任务的分工方案",
+      "description": "他以 MiniCPM 为例，提出先用较大的模型编写脚本和工具，再把重复的文件操作交给笔记本电脑上的模型。",
+      "url": "https://x.com/itsPaulAi/status/2128829377630609759"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-04T20:30:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1584941134203289601",
+    "https://x.com/itsPaulAi",
+    "https://x.com/itsPaulAi/status/2128829377630609759",
+    "https://couvertsystems.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

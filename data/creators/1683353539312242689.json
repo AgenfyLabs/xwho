@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1683353539312242689",
+  "handle": "engineerrprompt",
+  "display_name": "Prompt",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "LocalGPT",
+    "RAG",
+    "Ollama",
+    "开源"
+  ],
+  "summary": "开发开源项目 LocalGPT，演示如何在自己的设备上检索文档，再用本地模型回答问题。",
+  "verified_works": [
+    {
+      "title": "用 LocalGPT 在本地检索文档和问答",
+      "description": "项目说明了如何给文件建立索引、检索相关段落并生成回答，也介绍了如何通过 Ollama 切换本地模型。",
+      "url": "https://github.com/PromtEngineer/localGPT"
+    },
+    {
+      "title": "LocalGPT 第二版的预览演示",
+      "description": "他在预览发布帖中介绍私有文档问答的设计，附上功能演示和后续开发计划。",
+      "url": "https://x.com/engineerrprompt/status/1945581878620340367"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T00:59:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1683353539312242689",
+    "https://x.com/engineerrprompt",
+    "https://x.com/engineerrprompt/status/2133970370755788881"
+  ],
+  "service_board": null,
+  "language": "en"
+}
