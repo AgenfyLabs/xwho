@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1730196507758886912",
+  "handle": "FrankYouChill",
+  "display_name": "Franky.",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "阶跃星辰",
+    "StepFun",
+    "Step 5",
+    "模型接入"
+  ],
+  "summary": "参与阶跃星辰的模型平台工作，介绍国内平台的模型接入情况和国际版的用量调整。",
+  "verified_works": [
+    {
+      "title": "StepFun 平台如何同时提供 Step 5 与 DeepSeek",
+      "description": "说明 DeepSeek V4.1 Flash 与 Step 5 在中国站的可用范围，涵盖按量计费和 Step Plan。",
+      "url": "https://x.com/FrankYouChill/status/2135699439306109187"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 3509,
+    "as_of": "2026-12-26T10:25:07+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T00:00:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1730196507758886912",
+    "https://x.com/FrankYouChill",
+    "https://x.com/FrankYouChill/status/2136492252113547705"
+  ],
+  "service_board": null,
+  "language": "en"
+}

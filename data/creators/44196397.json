@@ -1,0 +1,39 @@
+{
+  "x_user_id": "44196397",
+  "handle": "elonmusk",
+  "display_name": "Elon Musk",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "SpaceX",
+    "火箭回收",
+    "Grok",
+    "AI Agent"
+  ],
+  "summary": "SpaceX 创始人埃隆·马斯克，分享火箭回收和重复使用的工程进展，也讨论怎样把复杂任务交给 Grok。",
+  "verified_works": [
+    {
+      "title": "回收飞船和助推器之后，为什么还要复飞？",
+      "description": "结合 SpaceX 团队的回收工作，说明他为什么把飞船与助推器的重复使用看作跨行星运输的前提。",
+      "url": "https://x.com/elonmusk/status/2135465970013499459"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 239310124,
+    "as_of": "2026-12-26T10:25:47+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T08:22:44+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/44196397",
+    "https://x.com/elonmusk",
+    "https://x.com/elonmusk/status/2136618679265804741",
+    "https://www.spacex.com/media/falcon-users-guide-2025-03-14.pdf#page=12"
+  ],
+  "service_board": null,
+  "language": "en"
+}

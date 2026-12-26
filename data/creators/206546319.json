@@ -1,0 +1,44 @@
+{
+  "x_user_id": "206546319",
+  "handle": "joshwoodward",
+  "display_name": "Josh Woodward",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "bigtech-exec"
+  ],
+  "sub_tags": [
+    "Google Labs",
+    "Gemini App",
+    "Google AI Studio",
+    "Gemini Live"
+  ],
+  "summary": "Google 副总裁，负责 Google Labs、Gemini App 和 AI Studio。介绍 Gemini 如何整理每日信息、持续处理任务，也分享移动端的具体体验改进。",
+  "verified_works": [
+    {
+      "title": "Gemini App 如何从每日简报延伸到持续执行任务",
+      "description": "在 Google 官方博客介绍 Daily Brief 如何整理个性化早报，以及 Gemini Spark 如何按用户指示处理任务。",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/"
+    },
+    {
+      "title": "怎样调整 Gemini 的朗读和对话语速",
+      "description": "说明 Android 和 iOS 版的语音设置对 Gemini Live 对话和朗读分别有什么影响。",
+      "url": "https://x.com/joshwoodward/status/2133975780048937262"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 84339,
+    "as_of": "2026-12-26T10:25:47+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T23:38:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/206546319",
+    "https://x.com/joshwoodward",
+    "https://x.com/joshwoodward/status/2135761903712600315",
+    "https://blog.google/authors/josh-woodward/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
