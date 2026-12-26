@@ -190,6 +190,13 @@ const associations = [
   ["22621006", ["Retrospecty"]],
   ["1821706269012398080", ["GigScout"]],
   ["5408192", ["Bold Video"]],
+  ["1277184830590070785", ["MarsClip"]],
+  ["172021389", ["GainFrame"]],
+  ["1938575194144038912", ["OrbitAgents"]],
+  ["110022253", ["Local Bakery"]],
+  ["2018226141304070145", ["Perked"]],
+  ["1680742316213141509", ["VideoTranslatorAI"]],
+  ["14754929", ["ResumeGeni"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -405,6 +412,13 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("失败案例")).toEqual(["Retrospecty"]);
   expect(names("职位重排")).toEqual(["GigScout"]);
   expect(names("BoldVideo")).toEqual(["Bold Video"]);
+  expect(names("竖屏排期")).toEqual(["MarsClip"]);
+  expect(names("训练照片")).toEqual(["GainFrame"]);
+  expect(names("Orbit Agents")).toEqual(["OrbitAgents"]);
+  expect(names("LocalBakery")).toEqual(["Local Bakery"]);
+  expect(names("休眠控制")).toEqual(["Perked"]);
+  expect(names("摘要格式")).toEqual(["VideoTranslatorAI"]);
+  expect(names("Resume Geni")).toEqual(["ResumeGeni"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

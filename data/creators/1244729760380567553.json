@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1244729760380567553",
+  "handle": "omeedtehrani",
+  "display_name": "Omeed Tehrani",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Constellation Space",
+    "Telemetry",
+    "Satellites"
+  ],
+  "summary": "联合创办 Constellation Space，参与面向卫星运营团队的平台建设，把遥测信息用于跟踪星座运行变化。",
+  "verified_works": [
+    {
+      "title": "Constellation Platform 的卫星运行预测",
+      "description": "团队的平台把卫星遥测数据整理成预测，为运营人员在既定规则内安排星座运行任务提供参考。",
+      "url": "https://constellation.space/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-06-25T11:52:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1244729760380567553",
+    "https://x.com/omeedtehrani",
+    "https://x.com/omeedtehrani/status/2069992152537747519"
+  ],
+  "service_board": null,
+  "language": "en"
+}

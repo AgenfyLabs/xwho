@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1367134000729448452",
+  "handle": "MillyTamati",
+  "display_name": "Milly Tamati",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Generalist World",
+    "Writing",
+    "Career development"
+  ],
+  "summary": "创办 Generalist World，写作主题从跨领域职业经历延伸到工作与个人价值的关系。",
+  "verified_works": [
+    {
+      "title": "怎样理解一条跨领域的职业路径",
+      "description": "她用自己在旅行、创业和短片制作之间转换的经历，解释通才如何把不同领域的技能放在一起使用。",
+      "url": "https://generalist.world/what-is-a-generalist/"
+    },
+    {
+      "title": "离开熟悉的工作后，怎样看待自己的价值",
+      "description": "她回顾离开一家参与建设的创业公司后的经历，讨论当手头产出减少时，如何重新理解自己的身份。",
+      "url": "https://www.newsletter.generalist.world/p/post-productivity"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-22T02:54:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1367134000729448452",
+    "https://x.com/MillyTamati",
+    "https://x.com/MillyTamati/status/2112980813197217971",
+    "https://generalist.world/about-us/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

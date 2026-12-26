@@ -1,0 +1,32 @@
+{
+  "x_user_id": "3426156497",
+  "handle": "thepythondude",
+  "display_name": "Raymond",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "智能体",
+    "Workflow design",
+    "Analytics"
+  ],
+  "summary": "开发多智能体协作原型，用视频演示如何拆分资料整理、分析和筛选任务。",
+  "verified_works": [
+    {
+      "title": "四个智能体如何分工整理业务线索",
+      "description": "他用演示和后续说明介绍四个角色的配置，以及怎样在同一个界面查看新增条目、分析结果和后续建议。",
+      "url": "https://x.com/thepythondude/status/2076587358976200918"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-07-13T16:39:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3426156497",
+    "https://x.com/thepythondude",
+    "https://x.com/thepythondude/status/2076587358976200918"
+  ],
+  "service_board": null,
+  "language": "en"
+}

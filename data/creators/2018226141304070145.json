@@ -1,0 +1,43 @@
+{
+  "x_user_id": "2018226141304070145",
+  "handle": "bugsntea",
+  "display_name": "Agata Raap",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Perked",
+    "macOS",
+    "Mobile apps"
+  ],
+  "summary": "制作小型桌面和移动应用，关注编程任务运行时的电脑休眠、专注计时和用图形解谜。",
+  "verified_works": [
+    {
+      "title": "Perked 根据编程智能体的工作状态调整 Mac 休眠",
+      "description": "工具检测到 Claude Code 或 Cursor 等任务正在运行时会让电脑保持唤醒。任务结束后恢复正常休眠，也可以设置电池电量门槛。",
+      "url": "https://tryperked.app/"
+    },
+    {
+      "title": "nagi.timer 的专注时段预设",
+      "description": "移动端计时器把常用的工作和休息节奏做成预设，用户能按自己的节奏重复使用。",
+      "url": "https://nagitimer.app/"
+    },
+    {
+      "title": "form9 用图形替代数字的数独",
+      "description": "她用不同形状区分数独格里的符号，让玩家按图形辨认行、列和宫中的重复项，离线也能解题。",
+      "url": "https://form9sudoku.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-07T13:22:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2018226141304070145",
+    "https://x.com/bugsntea",
+    "https://x.com/bugsntea/status/2107702962504229295",
+    "https://bugsntea.dev/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

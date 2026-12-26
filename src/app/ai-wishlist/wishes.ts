@@ -14,6 +14,13 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "分镜修改、配音调整、竖屏排期": "Scene edits, voice controls, vertical video scheduling",
+  "训练照片、并排对照、变化描述": "Progress photos, side-by-side views, change descriptions",
+  "工作区、共享记忆、日历联动": "Workspaces, shared memory, calendar sync",
+  "桌面创作、本机显卡、云端模型": "Desktop creation, local GPUs, cloud models",
+  "任务监测、休眠控制、电量门槛": "Task monitoring, sleep settings, battery thresholds",
+  "实时口译、会议转录、摘要格式": "Live interpretation, meeting transcripts, summary formats",
+  "招聘系统、简历解析、写作辅助": "Hiring systems, résumé parsing, writing assistance",
   "英文改稿、增删对照、可读性": "English revisions, highlighted edits, readability",
   "编程用量、国家分组、命令行统计": "Coding usage, country groups, CLI reports",
   "智能体状态、端口占用、资源释放": "Agent status, port usage, resource cleanup",

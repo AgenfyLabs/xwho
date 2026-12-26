@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1941967735170240512",
+  "handle": "pasha_barbashin",
+  "display_name": "Pasha Barbashin",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Sōka",
+    "Data visualization",
+    "Productivity"
+  ],
+  "summary": "与搭档开发资料整理工具 Sōka，也制作可以用提示词生成个人年度回顾的图表模板。",
+  "verified_works": [
+    {
+      "title": "用 Wrapped 模板制作个人年度回顾",
+      "description": "视频从挑选画面风格开始，演示如何复制对应的提示词，交给 AI 把一年的记录整理成统计页面。",
+      "url": "https://x.com/pasha_barbashin/status/2136357065182548237"
+    },
+    {
+      "title": "Sōka 如何统一多份记录的单位和日期",
+      "description": "他和搭档把不同文件中的化验项目按日期排在一张表中，统一单位，并用图表展示多次记录之间的变化。",
+      "url": "https://soka.health/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T15:03:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1941967735170240512",
+    "https://x.com/pasha_barbashin",
+    "https://x.com/pasha_barbashin/status/2136357065182548237",
+    "https://barbash.in/wrapped/2026",
+    "https://barbash.in/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
