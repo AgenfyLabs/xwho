@@ -1,0 +1,34 @@
+{
+  "x_user_id": "3448284313",
+  "handle": "omarsar0",
+  "display_name": "elvis",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "ex-bigtech"
+  ],
+  "sub_tags": [
+    "DAIR.AI",
+    "LLM 评测",
+    "软件工程"
+  ],
+  "summary": "在 DAIR.AI 工作，曾在 Meta AI 任职，分享如何在 AI 应用开发和上线后持续评测模型。",
+  "verified_works": [
+    {
+      "title": "把评测接入 AI 应用的开发流程",
+      "description": "说明研发实验、持续集成和生产监控分别能发现哪些问题，建议让评测贯穿整个开发过程。",
+      "url": "https://x.com/omarsar0/status/2135439115772653692"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T01:39:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3448284313",
+    "https://x.com/omarsar0",
+    "https://x.com/omarsar0/status/2136154784352596017"
+  ],
+  "service_board": null,
+  "language": "en"
+}

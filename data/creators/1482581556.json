@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1482581556",
+  "handle": "demishassabis",
+  "display_name": "Demis Hassabis",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "founder"
+  ],
+  "sub_tags": [
+    "Google DeepMind",
+    "AlphaZero",
+    "应用研究",
+    "游戏"
+  ],
+  "summary": "Google DeepMind 联合创始人，参与研究如何让同一套强化学习算法通过自我对弈学会不同棋类。",
+  "verified_works": [
+    {
+      "title": "AlphaZero 如何通过自我对弈学习棋类",
+      "description": "与合作者研究如何把自我对弈和搜索用于围棋、国际象棋和将棋，比较同一种算法在不同规则下的表现。",
+      "url": "https://arxiv.org/abs/1712.01815"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T07:29:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1482581556",
+    "https://x.com/demishassabis",
+    "https://x.com/demishassabis/status/2135155852067615217"
+  ],
+  "service_board": null,
+  "language": "en"
+}

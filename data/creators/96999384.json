@@ -1,0 +1,36 @@
+{
+  "x_user_id": "96999384",
+  "handle": "lilianweng",
+  "display_name": "Lilian Weng",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "OpenAI",
+    "Lil’Log",
+    "智能体",
+    "应用研究"
+  ],
+  "summary": "在 OpenAI 工作，撰写技术博客 Lil’Log，梳理语言模型智能体如何制定计划、记忆信息和使用工具。",
+  "verified_works": [
+    {
+      "title": "语言模型驱动的自主智能体",
+      "description": "按规划、记忆和工具使用拆解智能体的组成，说明这些组件如何共同完成任务。",
+      "url": "https://lilianweng.github.io/posts/2023-06-23-agent/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-07-28T03:00:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/96999384",
+    "https://x.com/lilianweng",
+    "https://x.com/lilianweng/status/2081816923088814421",
+    "https://x.com/lilianweng/status/2074372369213428144"
+  ],
+  "service_board": null,
+  "language": "en"
+}

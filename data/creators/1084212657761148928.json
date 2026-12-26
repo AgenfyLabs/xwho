@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1084212657761148928",
+  "handle": "geoffreyhinton",
+  "display_name": "Geoffrey Hinton",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Dropout",
+    "应用研究",
+    "大模型"
+  ],
+  "summary": "研究神经网络如何学习特征，参与提出 Dropout 方法，也为没有技术背景的读者讲解 AI。",
+  "verified_works": [
+    {
+      "title": "减少神经网络过拟合的 Dropout 实验",
+      "description": "与合作者测试在训练时随机停用部分神经元，观察能否降低特征之间的相互依赖，改善模型在新数据上的表现。",
+      "url": "https://arxiv.org/abs/1207.0580"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-16T22:05:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1084212657761148928",
+    "https://x.com/geoffreyhinton",
+    "https://x.com/geoffreyhinton/status/2111096101520412774"
+  ],
+  "service_board": null,
+  "language": "en"
+}

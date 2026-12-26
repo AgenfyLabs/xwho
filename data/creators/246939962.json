@@ -1,0 +1,38 @@
+{
+  "x_user_id": "246939962",
+  "handle": "Thom_Wolf",
+  "display_name": "Thomas Wolf",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author",
+    "researcher"
+  ],
+  "sub_tags": [
+    "Hugging Face",
+    "Transformers",
+    "开源",
+    "开发工具"
+  ],
+  "summary": "Hugging Face 联合创始人，参与开发 Transformers 库，帮助开发者用统一的接口试用和微调预训练模型。",
+  "verified_works": [
+    {
+      "title": "Transformers 库如何组织预训练模型",
+      "description": "与合作者介绍分词器、模型和任务接口的设计，展示如何复用预训练权重处理不同的自然语言任务。",
+      "url": "https://arxiv.org/abs/1910.03771"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T22:59:46+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/246939962",
+    "https://x.com/Thom_Wolf",
+    "https://x.com/Thom_Wolf/status/2134302679245504853",
+    "https://huggingface.co/docs/transformers/index"
+  ],
+  "service_board": null,
+  "language": "en"
+}

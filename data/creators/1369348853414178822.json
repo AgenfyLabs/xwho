@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1369348853414178822",
+  "handle": "AlexFinn",
+  "display_name": "Alex Finn",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Henry Intelligent Machines",
+    "多 Agent",
+    "应用 AI"
+  ],
+  "summary": "Henry Intelligent Machines 创始人兼 CEO，记录他在家中用本地硬件运行多个 AI 智能体的实验。",
+  "verified_works": [
+    {
+      "title": "在家中离线运行多个智能体",
+      "description": "展示家中搭建的计算设备，并介绍如何在本地用 Meta Glimmer 1.5 运行多个智能体。",
+      "url": "https://x.com/AlexFinn/status/2135304381356773530"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T03:11:44+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1369348853414178822",
+    "https://x.com/AlexFinn",
+    "https://x.com/AlexFinn/status/2136540412932477156"
+  ],
+  "service_board": null,
+  "language": "en"
+}

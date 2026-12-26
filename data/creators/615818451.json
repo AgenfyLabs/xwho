@@ -1,0 +1,37 @@
+{
+  "x_user_id": "615818451",
+  "handle": "alexandr_wang",
+  "display_name": "Alexandr Wang",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "ai-exec",
+    "bigtech-exec"
+  ],
+  "sub_tags": [
+    "Meta",
+    "Muse",
+    "视频",
+    "应用 AI"
+  ],
+  "summary": "Meta 首席 AI 官，分享 Muse 团队的产品进展，并用自己的素材演示视频模型如何剪辑短片。",
+  "verified_works": [
+    {
+      "title": "用 Muse Video 2 剪辑节日短片",
+      "description": "展示他请 Muse Video 2 将自己的节日素材剪成一段短片的结果。",
+      "url": "https://x.com/alexandr_wang/status/2136038619253227884"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T17:57:47+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/615818451",
+    "https://x.com/alexandr_wang",
+    "https://x.com/alexandr_wang/status/2136038619253227884",
+    "https://x.com/alexandr_wang/status/2135950184710574230"
+  ],
+  "service_board": null,
+  "language": "en"
+}

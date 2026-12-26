@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1720046887",
+  "handle": "ilyasut",
+  "display_name": "Ilya Sutskever",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "SSI",
+    "Seq2Seq",
+    "应用研究"
+  ],
+  "summary": "在 Safe Superintelligence 从事 AI 研究，参与提出用神经网络将一种序列转换成另一种序列的方法。",
+  "verified_works": [
+    {
+      "title": "用神经网络学习序列到序列的映射",
+      "description": "与 Oriol Vinyals、Quoc V. Le 一起研究如何将输入句子编码为定长向量，再从中解码出译文。",
+      "url": "https://arxiv.org/abs/1409.3215"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-02T04:13:12+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1720046887",
+    "https://x.com/ilyasut",
+    "https://x.com/ilyasut/status/2094881278621253755"
+  ],
+  "service_board": null,
+  "language": "en"
+}

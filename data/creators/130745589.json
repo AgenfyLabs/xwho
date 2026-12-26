@@ -1,0 +1,42 @@
+{
+  "x_user_id": "130745589",
+  "handle": "drfeifei",
+  "display_name": "Fei-Fei Li",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "researcher",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "ImageNet",
+    "World Labs",
+    "AMD",
+    "计算机视觉"
+  ],
+  "summary": "李飞飞参与建设 ImageNet，联合创办 World Labs，现任 AMD 执行副总裁兼首席科学家。",
+  "verified_works": [
+    {
+      "title": "ImageNet 大规模视觉识别挑战",
+      "description": "与合作者回顾图像分类和物体检测任务的设计，以及大规模视觉识别评测的发展。",
+      "url": "https://arxiv.org/abs/1409.0575"
+    },
+    {
+      "title": "从视觉智能研究到加入 AMD",
+      "description": "回顾自己研究视觉智能和创办 World Labs 的经历，解释团队加入 AMD 后想继续探索的方向。",
+      "url": "https://x.com/drfeifei/status/2104664403681632453"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T01:30:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/130745589",
+    "https://x.com/drfeifei",
+    "https://x.com/drfeifei/status/2136515015813566504"
+  ],
+  "service_board": null,
+  "language": "en"
+}

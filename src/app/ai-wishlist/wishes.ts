@@ -9,10 +9,14 @@ export type Product = {
   category: Exclude<Category, "全部">;
   topics: string;
   aliases: string;
+  formerName?: string;
 };
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "长文分析、文件问答、交互式内容": "Long documents, questions about files, Artifacts",
+  "多语言生成、检索、来源引用": "Multilingual generation, retrieval, citations",
+  "加载模型、分词器、模型微调": "Model loading, tokenizers, fine-tuning",
   "聊天应用接入、本地运行、技能": "Chat integrations, local setup, skills",
   "工作流编排、知识库、插件市场": "Workflows, knowledge bases, plugins",
   "智能体协作、记忆管理、桌面端": "Agent collaboration, memory, desktop app",
@@ -55,10 +59,14 @@ function normalize(value: string) {
 }
 
 export function filterWishes(entries: WishEntry[], query: string, category: Category) {
-  const terms = query.trim().split(/\s+/).map(normalize).filter(Boolean);
+  // Keep a complete former name together so “Le Chat” does not match “mobile” and “chat”.
+  const compact = normalize(query);
+  const terms = entries.some(entry => entry.formerName && normalize(entry.formerName) === compact)
+    ? [compact]
+    : query.trim().split(/\s+/).map(normalize).filter(Boolean);
   return entries.filter(entry => {
     if (category !== "全部" && category !== entry.category) return false;
-    const fields = [entry.name, entry.aliases, entry.topics, englishTopics[entry.topics] ?? "", entry.displayName, entry.handle].map(normalize);
+    const fields = [entry.name, entry.aliases, entry.formerName ?? "", entry.topics, englishTopics[entry.topics] ?? "", entry.displayName, entry.handle].map(normalize);
     return terms.every(term => fields.some(field => field.includes(term)));
   });
 }

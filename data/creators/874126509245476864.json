@@ -1,0 +1,40 @@
+{
+  "x_user_id": "874126509245476864",
+  "handle": "DarioAmodei",
+  "display_name": "Dario Amodei",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec",
+    "researcher"
+  ],
+  "sub_tags": [
+    "Anthropic",
+    "Claude",
+    "应用研究",
+    "AI 政策"
+  ],
+  "summary": "联合创办 Anthropic 并担任 CEO，负责公司研究方向，撰文讨论先进 AI 可能为社会带来的变化。",
+  "verified_works": [
+    {
+      "title": "先进 AI 可能带来的社会变化",
+      "description": "文章从健康、经济和治理等角度讨论作者设想的 AI 应用，以及社会接受这些变化可能面临的限制。",
+      "url": "https://darioamodei.com/essay/machines-of-loving-grace"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T04:13:29+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/874126509245476864",
+    "https://x.com/DarioAmodei",
+    "https://x.com/DarioAmodei/status/2133656852638634030",
+    "https://www.anthropic.com/company/leadership",
+    "https://www.anthropic.com/news/introducing-claude",
+    "https://www.anthropic.com/news/claude-3-5-sonnet"
+  ],
+  "service_board": null,
+  "language": "en"
+}

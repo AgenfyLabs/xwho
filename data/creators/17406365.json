@@ -1,0 +1,37 @@
+{
+  "x_user_id": "17406365",
+  "handle": "vikhyatk",
+  "display_name": "vik",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Moondream",
+    "Prime Intellect",
+    "计算机视觉",
+    "开源"
+  ],
+  "summary": "在 Prime Intellect 研究 AI 安全与对齐，曾开发轻量视觉语言模型 Moondream，关注计算资源有限时的图像理解。",
+  "verified_works": [
+    {
+      "title": "用 Moondream 2 描述图像和检测物体",
+      "description": "模型卡提供加载模型的代码，以及生成不同长度的图像描述、查找指定物体的示例。",
+      "url": "https://huggingface.co/vikhyatk/moondream2"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T12:04:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/17406365",
+    "https://x.com/vikhyatk",
+    "https://x.com/vikhyatk/status/2136674398849691759",
+    "https://vikhyat.net/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

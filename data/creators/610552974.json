@@ -1,0 +1,38 @@
+{
+  "x_user_id": "610552974",
+  "handle": "aidangomez",
+  "display_name": "Aidan Gomez",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec",
+    "researcher"
+  ],
+  "sub_tags": [
+    "Cohere",
+    "Transformer",
+    "大模型"
+  ],
+  "summary": "联合创办 Cohere 并担任 CEO，是提出 Transformer 架构的论文作者之一。",
+  "verified_works": [
+    {
+      "title": "用注意力机制处理序列",
+      "description": "与合作者提出依靠注意力机制处理序列的 Transformer 架构，并在机器翻译任务上检验其效果。",
+      "url": "https://arxiv.org/abs/1706.03762"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T22:48:56+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/610552974",
+    "https://x.com/aidangomez",
+    "https://x.com/aidangomez/status/2135749501365174658",
+    "https://cohere.com/about",
+    "https://cohere.com/blog/command-a"
+  ],
+  "service_board": null,
+  "language": "en"
+}
