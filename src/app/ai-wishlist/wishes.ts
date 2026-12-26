@@ -14,6 +14,19 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "会议上下文、对话提示、决策记录": "Meeting context, response suggestions, decision notes",
+  "产品录屏、解说配音、交互导览": "Product recordings, narration, interactive tours",
+  "多智能体调度、工具连接、权限控制": "Agent orchestration, tool connections, permission controls",
+  "Mac 电池、智能体耗电、菜单栏监测": "Mac battery, agent power estimates, menu bar monitoring",
+  "招生咨询、课程问答、语音交互": "Admissions inquiries, course questions, voice interaction",
+  "界面组件、交互动效、实现提示词": "UI components, motion, implementation prompts",
+  "客户提问、客服应答、问题处理": "Customer questions, support replies, issue resolution",
+  "动画图层、时间线、动作补全": "Animation layers, timelines, motion completion",
+  "视频翻译、自动字幕、语音配音": "Video translation, automatic captions, dubbing",
+  "设备端听写、语音输入、Mac 转写": "On-device dictation, voice input, Mac transcription",
+  "多任务编码、桌面工作区、手机审批": "Concurrent coding tasks, shared window, mobile approvals",
+  "经文查阅、逐节研读、原文词义": "Scripture search, verse studies, original language tools",
+  "Jira 需求、测试用例、MCP 接入": "Jira requirements, test cases, MCP access",
   "财务问答、数据表、收支记录": "Finance questions, data tables, income and expenses",
   "每周菜单、食材清单、家庭口味": "Weekly menus, grocery lists, household tastes",
   "开发文档、页面编辑、版本同步": "Developer docs, page editing, release updates",

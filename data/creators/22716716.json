@@ -1,0 +1,42 @@
+{
+  "x_user_id": "22716716",
+  "handle": "kateelspeth",
+  "display_name": "Kate Steinmeyer",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Product design",
+    "AI",
+    "视频"
+  ],
+  "summary": "MaybeUndo 创办人，负责产品设计和 AI 工程，分享如何用一次录屏制作演示视频和可交互的产品导览。",
+  "verified_works": [
+    {
+      "title": "从一次录屏制作两种产品演示",
+      "description": "用 MaybeUndo 的配音编辑器演示如何剪出短片，以及哪些步骤值得留给观看者亲手操作。",
+      "url": "https://maybeundo.com/blog/one-recording-video-and-clickable-tour"
+    },
+    {
+      "title": "用 AI 辅助精简产品演示文稿",
+      "description": "先写清演示对象和需要做的决定，再取舍每一页要保留的证据。",
+      "url": "https://maybeundo.com/blog/ai-sales-deck-editing-workflow"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T09:17:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/22716716",
+    "https://x.com/kateelspeth",
+    "https://x.com/kateelspeth/status/2136632339530989738",
+    "https://x.com/kateelspeth/status/2134492480532083196",
+    "https://maybeundo.com/blog/authors/kate-steinmeyer",
+    "https://maybeundo.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

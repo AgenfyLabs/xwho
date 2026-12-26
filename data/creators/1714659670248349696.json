@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1714659670248349696",
+  "handle": "tudorxjh",
+  "display_name": "Tudor Pop",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "macOS",
+    "智能体",
+    "Developer tools"
+  ],
+  "summary": "独立开发 Mac 菜单栏工具 Overload，帮助用户比较常规应用和编程智能体的耗电估算。",
+  "verified_works": [
+    {
+      "title": "Overload 应用与智能体电量监测",
+      "description": "按应用显示每小时耗电比例的估算值，帮助判断哪些进程在使用电池。",
+      "url": "https://overloadmac.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T23:22:36+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1714659670248349696",
+    "https://x.com/tudorxjh",
+    "https://x.com/tudorxjh/status/2136845139658367429",
+    "https://x.com/tudorxjh/status/2125664835102732727",
+    "https://overloadmac.com/privacy/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

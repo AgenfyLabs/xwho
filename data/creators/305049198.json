@@ -1,0 +1,46 @@
+{
+  "x_user_id": "305049198",
+  "handle": "pakosteve",
+  "display_name": "Balázs Szakál",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Jira",
+    "Software testing",
+    "MCP"
+  ],
+  "summary": "BT Studio 联合创办人，负责 BesTest 的质量保障工作，撰写把需求、用例和测试报告放进 Jira 的实践教程。",
+  "verified_works": [
+    {
+      "title": "在 Jira 中设置 BesTest",
+      "description": "从配置项目开始，逐步演示怎样把需求关联到测试用例并设定审核流程。",
+      "url": "https://getbestest.com/tutorials/getting-started-with-bestest/"
+    },
+    {
+      "title": "BesTest 的需求与测试管理设计",
+      "description": "解释团队为什么选择在 Jira Cloud 内管理测试执行，减少在多个表格间切换。",
+      "url": "https://community.atlassian.com/forums/App-Central-discussions/Introducing-BesTest-A-new-Requirement-amp-Test-Management-app/td-p/3190994"
+    },
+    {
+      "title": "Cathold 家庭事务工具",
+      "description": "BT Studio 的另一款应用，把家庭日历、任务、购物清单和用餐计划放在一起。",
+      "url": "https://cathold.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T23:51:44+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/305049198",
+    "https://x.com/pakosteve",
+    "https://x.com/pakosteve/status/2136490082508878147",
+    "https://getbestest.com/",
+    "https://btstudio.io/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

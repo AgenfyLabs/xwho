@@ -1,0 +1,41 @@
+{
+  "x_user_id": "2082391845338783744",
+  "handle": "borrhensaidi",
+  "display_name": "Borhen Saidi",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "智能体",
+    "Developer tools",
+    "Desktop apps"
+  ],
+  "summary": "SwarmPane 创办人兼开发者，把多个编程智能体放在同一桌面工作区，并记录如何在手机上处理确认请求。",
+  "verified_works": [
+    {
+      "title": "SwarmPane 多智能体工作区",
+      "description": "让开发者并排查看多个编程任务，在一个窗口里跟进不同智能体的进度。",
+      "url": "https://swarmpane.com/about"
+    },
+    {
+      "title": "从 iPhone 审阅编程智能体请求",
+      "description": "对比电脑上运行的智能体怎样把需要人工确认的步骤交到手机上。",
+      "url": "https://swarmpane.com/blog/approve-ai-coding-agents-from-iphone/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T21:11:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2082391845338783744",
+    "https://x.com/borrhensaidi",
+    "https://x.com/borrhensaidi/status/2136787128688197871",
+    "https://swarmpane.com/borhen-saidi"
+  ],
+  "service_board": null,
+  "language": "en"
+}

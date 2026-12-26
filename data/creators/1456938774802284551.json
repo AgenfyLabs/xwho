@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1456938774802284551",
+  "handle": "OjasSharma276",
+  "display_name": "Ojas Sharma",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Developer tools",
+    "AI",
+    "视频"
+  ],
+  "summary": "独立制作编程面试练习网站 InterviewPrep，也运营提供视频字幕、配音和翻译工具的 Clip Utils。",
+  "verified_works": [
+    {
+      "title": "InterviewPrep 编程面试练习",
+      "description": "从自己的面试准备经历出发，整理常见问题与可运行的代码示例。",
+      "url": "https://interviewprepnotes.com/about"
+    },
+    {
+      "title": "Clip Utils 音视频处理工具",
+      "description": "让用户为视频制作字幕、翻译对白并生成不同语言的配音。",
+      "url": "https://www.cliputils.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T01:09:58+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1456938774802284551",
+    "https://x.com/OjasSharma276",
+    "https://x.com/OjasSharma276/status/2136872160438427762",
+    "https://www.cliputils.com/privacy"
+  ],
+  "service_board": null,
+  "language": "en"
+}

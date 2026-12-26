@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1363060987386036225",
+  "handle": "samongaro_",
+  "display_name": "Sam Ongaro",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Developer tools",
+    "Markdown",
+    "Web development"
+  ],
+  "summary": "用一份可复用的 Markdown 文件启动新项目，分享如何把目录、服务配置和数据库接入步骤整理到一起。",
+  "verified_works": [
+    {
+      "title": "新项目的 Markdown 初始化模板",
+      "description": "给出自己反复使用的项目初始化说明示例，方便针对不同技术栈调整。",
+      "url": "https://x.com/samongaro_/status/2136881306713849983"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T01:46:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1363060987386036225",
+    "https://x.com/samongaro_",
+    "https://x.com/samongaro_/status/2136881306713849983"
+  ],
+  "service_board": null,
+  "language": "en"
+}

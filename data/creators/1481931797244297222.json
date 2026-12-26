@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1481931797244297222",
+  "handle": "itshimanshugup",
+  "display_name": "Himanshu Gupta",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "Android",
+    "Game development",
+    "Puzzle games"
+  ],
+  "summary": "白天负责工程管理，晚上独立制作 Adroma Games 的数字解谜游戏 Pairoma，围绕短时间、离线游玩设计规则。",
+  "verified_works": [
+    {
+      "title": "Pairoma 数字配对游戏",
+      "description": "玩家找出两个相同或相加为十的数字来消除格子，可以离线完成一局。",
+      "url": "https://play.google.com/store/apps/details?id=com.adroma.numberama"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T01:15:16+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1481931797244297222",
+    "https://x.com/itshimanshugup",
+    "https://x.com/itshimanshugup/status/2134336778526146627",
+    "https://x.com/itshimanshugup/status/2098041302512513325"
+  ],
+  "service_board": null,
+  "language": "en"
+}

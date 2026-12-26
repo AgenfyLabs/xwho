@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1333022625216360455",
+  "handle": "ApurbaHasanJ",
+  "display_name": "Apurba Hasan J",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "SaaS",
+    "AI",
+    "Customer support"
+  ],
+  "summary": "Skynetex 创办人，团队的网页应用涵盖 AI 客服和餐厅运营管理。",
+  "verified_works": [
+    {
+      "title": "CareTalk 客户支持工具",
+      "description": "团队用 AI 辅助处理客户提问和整理客服回复。",
+      "url": "https://caretalk-skynetex.vercel.app/"
+    },
+    {
+      "title": "Rest Auto Manager 餐厅管理系统",
+      "description": "把餐厅订单和库存放到同一套管理系统里，方便日常运营。",
+      "url": "https://restautomanager.skynetex.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T16:58:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1333022625216360455",
+    "https://x.com/ApurbaHasanJ",
+    "https://x.com/ApurbaHasanJ/status/2134936541785178486",
+    "https://www.skynetex.com/our-team",
+    "https://www.skynetex.com/our-universe"
+  ],
+  "service_board": null,
+  "language": "en"
+}

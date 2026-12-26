@@ -1,0 +1,36 @@
+{
+  "x_user_id": "2021634151137353728",
+  "handle": "itzs_julien",
+  "display_name": "Julien Theo Poulain",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "iOS",
+    "Product design",
+    "Behavioral design"
+  ],
+  "summary": "开发 iOS 应用 Griotta，研究怎样在购物前加入短暂停顿，给用户留出重新考虑的时间。",
+  "verified_works": [
+    {
+      "title": "Griotta 购物前暂停功能",
+      "description": "用户可以为指定应用设置打开前的等待时间，并选择把考虑过程保存在日记中。",
+      "url": "https://griotta.com/about"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T23:41:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2021634151137353728",
+    "https://x.com/itzs_julien",
+    "https://x.com/itzs_julien/status/2136849826725716263",
+    "https://x.com/itzs_julien/status/2078113424337162623",
+    "https://apps.apple.com/gb/app/griotta-stop-impulse-spending/id6760706125"
+  ],
+  "service_board": null,
+  "language": "en"
+}
