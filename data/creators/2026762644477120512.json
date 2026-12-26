@@ -1,0 +1,41 @@
+{
+  "x_user_id": "2026762644477120512",
+  "handle": "Raulspective",
+  "display_name": "Rahul Ravindran",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Mountin",
+    "Power Sessions",
+    "Orca"
+  ],
+  "summary": "开发商品运营自动化工具 Mountin 和管理 Claude、Codex 会话的 Orca 插件。",
+  "verified_works": [
+    {
+      "title": "把编程会话放进 Orca 的一个侧栏",
+      "description": "Power Sessions 按项目和工作区整理 Claude、Codex 会话，用户可以收藏常用会话，把多条命令合成一次快捷操作。",
+      "url": "https://github.com/rr235/orca-power-sessions"
+    },
+    {
+      "title": "用 Mountin 核对不同门店的库存",
+      "description": "他展示的系统结合商品、订单和预测数据，让运营团队查找积压的商品、因缺货而损失的销售机会和可调拨的库存。",
+      "url": "https://mountin.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-29T19:07:20+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2026762644477120512",
+    "https://x.com/Raulspective",
+    "https://x.com/Raulspective/status/2126996426492162305",
+    "https://orca.dev/plugins/rr235/orca-power-sessions"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -234,6 +234,18 @@ const associations = [
   ["289403", ["Superpowers"]],
   ["88450167", ["Rinhelp"]],
   ["14647871", ["Physical Intelligence π"]],
+  ["1947492610463223808", ["AEOMaster"]],
+  ["1795074895728050176", ["TrustScope"]],
+  ["2026762644477120512", ["Power Sessions", "Mountin"]],
+  ["3918887764", ["WorkGo"]],
+  ["547417813", ["Inflight"]],
+  ["3183099291", ["locktfin"]],
+  ["2095432507504091139", ["INFLU"]],
+  ["2097587100275060737", ["DanteShot"]],
+  ["17046072", ["Transistor"]],
+  ["864197593940844546", ["gymclaw"]],
+  ["1160064457546113026", ["AI Canvas"]],
+  ["1570889834876526595", ["WasItAIGenerated"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -498,6 +510,19 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Rin Help")).toEqual(["Rinhelp"]);
   expect(names("Physical Intelligence")).toEqual(["Physical Intelligence π"]);
   expect(names("机器人控制")).toEqual(["Physical Intelligence π"]);
+  expect(names("模型提及")).toEqual(["AEOMaster"]);
+  expect(names("地点口碑")).toEqual(["TrustScope"]);
+  expect(names("Orca Power Sessions")).toEqual(["Power Sessions"]);
+  expect(names("门店调拨")).toEqual(["Mountin"]);
+  expect(names("作品匹配")).toEqual(["WorkGo"]);
+  expect(names("原型评论")).toEqual(["Inflight"]);
+  expect(names("locktfin")).toEqual(["locktfin"]);
+  expect(names("文案对照")).toEqual(["INFLU"]);
+  expect(names("自拍参考")).toEqual(["DanteShot"]);
+  expect(names("播客转写")).toEqual(["Transistor"]);
+  expect(names("组间计时")).toEqual(["gymclaw"]);
+  expect(names("AICanvas")).toEqual(["AI Canvas"]);
+  expect(names("多媒体检测")).toEqual(["WasItAIGenerated"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

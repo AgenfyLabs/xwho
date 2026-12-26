@@ -1,0 +1,41 @@
+{
+  "x_user_id": "3918887764",
+  "handle": "Julius_Xu",
+  "display_name": "Bin Xu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "WorkGo",
+    "Otterlantis",
+    "3D printing"
+  ],
+  "summary": "WorkGo 联合创始人，参与开发以实际作品为依据的招聘工具，并在 Otterlantis 从事软件工程。",
+  "verified_works": [
+    {
+      "title": "WorkGo 如何把作品与岗位要求对照",
+      "description": "求职者可以关联代码、设计或文章等作品。招聘方用自然语言描述需求，查看匹配依据和原始材料。",
+      "url": "https://workgo.ai/"
+    },
+    {
+      "title": "Otterlantis 从图画到三维打印的演示",
+      "description": "他分享了团队的打印机演示，展示的设计让使用者通过语音或手绘图描述物体，再把想法变成可以打印的模型。",
+      "url": "https://x.com/Julius_Xu/status/2135343959606268276"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T19:57:27+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3918887764",
+    "https://x.com/Julius_Xu",
+    "https://x.com/Julius_Xu/status/2135343959606268276",
+    "https://x.com/Julius_Xu/status/2133540756778631488",
+    "https://www.otterlantis.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

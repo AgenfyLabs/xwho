@@ -1,0 +1,37 @@
+{
+  "x_user_id": "2007945971788021760",
+  "handle": "builtbysketch",
+  "display_name": "Emm Tee",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Blender",
+    "Game development",
+    "教程"
+  ],
+  "summary": "用 Blender 和 AI 工具制作游戏，分享从确定美术方向到完成可玩版本的过程。",
+  "verified_works": [
+    {
+      "title": "用 Blender 和 AI 做游戏前怎样写好设计说明",
+      "description": "他把制作流程拆成写清玩法、调整视觉方向和打磨成品等步骤，说明哪些决定应该在动手建模前做出。",
+      "url": "https://x.com/builtbysketch/status/2098773631249854478"
+    },
+    {
+      "title": "PaperRoute 的清晨送报挑战",
+      "description": "玩家沿街寻找订报人家的标记，在移动中把报纸掷向目标，街道两侧都需要照顾到。",
+      "url": "https://paperroute.lol/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-12T22:00:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2007945971788021760",
+    "https://x.com/builtbysketch",
+    "https://x.com/builtbysketch/status/2098773631249854478"
+  ],
+  "service_board": null,
+  "language": "en"
+}

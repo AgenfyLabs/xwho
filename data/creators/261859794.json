@@ -1,0 +1,43 @@
+{
+  "x_user_id": "261859794",
+  "handle": "AndreyAzimov",
+  "display_name": "Andrey Azimov",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "Sheet2Site",
+    "macOS",
+    "No-code"
+  ],
+  "summary": "独立开发者，曾创建并出售建站工具 Sheet2Site，也制作了显示年度进度的 Mac 菜单栏应用。",
+  "verified_works": [
+    {
+      "title": "用 Google 表格维护 Sheet2Site 网站",
+      "description": "他开发的建站工具把表格中的数据渲染成网页，方便站长在原有表格里更新网站内容。",
+      "url": "https://www.sheet2site.com/"
+    },
+    {
+      "title": "在 Mac 菜单栏看一年的进度",
+      "description": "他把一年已经过去的部分画成一条进度条，常驻在 macOS 菜单栏。",
+      "url": "https://www.progressbarosx.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-11T23:26:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/261859794",
+    "https://x.com/AndreyAzimov",
+    "https://x.com/AndreyAzimov/status/2087199021911687470",
+    "https://www.sheet2site.com/about/",
+    "https://www.sheet2site.com/acquired/",
+    "https://www.andreyazimov.com/bio"
+  ],
+  "service_board": null,
+  "language": "en"
+}

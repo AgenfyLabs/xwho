@@ -1,0 +1,35 @@
+{
+  "x_user_id": "17046072",
+  "handle": "mijustin",
+  "display_name": "Justin Jackson",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Transistor",
+    "Podcasting",
+    "Transcription"
+  ],
+  "summary": "播客托管平台 Transistor 联合创始人兼 CEO，关注创作者如何分发节目和发布文字稿。",
+  "verified_works": [
+    {
+      "title": "在 Transistor 为播客制作带时间戳的文字稿",
+      "description": "播客团队可以把音频转成文字，在节目网站上按发言人和时间查看每一段内容。",
+      "url": "https://transistor.fm/features/ai-transcription/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T02:15:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/17046072",
+    "https://x.com/mijustin",
+    "https://x.com/mijustin/status/2136163888165249164",
+    "https://transistor.fm/about/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

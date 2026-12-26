@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1570889834876526595",
+  "handle": "grumpypcodes",
+  "display_name": "Patrick Gerard",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "WasItAIGenerated",
+    "API",
+    "Content analysis"
+  ],
+  "summary": "软件开发者，创办 WasItAIGenerated，为编辑和开发者提供检查内容生成方式的工具。",
+  "verified_works": [
+    {
+      "title": "WasItAIGenerated 的多媒体内容检测接口",
+      "description": "工具通过网页和接口分析文本、图像、音频和视频，给出内容是否可能由 AI 生成的估计，供人工复核。",
+      "url": "https://wasitaigenerated.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T03:25:30+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1570889834876526595",
+    "https://x.com/grumpypcodes",
+    "https://x.com/grumpypcodes/status/2135094326942404865",
+    "https://www.wasitaigenerated.com/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

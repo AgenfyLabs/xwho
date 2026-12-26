@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1160064457546113026",
+  "handle": "uiNerd",
+  "display_name": "Alex Tatu",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AI Canvas",
+    "UI design",
+    "视频"
+  ],
+  "summary": "开发 AI Canvas，演示如何给设计工具加入视频制作能力，也用图例讲解界面材质。",
+  "verified_works": [
+    {
+      "title": "AI Canvas 的 Video Skill 演示",
+      "description": "他在发布视频中展示 AI Canvas 的视频制作扩展，并给出这项技能的独立说明页。",
+      "url": "https://x.com/uiNerd/status/2135642815480959190"
+    },
+    {
+      "title": "界面材质与视觉效果对照图",
+      "description": "他把磨砂、哑光、颗粒和渐变等效果并排放置，方便设计师比较表面的光泽和纹理。",
+      "url": "https://x.com/uiNerd/status/2136764657780297802"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T18:02:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1160064457546113026",
+    "https://x.com/uiNerd",
+    "https://x.com/uiNerd/status/2136764657780297802"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,34 @@
+{
+  "x_user_id": "2097587100275060737",
+  "handle": "SaliuBesaa",
+  "display_name": "be Sarah",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "DanteShot",
+    "AI portraits",
+    "Image generation"
+  ],
+  "summary": "联合创办 DanteShot，开发从单张自拍生成人像的工具。",
+  "verified_works": [
+    {
+      "title": "DanteShot 的单张自拍人像生成器",
+      "description": "这款工具以用户的一张自拍作为参考，生成新的肖像或头像。",
+      "url": "https://danteshot.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T19:16:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2097587100275060737",
+    "https://x.com/SaliuBesaa",
+    "https://x.com/SaliuBesaa/status/2136783079196729798"
+  ],
+  "service_board": null,
+  "language": "en"
+}
