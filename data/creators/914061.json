@@ -1,0 +1,42 @@
+{
+  "x_user_id": "914061",
+  "handle": "levie",
+  "display_name": "Aaron Levie",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Enterprise AI",
+    "Knowledge management",
+    "Box"
+  ],
+  "summary": "Box 联合创始人兼 CEO Aaron Levie 讨论企业怎样为智能体准备可靠的知识来源，以及内容管理如何影响自动化工作。",
+  "verified_works": [
+    {
+      "title": "智能体改变了企业知识管理的哪些环节",
+      "description": "他比较同事间的临时沟通与智能体读取资料的区别，说明为什么计划、历史决策和已有文件需要一起维护。",
+      "url": "https://x.com/levie/status/2135889424432922678"
+    },
+    {
+      "title": "BoxWorks 上的企业 AI 与内容工作流",
+      "description": "Box 的大会文章收录了 Levie 对重新设计业务流程的看法，并解释企业文档怎样为智能体提供背景。",
+      "url": "https://blog.box.com/boxworks-2026-box-brings-frontier-ai-business-workflows-enterprise-context-and-control"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T23:36:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/914061",
+    "https://x.com/levie",
+    "https://x.com/levie/status/2136848546066206939",
+    "https://www.box.com/about-us/leadership",
+    "https://www.box.com/ai"
+  ],
+  "service_board": null,
+  "language": "en"
+}

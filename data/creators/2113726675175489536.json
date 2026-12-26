@@ -1,0 +1,38 @@
+{
+  "x_user_id": "2113726675175489536",
+  "handle": "camperaigg",
+  "display_name": "camper",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Three.js",
+    "Animation",
+    "AI 编程"
+  ],
+  "summary": "camper 用 Three.js 做模型生成动画实验，测试同一主体在不同画风和叙事阶段之间怎样过渡。",
+  "verified_works": [
+    {
+      "title": "蜜蜂飞行的多画风转场",
+      "description": "作者请 Opus 用 Three.js 制作蜜蜂飞行短片，让同一段飞行在多种画风之间转换。",
+      "url": "https://x.com/camperaigg/status/2136832550350037310"
+    },
+    {
+      "title": "用 Three.js 演绎人类演化假想",
+      "description": "这次实验把人类演化的不同阶段与想象中的 AI 未来串成一段动画。",
+      "url": "https://x.com/camperaigg/status/2132842466051244049"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:32:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2113726675175489536",
+    "https://x.com/camperaigg",
+    "https://x.com/camperaigg/status/2136832550350037310",
+    "https://x.com/camperaigg/status/2132842466051244049"
+  ],
+  "service_board": null,
+  "language": "en"
+}

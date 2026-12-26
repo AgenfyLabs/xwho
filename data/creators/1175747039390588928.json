@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1175747039390588928",
+  "handle": "HelaliBillel",
+  "display_name": "Billel Helali",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Customer experience",
+    "AI writing",
+    "Automation"
+  ],
+  "summary": "Billel Helali 创办并维护 EchoTrust AI，为本地商家整理顾客评价、起草回复，并保留商家审核环节。",
+  "verified_works": [
+    {
+      "title": "EchoTrust AI 商家评价回复工具",
+      "description": "他介绍工具如何导入 Google 商家评价、按店铺的语气拟稿，再交给商家确认。",
+      "url": "https://echotrust-ai.com/fondateur"
+    },
+    {
+      "title": "Python 笔触绘画实测",
+      "description": "他展示模型生成的绘画程序如何用笔触描绘网球场景，把边线判定留给观众。",
+      "url": "https://x.com/HelaliBillel/status/2119934896240271834"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T03:55:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1175747039390588928",
+    "https://x.com/HelaliBillel",
+    "https://x.com/HelaliBillel/status/2135101869169184971"
+  ],
+  "service_board": null,
+  "language": "en"
+}

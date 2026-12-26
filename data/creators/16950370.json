@@ -1,0 +1,38 @@
+{
+  "x_user_id": "16950370",
+  "handle": "thenanyu",
+  "display_name": "Nan Yu",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Product management",
+    "Software engineering",
+    "AI agents"
+  ],
+  "summary": "Nan Yu 曾任 Linear 产品负责人，现参与 OpenAI 的 Codex 项目。他从产品实践出发，讨论需求文档、软件质量和智能体身份披露。",
+  "verified_works": [
+    {
+      "title": "产品需求和软件质量实践笔记",
+      "description": "他整理了如何从概览写到细节、说服团队接受产品方向，以及为什么要认真处理缺陷。",
+      "url": "https://x.com/thenanyu/status/1884963324464361677"
+    },
+    {
+      "title": "什么时候应告诉用户正在与 AI 对话",
+      "description": "他以客服和自动回复为例，讨论用户何时应被告知对话另一端是智能体。",
+      "url": "https://x.com/thenanyu/status/2136891860962693282"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T02:28:15+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/16950370",
+    "https://x.com/thenanyu",
+    "https://x.com/thenanyu/status/2136891860962693282",
+    "https://thenanyu.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

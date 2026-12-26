@@ -1,0 +1,40 @@
+{
+  "x_user_id": "922955517030408192",
+  "handle": "venturetwins",
+  "display_name": "Justine Moore",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "investor"
+  ],
+  "sub_tags": [
+    "World models",
+    "Robotics",
+    "Generative art"
+  ],
+  "summary": "a16z 合伙人 Justine Moore 撰写 AI 投资研究，关注机器人如何适应陌生环境，也亲自测试生成模型的绘画能力。",
+  "verified_works": [
+    {
+      "title": "Embo 的世界模型与机器人泛化",
+      "description": "她与合作者解释机器人从演示环境进入新场景时容易遇到的问题，以及 Embo 用世界模型解决这些问题的思路。",
+      "url": "https://a16z.com/announcement/investing-in-embo/"
+    },
+    {
+      "title": "Dusk, Reloaded 浏览器绘画实验",
+      "description": "她请 Fable 使用浏览器中的笔刷绘画，并分享了绘制过程的延时记录。",
+      "url": "https://x.com/venturetwins/status/2120331599283954137"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T04:17:15+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/922955517030408192",
+    "https://x.com/venturetwins",
+    "https://x.com/venturetwins/status/2136919289307562179",
+    "https://a16z.com/author/justine-moore/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

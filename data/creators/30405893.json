@@ -1,0 +1,35 @@
+{
+  "x_user_id": "30405893",
+  "handle": "nikunj",
+  "display_name": "Nikunj Kothari",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "investor"
+  ],
+  "sub_tags": [
+    "Startups",
+    "Robotics",
+    "Enterprise AI"
+  ],
+  "summary": "FPV Ventures 合伙人 Nikunj Kothari 在 Balancing Act 记录早期技术产品的调研，关注试点项目怎样走进真实生产环境。",
+  "verified_works": [
+    {
+      "title": "机器人试点与实际投产的距离",
+      "description": "他从与一家工厂的通话谈起，讨论机器人即使进了工厂，为何仍可能迟迟无法上生产线。",
+      "url": "https://writing.nikunjk.com/p/deployment-gap"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T21:59:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/30405893",
+    "https://x.com/nikunj",
+    "https://x.com/nikunj/status/2136824306747511280",
+    "https://www.nikunjk.com/text"
+  ],
+  "service_board": null,
+  "language": "en"
+}

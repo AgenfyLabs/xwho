@@ -1,0 +1,37 @@
+{
+  "x_user_id": "986205304269484033",
+  "handle": "xikhar",
+  "display_name": "Shikhar",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Blender",
+    "Animation",
+    "3D"
+  ],
+  "summary": "Shikhar 在 fal 从事创意工程，分享用代码生成三维场景、调整骨骼绑定和改进动画连贯性的实验。",
+  "verified_works": [
+    {
+      "title": "用概念骨骼绑定改进动画",
+      "description": "他发布了一段加长动画，并说明如何借助 gokayfem 制作的绑定工具调整动作。",
+      "url": "https://x.com/xikhar/status/2136685406695690613"
+    },
+    {
+      "title": "Blender 汽车建模与镜头测试",
+      "description": "他展示了 Fable 根据文字和参考图在 Blender 中生成的车身、内饰和成片镜头。",
+      "url": "https://x.com/xikhar/status/2119966147328299284"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T12:47:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/986205304269484033",
+    "https://x.com/xikhar",
+    "https://x.com/xikhar/status/2136685406695690613"
+  ],
+  "service_board": null,
+  "language": "en"
+}

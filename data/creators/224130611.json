@@ -1,0 +1,40 @@
+{
+  "x_user_id": "224130611",
+  "handle": "FreyaHolmer",
+  "display_name": "Freya Holmér",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Unity",
+    "Graphics",
+    "开源"
+  ],
+  "summary": "Freya Holmér 为 Unity 开发图形工具，作品涵盖实时矢量绘制和可视化着色器编辑。",
+  "verified_works": [
+    {
+      "title": "Shapes 实时矢量绘图库",
+      "description": "这套 Unity 绘图库提供线条、圆盘和折线等图形组件，方便在场景中实时绘制几何图形。",
+      "url": "https://acegikmo.com/shapes/"
+    },
+    {
+      "title": "Shader Forge 着色器编辑器",
+      "description": "Holmér 开放了 Unity 可视化着色器编辑器的源代码，供开发者查看节点连接和材质效果的实现。",
+      "url": "https://github.com/FreyaHolmer/ShaderForge"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-12T20:45:09+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/224130611",
+    "https://x.com/FreyaHolmer",
+    "https://x.com/FreyaHolmer/status/2131732083865161870",
+    "https://github.com/FreyaHolmer"
+  ],
+  "service_board": null,
+  "language": "en"
+}

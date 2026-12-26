@@ -1205,6 +1205,16 @@ const products: (Product & { ownerId: string })[] = [
     topics: "企业工作流、客户服务、业务估价", aliases: "Ciridae Business 企业业务助手" },
   { name: "FormNX", icon: "formnx", category: "AI 助手", ownerId: "481229497",
     topics: "表单描述、字段校验、选项生成", aliases: "FormNX AI 表单字段生成" },
+  { name: "Freefall", icon: "freefall", category: "编程工具", ownerId: "1459168397523140614",
+    topics: "语音命令、屏幕理解、桌面操作", aliases: "Freefall Desktop 语音桌面操作" },
+  { name: "Looot", icon: "looot", category: "编程工具", ownerId: "1459168397523140614",
+    topics: "外部工具、账户连接、智能体调用", aliases: "Looot AI 智能体外部工具" },
+  { name: "EchoTrust AI", icon: "echotrust", category: "AI 助手", ownerId: "1175747039390588928",
+    topics: "商家评价、回复草稿、发布审核", aliases: "Echo Trust 商户评价助手" },
+  { name: "Box AI", icon: "boxai", category: "AI 助手", ownerId: "914061",
+    topics: "企业文档、上下文检索、内容权限", aliases: "Box Enterprise 企业文档智能检索" },
+  { name: "Stately Agent", icon: "statelyagent", category: "编程工具", ownerId: "992126114",
+    topics: "状态机、动作转换、智能体流程", aliases: "XState Agent 智能体状态机" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

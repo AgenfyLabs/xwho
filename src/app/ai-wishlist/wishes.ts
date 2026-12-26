@@ -14,6 +14,11 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "语音命令、屏幕理解、桌面操作": "Spoken requests, screen understanding, desktop actions",
+  "外部工具、账户连接、智能体调用": "External tools, account connections, agent requests",
+  "商家评价、回复草稿、发布审核": "Business reviews, reply drafts, publication approval",
+  "企业文档、上下文检索、内容权限": "Company files, context retrieval, content permissions",
+  "状态机、动作转换、智能体流程": "State machines, action transitions, agent flows",
   "城市活动、日历订阅、MCP 查询": "Local events, calendar subscriptions, MCP queries",
   "视频风格化、示例参数、效果对比": "Video stylization, example settings, effect comparisons",
   "图像风格、视频转换、模型演示": "Image styles, video transformation, model demos",
