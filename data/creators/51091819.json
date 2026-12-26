@@ -1,0 +1,43 @@
+{
+  "x_user_id": "51091819",
+  "handle": "arthurmensch",
+  "display_name": "Arthur Mensch",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec",
+    "researcher"
+  ],
+  "sub_tags": [
+    "Mistral AI",
+    "RETRO",
+    "信息检索",
+    "大模型"
+  ],
+  "summary": "联合创办 Mistral AI 并担任 CEO，参与检索增强语言模型研究，关注 AI 工具如何支持开放科研。",
+  "verified_works": [
+    {
+      "title": "让语言模型检索相关文档片段",
+      "description": "参与提出 RETRO 方法，通过在外部语料库中查找与上下文相关的片段，为语言模型补充信息。",
+      "url": "https://arxiv.org/abs/2112.04426"
+    },
+    {
+      "title": "扩展 Mistral Discovery 的初衷",
+      "description": "解释团队希望通过共享研究平台支持世界各地科学家独立开展研究的想法。",
+      "url": "https://x.com/arthurmensch/status/2135444083057242302"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T02:35:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/51091819",
+    "https://x.com/arthurmensch",
+    "https://x.com/arthurmensch/status/2135444083057242302",
+    "https://mistral.ai/news/mistral-discovery/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

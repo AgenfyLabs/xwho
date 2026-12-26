@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1319101874532978690",
+  "handle": "_jasonwei",
+  "display_name": "Jason Wei",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Mercor",
+    "大模型",
+    "提示词",
+    "LLM 评测"
+  ],
+  "summary": "担任 Mercor 首席科学家，研究提示中的推理示例如何影响模型表现，也关注长时间工程任务的评测。",
+  "verified_works": [
+    {
+      "title": "思维链提示与语言模型推理",
+      "description": "与合作者比较不同提示方式，研究在示例中加入中间推理步骤怎样影响模型解决多步问题的表现。",
+      "url": "https://arxiv.org/abs/2201.11903"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T03:36:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1319101874532978690",
+    "https://x.com/_jasonwei",
+    "https://x.com/_jasonwei/status/2135097114980167951",
+    "https://x.com/_jasonwei/status/2122826605362127094"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -40,9 +40,12 @@ const associations = [
   ["1442906958", ["You.com"]],
   ["189876762", ["Pi"]],
   ["17203692", ["Instructor"]],
+  ["874126509245476864", ["Claude"]],
+  ["610552974", ["Cohere Command"]],
+  ["246939962", ["Transformers"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
-  x_user_id, handle: `Maker_${index}`, display_name: `Person ${String(index).padStart(2, "0")}`, language: "en",
+  x_user_id, handle: `Maker_${String(index).padStart(2, "0")}`, display_name: `Person ${String(index).padStart(2, "0")}`, language: "en",
 }));
 const entries = wishlistEntries(people);
 
@@ -77,6 +80,13 @@ it("隐藏负责人时同时撤下该账号的所有产品，保留其他产品"
 it("按产品、公司别名、账号和建议方向搜索，可与分类组合", () => {
   const names = (q: string) => filterWishes(entries, q, "全部").map(item => item.name);
   expect(names("  ｃｌＡｕＤｅ-code  ")).toEqual(["Claude Code"]);
+  expect(names("Le Chat")).toEqual(["Mistral Vibe"]);
+  expect(names("  LE   cHaT ")).toEqual(["Mistral Vibe"]);
+  expect(filterWishes(entries, "Le Chat", "AI 助手")).toEqual([]);
+  expect(names("Claude")).toEqual(["Claude Code", "Claude"]);
+  expect(names("Anthropic Artifacts")).toEqual(["Claude"]);
+  expect(names("Command A")).toEqual(["Cohere Command"]);
+  expect(names("Hugging Face")).toEqual(["Transformers"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);
@@ -86,7 +96,7 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("智谱")).toEqual(["GLM"]);
   expect(names("智谱GLM")).toEqual(["GLM"]);
   expect(names("谷歌 api")).toEqual(["Gemini API"]);
-  expect(names("@MAKER_3")).toEqual(["Google AI Studio", "Gemini API"]);
+  expect(names("@MAKER_03")).toEqual(["Google AI Studio", "Gemini API"]);
   expect(names("Person 01")).toEqual(["Claude Code"]);
   expect(names("usage limits")).toEqual(["Codex"]);
   expect(names("用量限制")).toEqual(["Codex"]);

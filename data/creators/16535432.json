@@ -1,0 +1,35 @@
+{
+  "x_user_id": "16535432",
+  "handle": "goodside",
+  "display_name": "Riley Goodside",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "ex-bigtech"
+  ],
+  "sub_tags": [
+    "C++",
+    "GLSL",
+    "AI 编程",
+    "提示词"
+  ],
+  "summary": "曾在 DeepMind 和 Scale AI 工作，设计提示词实验，用图形程序观察语言模型能把复杂场景还原到什么程度。",
+  "verified_works": [
+    {
+      "title": "用 C++ 和 GLSL 测试模型生成动画的能力",
+      "description": "展示他让 Opus 5.6 生成的程序，从骑自行车的鹈鹕一路演示到黑洞附近的光线偏折。",
+      "url": "https://x.com/goodside/status/2135412442935279620"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T09:59:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/16535432",
+    "https://x.com/goodside",
+    "https://x.com/goodside/status/2136643116362801388"
+  ],
+  "service_board": null,
+  "language": "en"
+}

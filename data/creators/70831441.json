@@ -1,0 +1,41 @@
+{
+  "x_user_id": "70831441",
+  "handle": "soumithchintala",
+  "display_name": "Soumith Chintala",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "PyTorch",
+    "Thinking Machines",
+    "Python",
+    "开源"
+  ],
+  "summary": "参与开发 PyTorch，现于 Thinking Machines 工作，分享团队如何观察模型调用工具时的行为。",
+  "verified_works": [
+    {
+      "title": "PyTorch 的设计与实现",
+      "description": "与合作者介绍如何让开发者用熟悉的 Python 指令编写深度学习程序，同时兼顾运行效率。",
+      "url": "https://arxiv.org/abs/1912.01703"
+    },
+    {
+      "title": "模型执行任务时该观察什么",
+      "description": "介绍团队如何跟踪模型执行过程和工具调用，并限制模型可接触的运行环境。",
+      "url": "https://x.com/soumithchintala/status/2135858124678422990"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T06:00:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/70831441",
+    "https://x.com/soumithchintala",
+    "https://x.com/soumithchintala/status/2135858124678422990"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,41 @@
+{
+  "x_user_id": "719967950527205376",
+  "handle": "bclavie",
+  "display_name": "Ben Clavié",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Mixedbread",
+    "rerankers",
+    "Python",
+    "信息检索"
+  ],
+  "summary": "在 Mixedbread 研究信息检索，开发开源 Python 库 rerankers，方便开发者比较搜索结果的重排方法。",
+  "verified_works": [
+    {
+      "title": "为不同的重排方法提供统一接口",
+      "description": "介绍如何把不同的检索重排方法封装在同一接口下，尽量沿用原有实现并减少依赖。",
+      "url": "https://arxiv.org/abs/2408.17344"
+    },
+    {
+      "title": "用 rerankers 重新排列检索结果",
+      "description": "开源代码和示例展示如何选择模型，再按文档与查询的相关程度对候选结果排序。",
+      "url": "https://github.com/AnswerDotAI/rerankers"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T12:10:29+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/719967950527205376",
+    "https://x.com/bclavie",
+    "https://x.com/bclavie/status/2136675996766183537"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,37 @@
+{
+  "x_user_id": "911297187664949248",
+  "handle": "JeffDean",
+  "display_name": "Jeff Dean",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec",
+    "researcher"
+  ],
+  "sub_tags": [
+    "Discovery Loop",
+    "MapReduce",
+    "Google",
+    "软件工程"
+  ],
+  "summary": "联合创办 Discovery Loop 并担任 CEO，曾任 Google 首席科学家，参与设计大规模数据处理框架 MapReduce。",
+  "verified_works": [
+    {
+      "title": "用 MapReduce 简化集群数据处理",
+      "description": "与 Sanjay Ghemawat 合著，介绍如何把数据处理写成映射和归约操作，由运行系统在集群中分配任务。",
+      "url": "https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T08:11:41+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/911297187664949248",
+    "https://x.com/JeffDean",
+    "https://x.com/JeffDean/status/2136253509662101849"
+  ],
+  "service_board": null,
+  "language": "en"
+}

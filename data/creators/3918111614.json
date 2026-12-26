@@ -1,0 +1,37 @@
+{
+  "x_user_id": "3918111614",
+  "handle": "OriolVinyalsML",
+  "display_name": "Oriol Vinyals",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec",
+    "researcher"
+  ],
+  "sub_tags": [
+    "Discovery Loop",
+    "Chinchilla",
+    "Google DeepMind",
+    "大模型"
+  ],
+  "summary": "Discovery Loop 联合创始人兼 CTO，曾在 Google DeepMind 工作，研究模型大小、训练数据量与算力之间的关系。",
+  "verified_works": [
+    {
+      "title": "固定算力下如何分配模型规模和训练数据",
+      "description": "与合作者研究算力预算固定时，应该用多大的模型、训练多少数据，并用 Chinchilla 检验预测。",
+      "url": "https://arxiv.org/abs/2203.15556"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T08:05:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3918111614",
+    "https://x.com/OriolVinyalsML",
+    "https://x.com/OriolVinyalsML/status/2134802375172927844"
+  ],
+  "service_board": null,
+  "language": "en"
+}

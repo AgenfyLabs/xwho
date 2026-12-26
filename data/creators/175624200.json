@@ -1,0 +1,41 @@
+{
+  "x_user_id": "175624200",
+  "handle": "ID_AA_Carmack",
+  "display_name": "John Carmack",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "ex-bigtech"
+  ],
+  "sub_tags": [
+    "Keen Technologies",
+    "GMAtari",
+    "游戏",
+    "评测"
+  ],
+  "summary": "在 Keen Technologies 研究通用人工智能，曾任 Oculus VR 首席技术官，关注如何公平比较不同游戏智能体。",
+  "verified_works": [
+    {
+      "title": "统一 Atari 智能体的接口和评测方法",
+      "description": "与合作者设计统一的游戏接口和评测流程，让不同实现的智能体可以在相同条件下比较。",
+      "url": "https://arxiv.org/abs/2612.29626"
+    },
+    {
+      "title": "为什么要把评测和训练分开",
+      "description": "解释将评测逻辑从各自的训练代码中拆出来，如何帮助团队判断比较结果是否可靠。",
+      "url": "https://x.com/ID_AA_Carmack/status/2135405209598005745"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:13:36+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/175624200",
+    "https://x.com/ID_AA_Carmack",
+    "https://x.com/ID_AA_Carmack/status/2136525782990127288"
+  ],
+  "service_board": null,
+  "language": "en"
+}

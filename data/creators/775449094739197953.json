@@ -1,0 +1,40 @@
+{
+  "x_user_id": "775449094739197953",
+  "handle": "goodfellow_ian",
+  "display_name": "Ian Goodfellow",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "founder"
+  ],
+  "sub_tags": [
+    "GAN",
+    "应用研究",
+    "计算机视觉"
+  ],
+  "summary": "研究生成模型和机器学习中的隐私问题，参与提出生成对抗网络，并探索如何减少训练对单个样本的依赖。",
+  "verified_works": [
+    {
+      "title": "生成对抗网络的训练方法",
+      "description": "与合作者设计生成器和判别器之间的训练过程，一个生成样本，另一个判断样本是否来自真实数据。",
+      "url": "https://arxiv.org/abs/1406.2661"
+    },
+    {
+      "title": "在深度学习训练中引入差分隐私",
+      "description": "参与研究如何限制单条训练记录对学习过程的影响，以及如何计算整个训练过程的隐私损失。",
+      "url": "https://arxiv.org/abs/1607.00133"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-20T08:44:58+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/775449094739197953",
+    "https://x.com/goodfellow_ian",
+    "https://x.com/goodfellow_ian/status/2123578310890500561"
+  ],
+  "service_board": null,
+  "language": "en"
+}

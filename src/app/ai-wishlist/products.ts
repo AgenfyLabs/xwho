@@ -26,7 +26,7 @@ const products: (Product & { ownerId: string })[] = [
   { name: "StepFun", icon: "stepfun", category: "模型与 API", ownerId: "1730196507758886912",
     topics: "阶跃星辰、模型接入、用量管理", aliases: "阶跃星辰 StepFun Step 5 Step Plan API" },
   { name: "Mistral Vibe", icon: "mistral", category: "编程工具", ownerId: "72390247",
-    topics: "命令行编程、模型切换、开发体验", aliases: "Mistral AI CLI" },
+    topics: "命令行编程、模型切换、开发体验", aliases: "Mistral AI CLI", formerName: "Le Chat" },
   { name: "Gemini API", icon: "gemini", category: "模型与 API", ownerId: studio,
     topics: "模型调用、接口兼容、实时语音", aliases: "Google 谷歌 Gemini Live SDK" },
   { name: "Grok", icon: "grok", category: "AI 助手", ownerId: "44196397",
@@ -69,6 +69,12 @@ const products: (Product & { ownerId: string })[] = [
     topics: "终端编程、工具扩展、上下文管理", aliases: "pi-coding-agent Earendil" },
   { name: "Instructor", icon: "instructor", category: "编程工具", ownerId: "17203692",
     topics: "结构化输出、字段校验、失败重试", aliases: "Pydantic Python" },
+  { name: "Claude", icon: "claude", category: "AI 助手", ownerId: "874126509245476864",
+    topics: "长文分析、文件问答、交互式内容", aliases: "Anthropic 克劳德 Artifacts" },
+  { name: "Cohere Command", icon: "cohere", category: "模型与 API", ownerId: "610552974",
+    topics: "多语言生成、检索、来源引用", aliases: "Cohere Command A RAG" },
+  { name: "Transformers", icon: "huggingface", category: "编程工具", ownerId: "246939962",
+    topics: "加载模型、分词器、模型微调", aliases: "Hugging Face Transformers HF" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

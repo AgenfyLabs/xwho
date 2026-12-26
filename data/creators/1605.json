@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1605",
+  "handle": "sama",
+  "display_name": "Sam Altman",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "OpenAI",
+    "AI 政策",
+    "大模型"
+  ],
+  "summary": "担任 OpenAI 的 CEO，撰文讨论模型训练、推理成本和人工智能对经济的影响。",
+  "verified_works": [
+    {
+      "title": "关于 AI 规模和成本的三个观察",
+      "description": "提出他对训练算力、数据和推理成本如何影响模型能力及应用范围的看法。",
+      "url": "https://blog.samaltman.com/three-observations"
+    },
+    {
+      "title": "AI 能力与公共政策",
+      "description": "讨论他认为模型能力的变化为何需要政策制定者关注，以及开发机构应承担的责任。",
+      "url": "https://x.com/sama/status/2135841878721589325"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T02:14:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1605",
+    "https://x.com/sama",
+    "https://x.com/sama/status/2136163636779642958",
+    "https://openai.com/our-structure/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

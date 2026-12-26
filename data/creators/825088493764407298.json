@@ -1,0 +1,36 @@
+{
+  "x_user_id": "825088493764407298",
+  "handle": "polynoamial",
+  "display_name": "Noam Brown",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "OpenAI",
+    "Libratus",
+    "Pluribus",
+    "游戏"
+  ],
+  "summary": "在 OpenAI 研究推理，曾参与开发扑克程序 Libratus 和 Pluribus，也用扑克问题观察新模型的决策方式。",
+  "verified_works": [
+    {
+      "title": "用神经网络学习不完全信息博弈策略",
+      "description": "与合作者研究在看不到对手手牌等信息时，怎样用神经网络估计采取其他行动可能带来的收益差异。",
+      "url": "https://arxiv.org/abs/1811.00164"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T22:19:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/825088493764407298",
+    "https://x.com/polynoamial",
+    "https://x.com/polynoamial/status/2135017304492564807",
+    "https://noambrown.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

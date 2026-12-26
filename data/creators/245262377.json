@@ -1,0 +1,34 @@
+{
+  "x_user_id": "245262377",
+  "handle": "awnihannun",
+  "display_name": "Awni Hannun",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Deep Speech",
+    "语音 AI",
+    "应用研究"
+  ],
+  "summary": "机器学习研究者，参与开发端到端语音识别系统 Deep Speech，研究怎样处理带有背景噪声的录音。",
+  "verified_works": [
+    {
+      "title": "端到端语音识别系统 Deep Speech",
+      "description": "与合作者研究如何让神经网络直接从音频学习转写，并测试系统在嘈杂环境中的识别表现。",
+      "url": "https://arxiv.org/abs/1412.5567"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-02T03:07:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/245262377",
+    "https://x.com/awnihannun",
+    "https://x.com/awnihannun/status/2127842045524156484"
+  ],
+  "service_board": null,
+  "language": "en"
+}
