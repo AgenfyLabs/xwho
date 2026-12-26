@@ -1,0 +1,41 @@
+{
+  "x_user_id": "54013365",
+  "handle": "Vitor_Henckel",
+  "display_name": "Vitor Henckel",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "O2OBOTS",
+    "JavaScript",
+    "智能体"
+  ],
+  "summary": "联合创办 O2OBOTS，开发最初的对话引擎，也用 JavaScript 做神经网络驾驶模拟。",
+  "verified_works": [
+    {
+      "title": "O2OBOTS 对话架构演进",
+      "description": "回顾如何把决策树驱动的对话流程拆成分工明确的模块，再引入生成模型的结构化输出。",
+      "url": "https://pt.linkedin.com/pulse/de-%C3%A1rvores-decis%C3%B3rias-agentes-ia-evolu%C3%A7%C3%A3o-uma-vitor-henckel-5ddxf"
+    },
+    {
+      "title": "JavaScript 自动车辆避障模拟",
+      "description": "用 JavaScript 模拟道路交通，让神经网络控制虚拟车辆学习避开其他车辆。",
+      "url": "https://github.com/vhenckel/self-driving-car"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:31:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/54013365",
+    "https://x.com/Vitor_Henckel",
+    "https://x.com/Vitor_Henckel/status/2136832206169641011",
+    "https://vitor.henckel.com.br/",
+    "https://github.com/vhenckel"
+  ],
+  "service_board": null,
+  "language": "en"
+}

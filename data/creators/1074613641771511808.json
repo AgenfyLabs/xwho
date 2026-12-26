@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1074613641771511808",
+  "handle": "hiteshwadhwanix",
+  "display_name": "Hitesh Wadhwani",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Nemotron",
+    "SFT",
+    "CUDA"
+  ],
+  "summary": "研究工程师，参与 Nemotron 监督微调实验，记录训练吞吐量与显存使用的优化过程。",
+  "verified_works": [
+    {
+      "title": "Nemotron 微调优化实验",
+      "description": "在 Halo 里结合 CUDA Graphs 和选择性激活压缩，公开提交修改方案与对照测试设置。",
+      "url": "https://github.com/hiteshwadhwani/halo/tree/submit/opt-nemotron"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-14T15:29:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1074613641771511808",
+    "https://x.com/hiteshwadhwanix",
+    "https://x.com/hiteshwadhwanix/status/2132377522168045850"
+  ],
+  "service_board": null,
+  "language": "en"
+}

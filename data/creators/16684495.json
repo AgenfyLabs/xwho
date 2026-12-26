@@ -1,0 +1,36 @@
+{
+  "x_user_id": "16684495",
+  "handle": "shanegriffiths",
+  "display_name": "Shane Griffiths",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Skillsight",
+    "MCP",
+    "智能体"
+  ],
+  "summary": "设计工程师，开发终端工具 Skillsight，帮助开发者查清不同智能体使用了哪些技能和配置。",
+  "verified_works": [
+    {
+      "title": "Skillsight 智能体配置面板",
+      "description": "按目录查看技能、插件和 MCP 服务，区分配置来自全局、项目还是本地设置。",
+      "url": "https://github.com/shanegriffiths/skillsight"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-07T19:22:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/16684495",
+    "https://x.com/shanegriffiths",
+    "https://x.com/shanegriffiths/status/2119027720319336732",
+    "https://shanegriffiths.com/notes/skillsight"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "560495517",
+  "handle": "JoPetric",
+  "display_name": "Josip Petric",
+  "vertical": "general",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Drift",
+    "Kern",
+    "iOS"
+  ],
+  "summary": "在工作之余独立开发 iOS 应用，分别用照片记录每周生活、用卡片回顾读过的书。",
+  "verified_works": [
+    {
+      "title": "Drift 每周记录",
+      "description": "用一张照片或一句话记下这周值得保留的片段，逐周汇成年度视图。",
+      "url": "https://josipapps.com/drift/"
+    },
+    {
+      "title": "Kern 阅读复习卡片",
+      "description": "将读完的书整理成可滑动的复习卡片，并支持通过主屏幕组件回答问题。",
+      "url": "https://kern.cards/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-09T17:49:05+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/560495517",
+    "https://x.com/JoPetric",
+    "https://x.com/JoPetric/status/2130600612609888333",
+    "https://x.com/JoPetric/status/2097556126174699844"
+  ],
+  "service_board": null,
+  "language": "en"
+}

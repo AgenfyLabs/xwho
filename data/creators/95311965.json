@@ -1,0 +1,35 @@
+{
+  "x_user_id": "95311965",
+  "handle": "DjordjeGrujovic",
+  "display_name": "Djordje Grujovic",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "Capitaale",
+    "Invoicing"
+  ],
+  "summary": "独立开发 Capitaale，为需要对外开票的塞尔维亚个体经营者整理发票和额度信息。",
+  "verified_works": [
+    {
+      "title": "Capitaale 发票管理工具",
+      "description": "用户录入发票后可查看按第纳尔显示的剩余额度，并向助手询问账目相关问题。",
+      "url": "https://capitaale.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-14T14:39:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/95311965",
+    "https://x.com/DjordjeGrujovic",
+    "https://x.com/DjordjeGrujovic/status/2099387666454254045",
+    "https://www.linkedin.com/posts/djordjegrujovic_i-run-three-things-and-people-usually-ask-activity-7505151963274055680-Pdzu"
+  ],
+  "service_board": null,
+  "language": "en"
+}

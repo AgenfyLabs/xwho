@@ -1,0 +1,39 @@
+{
+  "x_user_id": "14007802",
+  "handle": "nicopuhlmann",
+  "display_name": "Nico Puhlmann",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "GoShipped",
+    "Quothly",
+    "Next.js"
+  ],
+  "summary": "开发 Python 与 Next.js 模板 GoShipped，并记录如何用它搭建语录检索应用 Quothly。",
+  "verified_works": [
+    {
+      "title": "GoShipped 应用开发模板",
+      "description": "把聊天历史、记忆和工具调用接入应用模板，开发者可在此基础上添加自己的 AI 功能。",
+      "url": "https://www.goshipped.com/"
+    },
+    {
+      "title": "Quothly 开发手记",
+      "description": "记录从设计语录库到实现主题浏览和对话检索的过程，交代了哪些功能在上线前被删去。",
+      "url": "https://www.goshipped.com/case-studies/quothly"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-18T03:59:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14007802",
+    "https://x.com/nicopuhlmann",
+    "https://x.com/nicopuhlmann/status/2100676044940320786"
+  ],
+  "service_board": null,
+  "language": "en"
+}

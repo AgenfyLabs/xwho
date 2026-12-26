@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1729907218487611392",
+  "handle": "willgdjones",
+  "display_name": "Will Jones",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Steward",
+    "Fainance",
+    "Claude Code"
+  ],
+  "summary": "曾联合创办 Sano Genetics 并担任技术负责人，现用小型软件实验探索如何处理收件箱和日常账目。",
+  "verified_works": [
+    {
+      "title": "Steward 邮件任务原型",
+      "description": "从 Gmail 收件箱提取待处理事项，通过滑动界面让用户逐项决定是否同意处理。",
+      "url": "https://github.com/willgdjones/steward"
+    },
+    {
+      "title": "Fainance 票据匹配工具",
+      "description": "用 Claude Code 辅助比对 Monzo 交易和 Xero 记录，整理还需要补齐的票据。",
+      "url": "https://github.com/willgdjones/fainance"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T23:33:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1729907218487611392",
+    "https://x.com/willgdjones",
+    "https://x.com/willgdjones/status/2133948730307191040",
+    "https://willgdjones.com/experiments/",
+    "https://willgdjones.com/essays/ai-agent-accountant-2026/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
