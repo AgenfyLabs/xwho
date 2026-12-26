@@ -445,6 +445,18 @@ const products: (Product & { ownerId: string })[] = [
     topics: "模型路由、本地推理、流式回复", aliases: "Free Gate 流式回复" },
   { name: "Puchi", icon: "puchi", category: "AI 助手", ownerId: "1475997838404370433",
     topics: "共享预算、月度对比、AI 建议", aliases: "Puchi 共享预算" },
+  { name: "Cortex AI Gateway", icon: "cortexgateway", category: "模型与 API", ownerId: "1046844574486818816",
+    topics: "模型准入、任务路由、成本权衡", aliases: "Snowflake Cortex 模型准入" },
+  { name: "Writesonic", icon: "writesonic", category: "AI 助手", ownerId: "2610102511",
+    topics: "品牌提及、情感倾向、竞品对照", aliases: "Write Sonic 情感倾向" },
+  { name: "Particle", icon: "particle", category: "模型与 API", ownerId: "793023",
+    topics: "开放权重模型、推理请求、负载回放", aliases: "Particle AI TraceBench 负载回放" },
+  { name: "Midjourney", icon: "midjourney", category: "AI 助手", ownerId: "535358285",
+    topics: "灵感图、风格参考、选区编辑", aliases: "Mid Journey MJ 灵感图" },
+  { name: "BERTopic", icon: "bertopic", category: "编程工具", ownerId: "1260142508748804096",
+    topics: "文档聚类、主题提取、关键词权重", aliases: "BER Topic 文档聚类" },
+  { name: "Adaption", icon: "adaption", category: "模型与 API", ownerId: "731538535795163136",
+    topics: "数据集优化、模型定制、持续学习", aliases: "Adaption Labs AutoScientist 数据集优化" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

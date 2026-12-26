@@ -1,0 +1,37 @@
+{
+  "x_user_id": "136262002",
+  "handle": "Michael_J_Black",
+  "display_name": "Michael Black",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "SMPL",
+    "计算机视觉",
+    "3D"
+  ],
+  "summary": "Epic Games 数字人研究副总裁，研究三维人体建模以及几何知识在计算机视觉中的作用。",
+  "verified_works": [
+    {
+      "title": "SMPL 如何表示人体形状和姿态",
+      "description": "他参与的研究用人体扫描数据学习形状与姿态变化，并把变形方法接入常见的三维动画工具。",
+      "url": "https://smpl.is.tue.mpg.de/"
+    },
+    {
+      "title": "为何传统视觉几何仍然值得学习",
+      "description": "他从相机把三维世界投影成画面的过程出发，解释几何与物理知识怎样补充从数据学习的视觉表示。",
+      "url": "https://x.com/Michael_J_Black/status/2129106508986093592"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-05T14:52:03+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/136262002",
+    "https://x.com/Michael_J_Black",
+    "https://x.com/Michael_J_Black/status/2129106508986093592"
+  ],
+  "service_board": null,
+  "language": "en"
+}

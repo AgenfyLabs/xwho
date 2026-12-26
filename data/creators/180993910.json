@@ -1,0 +1,32 @@
+{
+  "x_user_id": "180993910",
+  "handle": "pabbeel",
+  "display_name": "Pieter Abbeel",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Berkeley",
+    "Robotics",
+    "Meta-learning"
+  ],
+  "summary": "在伯克利和亚马逊从事机器人与机器学习研究，关注模型怎样快速适应新的任务。",
+  "verified_works": [
+    {
+      "title": "让模型用少量更新适应新任务",
+      "description": "他与 Chelsea Finn、Sergey Levine 共同提出元学习方法，通过跨任务训练找到一个便于继续学习的参数起点。",
+      "url": "https://arxiv.org/abs/1703.03400"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T07:54:37+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/180993910",
+    "https://x.com/pabbeel",
+    "https://x.com/pabbeel/status/2132987727792779327"
+  ],
+  "service_board": null,
+  "language": "en"
+}

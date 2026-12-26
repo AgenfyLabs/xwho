@@ -1,0 +1,35 @@
+{
+  "x_user_id": "7637292",
+  "handle": "sytelus",
+  "display_name": "Shital Shah",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "AirSim",
+    "Robotics",
+    "Simulation"
+  ],
+  "summary": "Guni.AI 创始人，曾参与微软的 AI 研发，研究用仿真环境测试自主系统。",
+  "verified_works": [
+    {
+      "title": "AirSim 的视觉与物理仿真环境",
+      "description": "他和合作者介绍了把车辆运动、传感器和图像渲染放在一起的仿真平台，用来在可控条件下测试自主系统。",
+      "url": "https://arxiv.org/abs/1705.05065"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T10:18:58+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/7637292",
+    "https://x.com/sytelus",
+    "https://x.com/sytelus/status/2136647933101814174",
+    "https://guni.ai/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

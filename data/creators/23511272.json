@@ -1,0 +1,35 @@
+{
+  "x_user_id": "23511272",
+  "handle": "tunguz",
+  "display_name": "Bojan Tunguz",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Tabul",
+    "XGBoost",
+    "Apple Silicon"
+  ],
+  "summary": "数据科学家、Tabul 创始人，参与开发在 Apple 芯片上解释树模型预测结果的工具。",
+  "verified_works": [
+    {
+      "title": "在 Apple GPU 上为 XGBoost 计算特征贡献",
+      "description": "Tabul 的开源实现使用 Metal 计算 SHAP 值，帮助查看各项输入对预测的影响，并能在多批样本间复用已经编译的模型。",
+      "url": "https://github.com/tabulai/metal-treeshap"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T11:56:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/23511272",
+    "https://x.com/tunguz",
+    "https://x.com/tunguz/status/2136672549933371831",
+    "https://x.com/tabul_ai/status/2135771172121755858"
+  ],
+  "service_board": null,
+  "language": "en"
+}

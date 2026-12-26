@@ -1,0 +1,39 @@
+{
+  "x_user_id": "967757817355653120",
+  "handle": "hkproj",
+  "display_name": "Umar Jamil",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "PyTorch",
+    "Transformers",
+    "教程"
+  ],
+  "summary": "用代码讲解深度学习，公开 Transformer 的逐步实现，并演示怎样搭建分布式训练框架。",
+  "verified_works": [
+    {
+      "title": "在 PyTorch 里逐步实现 Transformer",
+      "description": "他为注意力机制论文编写了可跟着视频阅读的实现，让学习者把模型结构和具体代码对应起来。",
+      "url": "https://github.com/hkproj/pytorch-transformer"
+    },
+    {
+      "title": "从数学原理搭建分布式训练框架",
+      "description": "他在长视频中从分布式训练的数学原理讲起，逐项解释在 PyTorch 中搭建框架所需的辅助组件。",
+      "url": "https://x.com/hkproj/status/2089568795421483369"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T23:31:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/967757817355653120",
+    "https://x.com/hkproj",
+    "https://x.com/hkproj/status/2133585772519313798"
+  ],
+  "service_board": null,
+  "language": "en"
+}

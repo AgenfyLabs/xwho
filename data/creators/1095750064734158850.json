@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1095750064734158850",
+  "handle": "NirDiamantAI",
+  "display_name": "Nir Diamant",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "FastAPI",
+    "智能体",
+    "开源"
+  ],
+  "summary": "维护面向开发者的开源 AI 教程，讲解怎样把智能体从实验笔记本移到可供其他应用调用的服务中。",
+  "verified_works": [
+    {
+      "title": "从原型到服务的智能体开发教程",
+      "description": "代码示例涵盖带状态的工作流、向量记忆、多智能体协调与容器部署，可以按应用需要逐个练习。",
+      "url": "https://github.com/NirDiamant/agents-towards-production"
+    },
+    {
+      "title": "让 FastAPI 逐步返回智能体的回答",
+      "description": "他从收发完整消息的接口讲起，再说明如何增加流式接口，让调用方在生成结束前就能读到部分回答。",
+      "url": "https://x.com/NirDiamantAI/status/2136507272733855952"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T05:34:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1095750064734158850",
+    "https://x.com/NirDiamantAI",
+    "https://x.com/NirDiamantAI/status/2136576463969071258",
+    "https://x.com/NirDiamantAI/status/1934990283323666729"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "162293874",
+  "handle": "jeffclune",
+  "display_name": "Jeff Clune",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Recursive",
+    "Machine learning",
+    "AI-GAs"
+  ],
+  "summary": "不列颠哥伦比亚大学计算机科学教授、Recursive 联合创始人，研究如何用算法生成学习系统和训练环境。",
+  "verified_works": [
+    {
+      "title": "生成学习算法需要解决的三个问题",
+      "description": "他在论文里把生成学习系统拆成三个研究问题，分别涉及网络结构、学习规则以及能让系统持续进步的训练环境。",
+      "url": "https://arxiv.org/abs/1905.10985"
+    },
+    {
+      "title": "创办 Recursive 的研究动机",
+      "description": "他把公司的研究目标与早先的论文联系起来，解释为什么想让 AI 持续设计和执行改进自身的实验。",
+      "url": "https://x.com/jeffclune/status/2054554755955937615"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T03:39:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/162293874",
+    "https://x.com/jeffclune",
+    "https://x.com/jeffclune/status/2133648189660315980",
+    "https://x.com/jeffclune/status/2054554755955937615"
+  ],
+  "service_board": null,
+  "language": "en"
+}

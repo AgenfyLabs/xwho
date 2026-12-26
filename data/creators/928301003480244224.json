@@ -1,0 +1,35 @@
+{
+  "x_user_id": "928301003480244224",
+  "handle": "jeremiecharris",
+  "display_name": "Jeremie Harris",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Gladstone AI",
+    "AI safety",
+    "AI policy"
+  ],
+  "summary": "Gladstone AI 联合创始人兼首席执行官，研究大规模 AI 项目的安全管理与决策责任。",
+  "verified_works": [
+    {
+      "title": "大型 AI 项目的安全与决策分工",
+      "description": "他与 Edouard Harris 合著报告，分别讨论数据中心、模型开发机构和管理者承担的职责，以及团队如何划分决策权限。",
+      "url": "https://superintelligence.gladstone.ai/assets/America%27s%20Superintelligence%20Project%20%5BRedacted%5D.pdf"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T03:19:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/928301003480244224",
+    "https://x.com/jeremiecharris",
+    "https://x.com/jeremiecharris/status/2135817688182063586",
+    "https://www.gladstone.ai/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

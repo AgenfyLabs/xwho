@@ -1,0 +1,33 @@
+{
+  "x_user_id": "31130787",
+  "handle": "maxjaderberg",
+  "display_name": "Max Jaderberg",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "DeepMind",
+    "计算机视觉",
+    "Neural networks"
+  ],
+  "summary": "曾在 DeepMind 从事研究，现任 Isomorphic Labs 总裁，早期工作包括让神经网络学习图像的空间变换。",
+  "verified_works": [
+    {
+      "title": "让神经网络学习怎样对齐图像",
+      "description": "他与合作者提出一个可以训练的空间变换模块，让网络在处理视觉特征时自行调整输入的位置与尺度。",
+      "url": "https://arxiv.org/abs/1506.02025"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-02T06:28:05+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/31130787",
+    "https://x.com/maxjaderberg",
+    "https://x.com/maxjaderberg/status/2127892518415089940",
+    "https://x.com/maxjaderberg/status/2104959165277892780"
+  ],
+  "service_board": null,
+  "language": "en"
+}
