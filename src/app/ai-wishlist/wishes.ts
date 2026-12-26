@@ -14,6 +14,13 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "菜谱识别、配料整理、烹饪计时": "Recipe recognition, ingredient lists, cooking timers",
+  "阅读主题、定时发现、推荐反馈": "Reading topics, scheduled discovery, recommendation feedback",
+  "消息解析、记录分类、表格同步": "Message parsing, entry categories, spreadsheet sync",
+  "账单导入、修改审批、来源追溯": "Statement imports, edit approvals, source history",
+  "桌面搜索、请求确认、MCP 集成": "Desktop lookup, request approval, MCP integration",
+  "语音对练、买家角色、通话反馈": "Voice practice, buyer roles, call feedback",
+  "文章解析、问题提取、结构化标记": "Article analysis, question extraction, structured markup",
   "内容日历、跨平台排期、命令行集成": "Content calendar, cross-platform scheduling, CLI integration",
   "操作录制、演示校验、AI 沙盒": "Walkthroughs, demo checks, AI sandboxes",
   "社区筛选、需求识别、匹配原因": "Community filters, intent detection, match explanations",

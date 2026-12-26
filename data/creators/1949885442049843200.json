@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1949885442049843200",
+  "handle": "ShivaBuilds",
+  "display_name": "ZeroToSomething",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Chat2Sheet",
+    "Project management"
+  ],
+  "summary": "工作之余开发 Chat2Sheet 等项目，把各个项目的进度和任务整理到一处，方便接着上次的计划继续开发。",
+  "verified_works": [
+    {
+      "title": "用 Chat2Sheet 把文字消息整理成表格",
+      "description": "工具从自然语言消息里提取开支、销售或笔记中的信息，并在看板里更新记录，也可以将内容同步到表格。",
+      "url": "https://www.chat2sheet.com/"
+    },
+    {
+      "title": "用小任务清单接续不同项目的进度",
+      "description": "他将任务拆成能在短时间内完成的单元，每个项目只标记一个当前阶段，暂时用不到的新想法另存。",
+      "url": "https://x.com/ShivaBuilds/status/2115215885983940611"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-28T06:55:40+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1949885442049843200",
+    "https://x.com/ShivaBuilds",
+    "https://x.com/ShivaBuilds/status/2115215885983940611"
+  ],
+  "service_board": null,
+  "language": "en"
+}

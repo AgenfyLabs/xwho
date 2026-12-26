@@ -95,6 +95,13 @@ const associations = [
   ["1553821304041734144", ["CrewBot", "FocusFlow"]],
   ["544294132", ["Replyless"]],
   ["2767679609", ["Tuik"]],
+  ["1187429873108824065", ["Plate"]],
+  ["1590803533070147584", ["Wanderskip"]],
+  ["1949885442049843200", ["Chat2Sheet"]],
+  ["1357611597649350659", ["longbook"]],
+  ["970370468472483840", ["Keyfold"]],
+  ["2009454565524164611", ["ConvoSparr"]],
+  ["1807062940748816384", ["AEOFlow"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(2, "0")}`, display_name: `Person ${String(index).padStart(2, "0")}`, language: "en",
@@ -200,6 +207,13 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Focus Flow")).toEqual(["FocusFlow"]);
   expect(names("Replyless")).toEqual(["Replyless"]);
   expect(names("Tuik")).toEqual(["Tuik"]);
+  expect(names("Recipe Keeper")).toEqual(["Plate"]);
+  expect(names("Wander Skip")).toEqual(["Wanderskip"]);
+  expect(names("消息转表格")).toEqual(["Chat2Sheet"]);
+  expect(names("Long Book")).toEqual(["longbook"]);
+  expect(names("Keyfold")).toEqual(["Keyfold"]);
+  expect(names("Convo Sparr")).toEqual(["ConvoSparr"]);
+  expect(names("AEO Flow")).toEqual(["AEOFlow"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1623358553779064839",
+  "handle": "buildwithmaya",
+  "display_name": "Maya",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "IdeaPanda",
+    "BuildingNow"
+  ],
+  "summary": "独立创业者，创办 IdeaPanda，也通过 BuildingNow 记录与创始人的对话和自己的产品推广实验。",
+  "verified_works": [
+    {
+      "title": "用 IdeaPanda 追溯产品想法背后的需求",
+      "description": "产品从应用评价、论坛和社区讨论中梳理具体问题，把需求来源、潜在用户和现有替代方案放在一起。",
+      "url": "https://www.getideapanda.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T21:09:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1623358553779064839",
+    "https://x.com/buildwithmaya",
+    "https://x.com/buildwithmaya/status/2134637328308293978",
+    "https://www.buildwithmaya.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

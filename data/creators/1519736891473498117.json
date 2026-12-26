@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1519736891473498117",
+  "handle": "BhattBuilds",
+  "display_name": "Shubham Bhatt",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "IdeaFast",
+    "Reddit",
+    "智能体"
+  ],
+  "summary": "独立开发产品研究工具 IdeaFast，也记录怎样根据电脑可用内存调度多项智能体任务。",
+  "verified_works": [
+    {
+      "title": "用 IdeaFast 查找用户反复提到的问题",
+      "description": "他把同类讨论和具体原帖放在一起，让开发者从用户反复描述的问题出发，检查初步的产品设想。",
+      "url": "https://ideafast.pro/"
+    },
+    {
+      "title": "让大型智能体任务等到内存空闲再开始",
+      "description": "他复盘多个任务同时运行导致笔记本卡顿的过程，解释如何用队列控制大型任务的启动时机。",
+      "url": "https://x.com/BhattBuilds/status/2135397487641010468"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T23:30:09+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1519736891473498117",
+    "https://x.com/BhattBuilds",
+    "https://x.com/BhattBuilds/status/2135397487641010468"
+  ],
+  "service_board": null,
+  "language": "en"
+}

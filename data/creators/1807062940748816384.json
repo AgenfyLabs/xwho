@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1807062940748816384",
+  "handle": "neeraj_builds",
+  "display_name": "Neeraj Mukta",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AEOFlow",
+    "Webflow",
+    "SEO"
+  ],
+  "summary": "开发 AEOFlow，把 Webflow 文章中的实体、观点和上下文整理成适合检索的结构化内容。",
+  "verified_works": [
+    {
+      "title": "在 AEOFlow 中拆解一篇 Webflow 文章",
+      "description": "产品示例把原文与提取的关键内容放在一起，展示如何生成文章要点、常见问题和结构化的实体信息。",
+      "url": "https://tryaeoflow.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-23T03:08:44+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1807062940748816384",
+    "https://x.com/neeraj_builds",
+    "https://x.com/neeraj_builds/status/2124580858447483345"
+  ],
+  "service_board": null,
+  "language": "en"
+}

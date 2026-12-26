@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1937624242327289857",
+  "handle": "amir_ship",
+  "display_name": "Amir",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Pikko",
+    "Motion design",
+    "AI"
+  ],
+  "summary": "开发网页工具，也试验如何利用角色设定图和 AI 工具为吉祥物制作短动画。",
+  "verified_works": [
+    {
+      "title": "从角色设定图到 Pikko 的动作演示",
+      "description": "他分享了以角色设定图作为输入的制作方法，并在短片中展示蓝色吉祥物 Pikko 的动画效果。",
+      "url": "https://x.com/amir_ship/status/2113338087824834661"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-23T17:17:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1937624242327289857",
+    "https://x.com/amir_ship",
+    "https://x.com/amir_ship/status/2113560404261584927"
+  ],
+  "service_board": null,
+  "language": "en"
+}

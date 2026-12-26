@@ -1,0 +1,38 @@
+{
+  "x_user_id": "3121975037",
+  "handle": "ammybuilds",
+  "display_name": "Ammy",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Blender",
+    "Claude",
+    "UX"
+  ],
+  "summary": "兼做产品设计和开发，分享网页组件的动态交互细节，也用 Claude 和 Blender 制作短片。",
+  "verified_works": [
+    {
+      "title": "面板展开后怎样平滑适应内容高度",
+      "description": "他用集成设置面板演示高度突然跳变的问题，改用 ResizeObserver 跟踪内容大小，再把动画目标更新为新的实际高度。",
+      "url": "https://x.com/ammybuilds/status/2072382564892053525"
+    },
+    {
+      "title": "用 Blender 和 Claude 制作窗光短片",
+      "description": "他在短片中呈现从窗户照进昏暗房间的光线，借床上的织物和阴影表现室内层次。",
+      "url": "https://x.com/ammybuilds/status/2136114244081066333"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T22:58:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3121975037",
+    "https://x.com/ammybuilds",
+    "https://x.com/ammybuilds/status/2136114244081066333",
+    "https://x.com/ammybuilds/status/2135300298680009150"
+  ],
+  "service_board": null,
+  "language": "en"
+}

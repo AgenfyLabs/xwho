@@ -1,0 +1,34 @@
+{
+  "x_user_id": "970370468472483840",
+  "handle": "CodeWithKolin",
+  "display_name": "Kolin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Keyfold",
+    "MCP"
+  ],
+  "summary": "独立开发桌面工具 Keyfold，从键盘查找和逐次确认入手，设计开发者在不同应用间使用凭据的界面。",
+  "verified_works": [
+    {
+      "title": "Keyfold 的桌面查找和授权界面",
+      "description": "产品演示使用虚构的条目说明键盘查找过程，并展示用户如何核对来自智能体的请求。",
+      "url": "https://keyfold.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-05T22:11:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/970370468472483840",
+    "https://x.com/CodeWithKolin",
+    "https://x.com/CodeWithKolin/status/2129217064732909863"
+  ],
+  "service_board": null,
+  "language": "en"
+}

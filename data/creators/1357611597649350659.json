@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1357611597649350659",
+  "handle": "Rohthebuilder",
+  "display_name": "Rohit Kundliwal",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "longbook",
+    "MCP",
+    "macOS"
+  ],
+  "summary": "创办 longbook，研究怎样让 Mac 和 iPhone 上的账目记录保留来源，并允许用户逐条检查 AI 的编辑。",
+  "verified_works": [
+    {
+      "title": "在 longbook 中逐条复查 AI 提议的账目修改",
+      "description": "界面示例展示如何导入账单、核对分类和跳过条目。助手提出的修改会保留作者记录，用户可以决定是否保留。",
+      "url": "https://longbook.app/media-kit/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-22T01:09:41+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1357611597649350659",
+    "https://x.com/Rohthebuilder",
+    "https://x.com/Rohthebuilder/status/2124188510303453380"
+  ],
+  "service_board": null,
+  "language": "en"
+}

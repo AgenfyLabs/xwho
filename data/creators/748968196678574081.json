@@ -1,0 +1,38 @@
+{
+  "x_user_id": "748968196678574081",
+  "handle": "CodeWithStu",
+  "display_name": "Stu",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "PostgreSQL",
+    "Claude",
+    "软件工程"
+  ],
+  "summary": "分享后端开发中的数据库检查和项目设计经验，记录怎样把一次排查变成后续项目也能复用的测试。",
+  "verified_works": [
+    {
+      "title": "在测试中查找缺少配套索引的外键",
+      "description": "他写了一个读取数据库系统目录的测试，检查子表有没有以外键列开头的索引，并解释为何要关注删除操作的扫描范围。",
+      "url": "https://x.com/CodeWithStu/status/2119708037740953600"
+    },
+    {
+      "title": "在写迁移前先让 Claude 梳理开发需求",
+      "description": "他先记录目标用户和功能范围，再讨论数据结构和定时任务，最后让智能体复查遗漏、歧义和多余设计。",
+      "url": "https://x.com/CodeWithStu/status/2118257243682394188"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-09T16:25:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/748968196678574081",
+    "https://x.com/CodeWithStu",
+    "https://x.com/CodeWithStu/status/2119708037740953600",
+    "https://x.com/CodeWithStu/status/2007477144339755055"
+  ],
+  "service_board": null,
+  "language": "en"
+}

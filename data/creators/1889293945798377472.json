@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1889293945798377472",
+  "handle": "florin_dev",
+  "display_name": "Florin",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Devin",
+    "智能体",
+    "软件工程"
+  ],
+  "summary": "开发智能体原型，记录怎样在不同设备上跟进云端编程任务，并检查生成的应用是否能实际使用。",
+  "verified_works": [
+    {
+      "title": "在手机上跟进 Roadster 的云端开发",
+      "description": "他以 Roadster 为例，说明怎样从空仓库和需求说明开始，在电脑上启动会话，出门后用手机查看进度，并让智能体操作应用进行测试。",
+      "url": "https://x.com/florin_dev/status/2115882083356651551"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-30T03:02:54+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1889293945798377472",
+    "https://x.com/florin_dev",
+    "https://x.com/florin_dev/status/2115882083356651551"
+  ],
+  "service_board": null,
+  "language": "en"
+}

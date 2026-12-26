@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1561044606799601664",
+  "handle": "devJoelSereno",
+  "display_name": "Joel Sereno",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Theater Room 7",
+    "Quote Reflect",
+    "iOS"
+  ],
+  "summary": "独立制作移动应用，尝试让人们从熟悉的朋友那里发现好电影，也让读过的语句有机会被再次想起。",
+  "verified_works": [
+    {
+      "title": "把朋友的片单放到 Theater Room 7 首页",
+      "description": "用户选择一小圈品味相近的人，查看他们推荐的电影和剧集，从还没看过的作品里挑出下一部。",
+      "url": "https://apps.apple.com/us/app/theater-room-7-movie-picks/id6670357984"
+    },
+    {
+      "title": "用 Quote Reflect 保存和重读摘录",
+      "description": "应用将书籍、播客和谈话中的摘录放在一起，用户可以安排提醒，过一段时间再回顾当时留下的内容。",
+      "url": "https://apps.apple.com/us/app/quote-reflect-save-insights/id6751220860"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T05:47:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1561044606799601664",
+    "https://x.com/devJoelSereno",
+    "https://x.com/devJoelSereno/status/2136217350231961948",
+    "https://x.com/devJoelSereno/status/2097082124650123718"
+  ],
+  "service_board": null,
+  "language": "en"
+}

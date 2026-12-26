@@ -1,0 +1,34 @@
+{
+  "x_user_id": "2009454565524164611",
+  "handle": "karthik_ships",
+  "display_name": "Karthik R",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "ConvoSparr",
+    "Voice AI"
+  ],
+  "summary": "创办语音练习工具 ConvoSparr，帮助用户在模拟对话中排练产品介绍和初次销售电话。",
+  "verified_works": [
+    {
+      "title": "在 ConvoSparr 里和模拟买家练习通话",
+      "description": "使用者选择通话场景、买家和难度，尝试应对对方的疑问，再根据反馈调整说法，重新练习。",
+      "url": "https://convosparr.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-30T08:59:47+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2009454565524164611",
+    "https://x.com/karthik_ships",
+    "https://x.com/karthik_ships/status/2105100260825788542",
+    "https://x.com/karthik_ships/status/2099496401415843857"
+  ],
+  "service_board": null,
+  "language": "en"
+}

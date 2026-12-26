@@ -187,6 +187,20 @@ const products: (Product & { ownerId: string })[] = [
     topics: "邮件分组、回复草稿、发件前审核", aliases: "Replyless AI 收件箱" },
   { name: "Tuik", icon: "tuik", category: "AI 助手", ownerId: "2767679609",
     topics: "自托管、会议记录、资料检索", aliases: "Tuik 自托管助手" },
+  { name: "Plate", icon: "platecook", category: "AI 助手", ownerId: "1187429873108824065",
+    topics: "菜谱识别、配料整理、烹饪计时", aliases: "Plate Recipe Keeper 食谱助手" },
+  { name: "Wanderskip", icon: "wanderskip", category: "AI 助手", ownerId: "1590803533070147584",
+    topics: "阅读主题、定时发现、推荐反馈", aliases: "Wander Skip 阅读推荐" },
+  { name: "Chat2Sheet", icon: "chat2sheet", category: "AI 助手", ownerId: "1949885442049843200",
+    topics: "消息解析、记录分类、表格同步", aliases: "Chat 2 Sheet 消息转表格" },
+  { name: "longbook", icon: "longbook", category: "AI 助手", ownerId: "1357611597649350659",
+    topics: "账单导入、修改审批、来源追溯", aliases: "Long Book 账目记录" },
+  { name: "Keyfold", icon: "keyfold", category: "编程工具", ownerId: "970370468472483840",
+    topics: "桌面搜索、请求确认、MCP 集成", aliases: "Keyfold 桌面凭据管理" },
+  { name: "ConvoSparr", icon: "convosparr", category: "AI 助手", ownerId: "2009454565524164611",
+    topics: "语音对练、买家角色、通话反馈", aliases: "Convo Sparr 销售练习" },
+  { name: "AEOFlow", icon: "aeoflow", category: "AI 助手", ownerId: "1807062940748816384",
+    topics: "文章解析、问题提取、结构化标记", aliases: "AEO Flow Webflow 搜索优化" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {
