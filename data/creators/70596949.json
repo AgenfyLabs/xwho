@@ -1,0 +1,40 @@
+{
+  "x_user_id": "70596949",
+  "handle": "creationix",
+  "display_name": "Tim Caswell",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Lua",
+    "Node.js",
+    "libuv"
+  ],
+  "summary": "创建了 Node.js 版本管理工具 nvm，也开发了让 Lua 程序调用 libuv 异步功能的接口。",
+  "verified_works": [
+    {
+      "title": "连接 Lua 与 libuv 的 luv",
+      "description": "该库为 Lua 和 LuaJIT 提供 libuv 接口，也用于 Neovim 的异步操作。",
+      "url": "https://github.com/luvit/luv"
+    },
+    {
+      "title": "Node.js 版本管理器 nvm",
+      "description": "开发者可以用命令行安装和切换不同版本的 Node.js，在项目之间保留各自需要的环境。",
+      "url": "https://github.com/nvm-sh/nvm"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-12T05:06:09+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/70596949",
+    "https://x.com/creationix",
+    "https://x.com/creationix/status/2131495778145161294",
+    "https://github.com/nvm-sh/nvm/blob/master/LICENSE.md"
+  ],
+  "service_board": null,
+  "language": "en"
+}

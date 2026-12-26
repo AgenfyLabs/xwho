@@ -1,0 +1,35 @@
+{
+  "x_user_id": "14788250",
+  "handle": "SamuelBeek",
+  "display_name": "Samuel Beek",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Schematik",
+    "Arduino",
+    "Hardware"
+  ],
+  "summary": "创办 Schematik，探索如何把硬件原型的文字需求转成电路连接图、控制程序和组装说明。",
+  "verified_works": [
+    {
+      "title": "硬件原型助手 Schematik",
+      "description": "工具根据项目要求为 Arduino、ESP32 和 Raspberry Pi Pico 等开发板准备接线图与程序。",
+      "url": "https://schematik.io/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T16:41:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14788250",
+    "https://x.com/SamuelBeek",
+    "https://x.com/SamuelBeek/status/2136744305155092541",
+    "https://x.com/SamuelBeek/status/2020889997646188625"
+  ],
+  "service_board": null,
+  "language": "en"
+}

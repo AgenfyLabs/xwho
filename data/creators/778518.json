@@ -1,0 +1,37 @@
+{
+  "x_user_id": "778518",
+  "handle": "progrium",
+  "display_name": "Jeff Lindsay",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Dokku",
+    "PaaS",
+    "开源"
+  ],
+  "summary": "独立开发者，创建了开源部署平台 Dokku，关注开发者如何在自己的服务器上构建和运行应用。",
+  "verified_works": [
+    {
+      "title": "自托管部署平台 Dokku",
+      "description": "这套工具支持从源码构建应用，在服务器上部署，并按需调整运行的进程数量。",
+      "url": "https://github.com/dokku/dokku"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T08:33:22+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/778518",
+    "https://x.com/progrium",
+    "https://x.com/progrium/status/2133359863598071845",
+    "https://dokku.com/",
+    "https://progrium.xyz/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

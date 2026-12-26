@@ -1,0 +1,43 @@
+{
+  "x_user_id": "23302930",
+  "handle": "samsaffron",
+  "display_name": "Sam Saffron",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Discourse",
+    "term-llm",
+    "Ruby"
+  ],
+  "summary": "Discourse 联合创始人，开发终端 AI 工具 term-llm，也记录用编程助手改造个人工作环境的过程。",
+  "verified_works": [
+    {
+      "title": "在终端里使用 term-llm",
+      "description": "项目在命令行里提供对话、文件编辑和任务执行功能，方便把智能体接入本地工作流程。",
+      "url": "https://github.com/term-llm/term-llm"
+    },
+    {
+      "title": "为自己改写屏幕共享选择器",
+      "description": "他以 Hyprland 的窗口选择器为例，介绍自己如何用多个模型改造每天使用的软件。",
+      "url": "https://samsaffron.com/archive/2025/11/23/the-age-of-personalized-software"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T10:28:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/23302930",
+    "https://x.com/samsaffron",
+    "https://x.com/samsaffron/status/2136288018550100207",
+    "https://x.com/samsaffron/status/2136246579439063098",
+    "https://www.discourse.org/team",
+    "https://term-llm.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

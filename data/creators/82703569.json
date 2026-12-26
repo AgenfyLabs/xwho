@@ -1,0 +1,37 @@
+{
+  "x_user_id": "82703569",
+  "handle": "cyrilmottier",
+  "display_name": "Cyril Mottier",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Android",
+    "Gradle",
+    "Mobile architecture"
+  ],
+  "summary": "移动端工程师，研究大型应用如何拆分模块、减少构建等待并明确团队分工。",
+  "verified_works": [
+    {
+      "title": "让移动项目随团队规模一起成长",
+      "description": "他在 Android Makers 演讲中结合构建速度、代码复用和模块归属，讨论项目变大后怎样控制复杂度。",
+      "url": "https://cyrilmottier.com/posts/2025/building-scalable-mobile-projects/"
+    },
+    {
+      "title": "使用 Gradle 隔离项目后的模块拆分",
+      "description": "他记录团队试用隔离项目后观察到的变化，包括新增模块的成本怎样影响拆分决定。",
+      "url": "https://x.com/cyrilmottier/status/2082073692041887883"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-07-28T20:00:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/82703569",
+    "https://x.com/cyrilmottier",
+    "https://x.com/cyrilmottier/status/2082073692041887883"
+  ],
+  "service_board": null,
+  "language": "en"
+}

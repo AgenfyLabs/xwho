@@ -1,0 +1,39 @@
+{
+  "x_user_id": "2972744345",
+  "handle": "_chenglou",
+  "display_name": "Cheng Lou",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Handwired",
+    "Pretext",
+    "JavaScript"
+  ],
+  "summary": "用 JavaScript 研究程序与神经网络之间的转换，也开发能在渲染前计算文本换行的排版工具。",
+  "verified_works": [
+    {
+      "title": "将程序转换成神经网络的 Handwired",
+      "description": "这个实验把条件分支、循环和状态改写为矩阵运算，直接从程序构造可微网络。",
+      "url": "https://github.com/chenglou/handwired"
+    },
+    {
+      "title": "多行文本排版库 Pretext",
+      "description": "该库先测量文字，再按可用宽度安排换行，避免每次计算都触发浏览器布局。",
+      "url": "https://github.com/chenglou/pretext"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-15T10:24:24+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2972744345",
+    "https://x.com/_chenglou",
+    "https://x.com/_chenglou/status/2110557373651931267"
+  ],
+  "service_board": null,
+  "language": "en"
+}

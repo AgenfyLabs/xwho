@@ -1,0 +1,39 @@
+{
+  "x_user_id": "15045378",
+  "handle": "chetan_raj",
+  "display_name": "Chetan Raj",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "JavaScript",
+    "Web development",
+    "开源"
+  ],
+  "summary": "开发面向浏览器的小工具，作品包括代码片段剪贴板和改变地址栏显示的 JavaScript 实验。",
+  "verified_works": [
+    {
+      "title": "代码片段工具 snpt",
+      "description": "在网页中点选常用代码片段即可复制，省去手动选取文本的步骤。",
+      "url": "https://github.com/chetanraj/snpt"
+    },
+    {
+      "title": "地址栏实验 emojiurl",
+      "description": "给页面加上这段脚本，每次重新载入时网址都会出现新的表情。",
+      "url": "https://github.com/chetanraj/emojiurl"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-04T13:53:30+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15045378",
+    "https://x.com/chetan_raj",
+    "https://x.com/chetan_raj/status/2128729388154024211"
+  ],
+  "service_board": null,
+  "language": "en"
+}

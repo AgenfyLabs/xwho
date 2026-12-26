@@ -1,0 +1,42 @@
+{
+  "x_user_id": "5685522",
+  "handle": "planetoftheweb",
+  "display_name": "Ray Villalobos",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Key Cosplay",
+    "Grunt Bench",
+    "React"
+  ],
+  "summary": "技术讲师，开发代码演示工具 Key Cosplay，也用相同文件和任务说明比较 AI 模型的实作表现。",
+  "verified_works": [
+    {
+      "title": "用 Key Cosplay 边讲解边输入代码",
+      "description": "他展示如何让 Mac 按顺序输入提前复制好的代码，给授课者留出时间解释每一步。",
+      "url": "https://x.com/planetoftheweb/status/2136496880590708815"
+    },
+    {
+      "title": "Grunt Bench 的实际任务测试",
+      "description": "他给不同模型配发相同的任务说明和材料，再查看各自交付的应用能否按要求工作。",
+      "url": "https://x.com/planetoftheweb/status/2136585515272921568"
+    },
+    {
+      "title": "React 界面课程的分步代码",
+      "description": "课程仓库把视频进度对应到不同分支，读者可以切换代码版本对照界面实现。",
+      "url": "https://github.com/planetoftheweb/reactinterface2"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T00:18:45+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/5685522",
+    "https://x.com/planetoftheweb",
+    "https://x.com/planetoftheweb/status/2136496880590708815"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,35 @@
+{
+  "x_user_id": "928961",
+  "handle": "rasmus",
+  "display_name": "Rasmus Lerdorf",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "PHP",
+    "Web development",
+    "Hardware"
+  ],
+  "summary": "编写了 PHP 最初的工具集，也会把自己调试家庭能源设备时观察到的运行规律写成技术问题。",
+  "verified_works": [
+    {
+      "title": "PHP 最初的个人网页工具集",
+      "description": "PHP 官方历史记录了 Lerdorf 怎样从统计网页访问的脚本开始，逐步加入表单处理等功能。",
+      "url": "https://www.php.net/manual/en/history.php.php"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-13T10:43:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/928961",
+    "https://x.com/rasmus",
+    "https://x.com/rasmus/status/2098965738073538918",
+    "https://github.com/php/php-src"
+  ],
+  "service_board": null,
+  "language": "en"
+}

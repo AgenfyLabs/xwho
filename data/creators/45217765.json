@@ -1,0 +1,42 @@
+{
+  "x_user_id": "45217765",
+  "handle": "benji_smith",
+  "display_name": "Benji Smith",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "MechBench",
+    "Interpretability",
+    "Python"
+  ],
+  "summary": "开发用于研究模型内部机制的 MechBench，也记录了从创办写作软件 Shaxpir 到关闭服务的经历。",
+  "verified_works": [
+    {
+      "title": "MechBench 实验任务执行器",
+      "description": "命令行工具将计算机连接到实验平台，接收排队中的任务，在本机执行后交回结果。",
+      "url": "https://github.com/mechbench/mechbench-runner"
+    },
+    {
+      "title": "回顾写作工具 Shaxpir 的停运",
+      "description": "Smith 在停运公告中回顾创办写作工具的初衷，以及结束服务时给作者的安排。",
+      "url": "https://shaxpir.com/blog/shaxpir-has-been-shut-down/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-22T08:05:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/45217765",
+    "https://x.com/benji_smith",
+    "https://x.com/benji_smith/status/2124293125455872038",
+    "https://pypi.org/project/mechbench/",
+    "https://shaxpir.com/blog/my-story/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

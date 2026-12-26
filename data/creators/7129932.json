@@ -1,0 +1,51 @@
+{
+  "x_user_id": "7129932",
+  "handle": "zcbenz",
+  "display_name": "Cheng",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "MLX",
+    "Electron",
+    "Chie"
+  ],
+  "summary": "为 Atom 创建 Electron，后来在 Apple 维护机器学习框架 MLX，也独立开发大模型桌面客户端和 Node.js 工具。",
+  "verified_works": [
+    {
+      "title": "用 Electron 构建跨平台桌面应用",
+      "description": "他为编辑器项目创建的框架把 Chromium 和 Node.js 放到一起，让网页技术也能用来制作桌面软件。",
+      "url": "https://www.electronjs.org/"
+    },
+    {
+      "title": "MLX 在 Apple 芯片上的数组计算",
+      "description": "他参与维护的机器学习框架支持延迟计算，并利用统一内存让处理器和图形芯片处理同一组数据。",
+      "url": "https://github.com/ml-explore/mlx"
+    },
+    {
+      "title": "Chie 的跨平台大模型客户端",
+      "description": "这个可扩展客户端可以连接不同对话服务，在 macOS、Linux 和 Windows 上分别使用原生界面。",
+      "url": "https://chie.app/"
+    },
+    {
+      "title": "在 Node.js 中使用 node-mlx",
+      "description": "他在个人项目中基于 MLX 制作 Node.js 机器学习工具，提供在 Apple 芯片电脑上运行的示例。",
+      "url": "https://github.com/frost-beta/node-mlx"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T10:09:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/7129932",
+    "https://x.com/zcbenz",
+    "https://x.com/zcbenz/status/2134471335141400771",
+    "https://zcbenz.com/",
+    "https://x.com/zcbenz/status/2133828280407236610"
+  ],
+  "service_board": null,
+  "language": "en"
+}

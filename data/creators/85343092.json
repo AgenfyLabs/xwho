@@ -1,0 +1,42 @@
+{
+  "x_user_id": "85343092",
+  "handle": "alanhamlett",
+  "display_name": "Alan Hamlett",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "WakaTime",
+    "Developer tools",
+    "Claude Code"
+  ],
+  "summary": "创办 WakaTime，开发编辑器插件和命令行工具，帮助程序员按项目和编程助手查看时间与用量。",
+  "verified_works": [
+    {
+      "title": "WakaTime 的 Claude Code 插件",
+      "description": "插件记录向编程助手发出提示所花的时间和生成代码等信息，供开发者在仪表盘查看。",
+      "url": "https://github.com/wakatime/claude-code-wakatime"
+    },
+    {
+      "title": "编辑器共用的 wakatime-cli",
+      "description": "WakaTime 的编辑器扩展通过这个命令行程序提交编程活动记录，共用同一份配置。",
+      "url": "https://github.com/wakatime/wakatime-cli"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-23T19:26:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/85343092",
+    "https://x.com/alanhamlett",
+    "https://x.com/alanhamlett/status/2113593021119820178",
+    "https://wakatime.com/",
+    "https://wakatime.com/claude-code"
+  ],
+  "service_board": null,
+  "language": "en"
+}

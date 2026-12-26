@@ -1,0 +1,35 @@
+{
+  "x_user_id": "30968081",
+  "handle": "domenic",
+  "display_name": "Domenic Denicola",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "jsdom",
+    "Node.js",
+    "Web standards"
+  ],
+  "summary": "参与维护 jsdom，关注浏览器的文档模型、HTML 解析规则和 Node.js 测试环境。",
+  "verified_works": [
+    {
+      "title": "在 Node.js 里运行 jsdom",
+      "description": "这个 JavaScript 项目实现了部分浏览器标准，让测试代码能解析 HTML、查询元素并修改文档。",
+      "url": "https://github.com/jsdom/jsdom"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T18:08:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/30968081",
+    "https://x.com/domenic",
+    "https://x.com/domenic/status/2136766015476527403",
+    "https://domenic.me/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

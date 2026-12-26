@@ -1,0 +1,40 @@
+{
+  "x_user_id": "9599342",
+  "handle": "felixge",
+  "display_name": "Felix Geisendörfer",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Go",
+    "fgprof",
+    "Profiling"
+  ],
+  "summary": "开发 Go 性能分析工具，关注怎样同时观察程序消耗的计算时间和等待输入输出的时间。",
+  "verified_works": [
+    {
+      "title": "用 fgprof 检查 Go 程序的耗时",
+      "description": "采样分析器把运行和等待放进同一份结果，适合分析既有计算又有输入输出的请求。",
+      "url": "https://github.com/felixge/fgprof"
+    },
+    {
+      "title": "用性能时间线排查 Go 应用延迟",
+      "description": "他在视频里沿时间线查找慢请求中耗时较多的环节，并逐项演示优化方法。",
+      "url": "https://x.com/felixge/status/1689991315742736384"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-04T16:28:27+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/9599342",
+    "https://x.com/felixge",
+    "https://x.com/felixge/status/2128768380727619972",
+    "https://felixge.de/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

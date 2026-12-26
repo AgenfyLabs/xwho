@@ -1,0 +1,38 @@
+{
+  "x_user_id": "14727503",
+  "handle": "loiane",
+  "display_name": "Loiane Groner",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Angular",
+    "软件工程",
+    "智能体"
+  ],
+  "summary": "讲授 Angular 应用开发，记录如何把维护需求分成小任务，交给智能体修改代码，再由测试和人工审查把关。",
+  "verified_works": [
+    {
+      "title": "从小型维护任务开始使用编程智能体",
+      "description": "文章说明如何限定可修改的代码范围、定义完成条件，并规定何时需要停下来请人判断。",
+      "url": "https://loiane.com/2026/12/ai-software-factory-small-task-lanes/"
+    },
+    {
+      "title": "Modern Angular 课程项目",
+      "description": "课程示例从创建第一个组件开始，逐步介绍独立组件、信号和模板控制流。",
+      "url": "https://github.com/loiane/modern-angular"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-14T04:58:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14727503",
+    "https://x.com/loiane",
+    "https://x.com/loiane/status/2132218543705894986",
+    "https://x.com/loiane/status/2006762946748363077"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,41 @@
+{
+  "x_user_id": "814641",
+  "handle": "Dries",
+  "display_name": "Dries Buytaert",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Drupal",
+    "CMS",
+    "开源"
+  ],
+  "summary": "Drupal 创建者、Acquia 联合创始人，记录开源内容管理系统的设计，以及怎样让 AI 助手操作站点内容。",
+  "verified_works": [
+    {
+      "title": "开源内容管理系统 Drupal",
+      "description": "这个项目让网站维护者定义不同的内容类型和字段，组织页面并管理发布。",
+      "url": "https://www.drupal.org/"
+    },
+    {
+      "title": "让应用调用内容管理系统的操作",
+      "description": "他以自己用 Claude Desktop 制作的两个站点应用为例，讨论如何把日常编辑动作开放给其他工具。",
+      "url": "https://dri.es/structured-operations-a-cms-anyone-can-build-on"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T23:25:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/814641",
+    "https://x.com/Dries",
+    "https://x.com/Dries/status/2133222038727012432",
+    "https://dri.es/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

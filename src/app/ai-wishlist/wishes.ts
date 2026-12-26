@@ -14,6 +14,20 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "模型切换、写作语气、并排比较": "Model switching, writing styles, side-by-side comparisons",
+  "简历编辑、岗位关键词、项目描述": "Resume editing, job keywords, project descriptions",
+  "实际任务、对比测试、交付物检查": "Real-world tasks, model comparisons, output checks",
+  "数组计算、统一内存、延迟执行": "Array operations, unified memory, lazy evaluation",
+  "Node.js 接口、张量操作、本地示例": "Node.js bindings, tensor operations, local examples",
+  "桌面聊天、服务切换、原生界面": "Desktop chat, provider switching, native interfaces",
+  "命令行对话、文件编辑、任务执行": "Terminal chat, file editing, task execution",
+  "程序转换、可微计算、分支表示": "Program conversion, differentiable computation, branching",
+  "开发板选型、接线图、控制程序": "Board selection, wiring diagrams, control code",
+  "编程用时、模型用量、按项目统计": "Coding time, model usage, project summaries",
+  "模型解释、实验调度、结果回传": "Interpretability, job scheduling, experiment results",
+  "页面上下文、待办识别、浏览器操作": "Page context, task detection, browser actions",
+  "策略评测、地图设置、任务计分": "Strategy benchmarks, map settings, task scoring",
+  "内容检索、相似品牌、作者筛选": "Content discovery, similar brands, creator filters",
   "目标追踪、计划调整、进度回顾": "Goal tracking, planning, progress reviews",
   "提示模板、输入处理、工作流复用": "Prompt patterns, input processing, workflow reuse",
   "任务状态、桌面提醒、设备支持": "Task status, desktop alerts, device support",
