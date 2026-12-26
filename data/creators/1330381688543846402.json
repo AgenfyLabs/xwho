@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1330381688543846402",
+  "handle": "madmadhere",
+  "display_name": "Madi",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Animation",
+    "视频",
+    "AI filmmaking"
+  ],
+  "summary": "Higgsfield 产品设计工程师 Madi 尝试把剧本、分镜生成和剪辑交给编程智能体，观察成片能否维持叙事张力。",
+  "verified_works": [
+    {
+      "title": "用 Higgsfield Anime Studio 编排黑帮动画",
+      "description": "Madi 给定题材，让 Opus 写剧本、反复推敲提示词，再通过 MCP 调用动画工具制作和剪接各场戏。",
+      "url": "https://x.com/madmadhere/status/2135869908412227728"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T08:14:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1330381688543846402",
+    "https://x.com/madmadhere",
+    "https://x.com/madmadhere/status/2136616580465545708"
+  ],
+  "service_board": null,
+  "language": "en"
+}

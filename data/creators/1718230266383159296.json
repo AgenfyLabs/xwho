@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1718230266383159296",
+  "handle": "vib3coded",
+  "display_name": "Vib3Coded",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Three.js",
+    "WebGL",
+    "Game prototypes"
+  ],
+  "summary": "Vib3Coded 在浏览器里做三维游戏原型，试验用模型生成驾驶玩法、对手行为和手绘风格的画面。",
+  "verified_works": [
+    {
+      "title": "浏览器里的舰船碰撞赛",
+      "description": "他用 JavaScript、Three.js 和 WebGL 做出舰船对战，让玩家换船、选择玩法并挑战首领。",
+      "url": "https://x.com/vib3coded/status/2136579445209055630"
+    },
+    {
+      "title": "彩铅画风的三维赛车",
+      "description": "他用提示词让模型制作带电脑对手的赛道，并用着色器表现彩铅笔触。",
+      "url": "https://x.com/vib3coded/status/2135143573309772287"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T05:46:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1718230266383159296",
+    "https://x.com/vib3coded",
+    "https://x.com/vib3coded/status/2136579445209055630"
+  ],
+  "service_board": null,
+  "language": "en"
+}

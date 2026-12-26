@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1577739958340780032",
+  "handle": "KuusiToni",
+  "display_name": "Toni Kuusi",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "FreeCAD",
+    "Mechanical design",
+    "AI 编程"
+  ],
+  "summary": "Toni Kuusi 让编程模型在 FreeCAD 中生成可编辑的机械零件，记录从装配运动到检查连接处的设计过程。",
+  "verified_works": [
+    {
+      "title": "可倾斜焊接台的 FreeCAD 设计实验",
+      "description": "他记录模型把手柄方案改为蜗轮传动，并在分析中发现管件连接处存在间隙的过程。",
+      "url": "https://x.com/KuusiToni/status/2135790408399515777"
+    },
+    {
+      "title": "用代码生成行星齿轮箱",
+      "description": "他要求模型提供可在 FreeCAD 中打开的齿轮装配体，并展示程序生成的齿形与运转动画。",
+      "url": "https://x.com/KuusiToni/status/2135103582558970057"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T01:31:29+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1577739958340780032",
+    "https://x.com/KuusiToni",
+    "https://x.com/KuusiToni/status/2135790408399515777"
+  ],
+  "service_board": null,
+  "language": "en"
+}

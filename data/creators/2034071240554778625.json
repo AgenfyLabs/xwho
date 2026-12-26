@@ -1,0 +1,48 @@
+{
+  "x_user_id": "2034071240554778625",
+  "handle": "Tech2Wild",
+  "display_name": "Tech2Wild",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Local inference",
+    "开源",
+    "DGX Spark"
+  ],
+  "summary": "2Wild Agency 创办人 Tech2Wild 记录在 DGX Spark 上部署语言模型的过程，公开启动脚本、故障修复和运行记录。",
+  "verified_works": [
+    {
+      "title": "在多台 DGX Spark 上部署 DeepSeek Flash",
+      "description": "他公开多机推理的配置和启动记录，并加入工作节点断电后恢复服务的脚本。",
+      "url": "https://github.com/tonyd2wild/DeepSeek-V4.1-Flash-TP2-and-TP4-DGX-Sparks"
+    },
+    {
+      "title": "Qwen Flash 在本地推理中的显存调整",
+      "description": "他跟踪模型启动时的内存故障，调整推理配置并记录重新测试的方法。",
+      "url": "https://github.com/tonyd2wild/Qwen3.8-Flash-Next-NVFP4-DGX-Spark"
+    },
+    {
+      "title": "Splinterworld 体素行星实验",
+      "description": "他用 Opus 把相互对抗的不同世界放进一颗体素星球，将模拟封装在单个网页文件里。",
+      "url": "https://x.com/Tech2Wild/status/2135116944135311578"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T01:58:58+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2034071240554778625",
+    "https://x.com/Tech2Wild",
+    "https://x.com/Tech2Wild/status/2136159712957616320",
+    "https://github.com/tonyd2wild",
+    "https://github.com/tonyd2wild/DeepSeek-V4.1-Flash-TP2-and-TP4-DGX-Sparks/commit/458fadec6106e6fd84f7eda36dd6e0a8fa219ef6",
+    "https://github.com/tonyd2wild/Qwen3.8-Flash-Next-NVFP4-DGX-Spark/commit/2c992759c175bbedcce42064ce466964e3d43a56"
+  ],
+  "service_board": null,
+  "language": "en"
+}

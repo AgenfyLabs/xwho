@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1640597771014262786",
+  "handle": "robertiuoras",
+  "display_name": "Robert Iuoras",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Automation",
+    "智能体",
+    "AI 编程"
+  ],
+  "summary": "Robert Iuoras 创办 TaskDriver，为小企业搭建连接现有软件的自动化流程，也用图形编程任务测试模型。",
+  "verified_works": [
+    {
+      "title": "房产教育团队的视频选题与脚本系统",
+      "description": "他为团队搭建内容分析流程，把同类频道的表现与视频脚本初稿联系起来，供编辑挑选。",
+      "url": "https://taskdriver.ai/content-intelligence"
+    },
+    {
+      "title": "用 Canvas 复测三维排球模拟",
+      "description": "他借用其他作者的排球测试题，查看 Opus 能否只靠浏览器画布生成带关节动作的球员。",
+      "url": "https://x.com/robertiuoras/status/2135130686717931644"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:41:40+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1640597771014262786",
+    "https://x.com/robertiuoras",
+    "https://x.com/robertiuoras/status/2136532848161243144",
+    "https://taskdriver.ai/",
+    "https://taskdriver.ai/second-to-none"
+  ],
+  "service_board": null,
+  "language": "en"
+}

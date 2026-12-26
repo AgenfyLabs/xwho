@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1282388428882153473",
+  "handle": "ediz_mercan",
+  "display_name": "Eddiz",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Data visualization",
+    "Animation",
+    "AI 编程"
+  ],
+  "summary": "Eddiz 用代码生成交互世界和时间轴，探索怎样借助动画和声音把抽象的时间跨度变成直观体验。",
+  "verified_works": [
+    {
+      "title": "用多米诺骨牌讲述宇宙时间",
+      "description": "骨牌依次倒下，按同一时间尺度标出人类出现和有文字记载的历史在宇宙中的位置。",
+      "url": "https://x.com/ediz_mercan/status/2136138448410960229"
+    },
+    {
+      "title": "单页世界模拟游戏",
+      "description": "他让 Opus 尝试制作模拟游戏，展示仅靠代码表现画面与声音的浏览器版本。",
+      "url": "https://x.com/ediz_mercan/status/2135188130395234750"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T00:34:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1282388428882153473",
+    "https://x.com/ediz_mercan",
+    "https://x.com/ediz_mercan/status/2136138448410960229"
+  ],
+  "service_board": null,
+  "language": "en"
+}

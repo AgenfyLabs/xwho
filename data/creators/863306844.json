@@ -1,0 +1,37 @@
+{
+  "x_user_id": "863306844",
+  "handle": "clarencewlsmith",
+  "display_name": "Clarence Smith",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Weather",
+    "Data visualization",
+    "AI 编程"
+  ],
+  "summary": "Clarence Smith 记录龙卷风观测，也尝试用自己的追风路线和历史资料生成风暴过程的可视化。",
+  "verified_works": [
+    {
+      "title": "从追风路线生成龙卷风模拟",
+      "description": "他把路线文件和提示词交给模型，让它结合观测数据与参考图像重建风暴场景。",
+      "url": "https://x.com/clarencewlsmith/status/2135186749156458664"
+    },
+    {
+      "title": "北达科他州 Spiritwood 附近的龙卷风观测",
+      "description": "他在现场观测帖里记录了北达科他州 Spiritwood 附近出现龙卷风的地点和时间。",
+      "url": "https://x.com/clarencewlsmith/status/1936260361767833819"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T13:43:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/863306844",
+    "https://x.com/clarencewlsmith",
+    "https://x.com/clarencewlsmith/status/2135249833950601529"
+  ],
+  "service_board": null,
+  "language": "en"
+}

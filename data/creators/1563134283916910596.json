@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1563134283916910596",
+  "handle": "srikanthvaluri",
+  "display_name": "Sree",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Three.js",
+    "Rapier",
+    "AI 编程"
+  ],
+  "summary": "Sree 用交互式三维场景测试编程模型，观察它们怎样处理环境变化、光照和玩家移动。",
+  "verified_works": [
+    {
+      "title": "AETHERIA 浮岛物理实验",
+      "description": "他用 Three.js 和 Rapier 制作浏览器浮岛，让体验者用文字改变重力、海浪或地表材质。",
+      "url": "https://x.com/srikanthvaluri/status/2135208258235429367"
+    },
+    {
+      "title": "可以步行和驾车的海边街区",
+      "description": "他把 Blender 和 Tripo MCP 接入制作流程，展示可步行探索、驾驶和观察路面反射的实时街景。",
+      "url": "https://x.com/srikanthvaluri/status/2136494029043118260"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T00:07:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1563134283916910596",
+    "https://x.com/srikanthvaluri",
+    "https://x.com/srikanthvaluri/status/2136494029043118260"
+  ],
+  "service_board": null,
+  "language": "en"
+}

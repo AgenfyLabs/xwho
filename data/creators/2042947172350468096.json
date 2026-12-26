@@ -1,0 +1,37 @@
+{
+  "x_user_id": "2042947172350468096",
+  "handle": "adilinthewild",
+  "display_name": "Adil Alimzhanov",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "视频",
+    "Blender",
+    "AI filmmaking"
+  ],
+  "summary": "Adil Alimzhanov 用生成式工具规划科幻短片的镜头，也把生成的素材放进虚幻引擎，测试建筑在游戏里如何解体。",
+  "verified_works": [
+    {
+      "title": "用 Higgsfield 制作科幻恐怖短片",
+      "description": "他用 Opus 规划分镜，借助 Higgsfield MCP 和 Soul Cinema 准备画面素材，再用 Kling 生成动态镜头。",
+      "url": "https://x.com/adilinthewild/status/2136590317595869476"
+    },
+    {
+      "title": "虚幻引擎拆除游戏",
+      "description": "他把 Blender 中准备的构件装入游戏场景，用受力后会断开的连接点模拟结构垮塌。",
+      "url": "https://x.com/adilinthewild/status/2135131690951712842"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T06:30:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2042947172350468096",
+    "https://x.com/adilinthewild",
+    "https://x.com/adilinthewild/status/2136590317595869476"
+  ],
+  "service_board": null,
+  "language": "en"
+}

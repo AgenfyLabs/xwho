@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1381936011488411648",
+  "handle": "Stefan_3D_AI",
+  "display_name": "Stefan Vaskevich",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "3D",
+    "Unreal Engine",
+    "教程"
+  ],
+  "summary": "Stefan Vaskevich 教授 AI 辅助的三维角色制作，也用虚幻引擎测试模型能否协调角色移动和动作。",
+  "verified_works": [
+    {
+      "title": "从概念图到游戏角色的三维课程",
+      "description": "他和艺术家团队用一个完整角色讲解从概念设计、网格重拓扑到贴图和骨骼绑定的流程。",
+      "url": "https://learn3dai.teachable.com/l/pdp/ai-x-3d-course"
+    },
+    {
+      "title": "在虚幻引擎中协调格斗游戏动作",
+      "description": "他用格斗游戏测试 Opus 如何让角色移动与攻击衔接，观察不同动作能否配合起来。",
+      "url": "https://x.com/Stefan_3D_AI/status/2136107632285090062"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T22:32:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1381936011488411648",
+    "https://x.com/Stefan_3D_AI",
+    "https://x.com/Stefan_3D_AI/status/2136107632285090062",
+    "https://www.stefan-vaskevich.com/",
+    "https://www.learn3d.ai/en"
+  ],
+  "service_board": null,
+  "language": "en"
+}

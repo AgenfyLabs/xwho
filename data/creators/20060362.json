@@ -1,0 +1,42 @@
+{
+  "x_user_id": "20060362",
+  "handle": "EricBuess",
+  "display_name": "Eric Buess",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "MCP",
+    "开源",
+    "AI 编程"
+  ],
+  "summary": "Eric Buess 开源了为代码库生成项目索引的工具，还开发了让 AI 助手检索 Limitless 录音的 MCP 服务。",
+  "verified_works": [
+    {
+      "title": "给 Claude Code 的项目结构索引",
+      "description": "他把个人使用的项目索引方法做成开源工具，帮助编码助手在修改文件之前了解仓库结构。",
+      "url": "https://github.com/ericbuess/claude-code-project-index"
+    },
+    {
+      "title": "Limitless 录音检索 MCP 服务",
+      "description": "这个测试版服务将录音检索接口接入 MCP，让助手能按问题查找相关记录。",
+      "url": "https://github.com/ericbuess/limitless-ai-mcp-server"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T11:38:36+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/20060362",
+    "https://x.com/EricBuess",
+    "https://x.com/EricBuess/status/2135218420329087028",
+    "https://github.com/ericbuess",
+    "https://github.com/ericbuess/claude-code-project-index/commit/e58c78dc7b8ca52d3e864238acd9ecd11fa7703c",
+    "https://github.com/ericbuess/limitless-ai-mcp-server/commit/3810b6aac2d00fb601d2e1a52583afe4d59934ab"
+  ],
+  "service_board": null,
+  "language": "en"
+}
