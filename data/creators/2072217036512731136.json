@@ -1,0 +1,41 @@
+{
+  "x_user_id": "2072217036512731136",
+  "handle": "rahulsinghh__",
+  "display_name": "Rahul Singh",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "iOS",
+    "macOS",
+    "Speech recognition"
+  ],
+  "summary": "独立开发 iPhone 和 Mac 听写工具 ToneScribe，让用户在正在使用的应用里直接把语音变成文字。",
+  "verified_works": [
+    {
+      "title": "ToneScribe 设备端听写",
+      "description": "用设备上的语音模型转写口述内容，在多个应用间沿用相同的听写方式。",
+      "url": "https://apps.apple.com/us/app/tonescribe-voice-to-text/id6762544241?platform=mac"
+    },
+    {
+      "title": "Traction 目标与习惯记录",
+      "description": "将长期目标拆成里程碑和日常习惯，用清单或快捷操作记录进度。",
+      "url": "https://apps.apple.com/sa/app/habit-goal-tracker-traction/id6790078790"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:08:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2072217036512731136",
+    "https://x.com/rahulsinghh__",
+    "https://x.com/rahulsinghh__/status/2136826588306231354",
+    "https://tonescribe.com/privacy",
+    "https://nextalphabet.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1847076633184030724",
+  "handle": "cy_burns",
+  "display_name": "Cyrus",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Motion design",
+    "AI",
+    "3D"
+  ],
+  "summary": "参与开发动画编辑工具 Raylight，演示如何把文字要求变成可编辑的图层和动画块，并分享团队评测动作补全的方法。",
+  "verified_works": [
+    {
+      "title": "Raylight 2.0 动画画布",
+      "description": "演示把描述转成三维画布上的图层，让创作者可以单独调整每个动画块。",
+      "url": "https://x.com/cy_burns/status/2117633106366632007"
+    },
+    {
+      "title": "Iris 动作补全测试方法",
+      "description": "从已有镜头中去掉一段动画，再把模型补出的动作和原作进行比较。",
+      "url": "https://x.com/cy_burns/status/2135850191848874495"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T05:29:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1847076633184030724",
+    "https://x.com/cy_burns",
+    "https://x.com/cy_burns/status/2135850191848874495",
+    "https://x.com/cy_burns/status/2117633106366632007",
+    "https://www.raylight.app/",
+    "https://www.raylight.app/docs/screens",
+    "https://www.raylight.app/iris"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,45 @@
+{
+  "x_user_id": "99577810",
+  "handle": "shreejibawa",
+  "display_name": "Jay Shah",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "智能体",
+    "Workflow automation",
+    "软件工程"
+  ],
+  "summary": "Vistaran 联合创办人兼首席技术官，写过团队如何用 Hermes Agent 组织内容工作，也研究智能体在企业内部的应用。",
+  "verified_works": [
+    {
+      "title": "Vistaran 的内容工作流实践",
+      "description": "从自己撰写专业内容的经历出发，记录怎样把编辑要求交给 Hermes Agent。",
+      "url": "https://www.vistaran.com/blog/automate-linkedin-posting-hermes-agent"
+    },
+    {
+      "title": "Hermes Agent 企业应用案例整理",
+      "description": "梳理不同团队在内部监测和日常运营中使用智能体的方式。",
+      "url": "https://www.vistaran.com/blog/hermes-agent-276-real-world-use-cases"
+    },
+    {
+      "title": "Vistaran AI Node 多智能体平台",
+      "description": "团队用一套平台为多个智能体分配任务、接入工具并设置操作权限。",
+      "url": "https://www.vistaran.com/platform"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T21:31:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/99577810",
+    "https://x.com/shreejibawa",
+    "https://x.com/shreejibawa/status/2136454682746974247",
+    "https://www.vistaran.com/about-us"
+  ],
+  "service_board": null,
+  "language": "en"
+}

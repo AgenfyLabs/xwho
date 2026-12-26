@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1439828152725934082",
+  "handle": "itsalicesoul",
+  "display_name": "Alice",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Windows",
+    "Photography",
+    "Desktop apps"
+  ],
+  "summary": "软件开发者，参与制作 Windows 照片整理工具 Keeply，把逐张筛选照片简化为几种键盘操作。",
+  "verified_works": [
+    {
+      "title": "Keeply 照片筛选工具",
+      "description": "打开本地文件夹后，可以按键保留照片、复制到相册或移入回收站。",
+      "url": "https://www.trykeeply.live/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-19T17:14:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1439828152725934082",
+    "https://x.com/itsalicesoul",
+    "https://x.com/itsalicesoul/status/2112110143941062933",
+    "https://www.trykeeply.live/terms"
+  ],
+  "service_board": null,
+  "language": "en"
+}

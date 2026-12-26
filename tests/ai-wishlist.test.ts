@@ -492,6 +492,19 @@ const associations = [
   ["1605955089822277634", ["SquidX", "Fromly"]],
   ["1120682963165949952", ["Hardal MCP"]],
   ["1488577826374795267", ["Pingo"]],
+  ["1505078587057229827", ["Zepqora"]],
+  ["22716716", ["MaybeUndo"]],
+  ["99577810", ["Vistaran AI Node"]],
+  ["1714659670248349696", ["Overload"]],
+  ["922500103570522114", ["Vaani"]],
+  ["1905970540403470337", ["Cue"]],
+  ["1333022625216360455", ["CareTalk"]],
+  ["1847076633184030724", ["Raylight"]],
+  ["1456938774802284551", ["Clip Utils"]],
+  ["2072217036512731136", ["ToneScribe"]],
+  ["2082391845338783744", ["SwarmPane"]],
+  ["330942076", ["Bereah"]],
+  ["305049198", ["BesTest"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -1056,6 +1069,19 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Fromly Mail")).toEqual(["Fromly"]);
   expect(names("Hardal Analytics")).toEqual(["Hardal MCP"]);
   expect(names("Pingo Travel")).toEqual(["Pingo"]);
+  expect(names("Zepqora Notes")).toEqual(["Zepqora"]);
+  expect(names("Maybe Undo")).toEqual(["MaybeUndo"]);
+  expect(names("Vistaran Node")).toEqual(["Vistaran AI Node"]);
+  expect(names("Overload Mac")).toEqual(["Overload"]);
+  expect(names("MyRefrence Vaani")).toEqual(["Vaani"]);
+  expect(names("Cue Design")).toEqual(["Cue"]);
+  expect(names("CareTalk Skynetex")).toEqual(["CareTalk"]);
+  expect(names("Raylight Iris")).toEqual(["Raylight"]);
+  expect(names("ClipUtils")).toEqual(["Clip Utils"]);
+  expect(names("Tone Scribe")).toEqual(["ToneScribe"]);
+  expect(names("Swarm Pane")).toEqual(["SwarmPane"]);
+  expect(names("Bereah Study")).toEqual(["Bereah"]);
+  expect(names("BesTest Jira")).toEqual(["BesTest"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);
