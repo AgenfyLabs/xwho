@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1470503969789251589",
+  "handle": "kloss_xyz",
+  "display_name": "klöss",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AI coding",
+    "Code review",
+    "智能体"
+  ],
+  "summary": "从事 AI 自动化工程，整理编程助手在动手修改项目之前可以先做的代码审阅工作。",
+  "verified_works": [
+    {
+      "title": "先读代码再动手的审阅提示示例",
+      "description": "他把可复用的提示整理成图文，要求编程助手先以只读方式了解现有项目，分开处理审阅和修改。",
+      "url": "https://x.com/kloss_xyz/status/2136531029406233075"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T05:28:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1470503969789251589",
+    "https://x.com/kloss_xyz",
+    "https://x.com/kloss_xyz/status/2136574886260969845"
+  ],
+  "service_board": null,
+  "language": "en"
+}

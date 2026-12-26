@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1645809522521571328",
+  "handle": "NickHOI23",
+  "display_name": "NickHOI",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "StitchBack",
+    "iOS",
+    "Crafts"
+  ],
+  "summary": "独立开发针织和钩织应用 StitchBack，帮助使用者在中途停下后找到上次的进度。",
+  "verified_works": [
+    {
+      "title": "用 StitchBack 记录织到哪一行",
+      "description": "他在发布说明中介绍怎样把图样、行数、暂停时拍的照片和笔记放在同一处，方便回到中断的步骤。",
+      "url": "https://x.com/NickHOI23/status/2126860904264618012"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-29T10:08:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1645809522521571328",
+    "https://x.com/NickHOI23",
+    "https://x.com/NickHOI23/status/2126860904264618012"
+  ],
+  "service_board": null,
+  "language": "en"
+}

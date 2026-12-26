@@ -14,6 +14,19 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "模型提及、引用来源、品牌对照": "Model mentions, citation sources, brand comparisons",
+  "地点口碑、评论摘要、原文追溯": "Venue reputation, review summaries, original reviews",
+  "项目会话、收藏管理、命令组合": "Project sessions, pinned chats, batch shortcuts",
+  "库存预测、门店调拨、商品规划": "Inventory forecasts, store transfers, merchandise planning",
+  "岗位描述、作品匹配、证据回溯": "Job descriptions, portfolio matching, source materials",
+  "原型评论、设计变体、团队协作": "Prototype comments, design variants, team collaboration",
+  "专注计时、项目回顾、智能体读取": "Focus timer, project reviews, agent access",
+  "写作风格、文案对照、作者偏好": "Writing style, draft comparisons, author preferences",
+  "自拍参考、人像生成、头像构图": "Selfie references, portrait generation, headshot framing",
+  "播客转写、发言人标注、时间定位": "Podcast transcripts, speaker labels, timestamps",
+  "每周训练、组间计时、对话记录": "Weekly workouts, rest timer, workout chat",
+  "视频制作、技能安装、设计流程": "Video creation, skill setup, design workflow",
+  "多媒体检测、结果解释、接口调用": "Multimedia detection, result interpretation, API access",
   "机器人控制、动作训练、多步任务": "Robot control, action training, multi-step tasks",
   "文件定位、代码修改、测试反馈": "File search, code edits, test feedback",
   "程序重建、行为对照、评测任务": "Program reconstruction, behaviour comparison, evaluation tasks",

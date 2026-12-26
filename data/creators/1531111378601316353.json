@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1531111378601316353",
+  "handle": "meta_alchemist",
+  "display_name": "Meta Alchemist",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Three.js",
+    "Game development",
+    "AI coding"
+  ],
+  "summary": "参与开发浏览器多人游戏 Vibe Vibers Battlegrounds，记录用 AI 辅助编程时怎样调整玩法和打磨细节。",
+  "verified_works": [
+    {
+      "title": "Vibe Vibers Battlegrounds 的浏览器游戏制作流程",
+      "description": "团队介绍如何在 Three.js 项目中用编程助手改代码和跑测试，并在每次变更时保留人工审阅。",
+      "url": "https://bg.vibevibe.fun/ai/how-it-was-built"
+    },
+    {
+      "title": "用 AI 做游戏时容易忽略的打磨工作",
+      "description": "他从自己的开发经历出发，讨论为什么能一次生成画面和做出让人想反复游玩的体验是两件不同的事。",
+      "url": "https://x.com/meta_alchemist/status/2131830535098179962"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-13T03:16:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1531111378601316353",
+    "https://x.com/meta_alchemist",
+    "https://x.com/meta_alchemist/status/2131830535098179962",
+    "https://bg.vibevibe.fun/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

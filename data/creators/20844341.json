@@ -1,0 +1,38 @@
+{
+  "x_user_id": "20844341",
+  "handle": "patio11",
+  "display_name": "Patrick McKenzie",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Bits about Money",
+    "Podcasting",
+    "Fintech"
+  ],
+  "summary": "撰写金融基础设施通讯 Bits about Money，主持探讨技术与组织运作的播客 Complex Systems。",
+  "verified_works": [
+    {
+      "title": "从技术和制度理解支付系统的 Bits about Money",
+      "description": "他通过银行业务、交易争议和欺诈调查等具体案例，解释软件系统与金融机构的日常流程怎样相互影响。",
+      "url": "https://www.bitsaboutmoney.com/"
+    },
+    {
+      "title": "Complex Systems 的技术与金融访谈",
+      "description": "他和嘉宾从各自的行业经验谈起，讨论人、组织和技术如何共同维持复杂系统的运转。",
+      "url": "https://www.complexsystemspodcast.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T06:49:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/20844341",
+    "https://x.com/patio11",
+    "https://x.com/patio11/status/2136232920536801431",
+    "https://www.kalzumeus.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

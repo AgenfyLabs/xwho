@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1947492610463223808",
+  "handle": "JamesJames518",
+  "display_name": "James",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AEOMaster",
+    "Search",
+    "AI visibility"
+  ],
+  "summary": "开发 AI 搜索可见性工具 AEOMaster，帮助产品团队比较不同助手回答中出现的品牌和来源。",
+  "verified_works": [
+    {
+      "title": "比较多个 AI 助手的产品提及和引用",
+      "description": "工具对照多个模型的回答，列出哪些回答提到产品、引用了哪些网站以及还缺少哪些来源。",
+      "url": "https://aeomaster.net/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-08T09:21:46+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1947492610463223808",
+    "https://x.com/JamesJames518",
+    "https://x.com/JamesJames518/status/2097133257519460793"
+  ],
+  "service_board": null,
+  "language": "en"
+}

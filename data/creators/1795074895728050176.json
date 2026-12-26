@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1795074895728050176",
+  "handle": "EdemDevletEN",
+  "display_name": "Edem Devlet",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "GPTransport",
+    "TrustScope",
+    "iOS"
+  ],
+  "summary": "独立开发德国公共交通应用 GPTransport 和场所评价分析工具 TrustScope。",
+  "verified_works": [
+    {
+      "title": "GPTransport 的实时公交发车信息",
+      "description": "乘客可以查看德国城市的市郊铁路、地铁、电车和公交车的实时发车信息。",
+      "url": "https://apps.apple.com/us/app/gptransport-live-departures/id6758558638"
+    },
+    {
+      "title": "用 TrustScope 从 AI 摘要追溯到场所评论",
+      "description": "应用把评论可信度与场所的星级分开显示，并让读者从 AI 摘要和统计结果回到原始评论。",
+      "url": "https://trustscope.app/en/what-is-trustscope"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T01:39:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1795074895728050176",
+    "https://x.com/EdemDevletEN",
+    "https://x.com/EdemDevletEN/status/2135067635398426838",
+    "https://gptransport.app/en/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1881497966789226497",
+  "handle": "mrzlucid",
+  "display_name": "Mstr",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "BluPDF",
+    "PDF",
+    "Browser tools"
+  ],
+  "summary": "开发在线文档工具 BluPDF，演示怎样直接修改 PDF 中的文字和重新整理文件。",
+  "verified_works": [
+    {
+      "title": "在浏览器中编辑和重组 PDF 的 BluPDF",
+      "description": "用户可以针对一份文档选择文字编辑、拆分或压缩等操作，也可以把多份文件合并后再下载。",
+      "url": "https://blupdf.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-16T19:00:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1881497966789226497",
+    "https://x.com/mrzlucid",
+    "https://x.com/mrzlucid/status/2111049563188719990"
+  ],
+  "service_board": null,
+  "language": "en"
+}

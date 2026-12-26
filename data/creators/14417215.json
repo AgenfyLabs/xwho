@@ -1,0 +1,34 @@
+{
+  "x_user_id": "14417215",
+  "handle": "rrhoover",
+  "display_name": "Ryan Hoover",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Product Hunt",
+    "Prototyping",
+    "Startups"
+  ],
+  "summary": "Product Hunt 创始人，记录从邮件列表验证想法到设计产品讨论网站的过程。",
+  "verified_works": [
+    {
+      "title": "Product Hunt 如何从邮件列表变成网站",
+      "description": "他回顾最早的订阅实验、邮件列表不便讨论的问题，以及和伙伴交换草图、设计网站原型的过程。",
+      "url": "https://www.ryanhoover.me/post/making-product-hunt"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T05:50:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14417215",
+    "https://x.com/rrhoover",
+    "https://x.com/rrhoover/status/2135493156833743084"
+  ],
+  "service_board": null,
+  "language": "en"
+}

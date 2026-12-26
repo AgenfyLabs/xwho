@@ -1,0 +1,40 @@
+{
+  "x_user_id": "3183099291",
+  "handle": "niyonx",
+  "display_name": "Nigel Yong",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "locktfin",
+    "PostOnce",
+    "MCP"
+  ],
+  "summary": "独立开发专注计时器 locktfin 和多平台发布工具 PostOnce，研究怎样分配几个项目之间的工作时间。",
+  "verified_works": [
+    {
+      "title": "用 locktfin 回看各个项目的专注时间",
+      "description": "计时器按项目记录工作时段，使用者可以通过 MCP 让智能体读取记录，回顾每天的时间分配。",
+      "url": "https://getlocktfin.com/"
+    },
+    {
+      "title": "PostOnce 的跨平台发布工具",
+      "description": "他为同时维护多个社交账号的人开发了 PostOnce，作者写好一条内容后可以选择分发到哪些平台。",
+      "url": "https://postonce.to/about"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-12T15:01:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3183099291",
+    "https://x.com/niyonx",
+    "https://x.com/niyonx/status/2098668239802765592"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,37 @@
+{
+  "x_user_id": "14214338",
+  "handle": "JohnONolan",
+  "display_name": "John O’Nolan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Ghost",
+    "Publishing",
+    "开源"
+  ],
+  "summary": "与 Hannah Wolfe 联合创办 Ghost，开发供独立作者和媒体团队使用的开源发布软件。",
+  "verified_works": [
+    {
+      "title": "在 Ghost 中管理网站、通讯与会员订阅",
+      "description": "作者可以在同一个发布系统里设计网站、编辑文章、发送邮件通讯，并为会员设置付费订阅。",
+      "url": "https://ghost.org/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T16:09:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14214338",
+    "https://x.com/JohnONolan",
+    "https://x.com/JohnONolan/status/2135648912631566795",
+    "https://x.com/johnonolan/status/2029195753428758756",
+    "https://ghost.org/about/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

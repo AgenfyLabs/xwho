@@ -1,0 +1,40 @@
+{
+  "x_user_id": "864197593940844546",
+  "handle": "moonsteroid",
+  "display_name": "ignas",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Rust",
+    "本地推理",
+    "Telegram"
+  ],
+  "summary": "开发开源训练助手 gymclaw，也在 Apple 芯片上研究本地模型的推理性能。",
+  "verified_works": [
+    {
+      "title": "在 Telegram 里用 gymclaw 安排每周训练",
+      "description": "这个 Rust 项目通过对话安排训练日程，记录每一组的完成情况，还可以为组间休息计时。",
+      "url": "https://github.com/ignoxx/gymclaw"
+    },
+    {
+      "title": "针对 M1 Max 调整的 llama.cpp 分支",
+      "description": "他在这个分支中调整 Metal 计算内核，并列出修改前后的测试条件和推理结果。",
+      "url": "https://github.com/ignoxx/llama.cpp-m1-max"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T10:49:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/864197593940844546",
+    "https://x.com/moonsteroid",
+    "https://x.com/moonsteroid/status/2136655531985293789",
+    "https://ignoxx.dev/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

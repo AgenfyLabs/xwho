@@ -1,0 +1,40 @@
+{
+  "x_user_id": "547417813",
+  "handle": "designertom",
+  "display_name": "Tommy Geoco",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Inflight",
+    "UX Tools",
+    "Design"
+  ],
+  "summary": "Inflight 联合创始人，开发协作原型工具，撰写设计团队怎样交换和处理反馈的文章。",
+  "verified_works": [
+    {
+      "title": "为什么设计反馈常常难以推进",
+      "description": "他从设计工具的读者回信谈起，梳理征集与处理反馈的难处，并讨论团队文化对协作的影响。",
+      "url": "https://www.uxtools.co/blog/this-design-tool-blew-up-our-inbox"
+    },
+    {
+      "title": "Inflight 如何从一条评论生成多个设计方向",
+      "description": "团队的原型演示中，成员在页面上留下评论，助手据此生成多种界面方案供大家一起比较。",
+      "url": "https://inflight.co/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T02:38:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/547417813",
+    "https://x.com/designertom",
+    "https://x.com/designertom/status/2135807290293035314",
+    "https://x.com/designertom/status/2133231123002261559"
+  ],
+  "service_board": null,
+  "language": "en"
+}

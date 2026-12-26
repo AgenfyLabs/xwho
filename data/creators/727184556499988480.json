@@ -1,0 +1,36 @@
+{
+  "x_user_id": "727184556499988480",
+  "handle": "matteing",
+  "display_name": "Sergio Mattei",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Makerlog",
+    "Codex",
+    "Elixir"
+  ],
+  "summary": "曾创办独立创作者社区 Makerlog，参与 Codex 的产品体验开发，写过在 Elixir 应用里实现通行密钥登录的经历。",
+  "verified_works": [
+    {
+      "title": "Elixir 应用如何暂存 WebAuthn 的挑战值",
+      "description": "他从自己接入通行密钥的经历出发，讨论登录过程中怎样临时保存挑战值，以及无需数据库的设计选择。",
+      "url": "https://matteing.com/writing/storing-challenge-nonces-passkeys"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:52:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/727184556499988480",
+    "https://x.com/matteing",
+    "https://x.com/matteing/status/2136535564824297639",
+    "https://matteing.com/cv",
+    "https://x.com/matteing/status/2105024607552172137"
+  ],
+  "service_board": null,
+  "language": "en"
+}
