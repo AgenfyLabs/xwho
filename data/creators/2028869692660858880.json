@@ -1,0 +1,39 @@
+{
+  "x_user_id": "2028869692660858880",
+  "handle": "mabdullahships",
+  "display_name": "Muhammad Abdullah",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "React Native",
+    "OSneo"
+  ],
+  "summary": "为现场服务团队开发 OSneo 移动端和调度台前端，让技师与办公室能看到同一张工单的进度。",
+  "verified_works": [
+    {
+      "title": "用 React Native 开发 OSneo 外勤应用",
+      "description": "他独立完成了跨平台应用，技师可以从日历查看任务、记录工时和收集签名，更新会同步到办公室的系统。",
+      "url": "https://www.abdullah.cool/case-study/osneo-workforce-app"
+    },
+    {
+      "title": "把派单和进度跟踪放进 OSneo 调度台",
+      "description": "他负责网页端的前端实现，调度员可以新建工单、指派技师，再跟踪任务直到完成。",
+      "url": "https://www.abdullah.cool/case-study/osneo-erp-dashboard"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-18T14:13:40+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2028869692660858880",
+    "https://x.com/mabdullahships",
+    "https://x.com/mabdullahships/status/2100830598835355668",
+    "https://abdullah.cool/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

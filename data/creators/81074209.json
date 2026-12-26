@@ -1,0 +1,33 @@
+{
+  "x_user_id": "81074209",
+  "handle": "Jadagoudar",
+  "display_name": "Santosh Jadagoudar",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Sectio",
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "summary": "开发按区块生成网页的 Sectio，撰文比较可视化搭建工具和 AI 辅助建站的编辑流程。",
+  "verified_works": [
+    {
+      "title": "从拖放组件到用 Sectio 逐段搭建网页",
+      "description": "他对照两类建站工具的编辑方式，以 Sectio 为例展示怎样生成单个区块的 HTML、CSS 和 JavaScript，再组合页面并导出。",
+      "url": "https://dev.to/santoshjadagoudar/no-code-vs-ai-assisted-website-builders-whats-the-difference-133e"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:43:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/81074209",
+    "https://x.com/Jadagoudar",
+    "https://x.com/Jadagoudar/status/2136533347035963798"
+  ],
+  "service_board": null,
+  "language": "en"
+}

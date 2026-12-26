@@ -14,6 +14,16 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "资助检索、申请状态、原文核对": "Grant discovery, application status, source checks",
+  "资料整理、页面关联、引用回溯": "Note organization, wiki links, source citations",
+  "参考片节奏、素材重剪、转场与字幕": "Reference pacing, recuts, transitions and captions",
+  "智能体配置、文件接入、运行记录": "Agent setup, file connections, run history",
+  "语音面试、行业场景、回答反馈": "Voice interviews, industry scenarios, answer feedback",
+  "本地索引、文档分段、语义检索": "Local indexing, document chunks, semantic search",
+  "候选提示词、结果对照、反馈迭代": "Prompt variants, output comparison, feedback loops",
+  "区块生成、页面组合、源码导出": "Section generation, page assembly, code export",
+  "短帖草稿、个人语气、想法整理": "Post drafts, personal voice, idea organization",
+  "受众筛选、信号识别、消息审批": "Audience filters, signal detection, message approval",
   "分镜设计、参考图、镜头衔接": "Storyboards, reference images, shot continuity",
   "任务拆分、提示词顺序、代码审查": "Task breakdown, prompt sequencing, code review",
   "照片动画、视频模板、生成接口": "Photo animation, video templates, generation API",

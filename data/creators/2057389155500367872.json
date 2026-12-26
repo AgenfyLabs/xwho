@@ -1,0 +1,41 @@
+{
+  "x_user_id": "2057389155500367872",
+  "handle": "sokelabs",
+  "display_name": "Osman Yiğit Sökel",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "SemanticFS",
+    "Promptura",
+    "Python",
+    "Gemini"
+  ],
+  "summary": "独立实现本地文档检索工具 SemanticFS，也开发了让用户按生成结果逐轮调整提示词的 Promptura。",
+  "verified_works": [
+    {
+      "title": "用 SemanticFS 在本机检索个人文档",
+      "description": "他用 Python 编写命令行工具，将文件分段并在本机生成向量，分别存储元数据和向量，再按相似度展示结果。",
+      "url": "https://osmanyigitsokel.com/projects/semanticfs-local-first-semantic-search"
+    },
+    {
+      "title": "让 Promptura 根据用户选择改写提示词",
+      "description": "他用 Gemini 生成候选提示词，交给用户选择的服务执行，再将选中的结果和反馈用于下一轮。",
+      "url": "https://osmanyigitsokel.com/projects/promptura-iterative-prompt-optimization-system"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-27T02:46:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2057389155500367872",
+    "https://x.com/sokelabs",
+    "https://x.com/sokelabs/status/2126024715936616645",
+    "https://osmanyigitsokel.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

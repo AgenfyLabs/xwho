@@ -1,0 +1,36 @@
+{
+  "x_user_id": "19107253",
+  "handle": "tomhacks",
+  "display_name": "Tom Siwik",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Dojofoo",
+    "Pi Roam",
+    "开源"
+  ],
+  "summary": "参与开发开源学习工具 Dojofoo，为编程智能体接入课程和练习，探索同一套课程如何在不同环境中运行。",
+  "verified_works": [
+    {
+      "title": "把 Dojofoo 课程接入 Pi Roam",
+      "description": "他为 Pi Roam 加入课程支持，让它与独立运行的课程界面共用加载课程的代码。",
+      "url": "https://github.com/dojofoo/dojofoo/commit/2460e411cd866c58325ee1ebb39a9bc82674f0b9"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T21:42:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/19107253",
+    "https://x.com/tomhacks",
+    "https://x.com/tomhacks/status/2136095227098071391",
+    "https://github.com/tomsiwik",
+    "https://github.com/dojofoo/dojofoo"
+  ],
+  "service_board": null,
+  "language": "en"
+}

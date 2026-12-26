@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1938104251596869634",
+  "handle": "lovestolead",
+  "display_name": "Jason Sullivan",
+  "vertical": "general",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Lead From Here",
+    "Podcast"
+  ],
+  "summary": "独立开发者、Lead From Here 播客主持人，结合工程管理经历讨论 AI 给团队协作带来的变化。",
+  "verified_works": [
+    {
+      "title": "Lead From Here 谈 AI 时代的团队管理",
+      "description": "他在这一期节目中讨论 AI 如何改变团队需要的技能，以及组织频繁调整时管理者怎样重新安排协作方式。",
+      "url": "https://jasonsullivan.me/episodes/119-leadership-has-changed/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-20T11:43:05+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1938104251596869634",
+    "https://x.com/lovestolead",
+    "https://x.com/lovestolead/status/2101517477234475119",
+    "https://jasonsullivan.me/podcaster/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

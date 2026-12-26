@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1454140604867358720",
+  "handle": "Davisjerry237",
+  "display_name": "Jerry Davis",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "GIAN",
+    "Context.dev",
+    "Markdown",
+    "JSON"
+  ],
+  "summary": "开发 Global Impact AI Navigator（GIAN），记录如何从资助机构网页提取项目要求并核对原文。",
+  "verified_works": [
+    {
+      "title": "GIAN 如何核对资助项目的申请状态",
+      "description": "他演示用 Context.dev 将网页整理成 Markdown 和 JSON，保留判断所依据的段落，再回到机构原文核对项目是否仍接受申请。",
+      "url": "https://x.com/Davisjerry237/status/2128276832181014587"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T20:56:44+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1454140604867358720",
+    "https://x.com/Davisjerry237",
+    "https://x.com/Davisjerry237/status/2136446044451827797"
+  ],
+  "service_board": null,
+  "language": "en"
+}

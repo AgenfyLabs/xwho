@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1995048998051471360",
+  "handle": "thek_paul",
+  "display_name": "Kanish Paul",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Chess-Laya",
+    "Gemini",
+    "Nostr"
+  ],
+  "summary": "编写国际象棋程序 Chess-Laya 和交易市场 AXI，探索多种走法评估方法如何协同，以及网页如何直接与中继通信。",
+  "verified_works": [
+    {
+      "title": "在 Chess-Laya 中对照三种走法判断",
+      "description": "程序先用 Minimax 走棋，再在面板中补充 Laya 的战术筛选结果和 Gemini 对同一局面的判断。",
+      "url": "https://github.com/Kpaul-create/chess-laya"
+    },
+    {
+      "title": "基于 Nostr 的 AXI 商品与服务市场",
+      "description": "AXI 的商品列表和发布界面由浏览器直接连接中继，用户可以在同一个市场查看商品和服务。",
+      "url": "https://github.com/Kpaul-create/axi"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T01:35:30+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1995048998051471360",
+    "https://x.com/thek_paul",
+    "https://x.com/thek_paul/status/2135791422750200091",
+    "https://kanish.page/career",
+    "https://github.com/Kpaul-create"
+  ],
+  "service_board": null,
+  "language": "en"
+}

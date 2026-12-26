@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1532115295241850880",
+  "handle": "patrickgroth_",
+  "display_name": "Patrick Groth",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Logatik",
+    "Celonis",
+    "数据分析"
+  ],
+  "summary": "担任 Logatik 董事总经理，参与建设基于 Celonis 的仓储分析平台，把仓库作业记录与日常调度问题联系起来。",
+  "verified_works": [
+    {
+      "title": "用 Logatik 定位仓库作业中的等待和浪费",
+      "description": "平台将仓库系统中的数据接入流程模型，帮助团队查找效率损失出现在哪个环节，估计影响并持续跟踪改进。",
+      "url": "https://logatik.de/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-13T20:09:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1532115295241850880",
+    "https://x.com/patrickgroth_",
+    "https://x.com/patrickgroth_/status/2132085420657717679",
+    "https://logatik.de/impressum"
+  ],
+  "service_board": null,
+  "language": "en"
+}

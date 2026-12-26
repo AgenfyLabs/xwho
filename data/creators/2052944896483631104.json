@@ -1,0 +1,33 @@
+{
+  "x_user_id": "2052944896483631104",
+  "handle": "sophie_launch",
+  "display_name": "Sophie Builds",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Speak Tech English",
+    "数据分析"
+  ],
+  "summary": "为技术从业者编写英语课程，借助销售记录等工作场景解释数据分析中的常用表达。",
+  "verified_works": [
+    {
+      "title": "如何用英语说明数据的粒度",
+      "description": "她用逐笔交易和月度销售汇总做对照，示范怎样向同事说明一行数据代表什么，以及汇总后会失去哪些细节。",
+      "url": "https://speaktechenglish.com/describing-data-granularity/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-19T01:12:29+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2052944896483631104",
+    "https://x.com/sophie_launch",
+    "https://x.com/sophie_launch/status/2089762369937293511",
+    "https://app.mocklyenglish.com/coaches/sophie",
+    "https://speaktechenglish.com/book-a-lesson/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
