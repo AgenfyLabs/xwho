@@ -1,0 +1,39 @@
+{
+  "x_user_id": "2017072359115509760",
+  "handle": "strakedev",
+  "display_name": "Rob Newton",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Potluck",
+    "AI infrastructure"
+  ],
+  "summary": "创办 Potluck，研究如何利用团队已有的电脑协同运行本地模型，以及怎样在设备之间共享记忆。",
+  "verified_works": [
+    {
+      "title": "Potluck 如何在多台设备上运行本地模型",
+      "description": "项目把多台电脑的空闲 GPU 接入同一个本地接口，提供模型分配指南和推理测试方法。",
+      "url": "https://github.com/newtorob/potluck-ai"
+    },
+    {
+      "title": "Potluck 的多机协作构想与原型",
+      "description": "他介绍了让不同地点的电脑共同承担推理任务的构想。项目说明把已有的跨机记忆实验与计划中的算力网络分开列出。",
+      "url": "https://x.com/strakedev/status/2101683582917894192"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-20T22:43:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2017072359115509760",
+    "https://x.com/strakedev",
+    "https://x.com/strakedev/status/2101683582917894192",
+    "https://trypotluck.ai/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

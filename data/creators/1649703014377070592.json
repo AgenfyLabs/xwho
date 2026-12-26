@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1649703014377070592",
+  "handle": "farrux_hewson",
+  "display_name": "Farrux Hewson",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Widgets For Notion",
+    "PocketClaw"
+  ],
+  "summary": "用智能体开发小型应用，从为自己的 Notion 页面制作挂件，到给移动端助手配备独立的云端工作环境。",
+  "verified_works": [
+    {
+      "title": "用文字描述和预览生成 Notion 挂件",
+      "description": "用户描述需要的计时器、天气卡片等组件，查看生成的预览，再用后续说明调整外观和行为。",
+      "url": "https://widgetsfornotion.com/"
+    },
+    {
+      "title": "从手机查看 PocketClaw 的云端任务",
+      "description": "产品演示介绍怎样为助手准备云端工作环境，通过对话交代资料查找或内容草拟任务，再查看处理结果。",
+      "url": "https://pocketclaw.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-21T15:15:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1649703014377070592",
+    "https://x.com/farrux_hewson",
+    "https://x.com/farrux_hewson/status/2112805036497776995"
+  ],
+  "service_board": null,
+  "language": "en"
+}

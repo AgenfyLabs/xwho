@@ -1,0 +1,41 @@
+{
+  "x_user_id": "16550586",
+  "handle": "jamesdevonport",
+  "display_name": "James Devonport",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "UserLoop",
+    "Shopify",
+    "MCP"
+  ],
+  "summary": "创办 UserLoop，研究怎样让商家用调查问卷了解购买动机，再将顾客反馈接入智能体工作流。",
+  "verified_works": [
+    {
+      "title": "为智能体重做 UserLoop 调查平台",
+      "description": "他回顾了从头改造问卷工具的过程，并分享了团队发布的新版演示，展示怎样让智能体使用顾客回答。",
+      "url": "https://x.com/jamesdevonport/status/2132779547900690805"
+    },
+    {
+      "title": "把 UserLoop 顾客反馈接入客服流程",
+      "description": "文档用一条低分反馈举例，说明如何接收通知、取回原始回答，再起草一份供客服人员审阅的回复。",
+      "url": "https://userloop.io/agents"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T18:48:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/16550586",
+    "https://x.com/jamesdevonport",
+    "https://x.com/jamesdevonport/status/2135688913893122392",
+    "https://userloop.io/about",
+    "https://x.com/UserLoopHQ/status/2132778833715790010"
+  ],
+  "service_board": null,
+  "language": "en"
+}

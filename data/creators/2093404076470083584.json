@@ -1,0 +1,32 @@
+{
+  "x_user_id": "2093404076470083584",
+  "handle": "EnvolDev",
+  "display_name": "Tony",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AI",
+    "视频",
+    "Code generation"
+  ],
+  "summary": "用同一组场景要求测试不同模型生成动画的能力，记录画面细节、运行时间与成本。",
+  "verified_works": [
+    {
+      "title": "把同一道火烈鸟动画题交给三个模型",
+      "description": "他要求模型只用代码生成火烈鸟飞过水面的场景，把结果并排放在视频里，观察动物动作和水面细节。",
+      "url": "https://x.com/EnvolDev/status/2136559606738415896"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T04:28:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2093404076470083584",
+    "https://x.com/EnvolDev",
+    "https://x.com/EnvolDev/status/2136559606738415896"
+  ],
+  "service_board": null,
+  "language": "en"
+}

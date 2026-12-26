@@ -14,6 +14,17 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "挂件生成、交互预览、样式调整": "Widget generation, interactive previews, style changes",
+  "移动端对话、云端任务、结果查看": "Chat on a phone, cloud tasks, reviewing results",
+  "计划审阅、人工批准、写入控制": "Plan review, human approval, edit controls",
+  "命令行控制、工作区分配、窗口布局": "CLI access, workspace assignment, window layouts",
+  "设备协作、模型分配、跨机记忆": "Device coordination, model splitting, shared memory",
+  "语音指令、任务分配、进度查看": "Voice requests, task assignment, progress tracking",
+  "复习计划、学习助手、模拟机考": "Revision planning, study assistance, practice exams",
+  "问卷设计、反馈查询、客服草稿": "Survey design, feedback queries, support drafts",
+  "视频分析、品牌识别、赞助报告": "Video analysis, brand detection, sponsorship reports",
+  "文档分类、字段校对、目录导出": "Document classification, field review, folder exports",
+  "只读连接、SQL 审阅、MCP 集成": "Read-only connections, SQL review, MCP integration",
   "菜谱识别、配料整理、烹饪计时": "Recipe recognition, ingredient lists, cooking timers",
   "阅读主题、定时发现、推荐反馈": "Reading topics, scheduled discovery, recommendation feedback",
   "消息解析、记录分类、表格同步": "Message parsing, entry categories, spreadsheet sync",

@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1453603946791120896",
+  "handle": "nickfthedev",
+  "display_name": "Nick",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Wimi",
+    "Launchie",
+    "macOS"
+  ],
+  "summary": "独立制作 Mac 桌面工具，用 Wimi 安排工作区和窗口，用 Launchie 整理和查找应用。",
+  "verified_works": [
+    {
+      "title": "从命令行安排 Wimi 工作区的窗口",
+      "description": "他说明了编程助手怎样调用 Wimi 的命令行工具，将应用分到各个工作区，再按布局排列窗口。",
+      "url": "https://x.com/nickfthedev/status/2136731035727786044"
+    },
+    {
+      "title": "在 Launchie 用文件夹和名称查找 Mac 应用",
+      "description": "启动器将应用放进可以分组的网格，用户可以用快捷键唤起它，打开文件夹或直接输入应用名搜索。",
+      "url": "https://launchie.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T15:49:12+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1453603946791120896",
+    "https://x.com/nickfthedev",
+    "https://x.com/nickfthedev/status/2136731035727786044"
+  ],
+  "service_board": null,
+  "language": "en"
+}
