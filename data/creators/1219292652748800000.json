@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1219292652748800000",
+  "handle": "Al_Grigor",
+  "display_name": "Alexey Grigorev",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "DataTalks.Club",
+    "RAG",
+    "教程"
+  ],
+  "summary": "DataTalks.Club 创始人，设计从检索、生成到评估的语言模型工程实践课程。",
+  "verified_works": [
+    {
+      "title": "LLM Zoomcamp 的检索问答练习",
+      "description": "他和其他讲师用项目串起关键词检索、向量搜索、函数调用以及线上和离线评估，让学习者逐步完善问答应用。",
+      "url": "https://github.com/DataTalksClub/llm-zoomcamp"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T02:22:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1219292652748800000",
+    "https://x.com/Al_Grigor",
+    "https://x.com/Al_Grigor/status/2135803122983588102"
+  ],
+  "service_board": null,
+  "language": "en"
+}

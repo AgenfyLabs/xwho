@@ -1,0 +1,40 @@
+{
+  "x_user_id": "86351835",
+  "handle": "jackclarkSF",
+  "display_name": "Jack Clark",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Anthropic",
+    "Import AI",
+    "AI policy"
+  ],
+  "summary": "Anthropic 联合创始人、Import AI 作者，写 AI 研究进展与政策，也参与调查公众对 AI 的看法。",
+  "verified_works": [
+    {
+      "title": "从新员工介绍看 Anthropic 的工作方式",
+      "description": "他和 Alex Albert 在节目中把入职介绍带给公众，谈团队如何理解公司的工作目标及其特别之处。",
+      "url": "https://www.anthropic.com/podcast/welcome-to-anthropic"
+    },
+    {
+      "title": "用 Claude 调查人们对 AI 的看法",
+      "description": "他介绍了团队用 Claude 收集公众观点的调查工作，以及向外界分享调查材料的计划。",
+      "url": "https://x.com/jackclarkSF/status/2131430880895816139"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T12:42:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/86351835",
+    "https://x.com/jackclarkSF",
+    "https://x.com/jackclarkSF/status/2136321626929258704",
+    "https://jack-clark.net/about/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

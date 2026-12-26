@@ -1,0 +1,35 @@
+{
+  "x_user_id": "197684961",
+  "handle": "notmisha",
+  "display_name": "Misha Denil",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "DeepMind",
+    "Reinforcement learning",
+    "Simulation"
+  ],
+  "summary": "曾在 Google DeepMind 从事机器学习研究，研究智能体怎样通过主动实验判断物体的性质。",
+  "verified_works": [
+    {
+      "title": "让智能体在模拟环境中做物理实验",
+      "description": "他和合作者设计出一组交互任务，让智能体移动物体、观察结果，并据此推断质量或物体之间的黏合程度。",
+      "url": "https://arxiv.org/abs/1611.01843"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T22:43:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/197684961",
+    "https://x.com/notmisha",
+    "https://x.com/notmisha/status/2136472844905087452",
+    "https://mdenil.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

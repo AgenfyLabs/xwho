@@ -1,0 +1,34 @@
+{
+  "x_user_id": "14280661",
+  "handle": "bengoertzel",
+  "display_name": "Ben Goertzel",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "OpenCog Hyperon",
+    "SingularityNET",
+    "AGI"
+  ],
+  "summary": "SingularityNET 创始人，参与设计 OpenCog Hyperon，研究通用人工智能系统的软件架构。",
+  "verified_works": [
+    {
+      "title": "重新设计 OpenCog 的架构与算法",
+      "description": "他和合作者介绍 Hyperon 如何继承早期 OpenCog 的认知设计思路，并重新组织数学表示、软件架构和算法。",
+      "url": "https://arxiv.org/abs/2310.18318"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T06:18:22+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14280661",
+    "https://x.com/bengoertzel",
+    "https://x.com/bengoertzel/status/2133325891426197782"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,37 @@
+{
+  "x_user_id": "2066890050990673920",
+  "handle": "habibicode",
+  "display_name": "Nicolas",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Spot On",
+    "Data visualisation",
+    "Games"
+  ],
+  "summary": "开发数学游戏与数据可视化作品，分享数字谜题和城市土地利用的视觉呈现。",
+  "verified_works": [
+    {
+      "title": "用六个数字凑出目标数的算术谜题",
+      "description": "他展示了自己制作的算术游戏。玩家要用给出的数字和四则运算组合成指定数值。",
+      "url": "https://x.com/habibicode/status/2109738154353729600"
+    },
+    {
+      "title": "把巴黎拆成不同的土地用途",
+      "description": "他用巴黎的城市可视化展示公园、水面与建筑分别占据的空间，逐类观察街区的构成。",
+      "url": "https://x.com/habibicode/status/2133825625852895337"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T16:28:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2066890050990673920",
+    "https://x.com/habibicode",
+    "https://x.com/habibicode/status/2136016230867693845"
+  ],
+  "service_board": null,
+  "language": "en"
+}

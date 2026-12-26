@@ -14,6 +14,12 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "行为变化、风险标签、文件定位": "Behaviour changes, risk labels, file locations",
+  "对话剪辑、画面布局、视频导出": "Conversational edits, scene layout, video exports",
+  "来电分流、服务区域、上门预约": "Call routing, service areas, appointment slots",
+  "知识表示、推理方法、框架集成": "Knowledge representation, reasoning methods, framework integration",
+  "振荡器模型、图像生成、计算效率": "Oscillator models, image generation, compute efficiency",
+  "会议笔记、语音转写、摘要质量": "Meeting notes, speech transcription, summary quality",
   "模型准入、任务路由、成本权衡": "Model permissions, task routing, cost trade-offs",
   "品牌提及、情感倾向、竞品对照": "Brand mentions, sentiment, competitor comparisons",
   "开放权重模型、推理请求、负载回放": "Open-weight models, inference requests, workload replay",

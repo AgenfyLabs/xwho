@@ -1,0 +1,35 @@
+{
+  "x_user_id": "191029020",
+  "handle": "v_vashishta",
+  "display_name": "Vin Vashishta",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "V Squared",
+    "AI strategy",
+    "Data science"
+  ],
+  "summary": "V Squared 创始人、《From Data to Profit》作者，讨论企业怎样选择数据科学和 AI 项目。",
+  "verified_works": [
+    {
+      "title": "在交付速度与数据方案可靠性之间取舍",
+      "description": "他在访谈中回顾创业初期的选择，解释团队如何判断何时先做快速验证、何时需要更可靠的数据科学方案。",
+      "url": "https://www.analyticsvidhya.com/events/leading-with-data/leading-with-data-ep-08-building-profit-from-data-with-vin-vashishta/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T23:13:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/191029020",
+    "https://x.com/v_vashishta",
+    "https://x.com/v_vashishta/status/2136480565373321486",
+    "https://www.oreilly.com/library/view/from-data-to/9781394196210/f04.xhtml"
+  ],
+  "service_board": null,
+  "language": "en"
+}
