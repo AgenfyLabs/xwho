@@ -657,6 +657,14 @@ const products: (Product & { ownerId: string })[] = [
     topics: "策略评测、地图设置、任务计分", aliases: "CrusaderArena Crusader Arena CrusBench 策略游戏评测" },
   { name: "RecruitAffiliates", icon: "recruitaffiliates", category: "AI 助手", ownerId: "1987422853269233707",
     topics: "内容检索、相似品牌、作者筛选", aliases: "Recruit Affiliates 相似品牌研究" },
+  { name: "Kōlea", icon: "kolea", category: "AI 助手", ownerId: "248815441",
+    topics: "邮件草稿、序列编排、MCP 工具", aliases: "Kolea 邮件序列编排" },
+  { name: "Notion Agent", icon: "notionagent", category: "AI 助手", ownerId: "1493071",
+    topics: "页面编辑、数据库操作、权限范围", aliases: "Notion AI 工作区页面编辑" },
+  { name: "8090", icon: "eighty90", category: "编程工具", ownerId: "3291691",
+    topics: "旧系统梳理、需求变更、行为验证", aliases: "8090 Software Factory 旧系统梳理" },
+  { name: "Dagger", icon: "dagger", category: "编程工具", ownerId: "9551792",
+    topics: "本地测试、构建缓存、智能体检查", aliases: "Dagger CI 本地集成测试" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

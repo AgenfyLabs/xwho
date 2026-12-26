@@ -1,0 +1,38 @@
+{
+  "x_user_id": "3092104835",
+  "handle": "ASpittel",
+  "display_name": "Ali Spittel",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AWS Amplify",
+    "JavaScript",
+    "Python"
+  ],
+  "summary": "在 AWS 参与 Amplify 相关工作，撰写应用部署和开发体验文章，制作算法与数据结构学习资料。",
+  "verified_works": [
+    {
+      "title": "重新设计 Amplify 的部署体验",
+      "description": "她从自己在团队的经历出发，解释如何简化应用从代码到上线的过程。",
+      "url": "https://dev.to/aspittel/rebuilding-amplify-for-a-world-where-everybody-builds-1806"
+    },
+    {
+      "title": "算法与数据结构速查表",
+      "description": "她按主题整理分治、数组、图、堆和链表等计算机科学知识。",
+      "url": "https://github.com/aspittel/coding-cheat-sheets"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T02:03:09+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3092104835",
+    "https://x.com/ASpittel",
+    "https://x.com/ASpittel/status/2136160765967204823",
+    "https://github.com/aspittel"
+  ],
+  "service_board": null,
+  "language": "en"
+}

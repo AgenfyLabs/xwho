@@ -1,0 +1,40 @@
+{
+  "x_user_id": "532923",
+  "handle": "mathias",
+  "display_name": "Mathias Bynens",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "JavaScript",
+    "Unicode",
+    "HTML"
+  ],
+  "summary": "开发处理 Unicode 和 HTML 文本的 JavaScript 工具，通过示例解释字符在网页和正则表达式中的不同表示。",
+  "verified_works": [
+    {
+      "title": "Unicode 正则表达式生成器 Regenerate",
+      "description": "给出字符、码点或范围后，工具会生成匹配相应集合的 JavaScript 正则表达式。",
+      "url": "https://github.com/mathiasbynens/regenerate"
+    },
+    {
+      "title": "HTML 字符实体编解码库 he",
+      "description": "这个库处理网页文本中的字符实体，支持在 Unicode 字符和 HTML 表示之间转换。",
+      "url": "https://github.com/mathiasbynens/he"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-05-14T02:50:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/532923",
+    "https://x.com/mathias",
+    "https://x.com/mathias/status/2054635394671542322",
+    "https://mathiasbynens.be/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

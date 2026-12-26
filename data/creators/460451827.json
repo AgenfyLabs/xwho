@@ -1,0 +1,40 @@
+{
+  "x_user_id": "460451827",
+  "handle": "andrestaltz",
+  "display_name": "André Staltz",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "JavaScript",
+    "Manyverse",
+    "AI coding"
+  ],
+  "summary": "开发点对点社交软件与 JavaScript 工具，也通过 ALOHA 实验研究智能体参与网页开发时的审查流程。",
+  "verified_works": [
+    {
+      "title": "ALOHA 技术栈实验",
+      "description": "他讨论当生成代码和发布都变得很快时，如何调整 Web 应用结构来控制改动风险。",
+      "url": "https://staltz.com/aloha-stack.html"
+    },
+    {
+      "title": "点对点社交应用 Manyverse",
+      "description": "他参与开发的社交应用基于 SSB 协议，支持在不同设备间同步内容。",
+      "url": "https://github.com/staltz/manyverse"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-14T20:17:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/460451827",
+    "https://x.com/andrestaltz",
+    "https://x.com/andrestaltz/status/2132449917389914562",
+    "https://www.manyver.se/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

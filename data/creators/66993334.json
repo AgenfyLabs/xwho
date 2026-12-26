@@ -1,0 +1,39 @@
+{
+  "x_user_id": "66993334",
+  "handle": "shekhargulati",
+  "display_name": "Shekhar Gulati",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Voice agents",
+    "Pipecat",
+    "Video AI"
+  ],
+  "summary": "开发语音智能体和视频学习工具，记录如何把电话问答、语音转写和来电转接接入高校技术支持。",
+  "verified_works": [
+    {
+      "title": "为高校技术支持搭建语音助手",
+      "description": "他介绍团队基于 Pipecat 设计的电话服务，学生和教职工可以询问常见问题或转接到相应部门。",
+      "url": "https://x.com/shekhargulati/status/2007360776689070169"
+    },
+    {
+      "title": "视频学习助手 Videocrawl 的开发记录",
+      "description": "他介绍为视频学习设计的语言模型助手，以及从视频中提取结构化信息的接口。",
+      "url": "https://x.com/shekhargulati/status/1900438545476837491"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-01-03T15:57:58+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/66993334",
+    "https://x.com/shekhargulati",
+    "https://x.com/shekhargulati/status/2007360776689070169",
+    "https://shekhargulati.com/",
+    "https://github.com/shekhargulati"
+  ],
+  "service_board": null,
+  "language": "en"
+}

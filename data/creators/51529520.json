@@ -1,0 +1,35 @@
+{
+  "x_user_id": "51529520",
+  "handle": "ChloeCondon",
+  "display_name": "Chloe Condon",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Azure Functions",
+    "Twilio",
+    "JavaScript"
+  ],
+  "summary": "制作云函数和设备交互的教学示例，用实体按钮演示一个事件怎样传到云端并触发响应。",
+  "verified_works": [
+    {
+      "title": "用可编程按钮触发来电的实验",
+      "description": "她把一个实体按钮接入 Azure Functions，通过 Twilio 向自己的手机发起演示来电。",
+      "url": "https://github.com/ChloeCodesThings/sos-plz-save-me"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-02-20T05:29:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/51529520",
+    "https://x.com/ChloeCondon",
+    "https://x.com/ChloeCondon/status/2024597106443551181",
+    "https://github.com/ChloeCodesThings"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "6585632",
+  "handle": "kriskowal",
+  "display_name": "Kris Kowal",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "JavaScript",
+    "Data structures",
+    "CommonJS"
+  ],
+  "summary": "开发 JavaScript 的基础数据结构与模块加载工具，关注前端应用如何组织和复用代码。",
+  "verified_works": [
+    {
+      "title": "JavaScript 数据结构库 Collections",
+      "description": "这个项目实现了双端队列、字典和映射等常用容器，并为它们设计相近的操作方式。",
+      "url": "https://github.com/kriskowal/collections"
+    },
+    {
+      "title": "前端模块加载器 Montage Require",
+      "description": "他把与 Node.js 兼容的 CommonJS 模块加载方式带到前端应用开发中。",
+      "url": "https://github.com/kriskowal/mr"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T17:15:03+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/6585632",
+    "https://x.com/kriskowal",
+    "https://x.com/kriskowal/status/2136027864382460268",
+    "https://github.com/kriskowal"
+  ],
+  "service_board": null,
+  "language": "en"
+}

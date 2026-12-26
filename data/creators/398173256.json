@@ -1,0 +1,40 @@
+{
+  "x_user_id": "398173256",
+  "handle": "NatashaTheRobot",
+  "display_name": "Natasha Murashev",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Swift",
+    "iOS",
+    "MVVM"
+  ],
+  "summary": "开发 iOS 应用，发布用 Swift 组织界面逻辑和制作文字动画的示例项目。",
+  "verified_works": [
+    {
+      "title": "在 Swift 中用协议组织 MVVM",
+      "description": "她用实验项目展示通过协议描述视图模型和界面之间的关系。",
+      "url": "https://github.com/NatashaTheRobot/ProtocolOrientedMVVMExperimentSwift"
+    },
+    {
+      "title": "iOS 文字动画实现示例",
+      "description": "她把文字动画的实现整理成可单独查看的 iOS 示例项目。",
+      "url": "https://github.com/NatashaTheRobot/SecretTextAnimationExample"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T14:27:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/398173256",
+    "https://x.com/NatashaTheRobot",
+    "https://x.com/NatashaTheRobot/status/2136710355120472344",
+    "https://github.com/NatashaTheRobot"
+  ],
+  "service_board": null,
+  "language": "en"
+}

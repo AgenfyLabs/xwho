@@ -1,0 +1,38 @@
+{
+  "x_user_id": "27986061",
+  "handle": "BekahHW",
+  "display_name": "BekahHW",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AI literacy",
+    "Developer experience",
+    "Technical writing"
+  ],
+  "summary": "创建开发者社区 Virtual Coffee，撰写 AI 入门读物与技术写作文章，讨论作者如何为工具辅助的内容负责。",
+  "verified_works": [
+    {
+      "title": "AI Foundations 入门阅读路径",
+      "description": "她把提示、模型家族和智能体使用注意事项编排为循序渐进的短文系列。",
+      "url": "https://bekahhw.com/ai-foundations/"
+    },
+    {
+      "title": "使用 AI 写作时作者承担什么责任",
+      "description": "这篇文章讨论怎样判断作者是否理解并愿意为发表的文字负责。",
+      "url": "https://bekahhw.com/ownership-not-origin"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T10:48:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/27986061",
+    "https://x.com/BekahHW",
+    "https://x.com/BekahHW/status/2136655415048089698",
+    "https://bekahhw.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

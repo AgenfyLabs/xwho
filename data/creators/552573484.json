@@ -1,0 +1,35 @@
+{
+  "x_user_id": "552573484",
+  "handle": "PhilippJahoda",
+  "display_name": "Philipp Jahoda",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "MPAndroidChart",
+    "Kotlin",
+    "Android"
+  ],
+  "summary": "创建 Android 图表库 MPAndroidChart，记录用 Kotlin 重写图表组件和接入 Jetpack Compose 的过程。",
+  "verified_works": [
+    {
+      "title": "Android 图表组件 MPAndroidChart",
+      "description": "组件库为移动应用提供多种图表，支持数据变化动画以及加载中和空数据状态。",
+      "url": "https://github.com/PhilJay/MPAndroidChart"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-26T16:45:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/552573484",
+    "https://x.com/PhilippJahoda",
+    "https://x.com/PhilippJahoda/status/2103767928889880581"
+  ],
+  "service_board": null,
+  "language": "en"
+}

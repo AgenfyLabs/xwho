@@ -1,0 +1,40 @@
+{
+  "x_user_id": "379919160",
+  "handle": "MikolaLysenko",
+  "display_name": "Mikola Lysenko",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "WebGL",
+    "JavaScript",
+    "Scientific computing"
+  ],
+  "summary": "参与开发 JavaScript 科学计算和图形工具，作品涵盖多维数组与浏览器里的实时图形渲染。",
+  "verified_works": [
+    {
+      "title": "JavaScript 多维数组库 ndarray",
+      "description": "这个库把数组数据组织为不同形状的多维视图，供数值计算代码读取和修改。",
+      "url": "https://github.com/scijs/ndarray"
+    },
+    {
+      "title": "以绘制命令组织 WebGL 的 regl",
+      "description": "他参与的项目把绘制操作写成可复用的命令，减少管理共享图形状态的工作。",
+      "url": "https://github.com/regl-project/regl"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T16:40:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/379919160",
+    "https://x.com/MikolaLysenko",
+    "https://x.com/MikolaLysenko/status/2136381664880406828",
+    "https://github.com/mikolalysenko"
+  ],
+  "service_board": null,
+  "language": "en"
+}

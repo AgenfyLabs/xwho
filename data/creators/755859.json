@@ -1,0 +1,33 @@
+{
+  "x_user_id": "755859",
+  "handle": "mattgemmell",
+  "display_name": "Matt Gemmell",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Writing",
+    "Fiction",
+    "Editing"
+  ],
+  "summary": "苏格兰小说作者，创作惊悚和悬疑故事，写作随笔记录怎样从手稿中找出叙事问题。",
+  "verified_works": [
+    {
+      "title": "怎样检查小说里的情节问题",
+      "description": "他把手稿拆成逐点排列的情节提纲，再单列需要解决的问题，供后续修订时对照。",
+      "url": "https://mattgemmell.com/writing-a-novel-resolving-plot-issues/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-07-14T19:46:36+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/755859",
+    "https://x.com/mattgemmell",
+    "https://x.com/mattgemmell/status/2076996784941838413",
+    "https://mattgemmell.com/about/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

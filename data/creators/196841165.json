@@ -1,0 +1,38 @@
+{
+  "x_user_id": "196841165",
+  "handle": "fideloper",
+  "display_name": "Chris Fidao",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Laravel",
+    "Nginx",
+    "PHP"
+  ],
+  "summary": "从事 PHP 和 Go 开发，写教程解释如何配置 Web 服务器以及部署 Laravel 应用。",
+  "verified_works": [
+    {
+      "title": "在 Nginx 子目录里运行 Laravel",
+      "description": "教程讨论网站只把部分路径交给 Laravel 时，需要怎样安排服务器对请求的处理。",
+      "url": "https://fideloper.com/laravel-subdirectory-nginx"
+    },
+    {
+      "title": "为部署调整 Nginx 的默认配置",
+      "description": "他比较默认设置与实际部署的需要，结合已有配置示例讲解可以逐步改动的地方。",
+      "url": "https://fideloper.com/production-ready-nginx"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T22:52:38+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/196841165",
+    "https://x.com/fideloper",
+    "https://x.com/fideloper/status/2135750432735494237",
+    "https://fideloper.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

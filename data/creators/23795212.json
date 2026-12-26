@@ -1,0 +1,45 @@
+{
+  "x_user_id": "23795212",
+  "handle": "BenLesh",
+  "display_name": "Ben Lesh",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "RxJS",
+    "JavaScript",
+    "Developer tools"
+  ],
+  "summary": "负责 RxJS 项目，研究如何用 JavaScript 表达随时间变化的数据，也为自己的桌面工作流程制作工具。",
+  "verified_works": [
+    {
+      "title": "处理事件流的 RxJS",
+      "description": "这个库通过可观察对象和操作符表示异步数据，帮助程序组合、筛选和转换持续到来的事件。",
+      "url": "https://github.com/ReactiveX/rxjs"
+    },
+    {
+      "title": "用异步循环读取 RxJS 数据",
+      "description": "他用不同的迭代策略演示如何将可观察对象产生的值交给异步循环处理。",
+      "url": "https://github.com/benlesh/rxjs-for-await"
+    },
+    {
+      "title": "集成 Git 的文件管理器演示",
+      "description": "演示中的桌面工具可以复制文件路径、在当前目录启动终端和查看 Git 文件差异。",
+      "url": "https://x.com/BenLesh/status/2133233045175943429"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T00:09:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/23795212",
+    "https://x.com/BenLesh",
+    "https://x.com/BenLesh/status/2133233045175943429",
+    "https://benlesh.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

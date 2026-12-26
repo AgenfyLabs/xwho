@@ -1,0 +1,42 @@
+{
+  "x_user_id": "3291691",
+  "handle": "chamath",
+  "display_name": "Chamath Palihapitiya",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "8090",
+    "Enterprise software",
+    "AI agents"
+  ],
+  "summary": "8090 联合创始人兼首席执行官，写作和访谈聚焦企业如何梳理旧软件，并让智能体参与更新。",
+  "verified_works": [
+    {
+      "title": "8090 的 Software Factory",
+      "description": "团队公开的技术说明介绍如何在需求改动时让规格、代码、测试和实际运行行为保持一致。",
+      "url": "https://www.8090.ai/blog/what-is-a-software-factory-"
+    },
+    {
+      "title": "与 8090 联合创始人 Sina Sojoodi 的访谈",
+      "description": "他向共同创业的工程师提问，讨论大语言模型在训练中如何学会处理新情况。",
+      "url": "https://research.socialcapital.com/p/a-conversation-with-one-of-my-8090"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T03:53:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3291691",
+    "https://x.com/chamath",
+    "https://x.com/chamath/status/2136550854534803868",
+    "https://www.8090.ai/company",
+    "https://www.8090.ai/blog/series-a"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,35 @@
+{
+  "x_user_id": "34473211",
+  "handle": "chrisjenx",
+  "display_name": "Christopher Jenkins",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Android",
+    "Typography",
+    "Developer tools"
+  ],
+  "summary": "开发过 Android 字体工具，关注开发平台的接口变化和日常工程工具的使用体验。",
+  "verified_works": [
+    {
+      "title": "Android 字体库 Calligraphy 的早期实现",
+      "description": "这份已归档的代码展示了怎样在 Android 视图中使用自定义字体，仓库也说明了后续迁移方向。",
+      "url": "https://github.com/chrisjenx/Calligraphy"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-03T03:11:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/34473211",
+    "https://x.com/chrisjenx",
+    "https://x.com/chrisjenx/status/2117333880579703217",
+    "https://github.com/chrisjenx"
+  ],
+  "service_board": null,
+  "language": "en"
+}
