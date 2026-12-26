@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1687478781328424960",
+  "handle": "Alexislamouv",
+  "display_name": "Alexis",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "BikeQuest",
+    "Cycling",
+    "Codex"
+  ],
+  "summary": "在全职工作之余制作骑行应用 BikeQuest，记录从用 Codex 搭建第一件产品到设计骑行任务的经历。",
+  "verified_works": [
+    {
+      "title": "用 BikeQuest 给日常骑行加一项小任务",
+      "description": "骑行者按自己的时间选择任务，例如在一次骑行中完成指定爬升。需要证明时可提交照片或活动截图，完成后获得徽章。",
+      "url": "https://bikequest.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-22T23:23:45+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1687478781328424960",
+    "https://x.com/Alexislamouv",
+    "https://x.com/Alexislamouv/status/2091184557395521557"
+  ],
+  "service_board": null,
+  "language": "en"
+}

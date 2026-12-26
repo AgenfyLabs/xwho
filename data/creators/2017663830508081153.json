@@ -1,0 +1,36 @@
+{
+  "x_user_id": "2017663830508081153",
+  "handle": "franzbruckhoff",
+  "display_name": "Franz Bruckhoff",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "iOS",
+    "Sound design"
+  ],
+  "summary": "以自然录音为素材开发声音应用，通过混音、时间变化和虚拟麦克风的位置塑造不同的聆听环境。",
+  "verified_works": [
+    {
+      "title": "在 Flowing 中给流水声搭配自然录音",
+      "description": "用户选择流水声场景，再用混音器加入落在帐篷上的雨声或林间鸟鸣，调整各层声音。",
+      "url": "https://apps.apple.com/us/app/flowing-meditation-in-nature/id1132992868"
+    },
+    {
+      "title": "在 Away 的森林中移动虚拟麦克风",
+      "description": "应用模拟从早到晚的森林环境。用户可以改变时段和收音位置，听不同地点的环境声。",
+      "url": "https://apps.apple.com/us/app/away-nature-sounds-to-sleep/id1073473120"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T21:51:37+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2017663830508081153",
+    "https://x.com/franzbruckhoff",
+    "https://x.com/franzbruckhoff/status/2136459855594484026"
+  ],
+  "service_board": null,
+  "language": "en"
+}

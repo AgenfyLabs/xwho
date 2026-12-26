@@ -1,0 +1,42 @@
+{
+  "x_user_id": "1933504931979292672",
+  "handle": "alessandro_afl",
+  "display_name": "Alessandro Afloarei",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "calendar0",
+    "ShadowGit",
+    "MCP"
+  ],
+  "summary": "独立设计与开发 calendar0，将多个日历放到同一视图中。他也制作了给编程助手提供项目历史的 ShadowGit。",
+  "verified_works": [
+    {
+      "title": "在 calendar0 同时安排工作和个人日程",
+      "description": "工具把 Google、Outlook 和 iCloud 日程放进同一周视图，让用户用自然语言安排事项并查看跨日历的时间冲突。",
+      "url": "https://www.calendar0.app/"
+    },
+    {
+      "title": "用 ShadowGit 回看开发中的代码变化",
+      "description": "工具在本地保存编辑过程，让编程助手查询先前的改动。开发者也可以选择早些时候的状态并恢复。",
+      "url": "https://shadowgit.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T17:14:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1933504931979292672",
+    "https://x.com/alessandro_afl",
+    "https://x.com/alessandro_afl/status/2135302907188933045",
+    "https://www.calendar0.app/about",
+    "https://alessandroafloarei.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

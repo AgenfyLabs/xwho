@@ -1,0 +1,35 @@
+{
+  "x_user_id": "946298910",
+  "handle": "balindenberg",
+  "display_name": "Brett Lindenberg",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Mindstamp",
+    "视频",
+    "AI"
+  ],
+  "summary": "与 Andrew Brooks 联合创办 Mindstamp，负责产品方向，研究怎样让观众直接在视频中提问和作出选择。",
+  "verified_works": [
+    {
+      "title": "在 Mindstamp 视频中加入选择和问答",
+      "description": "制作者可以在视频中设置问题与选项，查看观众如何回应。观众也能就视频内容向 AI 助手提问。",
+      "url": "https://mindstamp.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-21T02:11:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/946298910",
+    "https://x.com/balindenberg",
+    "https://x.com/balindenberg/status/2123841719330300154",
+    "https://mindstamp.com/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

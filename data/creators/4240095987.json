@@ -1,0 +1,37 @@
+{
+  "x_user_id": "4240095987",
+  "handle": "gochaberulava",
+  "display_name": "Gocha",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "usectl",
+    "PostgreSQL",
+    "Qwen"
+  ],
+  "summary": "开发托管部署工具 usectl，探索让应用、数据服务和本地模型共用一台云端机器。",
+  "verified_works": [
+    {
+      "title": "把 GitHub 仓库部署到 usectl 管理的机器",
+      "description": "开发者先选择机器配置，再连接包含 Dockerfile 的仓库。工具根据代码变动构建和部署应用。",
+      "url": "https://usectl.com/"
+    },
+    {
+      "title": "usectl 的应用、数据服务与模型如何共用机器",
+      "description": "他介绍单机部署里 PostgreSQL、Redis、对象存储和 Qwen 的位置，并把已经能使用的部分与后续打算分开说明。",
+      "url": "https://x.com/gochaberulava/status/2092508793842127279"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-26T15:05:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/4240095987",
+    "https://x.com/gochaberulava",
+    "https://x.com/gochaberulava/status/2092508793842127279"
+  ],
+  "service_board": null,
+  "language": "en"
+}

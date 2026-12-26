@@ -1,0 +1,33 @@
+{
+  "x_user_id": "16338987",
+  "handle": "alexmacgregor__",
+  "display_name": "Alex MacGregor",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Rocket",
+    "Software distribution"
+  ],
+  "summary": "创办应用发现平台 Rocket，让开发者发布软件，向潜在用户展示经过核对的使用情况。",
+  "verified_works": [
+    {
+      "title": "在 Rocket 为应用建立公开展示页",
+      "description": "开发者提交应用介绍和可核实的项目进展。访问者可以浏览不同的应用，查看产品信息和开发者的其他作品。",
+      "url": "https://tryrocket.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-21T18:00:16+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/16338987",
+    "https://x.com/alexmacgregor__",
+    "https://x.com/alexmacgregor__/status/2112846423498908121"
+  ],
+  "service_board": null,
+  "language": "en"
+}

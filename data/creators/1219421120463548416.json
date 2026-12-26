@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1219421120463548416",
+  "handle": "ElitzaVasileva",
+  "display_name": "Elitza Vasileva",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "own.page",
+    "Web design",
+    "AI"
+  ],
+  "summary": "独立开发者，与 Dominik 共同制作 own.page，帮助创作者将分散在不同网站的作品整理到一个页面。",
+  "verified_works": [
+    {
+      "title": "在 own.page 用现有内容生成和修改页面",
+      "description": "工具从已有网站或社交资料中提取内容，给出不同的页面样式。使用者选定布局后，还可以用文字说明想改的地方。",
+      "url": "https://own.page/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-14T16:53:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1219421120463548416",
+    "https://x.com/ElitzaVasileva",
+    "https://x.com/ElitzaVasileva/status/2132398614886351264"
+  ],
+  "service_board": null,
+  "language": "en"
+}

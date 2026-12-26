@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1870642493693583360",
+  "handle": "eliana_jordan",
+  "display_name": "Eliana Jordan",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Be Underwater",
+    "SEOZast",
+    "SaaS"
+  ],
+  "summary": "从潜水教练转向编程，开发潜水活动搜索平台 Be Underwater 和搜索分析工具 SEOZast。",
+  "verified_works": [
+    {
+      "title": "为 Be Underwater 的潜水搜索接入 AI 助手",
+      "description": "平台的助手接口可查找潜水课程、体验潜和浮潜项目，展示活动要求及日历空位，后续预订回到平台完成。",
+      "url": "https://beunderwater.com/mcp-support.html"
+    },
+    {
+      "title": "从潜水教学到写出第一款应用",
+      "description": "她回顾了潜水应用的构想到学习写代码的过程，并介绍后来继续制作的小型软件项目。",
+      "url": "https://elianajourney.substack.com/p/just-a-dive-instructor-who-learned"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T16:07:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1870642493693583360",
+    "https://x.com/eliana_jordan",
+    "https://x.com/eliana_jordan/status/2136735515630023066"
+  ],
+  "service_board": null,
+  "language": "en"
+}

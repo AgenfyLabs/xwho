@@ -1,0 +1,44 @@
+{
+  "x_user_id": "1064943052605685760",
+  "handle": "AdvaitVaidya2",
+  "display_name": "Advait",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "ActionClip",
+    "Alt Magic",
+    "macOS"
+  ],
+  "summary": "从产品经理转为独立开发者，制作 Mac 文本操作菜单 ActionClip 和图片替代文字工具 Alt Magic。",
+  "verified_works": [
+    {
+      "title": "在 ActionClip 菜单中处理选中的文字",
+      "description": "在 Mac 上选中文字会出现悬浮菜单，用户可以直接翻译、调用本地或联网模型，也可以运行自定义操作。",
+      "url": "https://actionclip.app/"
+    },
+    {
+      "title": "用 GoPublish 把文稿从 Google 文档送到 WordPress",
+      "description": "工具在导出时保留文档格式。作者可以在文档中压缩图片并生成替代文字，再将文章送往 WordPress。",
+      "url": "https://gopublish.io/"
+    },
+    {
+      "title": "使用 Alt Magic 检查网页缺失的图片描述",
+      "description": "工具扫描网页中缺少替代文字的图片，生成描述，并提供在 WordPress 和 Shopify 中处理图片的方式。",
+      "url": "https://altmagic.pro/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-11T06:05:38+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1064943052605685760",
+    "https://x.com/AdvaitVaidya2",
+    "https://x.com/AdvaitVaidya2/status/2131148361474720059"
+  ],
+  "service_board": null,
+  "language": "en"
+}
