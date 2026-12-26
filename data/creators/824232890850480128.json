@@ -1,0 +1,33 @@
+{
+  "x_user_id": "824232890850480128",
+  "handle": "highyieldYT",
+  "display_name": "High Yield",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Intel",
+    "CPU",
+    "GPU"
+  ],
+  "summary": "制作芯片分析视频和版图对照图，通过分区标注解释不同处理器的核心与缓存布局。",
+  "verified_works": [
+    {
+      "title": "对照 Intel NVL-S 与 ARL-S 的芯片布局",
+      "description": "作者标明原始照片出处，用不同颜色区分核心和缓存，再将两张标注图上下排列，便于比较各区块位置。",
+      "url": "https://x.com/highyieldYT/status/2133538901717356821"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T20:24:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/824232890850480128",
+    "https://x.com/highyieldYT",
+    "https://x.com/highyieldYT/status/2133538901717356821",
+    "https://high-yield.net/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

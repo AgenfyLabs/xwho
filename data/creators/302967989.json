@@ -1,0 +1,33 @@
+{
+  "x_user_id": "302967989",
+  "handle": "mkjerman",
+  "display_name": "Mike Jerman",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "RAGShelf",
+    "RAG"
+  ],
+  "summary": "开发 RAGShelf，研究本地文档问答工具的部署条件，制作比较本机和云端运行成本的计算器。",
+  "verified_works": [
+    {
+      "title": "比较本地部署和云端文档问答的成本",
+      "description": "计算器接受设备价格、工作与空闲功耗、电价和分摊月数等输入，分别列出首次建立索引的费用、每月成本和回本时间。",
+      "url": "https://ragshelf.com/cost-calculator/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T01:25:29+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/302967989",
+    "https://x.com/mkjerman",
+    "https://x.com/mkjerman/status/2135426513621098793",
+    "https://x.com/mkjerman/status/2115635302995734745",
+    "https://ragshelf.com/about/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

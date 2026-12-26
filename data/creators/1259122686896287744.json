@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1259122686896287744",
+  "handle": "maharshii",
+  "display_name": "maharshi",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "fal",
+    "GPU",
+    "LLM"
+  ],
+  "summary": "在 fal 从事机器学习性能工程，记录如何与语言模型一起编写 GPU 内核并逐轮检查结果。",
+  "verified_works": [
+    {
+      "title": "怎样验证语言模型写出的 GPU 内核",
+      "description": "他把编译、结果比对、基准测试和性能剖析串成循环，每次修改内核后都重新检查输出是否正确。",
+      "url": "https://x.com/maharshii/status/2086442755748970889"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T16:27:37+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1259122686896287744",
+    "https://x.com/maharshii",
+    "https://x.com/maharshii/status/2136015930471715316"
+  ],
+  "service_board": null,
+  "language": "en"
+}

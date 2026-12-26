@@ -1,0 +1,33 @@
+{
+  "x_user_id": "534563976",
+  "handle": "KirkDBorne",
+  "display_name": "Kirk Borne",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Data literacy",
+    "Podcast"
+  ],
+  "summary": "通过演讲和访谈讲解数据素养，讨论团队如何从发现数据中有用的关系走到实际应用。",
+  "verified_works": [
+    {
+      "title": "在 SuperDataScience 访谈中讲解数据素养",
+      "description": "他在节目中讨论数据科学教育的变化，区分几种发现数据规律的方式，再介绍团队落实分析项目时要考虑的因素。",
+      "url": "https://www.superdatascience.com/podcast/sds-397-the-importance-of-data-science-literacy"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T15:32:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/534563976",
+    "https://x.com/KirkDBorne",
+    "https://x.com/KirkDBorne/status/2136726856712028489"
+  ],
+  "service_board": null,
+  "language": "en"
+}

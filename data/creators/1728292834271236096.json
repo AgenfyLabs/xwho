@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1728292834271236096",
+  "handle": "goyal__pramod",
+  "display_name": "Pramod Goyal",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "CUDA",
+    "GPU",
+    "Python"
+  ],
+  "summary": "把学习 CUDA 的过程写成教程，从图形处理器的组织方式讲到怎样把矩阵运算交给并行线程。",
+  "verified_works": [
+    {
+      "title": "从处理器结构到第一个 CUDA 矩阵乘法内核",
+      "description": "他先在 Python 中写出矩阵乘法，再改成 CUDA 内核，用输出元素的计算解释如何分配线程。",
+      "url": "https://x.com/goyal__pramod/status/2103565642800431533"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T16:09:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1728292834271236096",
+    "https://x.com/goyal__pramod",
+    "https://x.com/goyal__pramod/status/2135286546550911443",
+    "https://x.com/goyal__pramod/status/2103565642800431533"
+  ],
+  "service_board": null,
+  "language": "en"
+}

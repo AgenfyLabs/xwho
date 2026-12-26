@@ -14,6 +14,12 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "意向信号、客户匹配、反馈跟进": "Intent signals, prospect matching, follow-up",
+  "电话交办、任务回拨、故障说明": "Phone requests, callbacks, issue summaries",
+  "硬件识别、本地推理、服务管理": "Hardware detection, local inference, service management",
+  "论文查询、引用图谱、元数据字段": "Paper search, citation graphs, metadata fields",
+  "云端沙箱、任务隔离、会话延续": "Cloud sandboxes, task isolation, session persistence",
+  "工时汇总、项目归类、时段修正": "Timesheets, project grouping, time corrections",
   "资助检索、申请状态、原文核对": "Grant discovery, application status, source checks",
   "资料整理、页面关联、引用回溯": "Note organization, wiki links, source citations",
   "参考片节奏、素材重剪、转场与字幕": "Reference pacing, recuts, transitions and captions",

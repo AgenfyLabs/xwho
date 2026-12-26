@@ -1,0 +1,33 @@
+{
+  "x_user_id": "69426451",
+  "handle": "CaseyNewton",
+  "display_name": "Casey Newton",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Platformer",
+    "Machine Gods",
+    "Skydive"
+  ],
+  "summary": "撰写 Platformer 技术报道，记录自己使用桌面智能体时的体验，与 Kevin Roose 共同主持 AI 播客 Machine Gods。",
+  "verified_works": [
+    {
+      "title": "比较 Skydive 的现场演示与个人使用体验",
+      "description": "他对照现场演示与自己电脑上的响应速度，指出操作中出现停顿的环节，并讨论智能体读取屏幕内容所需的权限。",
+      "url": "https://www.platformer.news/openais-skydive-feels-like-the-future/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T05:15:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/69426451",
+    "https://x.com/CaseyNewton",
+    "https://x.com/CaseyNewton/status/2136209145745559792",
+    "https://machinegods.fm/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

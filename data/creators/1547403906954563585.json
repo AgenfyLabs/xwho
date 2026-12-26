@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1547403906954563585",
+  "handle": "WesRoth",
+  "display_name": "Wes Roth",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Mindtrip",
+    "智能体",
+    "视频"
+  ],
+  "summary": "制作 AI 智能体操作演示，用修改旅行计划的场景说明哪些步骤可以交给工具、哪些需要用户确认。",
+  "verified_works": [
+    {
+      "title": "用 Mindtrip 演示改期前如何比较房价",
+      "description": "视频以酒店改期为例，展示比较现金和积分价格的过程，并说明登录和最终确认由用户完成。",
+      "url": "https://x.com/WesRoth/status/2135501775344116141"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T06:24:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1547403906954563585",
+    "https://x.com/WesRoth",
+    "https://x.com/WesRoth/status/2135501775344116141"
+  ],
+  "service_board": null,
+  "language": "en"
+}
