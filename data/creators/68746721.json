@@ -1,0 +1,36 @@
+{
+  "x_user_id": "68746721",
+  "handle": "fchollet",
+  "display_name": "François Chollet",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Keras",
+    "ARC-AGI",
+    "Python",
+    "Ndea"
+  ],
+  "summary": "创建了 Keras 和 ARC-AGI，参与创办 Ndea。他也通过 Python 示例教授深度学习。",
+  "verified_works": [
+    {
+      "title": "《Python 深度学习》第三版在线版",
+      "description": "作者在原帖中发布了第三版的在线阅读入口，读者可以免费阅读全文。",
+      "url": "https://x.com/fchollet/status/2051370269445615965"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T00:24:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/68746721",
+    "https://x.com/fchollet",
+    "https://x.com/fchollet/status/2136498425479024912"
+  ],
+  "service_board": null,
+  "language": "en"
+}

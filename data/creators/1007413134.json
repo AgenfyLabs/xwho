@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1007413134",
+  "handle": "DrJimFan",
+  "display_name": "Jim Fan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "NVIDIA",
+    "GEAR",
+    "Robotics",
+    "SuperSONIC"
+  ],
+  "summary": "在英伟达联合带领 GEAR 团队，研究人形机器人如何把训练中学到的技能用到新场景。",
+  "verified_works": [
+    {
+      "title": "从长期目标看机器人研究",
+      "description": "在红杉 AI Ascent 的演讲中，接着上一年的讨论，介绍他对机器人研究方向的判断。",
+      "url": "https://x.com/DrJimFan/status/2052758642781487237"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T03:38:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1007413134",
+    "https://x.com/DrJimFan",
+    "https://x.com/DrJimFan/status/2134010475092566277"
+  ],
+  "service_board": null,
+  "language": "en"
+}

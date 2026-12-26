@@ -1,0 +1,36 @@
+{
+  "x_user_id": "2311987360",
+  "handle": "marclou",
+  "display_name": "Marc Lou",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "TrustMRR",
+    "SaaS",
+    "数据分析",
+    "产品开发"
+  ],
+  "summary": "独立开发 TrustMRR 等产品。他用平台上的创业项目数据，分析订阅软件的客户流失和增长情况。",
+  "verified_works": [
+    {
+      "title": "从 TrustMRR 数据看 SaaS 的客户流失",
+      "description": "选取同一批创业项目比较不同月份的流失率，再看新加入平台的项目后续增长如何。",
+      "url": "https://x.com/marclou/status/2136426995223580856"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:04:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2311987360",
+    "https://x.com/marclou",
+    "https://x.com/marclou/status/2136523615885459942"
+  ],
+  "service_board": null,
+  "language": "en"
+}

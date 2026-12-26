@@ -1,0 +1,36 @@
+{
+  "x_user_id": "865622395",
+  "handle": "rasbt",
+  "display_name": "Sebastian Raschka",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "PyTorch",
+    "大模型",
+    "开源",
+    "教程"
+  ],
+  "summary": "机器学习研究工程师。他在书里拆解大模型的训练过程，并公开了读者可以运行的 PyTorch 代码。",
+  "verified_works": [
+    {
+      "title": "从零构建大语言模型的配套代码",
+      "description": "按章节提供代码，带读者实现一个小型 GPT 类模型，完成预训练和微调。",
+      "url": "https://github.com/rasbt/LLMs-from-scratch"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T22:16:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/865622395",
+    "https://x.com/rasbt",
+    "https://x.com/rasbt/status/2136103602318148023"
+  ],
+  "service_board": null,
+  "language": "en"
+}

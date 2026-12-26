@@ -1,0 +1,33 @@
+{
+  "x_user_id": "35432643",
+  "handle": "addyosmani",
+  "display_name": "Addy Osmani",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Claude Code",
+    "Anthropic",
+    "AI 编程",
+    "软件工程"
+  ],
+  "summary": "在 Anthropic 做 Claude Code。他写文章讨论工程师把任务交给智能体后如何判断结果是否可靠。",
+  "verified_works": [
+    {
+      "title": "当智能体动手时，怎样保持独立判断",
+      "description": "讨论面对智能体给出的答案，怎样保持好奇、提出质疑，再形成自己的判断。",
+      "url": "https://x.com/addyosmani/status/2117512471930167377"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T05:20:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/35432643",
+    "https://x.com/addyosmani",
+    "https://x.com/addyosmani/status/2136572832222265535"
+  ],
+  "service_board": null,
+  "language": "en"
+}

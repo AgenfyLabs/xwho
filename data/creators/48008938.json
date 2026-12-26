@@ -1,0 +1,36 @@
+{
+  "x_user_id": "48008938",
+  "handle": "ylecun",
+  "display_name": "Yann LeCun",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "founder"
+  ],
+  "sub_tags": [
+    "AMI Labs",
+    "NYU",
+    "I-JEPA",
+    "计算机视觉"
+  ],
+  "summary": "创办 AMI Labs，在纽约大学任教。参与研究如何让模型从图像本身学习视觉表征。",
+  "verified_works": [
+    {
+      "title": "用 I-JEPA 做图像自监督学习",
+      "description": "合著论文提出从可见的上下文预测其他图像区域的特征，并分析遮挡策略的作用。",
+      "url": "https://arxiv.org/abs/2301.08243"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-08T05:45:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/48008938",
+    "https://x.com/ylecun",
+    "https://x.com/ylecun/status/2119184445987287449"
+  ],
+  "service_board": null,
+  "language": "en"
+}

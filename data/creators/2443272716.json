@@ -1,0 +1,35 @@
+{
+  "x_user_id": "2443272716",
+  "handle": "zhengyiluo",
+  "display_name": "Zhengyi “Zen” Luo",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "NVIDIA",
+    "GEAR",
+    "SuperSONIC",
+    "Robotics"
+  ],
+  "summary": "在英伟达 GEAR 团队开发人形机器人，关注怎样让机器人在没有预先编排动作的情况下自主完成任务。",
+  "verified_works": [
+    {
+      "title": "SuperSONIC 人形机器人演示",
+      "description": "在视频和串帖里介绍团队如何让人形机器人走出预先排练好的实验室场景。",
+      "url": "https://x.com/zhengyiluo/status/2133984763841241525"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T10:47:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2443272716",
+    "https://x.com/zhengyiluo",
+    "https://x.com/zhengyiluo/status/2135930428444021049"
+  ],
+  "service_board": null,
+  "language": "en"
+}

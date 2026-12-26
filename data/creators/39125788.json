@@ -1,0 +1,35 @@
+{
+  "x_user_id": "39125788",
+  "handle": "emollick",
+  "display_name": "Ethan Mollick",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Wharton",
+    "应用 AI",
+    "评测",
+    "3D"
+  ],
+  "summary": "沃顿商学院教授，研究人工智能。他给不同模型布置同一个任务，公开对照它们做出来的东西。",
+  "verified_works": [
+    {
+      "title": "用 AI 重建翁贝托·埃科的藏书室",
+      "description": "用照片、视频和历史资料让 Fable 和 Opus 分别生成可以漫游的三维藏书室，并展示两个版本。",
+      "url": "https://x.com/emollick/status/2136522121220120739"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T01:59:03+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/39125788",
+    "https://x.com/emollick",
+    "https://x.com/emollick/status/2136522121220120739"
+  ],
+  "service_board": null,
+  "language": "en"
+}

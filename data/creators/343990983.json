@@ -1,0 +1,36 @@
+{
+  "x_user_id": "343990983",
+  "handle": "arvidkahl",
+  "display_name": "Arvid Kahl",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Podscan",
+    "Whisper",
+    "语音 AI",
+    "SaaS"
+  ],
+  "summary": "创办播客检索平台 Podscan，公开记录如何处理大量音频，并跟踪每笔转录费用能换来多少文本。",
+  "verified_works": [
+    {
+      "title": "Podscan 如何控制播客转录开销",
+      "description": "从本地运行 Whisper 到租用 GPU 服务器，比较不同硬件的转录速度和单位成本。",
+      "url": "https://thebootstrappedfounder.com/the-transcription-challenge-building-infrastructure-that-scales-with-the-world/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T10:56:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/343990983",
+    "https://x.com/arvidkahl",
+    "https://x.com/arvidkahl/status/2136657490087665902"
+  ],
+  "service_board": null,
+  "language": "en"
+}

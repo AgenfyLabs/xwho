@@ -1,0 +1,35 @@
+{
+  "x_user_id": "7895442",
+  "handle": "yongfook",
+  "display_name": "Jon Yongfook",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Bannerbear",
+    "SaaS",
+    "PDF",
+    "视频"
+  ],
+  "summary": "开发图像与视频自动化工具 Bannerbear，也为浏览器做了一组文件脱敏工具。",
+  "verified_works": [
+    {
+      "title": "在浏览器里遮盖文件中的敏感内容",
+      "description": "在发布视频中演示如何模糊人脸、遮盖 PDF 内容，并把聊天记录中的个人信息匿名化。",
+      "url": "https://x.com/yongfook/status/2105584267795599623"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T11:20:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/7895442",
+    "https://x.com/yongfook",
+    "https://x.com/yongfook/status/2136663497278914669"
+  ],
+  "service_board": null,
+  "language": "en"
+}

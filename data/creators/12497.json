@@ -1,0 +1,35 @@
+{
+  "x_user_id": "12497",
+  "handle": "simonw",
+  "display_name": "Simon Willison",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Datasette",
+    "Django",
+    "Python",
+    "开源"
+  ],
+  "summary": "创建了 Datasette，参与创建 Django。他用录屏讲解如何给数据工具开发插件并发布给其他人使用。",
+  "verified_works": [
+    {
+      "title": "从编写到发布一个 Datasette 插件",
+      "description": "通过录屏演示插件的开发过程，讲解如何把写好的扩展发布出去。",
+      "url": "https://x.com/simonw/status/2136492031333867839"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T23:59:29+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/12497",
+    "https://x.com/simonw",
+    "https://x.com/simonw/status/2136492031333867839"
+  ],
+  "service_board": null,
+  "language": "en"
+}
