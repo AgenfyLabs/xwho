@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1614226473908604934",
+  "handle": "theghost1623",
+  "display_name": "Shashank Bhardwaj",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Ontos",
+    "MCP",
+    "开源",
+    "软件工程"
+  ],
+  "summary": "参与开发 Ontos，记录团队在企业检索中测试权限隔离的过程，也复盘开源项目如何接触用户。",
+  "verified_works": [
+    {
+      "title": "在检索前过滤权限能提高召回率吗",
+      "description": "团队对照实验未发现明显的召回率提升。Bhardwaj 解释他们仍在检索前检查权限，以免受限内容进入模型上下文。",
+      "url": "https://x.com/theghost1623/status/2136706960133378356"
+    },
+    {
+      "title": "开源 Ontos 后，企业用户怎样找到团队",
+      "description": "对照主动联系企业与开放源代码后的反馈，记录安全审查如何影响早期用户沟通。",
+      "url": "https://x.com/theghost1623/status/2136475561526473168"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T14:13:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1614226473908604934",
+    "https://x.com/theghost1623",
+    "https://x.com/theghost1623/status/2136706960133378356"
+  ],
+  "service_board": null,
+  "language": "en"
+}

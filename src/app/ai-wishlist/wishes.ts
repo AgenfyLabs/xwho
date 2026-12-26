@@ -14,6 +14,10 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "分镜设计、参考图、镜头衔接": "Storyboards, reference images, shot continuity",
+  "任务拆分、提示词顺序、代码审查": "Task breakdown, prompt sequencing, code review",
+  "照片动画、视频模板、生成接口": "Photo animation, video templates, generation API",
+  "会面记录、语音笔记、会后跟进": "Meeting history, voice notes, follow-ups",
   "邮件分类、回复草稿、附件整理": "Email labeling, reply drafts, attachment management",
   "团队对话、模型选择、智能体记忆": "Team chat, model selection, agent memory",
   "对话导出、笔记属性、每日链接": "Chat exports, note properties, daily links",

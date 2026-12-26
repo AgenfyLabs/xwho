@@ -1,0 +1,42 @@
+{
+  "x_user_id": "1512167175682994179",
+  "handle": "darijan___",
+  "display_name": "Darijan Ducic",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Draki",
+    "Pausee",
+    "MCP",
+    "iOS"
+  ],
+  "summary": "创办个人关系管理工具 Draki，也开发了配合实体卡使用的专注应用 Pausee。",
+  "verified_works": [
+    {
+      "title": "把会面笔记接入 AI 助手",
+      "description": "记录见面时间、地点和交谈内容。用户可通过 MCP 接入兼容的助手，按谈话背景准备后续沟通。",
+      "url": "https://apps.apple.com/us/app/draki/id6822401561"
+    },
+    {
+      "title": "用实体卡切换手机的专注状态",
+      "description": "将实体卡与 iPhone 应用配合使用，临时屏蔽自行选定的应用及其通知。",
+      "url": "https://apps.apple.com/us/app/pausee/id6751752946"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T19:45:58+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1512167175682994179",
+    "https://x.com/darijan___",
+    "https://x.com/darijan___/status/2136428232832688591",
+    "https://x.com/darijan___/status/2136106355434111335",
+    "https://x.com/darijan___/status/2103718089561170047"
+  ],
+  "service_board": null,
+  "language": "en"
+}
