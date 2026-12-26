@@ -1,0 +1,39 @@
+{
+  "x_user_id": "961932682493091840",
+  "handle": "filrakowski",
+  "display_name": "Filip Rakowski",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Ecommerce",
+    "MCP",
+    "Developer experience"
+  ],
+  "summary": "Alokai 联合创办人，介绍如何在对话式购物应用中复用网店组件，也写过开发者体验对电商框架的影响。",
+  "verified_works": [
+    {
+      "title": "Alokai 电商应用框架",
+      "description": "介绍团队怎样把商品发现和购物车组件接入 Apps SDK 和 MCP 服务。",
+      "url": "https://alokai.com/blog/first-framework-for-openai-ecommerce-apps"
+    },
+    {
+      "title": "在 Alokai 设计开发者体验",
+      "description": "回顾联合创办人把开发者体验设为专门职责的原因。",
+      "url": "https://alokai.com/blog/developer-experience-obsession-as-new-cdxo-heres-why-"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T18:13:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/961932682493091840",
+    "https://x.com/filrakowski",
+    "https://x.com/filrakowski/status/2136767330927448246"
+  ],
+  "service_board": null,
+  "language": "en"
+}

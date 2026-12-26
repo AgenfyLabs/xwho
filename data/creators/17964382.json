@@ -1,0 +1,40 @@
+{
+  "x_user_id": "17964382",
+  "handle": "nickang",
+  "display_name": "Nick Ang",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Web development",
+    "Remote work",
+    "智能体"
+  ],
+  "summary": "曾在 Shopify 工作的软件工程师，转向独立开发后分享个人工具实验，也写过给远程团队做估时工具的经历。",
+  "verified_works": [
+    {
+      "title": "给远程迭代会议做投票原型",
+      "description": "从远程会议里统计手势票数的麻烦谈起，复盘实时网页原型为什么比预期费时。",
+      "url": "https://nickang.com/2020-08-09-the-rollercoaster-ride-of-building-an-application-side-project/"
+    },
+    {
+      "title": "为个人智能体寻找具体用途",
+      "description": "回顾多次尝试设置个人智能体的过程，讨论先确定用途如何影响配置。",
+      "url": "https://nickang.substack.com/p/to-claw-or-not-to-claw"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T13:09:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/17964382",
+    "https://x.com/nickang",
+    "https://x.com/nickang/status/2136690766357680607",
+    "https://x.com/nickang/status/2135630373686059177"
+  ],
+  "service_board": null,
+  "language": "en"
+}

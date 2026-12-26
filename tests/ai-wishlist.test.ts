@@ -475,6 +475,11 @@ const associations = [
   ["2354260247", ["MentionsAPI", "LandKit"]],
   ["57283046", ["Gyde"]],
   ["1421843768475533315", ["Captureze"]],
+  ["986522701580984320", ["Scribetape"]],
+  ["2056747633725804544", ["DodoPrep"]],
+  ["961932682493091840", ["Alokai"]],
+  ["1151425052942000128", ["Flowbite MCP"]],
+  ["905338848447627264", ["Supabase Assistant"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -1020,6 +1025,11 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("LandKit.pro")).toEqual(["LandKit"]);
   expect(names("GydeAI")).toEqual(["Gyde"]);
   expect(names("Captureze.com")).toEqual(["Captureze"]);
+  expect(names("Scribetape Transcripts")).toEqual(["Scribetape"]);
+  expect(names("DodoPrep Study")).toEqual(["DodoPrep"]);
+  expect(names("Alokai Commerce Apps")).toEqual(["Alokai"]);
+  expect(names("Flowbite Components")).toEqual(["Flowbite MCP"]);
+  expect(names("Supabase AI Assistant")).toEqual(["Supabase Assistant"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

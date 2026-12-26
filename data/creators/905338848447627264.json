@@ -1,0 +1,42 @@
+{
+  "x_user_id": "905338848447627264",
+  "handle": "joshenlimek",
+  "display_name": "Joshen Lim",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "PostgreSQL",
+    "Supabase",
+    "AI"
+  ],
+  "summary": "参与开发 Supabase Assistant 和数据库控制台，在行级安全测试出现查询错误时，把调试入口放到报错位置。",
+  "verified_works": [
+    {
+      "title": "Supabase Assistant 第二版",
+      "description": "与 Saxon Fletcher 共同介绍数据库结构设计、查询制图、策略编辑和排错的操作流程。",
+      "url": "https://supabase.com/blog/supabase-ai-assistant-v2"
+    },
+    {
+      "title": "为行级安全测试接入助手",
+      "description": "为行级安全测试器的查询错误添加直接打开助手的操作。",
+      "url": "https://github.com/supabase/supabase/commit/94851d1f8ff1447743270038e8a12fdce60cb089"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-03T11:36:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/905338848447627264",
+    "https://x.com/joshenlimek",
+    "https://x.com/joshenlimek/status/2128332477605535980",
+    "https://github.com/supabase/supabase/blob/HEAD/apps/www/data/Team.tsx",
+    "https://x.com/joshenlimek/status/2051590326427779123",
+    "https://supabase.com/blog/studio-introducing-assistant"
+  ],
+  "service_board": null,
+  "language": "en"
+}

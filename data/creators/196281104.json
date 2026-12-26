@@ -1,0 +1,41 @@
+{
+  "x_user_id": "196281104",
+  "handle": "JSummersMuir",
+  "display_name": "Jonny Summers-Muir",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Supabase",
+    "UI design",
+    "Figma"
+  ],
+  "summary": "参与 Supabase Studio 的设计和开发，将标签页引入数据库编辑界面，并分享团队如何结合线上界面与 Figma 迭代设计。",
+  "verified_works": [
+    {
+      "title": "Supabase Studio 的编辑器标签页",
+      "description": "与团队介绍表格和 SQL 两种编辑器怎样用标签页保留工作上下文。",
+      "url": "https://supabase.com/blog/tabs-dashboard-updates"
+    },
+    {
+      "title": "Supabase 的产品设计协作",
+      "description": "与同事展示在已有页面截图上叠加 Figma 元素、快速比较设计的过程。",
+      "url": "https://supabase.com/blog/how-design-works-at-supabase"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-11T10:10:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/196281104",
+    "https://x.com/JSummersMuir",
+    "https://x.com/JSummersMuir/status/2131210088526631280",
+    "https://github.com/supabase/supabase/blob/HEAD/apps/www/data/Team.tsx",
+    "https://github.com/supabase/supabase/commit/143f49414b87e0505ebbc523a2b68c3e3880f031"
+  ],
+  "service_board": null,
+  "language": "en"
+}

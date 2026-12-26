@@ -1,0 +1,39 @@
+{
+  "x_user_id": "143630590",
+  "handle": "conrdotdev",
+  "display_name": "Conor Meagher",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Discord",
+    "RSS",
+    "Web development"
+  ],
+  "summary": "网页开发者，把冰球赛况和 RSS 更新带进 Discord，也用自己的开发博客做持续写作实验。",
+  "verified_works": [
+    {
+      "title": "Stanley Bot 冰球查询机器人",
+      "description": "把 Discord 里的文字指令转换为对 NHL 公开数据的查询，再把结果排版到聊天窗口。",
+      "url": "https://bot.hockey/"
+    },
+    {
+      "title": "连续写作后的 Blogvent 复盘",
+      "description": "复盘用草稿目录和提前备好资料的方式，让技术博客保持日更。",
+      "url": "https://conr.dev/posts/2026/12/what-i-learned-blogging-every-day/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T13:14:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/143630590",
+    "https://x.com/conrdotdev",
+    "https://x.com/conrdotdev/status/2136692226063221245",
+    "https://x.com/conrdotdev/status/2111479435979374650",
+    "https://conr.dev/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

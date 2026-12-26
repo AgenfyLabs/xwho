@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1408541298",
+  "handle": "Kyle_L_Wiggers",
+  "display_name": "Kyle Wiggers",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "media-editor"
+  ],
+  "sub_tags": [
+    "AI",
+    "Journalism",
+    "Open models"
+  ],
+  "summary": "撰写 AI 技术报道，跟踪开放语言模型发布，以及获取训练数据的成本对研究团队的影响。",
+  "verified_works": [
+    {
+      "title": "OLMo 与 Dolma 数据集的开放范围",
+      "description": "从模型、代码和 Dolma 训练数据三个角度梳理 Ai2 的发布。",
+      "url": "https://techcrunch.com/2024/02/01/ai2-open-sources-text-generating-ai-models-and-the-data-used-to-train-them/"
+    },
+    {
+      "title": "训练数据的价格如何影响 AI 研发",
+      "description": "采访研究人员，分析获取高质量数据的成本为什么会影响小团队参与研发。",
+      "url": "https://techcrunch.com/2024/06/01/ai-training-data-has-a-price-tag-that-only-big-tech-can-afford/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T07:14:41+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1408541298",
+    "https://x.com/Kyle_L_Wiggers",
+    "https://x.com/Kyle_L_Wiggers/status/2134064839526076573"
+  ],
+  "service_board": null,
+  "language": "en"
+}

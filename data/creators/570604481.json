@@ -1,0 +1,41 @@
+{
+  "x_user_id": "570604481",
+  "handle": "everConfusedGuy",
+  "display_name": "Inian Parameshwaran",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Supabase",
+    "PostgreSQL",
+    "AR"
+  ],
+  "summary": "参与 Supabase 工程和文档开发，介绍过增强现实应用怎样存储空间位置、同步多人场景并管理用户权限。",
+  "verified_works": [
+    {
+      "title": "Snap Cloud 的 Supabase 后端",
+      "description": "用 Lens Studio 解释共享场景里的空间数据存储与实时同步。",
+      "url": "https://supabase.com/blog/snap-launches-snap-cloud"
+    },
+    {
+      "title": "自动启用行级安全的文档示例",
+      "description": "把自动启用行级安全的示例加入对应的 Supabase 数据库文档。",
+      "url": "https://github.com/supabase/supabase/commit/84ccde68c25929eaa3f8c20a0a0d30c58f2bcf30"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T13:43:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/570604481",
+    "https://x.com/everConfusedGuy",
+    "https://x.com/everConfusedGuy/status/2135974712492929512",
+    "https://github.com/supabase/supabase/blob/HEAD/apps/www/data/Team.tsx",
+    "https://supabase.com/blog/authors/inian"
+  ],
+  "service_board": null,
+  "language": "en"
+}
