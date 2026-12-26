@@ -1,0 +1,42 @@
+{
+  "x_user_id": "436615911",
+  "handle": "jongleberry",
+  "display_name": "Jonathan Ong",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Koa",
+    "Node.js",
+    "Express"
+  ],
+  "summary": "软件工程经理和 Node.js 开源维护者，参与 Koa 框架与 Express 请求处理组件的开发。",
+  "verified_works": [
+    {
+      "title": "Koa 自定义异步上下文支持",
+      "description": "为 Koa 增加使用外部 AsyncLocalStorage 实例的选项，让应用沿用自己的异步上下文。",
+      "url": "https://github.com/koajs/koa/commit/f7b9a1835f4614e3cb6e6e42f6c1dbbeff462e2d"
+    },
+    {
+      "title": "Express 请求体解析中间件",
+      "description": "参与维护 Node.js 请求体解析中间件，项目的包清单列有他的贡献。",
+      "url": "https://github.com/expressjs/body-parser"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-30T13:04:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/436615911",
+    "https://x.com/jongleberry",
+    "https://x.com/jongleberry/status/2127267395253436886",
+    "https://x.com/jongleberry/status/2076812536708727202",
+    "https://github.com/jonathanong",
+    "https://github.com/expressjs/body-parser/blob/HEAD/package.json"
+  ],
+  "service_board": null,
+  "language": "en"
+}

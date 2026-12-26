@@ -1,0 +1,38 @@
+{
+  "x_user_id": "272449882",
+  "handle": "iamvishal16_ios",
+  "display_name": "Vishal Paliwal",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "SwiftUI",
+    "Metal",
+    "Motion design"
+  ],
+  "summary": "制作 iOS 动效和交互原型，分别用 SwiftUI 和 Metal 探索屏幕上的角色怎样回应动作。",
+  "verified_works": [
+    {
+      "title": "SwiftUI 虚拟宠物原型",
+      "description": "演示触碰、拖拽和抚摸等操作怎样让一个小型虚拟宠物做出不同反应。",
+      "url": "https://x.com/iamvishal16_ios/status/2125969237063647430"
+    },
+    {
+      "title": "Metal 实时角色演示",
+      "description": "在 iPhone 上实时渲染寻宝角色 Rio，用短片展示角色的运动表现。",
+      "url": "https://x.com/iamvishal16_ios/status/2136839508620615699"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T23:00:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/272449882",
+    "https://x.com/iamvishal16_ios",
+    "https://x.com/iamvishal16_ios/status/2136839508620615699",
+    "https://x.com/iamvishal16_ios/status/2125969237063647430"
+  ],
+  "service_board": null,
+  "language": "en"
+}

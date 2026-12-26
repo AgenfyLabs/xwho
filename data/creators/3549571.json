@@ -1,0 +1,35 @@
+{
+  "x_user_id": "3549571",
+  "handle": "fffabs",
+  "display_name": "Fabio",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Netherholt",
+    "Swift",
+    "WebGL"
+  ],
+  "summary": "Netherholt 创办人、设计师，分享在浏览器和 Apple 设备间移植实时图形原型的过程。",
+  "verified_works": [
+    {
+      "title": "拉力赛车演示的原生移植",
+      "description": "把自己的 WebGL 赛车演示移植到 iOS 和 macOS，展示使用 Swift 与 MetalFX 运行的版本。",
+      "url": "https://x.com/fffabs/status/2135879591214678311"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T07:25:51+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3549571",
+    "https://x.com/fffabs",
+    "https://x.com/fffabs/status/2135879591214678311",
+    "https://x.com/fffabs/status/2130065672889565306"
+  ],
+  "service_board": null,
+  "language": "en"
+}

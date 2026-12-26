@@ -1,0 +1,45 @@
+{
+  "x_user_id": "1768960564070424576",
+  "handle": "idilcodes",
+  "display_name": "Idil Saglam",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Visitaki",
+    "Evidella",
+    "Remotion"
+  ],
+  "summary": "软件工程师，开发城市步行应用 Visitaki、企业问卷工具 Evidella 和根据应用录屏制作发布视频的开源工具。",
+  "verified_works": [
+    {
+      "title": "Visitaki 城市探索应用",
+      "description": "步行时逐渐点亮地图上的街道，跟着本地线索探索城市并收集印章。",
+      "url": "https://visitaki.com/"
+    },
+    {
+      "title": "Evidella 问卷答复助手",
+      "description": "从已审核的资料和往期答复中整理问卷草稿，附上依据，让团队逐项检查。",
+      "url": "https://evidella.com/"
+    },
+    {
+      "title": "App Preview Video 录屏制作工具",
+      "description": "结合 Codex 技能和 Remotion 模板，把应用录屏安排成分镜，在本地生成可编辑的展示视频。",
+      "url": "https://github.com/idilsaglam/app-preview-video"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T17:37:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1768960564070424576",
+    "https://x.com/idilcodes",
+    "https://x.com/idilcodes/status/2136758344232632494",
+    "https://idilsaglam.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

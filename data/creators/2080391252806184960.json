@@ -1,0 +1,45 @@
+{
+  "x_user_id": "2080391252806184960",
+  "handle": "gianmauric",
+  "display_name": "Gian Maurice",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Clavem",
+    "Fyslide",
+    "LocalASO"
+  ],
+  "summary": "Clavem 创始人，开发软件交付、应用商店本地化和社交平台轮播内容制作工具。",
+  "verified_works": [
+    {
+      "title": "Clavem 软件交付服务",
+      "description": "在付款后交付软件许可，集中管理用户下载和后续版本更新。",
+      "url": "https://clavem.io/"
+    },
+    {
+      "title": "Fyslide 轮播图制作工具",
+      "description": "选择设计和主题后，用连接的 AI 生成开场及各页文字，再制作社交平台轮播内容。",
+      "url": "https://fyslide.com/"
+    },
+    {
+      "title": "LocalASO 应用商店本地化工具",
+      "description": "在 Mac 上比较商店关键词和不同语言的介绍，生成评论回复草稿供开发者确认。",
+      "url": "https://localaso.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T23:17:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2080391252806184960",
+    "https://x.com/gianmauric",
+    "https://x.com/gianmauric/status/2136843906486882393",
+    "https://x.com/gianmauric/status/2124140803027329375"
+  ],
+  "service_board": null,
+  "language": "en"
+}

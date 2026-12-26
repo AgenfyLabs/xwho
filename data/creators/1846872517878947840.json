@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1846872517878947840",
+  "handle": "devfaizanali",
+  "display_name": "Faizan",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Vibecode It",
+    "SaaS"
+  ],
+  "summary": "开发 Vibecode It，让使用者整理自己的软件组合，再比较订阅成本和自行实现的工作量。",
+  "verified_works": [
+    {
+      "title": "Vibecode It 本地软件清单",
+      "description": "在当前浏览器中保存软件清单，汇总月度订阅开销和预计可节省的年费。",
+      "url": "https://vibecodeit.tech/stack"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-14T21:18:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1846872517878947840",
+    "https://x.com/devfaizanali",
+    "https://x.com/devfaizanali/status/2121593671153824192",
+    "https://vibecodeit.tech/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -14,6 +14,15 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "客服收件箱、资料问答、人工接手": "Support inbox, grounded replies, human handoff",
+  "页面标记、截图反馈、编程助手": "Page markers, screenshot reports, coding agents",
+  "应用模板、更新流程、发布检查": "Mac templates, app updates, release checks",
+  "主题设定、每页文案、轮播设计": "Topic prompts, slide copy, carousel design",
+  "关键词比较、商店本地化、回复草稿": "Keyword comparisons, store localization, reply drafts",
+  "问卷草拟、证据引用、资料复核": "Questionnaire drafts, citations, source review",
+  "应用录屏、分镜安排、视频渲染": "App recordings, scene plans, video rendering",
+  "资料检索、规则计算、出处核对": "Document retrieval, rule-based calculations, source checks",
+  "应用部署、数据库管理、编辑器连接": "App deployment, database management, editor integration",
   "应用反馈、需求投票、回复草稿": "In-app feedback, feature votes, draft replies",
   "巡演行程、任务分工、记录确认": "Tour schedules, team tasks, record confirmation",
   "图案生成、风格选择、位置预览": "Design generation, style choices, placement previews",

@@ -1,0 +1,39 @@
+{
+  "x_user_id": "993110802",
+  "handle": "dpkostka",
+  "display_name": "Dawid Kostka",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Excerpo AI",
+    "ChargeSlot"
+  ],
+  "summary": "ChargeSlot 创始人，开发共享充电预约系统，也在做为企业数据分析标注来源的 Excerpo AI。",
+  "verified_works": [
+    {
+      "title": "Excerpo AI 企业资料问答",
+      "description": "把资料检索、按规则计算和答复核对分开处理，向用户标明结论的依据。",
+      "url": "https://excerpoai.com/"
+    },
+    {
+      "title": "ChargeSlot 共享充电预约",
+      "description": "显示共享充电位的空闲状态，让办公室或公寓的使用者预约时段并接收提醒。",
+      "url": "https://chargeslot.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T20:51:51+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/993110802",
+    "https://x.com/dpkostka",
+    "https://x.com/dpkostka/status/2135357651282276732",
+    "https://x.com/dpkostka/status/2129253223630291217"
+  ],
+  "service_board": null,
+  "language": "en"
+}
