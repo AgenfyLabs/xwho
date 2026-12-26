@@ -1,0 +1,34 @@
+{
+  "x_user_id": "2068311349222924288",
+  "handle": "AlirezaAbiri99",
+  "display_name": "Alireza Abiri",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Cask Studio",
+    "视频",
+    "3D"
+  ],
+  "summary": "联合创办 Cask Studio，开发从故事构思、镜头预演到视频生成的 AI 创作工具。",
+  "verified_works": [
+    {
+      "title": "Cask Studio 视频创作工具",
+      "description": "创作者可先确定故事与风格，用三维场景预演机位和运动，再生成视频。",
+      "url": "https://cask.studio/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T07:50:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2068311349222924288",
+    "https://x.com/AlirezaAbiri99",
+    "https://x.com/AlirezaAbiri99/status/2133349191040586071"
+  ],
+  "service_board": null,
+  "language": "en"
+}

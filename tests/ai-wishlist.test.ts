@@ -347,6 +347,19 @@ const associations = [
   ["1767029215688286208", ["Plany"]],
   ["1775774741061656576", ["Hundrd", "Routine AI"]],
   ["2832427459", ["How for Cursor", "Noodle"]],
+  ["1097821544", ["Trezio"]],
+  ["1174897878398976000", ["RecallAI", "AI CV Critic"]],
+  ["2020417140688400384", ["Otlet"]],
+  ["1671265166753710080", ["CiteGPT"]],
+  ["2068311349222924288", ["Cask Studio"]],
+  ["1577595947793645568", ["BoringOnePage"]],
+  ["22930532", ["Gressio"]],
+  ["1841413938069602304", ["Maniza"]],
+  ["1099809385398841344", ["Loura AI"]],
+  ["618868451", ["promptman-test", "KaneLoop"]],
+  ["1985827750515720192", ["MinionArts"]],
+  ["1864353928001015809", ["HiringAnt", "RentPrompts"]],
+  ["1850138735309930496", ["Summit AI Notes"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -733,6 +746,22 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Plany Intelligence")).toEqual(["Plany"]);
   expect(names("Poteto How")).toEqual(["How for Cursor"]);
   expect(names("RAW 智能选片")).toEqual(["Cullibrate"]);
+  expect(names("收藏语义搜索")).toEqual(["Trezio"]);
+  expect(names("Uzair RecallAI")).toEqual(["RecallAI"]);
+  expect(names("AI-CV-Critic")).toEqual(["AI CV Critic"]);
+  expect(names("Otlet Plugin")).toEqual(["Otlet"]);
+  expect(names("站内引用问答")).toEqual(["CiteGPT"]);
+  expect(names("三维分镜预演")).toEqual(["Cask Studio"]);
+  expect(names("Boring One Page")).toEqual(["BoringOnePage"]);
+  expect(names("格速")).toEqual(["Gressio"]);
+  expect(names("订单报价复核")).toEqual(["Maniza"]);
+  expect(names("LouraAI")).toEqual(["Loura AI"]);
+  expect(names("Promptman Test")).toEqual(["promptman-test"]);
+  expect(names("Kane Loop")).toEqual(["KaneLoop"]);
+  expect(names("短剧分镜")).toEqual(["MinionArts"]);
+  expect(names("Hiring Ant")).toEqual(["HiringAnt"]);
+  expect(names("Rent Prompts")).toEqual(["RentPrompts"]);
+  expect(names("Summit Notes")).toEqual(["Summit AI Notes"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

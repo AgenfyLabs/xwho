@@ -1,0 +1,34 @@
+{
+  "x_user_id": "22930532",
+  "handle": "kevinyangkuan",
+  "display_name": "Kevin Yang",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Gressio",
+    "Meeting notes"
+  ],
+  "summary": "开发会议助手格速，关注如何从会议记录中提炼后续行动，继续处理办公文档。",
+  "verified_works": [
+    {
+      "title": "格速会议助手",
+      "description": "从实时转写生成纪要和待办事项，支持围绕会议决定继续处理 Word、Excel 和 PowerPoint 文件。",
+      "url": "https://gressio.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-27T18:19:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/22930532",
+    "https://x.com/kevinyangkuan",
+    "https://x.com/kevinyangkuan/status/2115025469334753534",
+    "https://www.youtube.com/watch?v=h43yYYU0S_s"
+  ],
+  "service_board": null,
+  "language": "en"
+}

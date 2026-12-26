@@ -1,0 +1,36 @@
+{
+  "x_user_id": "870299478",
+  "handle": "zsakib_",
+  "display_name": "Sakib Ahamed",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Statecraft",
+    "FLUX",
+    "计算机视觉"
+  ],
+  "summary": "在 Statecraft 从事 AI 研究，也将图像生成模型改造成可以直接调用的推理工具。",
+  "verified_works": [
+    {
+      "title": "FLUX.1 局部重绘的比例保留改版",
+      "description": "他基于已有的局部重绘实现调整了图像处理方式，让模型填补选区时保留原图比例。",
+      "url": "https://github.com/zsxkib/cog-flux-dev-inpainting"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T23:32:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/870299478",
+    "https://x.com/zsakib_",
+    "https://x.com/zsakib_/status/2136485251987783914",
+    "https://github.com/zsxkib"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1735316375605059584",
+  "handle": "DevItaliya22",
+  "display_name": "Dev Italiya",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "AutoMinds",
+    "Web development",
+    "开源"
+  ],
+  "summary": "后端和运维工程师，开发跨应用自动化平台与在浏览器本地处理文件的工具。",
+  "verified_works": [
+    {
+      "title": "AutoMinds 自动化平台",
+      "description": "通过触发条件和动作串联 Google Drive、表格、GitHub 等应用中的重复任务。",
+      "url": "https://github.com/DevItaliya22/AutoMinds"
+    },
+    {
+      "title": "FreeLocalConverter 浏览器转换工具",
+      "description": "在浏览器内完成 CSV、JSON、Parquet 等数据格式转换和图片、PDF 文件处理。",
+      "url": "https://github.com/DevItaliya22/freelocalconverter"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T13:04:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1735316375605059584",
+    "https://x.com/DevItaliya22",
+    "https://x.com/DevItaliya22/status/2135964745077584339",
+    "https://github.com/DevItaliya22"
+  ],
+  "service_board": null,
+  "language": "en"
+}

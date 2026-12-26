@@ -1,0 +1,37 @@
+{
+  "x_user_id": "2020417140688400384",
+  "handle": "frmdomi",
+  "display_name": "Domi Rosario",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Otlet",
+    "Browser tools",
+    "智能体"
+  ],
+  "summary": "独立开发游戏和浏览器工具，制作让 AI 助手搜索个人收藏的 Otlet 插件。",
+  "verified_works": [
+    {
+      "title": "Otlet 助手插件",
+      "description": "助手可以检索并打开用户保存的页面、图片和笔记，经允许后还可保存新链接。",
+      "url": "https://github.com/frmdomi/otlet-plugin"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T23:00:05+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2020417140688400384",
+    "https://x.com/frmdomi",
+    "https://x.com/frmdomi/status/2136839472398348713",
+    "https://github.com/frmdomi",
+    "https://domirosario.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

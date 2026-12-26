@@ -1,0 +1,37 @@
+{
+  "x_user_id": "246926987",
+  "handle": "lewislovelock",
+  "display_name": "Lewis Lovelock",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "iPhone",
+    "RAWCraft",
+    "Photography"
+  ],
+  "summary": "开发 iPhone 调色应用 RAWCraft，公开介绍 Apple ProRAW 照片编辑与图库管理功能。",
+  "verified_works": [
+    {
+      "title": "RAWCraft 手机调色",
+      "description": "摄影师可以在 iPhone 上给 ProRAW 照片套用不同风格，查看并导出调整后的成片。",
+      "url": "https://rawcraft.app/"
+    },
+    {
+      "title": "RAWCraft 图库功能发布",
+      "description": "他展示新图库如何保留导入的照片、用文件夹整理，并批量编辑或移动图片。",
+      "url": "https://x.com/lewislovelock/status/2117716444297531605"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-08T20:41:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/246926987",
+    "https://x.com/lewislovelock",
+    "https://x.com/lewislovelock/status/2130281536935374856"
+  ],
+  "service_board": null,
+  "language": "en"
+}

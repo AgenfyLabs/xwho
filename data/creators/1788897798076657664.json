@@ -1,0 +1,31 @@
+{
+  "x_user_id": "1788897798076657664",
+  "handle": "iamfraol",
+  "display_name": "Fraol Ashebir",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Meri",
+    "Software testing"
+  ],
+  "summary": "开发带 AI 助手的库存应用原型 Meri，记录从用户试用中发现的问题和修复方法。",
+  "verified_works": [
+    {
+      "title": "Meri 原型的边界测试",
+      "description": "试用者发现错字会干扰助手、缺货仍可销售。他让智能体检查代码，再用自动化和手动测试验证修复。",
+      "url": "https://x.com/iamfraol/status/2135089134511264112"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T03:04:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1788897798076657664",
+    "https://x.com/iamfraol",
+    "https://x.com/iamfraol/status/2135089134511264112"
+  ],
+  "service_board": null,
+  "language": "en"
+}

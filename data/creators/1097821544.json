@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1097821544",
+  "handle": "agonaliu_",
+  "display_name": "Agon Aliu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Trezio",
+    "Semantic search"
+  ],
+  "summary": "独立开发知识整理工具 Trezio，尝试让用户根据记得的内容找回散落的资料。",
+  "verified_works": [
+    {
+      "title": "Trezio 语义检索",
+      "description": "用户可以保存网页、截图和语音笔记，借助转写、AI 标签及语义检索找回内容。",
+      "url": "https://trezio.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-23T15:08:20+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1097821544",
+    "https://x.com/agonaliu_",
+    "https://x.com/agonaliu_/status/2113527929430802891"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1577573368781733888",
+  "handle": "rsnkyx",
+  "display_name": "Roshni Kumari",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "数据分析",
+    "GitDetective"
+  ],
+  "summary": "开发 GitDetective 等 Web 工具，也公开电动汽车登记数据的分析过程。",
+  "verified_works": [
+    {
+      "title": "电动汽车登记数据分析",
+      "description": "她按车型年份、地区和品牌拆分车辆登记数据，比较不同车型的分布与续航。",
+      "url": "https://github.com/RSN601KRI/Electric-Vehicles-Market-Size-Analysis"
+    },
+    {
+      "title": "GitDetective 资料查询应用",
+      "description": "在响应式界面里输入用户名即可查看对应的公开资料，页面支持深浅两种主题。",
+      "url": "https://github.com/RSN601KRI/GitDetectve"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T23:30:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1577573368781733888",
+    "https://x.com/rsnkyx",
+    "https://x.com/rsnkyx/status/2136847002503897175",
+    "https://github.com/RSN601KRI"
+  ],
+  "service_board": null,
+  "language": "en"
+}
