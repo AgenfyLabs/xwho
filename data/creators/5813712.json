@@ -1,0 +1,40 @@
+{
+  "x_user_id": "5813712",
+  "handle": "antirez",
+  "display_name": "Salvatore Sanfilippo",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "linenoise",
+    "DwarfStar",
+    "C"
+  ],
+  "summary": "以 antirez 为名开发开源软件，作品涉及命令行交互和语言模型的量化实验。",
+  "verified_works": [
+    {
+      "title": "用于交互式命令行的 linenoise",
+      "description": "他把单行输入和编辑功能做成可独立集成的小型库，供命令行程序使用。",
+      "url": "https://github.com/antirez/linenoise"
+    },
+    {
+      "title": "DwarfStar 模型文件的量化更新",
+      "description": "他介绍了在生成 GGUF 模型文件时采用的新量化方法，以及怎样比较更新前后的模型表现。",
+      "url": "https://x.com/antirez/status/2136793468332646566"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T19:57:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/5813712",
+    "https://x.com/antirez",
+    "https://x.com/antirez/status/2136793468332646566",
+    "https://github.com/antirez"
+  ],
+  "service_board": null,
+  "language": "en"
+}

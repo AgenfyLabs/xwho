@@ -1,0 +1,39 @@
+{
+  "x_user_id": "20733754",
+  "handle": "mrdoob",
+  "display_name": "mrdoob",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "three.js",
+    "WebGL",
+    "Creative coding"
+  ],
+  "summary": "开发网页三维图形库 three.js，发布用程序模拟自然地形和光照的创意编程实验。",
+  "verified_works": [
+    {
+      "title": "用模拟山洪雕刻峡谷的 Erosion 实验",
+      "description": "他为 Codevember 制作了一个狭缝峡谷场景，用模拟水流生成地形，并在加载时计算顶点间的间接光照。",
+      "url": "https://x.com/mrdoob/status/2128036578539003929"
+    },
+    {
+      "title": "在网页里构建三维场景的 three.js",
+      "description": "开源库提供组织三维场景、相机和材质的工具，供开发者用 JavaScript 在网页中绘图。",
+      "url": "https://github.com/mrdoob/three.js"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-02T16:00:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/20733754",
+    "https://x.com/mrdoob",
+    "https://x.com/mrdoob/status/2128036578539003929"
+  ],
+  "service_board": null,
+  "language": "en"
+}

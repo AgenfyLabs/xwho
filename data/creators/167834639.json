@@ -1,0 +1,35 @@
+{
+  "x_user_id": "167834639",
+  "handle": "notwaldorf",
+  "display_name": "Monica Dinculescu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Web components",
+    "CLI",
+    "JavaScript"
+  ],
+  "summary": "制作小型网页应用和命令行工具，也把编程用于艺术创作。本人表示如今很少查看 X。",
+  "verified_works": [
+    {
+      "title": "把休息提醒放进终端的 tiny-care-terminal",
+      "description": "她把简短的自我照顾提示放在命令行面板里，让开发者在工作环境中就能看到。",
+      "url": "https://github.com/notwaldorf/tiny-care-terminal"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-02-22T03:19:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/167834639",
+    "https://x.com/notwaldorf",
+    "https://x.com/notwaldorf/status/2025289313458815196",
+    "https://meowni.ca/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

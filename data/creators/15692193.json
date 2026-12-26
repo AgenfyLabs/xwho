@@ -1,0 +1,37 @@
+{
+  "x_user_id": "15692193",
+  "handle": "feross",
+  "display_name": "Feross Aboukhadijeh",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Socket",
+    "Open source",
+    "Developer tools"
+  ],
+  "summary": "创办 Socket，开发帮助团队了解开源软件依赖变化的工具。",
+  "verified_works": [
+    {
+      "title": "用 Socket 审阅项目的开源依赖",
+      "description": "团队可以查看所用软件包的风险信息，并在引入新依赖时把检查结果放进日常代码审阅流程。",
+      "url": "https://socket.dev/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-04T08:16:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15692193",
+    "https://x.com/feross",
+    "https://x.com/feross/status/2128644569495695482",
+    "https://socket.dev/about",
+    "https://feross.org/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -14,6 +14,15 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "问题标签、自动修正、合并前检查": "Issue labels, automated fixes, checks before merging",
+  "跨助手记忆、任务保存、软件包复用": "Memory across assistants, saved jobs, package reuse",
+  "应用预览、浏览器操作、界面调试": "App preview, browser actions, interface debugging",
+  "视觉指令、上身控制、抓取动作": "Visual instructions, upper body control, grasping",
+  "日历授权、提醒事项、本地应用连接": "Calendar permissions, reminders, local app connections",
+  "提供方切换、检索配置、多媒体调用": "Provider switching, retrieval settings, media requests",
+  "对话建模、几何修改、零件制造": "Conversational modelling, geometry edits, manufacturing",
+  "安装确认、软件包管理、工具授权": "Installation prompts, package management, tool permissions",
+  "部署追踪、生产排障、变更授权": "Deployment tracking, production investigations, change approvals",
   "买家问题、品牌提及、竞品差异": "Buyer questions, brand mentions, competitor gaps",
   "社交动态、跨平台阅读、智能体上下文": "Social updates, cross-platform reading, agent context",
   "虚拟主播、直播问答、对话记忆": "Virtual presenters, live Q&A, chat memory",

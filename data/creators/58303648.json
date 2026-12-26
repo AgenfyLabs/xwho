@@ -1,0 +1,35 @@
+{
+  "x_user_id": "58303648",
+  "handle": "miguelgrinberg",
+  "display_name": "Miguel Grinberg",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Flask",
+    "Python",
+    "教程"
+  ],
+  "summary": "软件开发者和技术作者，用持续更新的示例项目讲解如何用 Python 制作 Web 应用。",
+  "verified_works": [
+    {
+      "title": "Flask 教程中的 Microblog 示例应用",
+      "description": "他公开了与教程配套的博客应用源码，让读者对照文章查看不同功能怎样在同一个项目中实现。",
+      "url": "https://github.com/miguelgrinberg/microblog"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-03-07T00:15:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/58303648",
+    "https://x.com/miguelgrinberg",
+    "https://x.com/miguelgrinberg/status/2029953939160895489",
+    "https://blog.miguelgrinberg.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

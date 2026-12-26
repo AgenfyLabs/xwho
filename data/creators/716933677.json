@@ -1,0 +1,34 @@
+{
+  "x_user_id": "716933677",
+  "handle": "adamwathan",
+  "display_name": "Adam Wathan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Tailwind CSS",
+    "CSS",
+    "Web design"
+  ],
+  "summary": "创建 Tailwind CSS，用一组可组合的工具类表达网页布局、排版与样式。",
+  "verified_works": [
+    {
+      "title": "用 Tailwind CSS 在标记中组合界面样式",
+      "description": "开发者可以在 HTML 中组合控制间距、颜色和布局的类名，逐项调整页面元素的外观。",
+      "url": "https://tailwindcss.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T04:03:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/716933677",
+    "https://x.com/adamwathan",
+    "https://x.com/adamwathan/status/2136553450020225168"
+  ],
+  "service_board": null,
+  "language": "en"
+}

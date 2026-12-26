@@ -1,0 +1,34 @@
+{
+  "x_user_id": "19481808",
+  "handle": "davidfowl",
+  "display_name": "David Fowler",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "ASP.NET Core",
+    "C#",
+    "Microsoft"
+  ],
+  "summary": "微软工程师，参与创建 ASP.NET Core 和 SignalR，整理 Web 服务开发中不易察觉的常见错误。",
+  "verified_works": [
+    {
+      "title": "ASP.NET Core 应用的常见问题与改写示例",
+      "description": "他把有问题的应用写法和修改思路放在一起，解释这些细节怎样影响服务在负载增加时的表现。",
+      "url": "https://github.com/davidfowl/AspNetCoreDiagnosticScenarios"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T05:31:16+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/19481808",
+    "https://x.com/davidfowl",
+    "https://x.com/davidfowl/status/2136575529042276756"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1426476636",
+  "handle": "lishali88",
+  "display_name": "Lisha Li",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "investor"
+  ],
+  "sub_tags": [
+    "Rosebud AI",
+    "AI infrastructure",
+    "Research"
+  ],
+  "summary": "曾创办游戏开发平台 Rosebud AI，后加入 a16z 的基础设施投资团队，撰写关于 AI 与科研的分析。",
+  "verified_works": [
+    {
+      "title": "从 Tacit Labs 看科学家的隐性知识",
+      "description": "她和合作者讨论实验中难以写成规则的判断，以及为什么学习科学家的决策过程能补充对自然现象的建模。",
+      "url": "https://a16z.com/announcement/investing-in-tacit-labs/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-11T00:16:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1426476636",
+    "https://x.com/lishali88",
+    "https://x.com/lishali88/status/2131060381418397799",
+    "https://a16z.com/author/lisha-li/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

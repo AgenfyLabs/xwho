@@ -1,0 +1,35 @@
+{
+  "x_user_id": "752673",
+  "handle": "jeresig",
+  "display_name": "John Resig",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "jQuery",
+    "JavaScript",
+    "Web development"
+  ],
+  "summary": "创建 JavaScript 库 jQuery，写过早期设计选择和把项目维护交给团队的过程。",
+  "verified_works": [
+    {
+      "title": "从首次发布到团队接手的 jQuery 十年回顾",
+      "description": "他回忆在纽约首次公开 jQuery 的经历，解释自己如何组织团队，在退出日常维护后让项目继续发展。",
+      "url": "https://johnresig.com/blog/10th-anniversary-of-jquery/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T08:12:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/752673",
+    "https://x.com/jeresig",
+    "https://x.com/jeresig/status/2136253719297564929",
+    "https://johnresig.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

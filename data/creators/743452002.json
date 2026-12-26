@@ -1,0 +1,34 @@
+{
+  "x_user_id": "743452002",
+  "handle": "rodneyabrooks",
+  "display_name": "Rodney Brooks",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Robotics",
+    "AI research",
+    "Writing"
+  ],
+  "summary": "机器人研究者，撰文分析技术预期与实际进展的差距。他说明 AI 和机器人动态主要发在 Bluesky。",
+  "verified_works": [
+    {
+      "title": "技术进步何时会偏离人们的预期",
+      "description": "他结合机器学习方法的发展历史，讨论为什么短期成果容易让人高估一项技术接下来会走多快。",
+      "url": "https://rodneybrooks.com/does-until-it-doesnt-and-doesnt-until-it-does/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T14:46:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/743452002",
+    "https://x.com/rodneyabrooks",
+    "https://x.com/rodneyabrooks/status/2133816158247903518"
+  ],
+  "service_board": null,
+  "language": "en"
+}

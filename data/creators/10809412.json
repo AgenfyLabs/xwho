@@ -1,0 +1,35 @@
+{
+  "x_user_id": "10809412",
+  "handle": "rakyll",
+  "display_name": "Jaana Dogan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Go",
+    "ML systems",
+    "Performance"
+  ],
+  "summary": "在 Google 从事机器学习系统工程，开发过用于观察 Web 服务性能的 Go 工具。",
+  "verified_works": [
+    {
+      "title": "用 hey 查看 Web 应用的响应表现",
+      "description": "她开发的命令行工具为应用开发者提供请求耗时和响应分布等测试结果。",
+      "url": "https://github.com/rakyll/hey"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T15:02:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/10809412",
+    "https://x.com/rakyll",
+    "https://x.com/rakyll/status/2136719214778204225",
+    "https://rakyll.org/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

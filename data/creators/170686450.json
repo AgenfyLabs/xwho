@@ -1,0 +1,40 @@
+{
+  "x_user_id": "170686450",
+  "handle": "sindresorhus",
+  "display_name": "Sindre Sorhus",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "macOS",
+    "Dato",
+    "Supercharge"
+  ],
+  "summary": "独立应用开发者和开源作者，制作 Mac 菜单栏日历 Dato 和桌面操作工具 Supercharge。",
+  "verified_works": [
+    {
+      "title": "在菜单栏同时查看日程和多地时间的 Dato",
+      "description": "点击菜单栏就能查看即将开始的会议和其他城市的时间，开会前还可以收到全屏提醒。",
+      "url": "https://sindresorhus.com/dato"
+    },
+    {
+      "title": "用 Supercharge 调整 Mac 上的日常操作",
+      "description": "他把文件剪切粘贴、窗口铺满屏幕和在调度中心关闭应用等操作做成可单独选择的选项。",
+      "url": "https://sindresorhus.com/supercharge"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T06:53:12+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/170686450",
+    "https://x.com/sindresorhus",
+    "https://x.com/sindresorhus/status/2132972271341855222"
+  ],
+  "service_board": null,
+  "language": "en"
+}

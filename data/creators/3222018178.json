@@ -1,0 +1,40 @@
+{
+  "x_user_id": "3222018178",
+  "handle": "adcock_brett",
+  "display_name": "Brett Adcock",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Figure",
+    "Helix",
+    "Robotics"
+  ],
+  "summary": "Figure 创始人，介绍人形机器人如何理解语言和视觉信息，以及团队怎样组织真实环境中的训练。",
+  "verified_works": [
+    {
+      "title": "Figure 的机器人强化学习设施 The Loop",
+      "description": "他介绍团队怎样在同一个设施里让多台真实机器人反复尝试任务，为强化学习收集反馈。",
+      "url": "https://x.com/adcock_brett/status/2135405574384984472"
+    },
+    {
+      "title": "Figure 团队的 Helix 机器人控制模型",
+      "description": "团队介绍怎样把视觉感知和语言理解结合起来，生成控制人形机器人上身和双手的动作。",
+      "url": "https://www.figure.ai/news/helix"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T00:02:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3222018178",
+    "https://x.com/adcock_brett",
+    "https://x.com/adcock_brett/status/2135405574384984472",
+    "https://www.brettadcock.com/bio"
+  ],
+  "service_board": null,
+  "language": "en"
+}

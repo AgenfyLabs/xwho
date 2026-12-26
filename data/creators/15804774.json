@@ -1,0 +1,36 @@
+{
+  "x_user_id": "15804774",
+  "handle": "gvanrossum",
+  "display_name": "Guido van Rossum",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Python",
+    "Programming languages",
+    "开源"
+  ],
+  "summary": "Python 编程语言创建者，曾长期主持语言设计和开源社区的技术决策，现已退休。",
+  "verified_works": [
+    {
+      "title": "Python 语言、解释器和标准库",
+      "description": "他创建的编程语言通过模块和软件包组织代码，解释器和标准库由开源社区持续维护。",
+      "url": "https://www.python.org/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T05:51:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15804774",
+    "https://x.com/gvanrossum",
+    "https://x.com/gvanrossum/status/2136218312933773337",
+    "https://gvanrossum.github.io/",
+    "https://www.python.org/doc/essays/blurb/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

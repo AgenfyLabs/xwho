@@ -1,0 +1,39 @@
+{
+  "x_user_id": "15481850",
+  "handle": "geerlingguy",
+  "display_name": "Jeff Geerling",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Windfall",
+    "Ansible",
+    "Hardware"
+  ],
+  "summary": "硬件开发者和技术作者，记录 Mac 显卡驱动实验，并为 Ansible 自动化教学维护示例代码。",
+  "verified_works": [
+    {
+      "title": "Windfall 的 Mac 显卡驱动实验",
+      "description": "他在这个项目里研究如何在采用 Arm 架构的 Mac 上为 AMD 显卡提供 Metal 驱动。",
+      "url": "https://github.com/geerlingguy/windfall"
+    },
+    {
+      "title": "Ansible for DevOps 的配套示例库",
+      "description": "他把书中讨论的自动化配置整理为可查阅的代码，方便读者对照章节理解任务步骤。",
+      "url": "https://github.com/geerlingguy/ansible-for-devops"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T08:54:41+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15481850",
+    "https://x.com/geerlingguy",
+    "https://x.com/geerlingguy/status/2136264334971998664"
+  ],
+  "service_board": null,
+  "language": "en"
+}

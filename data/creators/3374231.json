@@ -1,0 +1,40 @@
+{
+  "x_user_id": "3374231",
+  "handle": "mxcl",
+  "display_name": "Max Howell",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Homebrew",
+    "IrnBru",
+    "Developer tools"
+  ],
+  "summary": "创建包管理工具 Homebrew，开发面向编程智能体的 IrnBru，关注安装工具时的权限控制。",
+  "verified_works": [
+    {
+      "title": "Homebrew 的命令行软件包管理",
+      "description": "他发起的包管理项目让用户通过命令行查找、安装和更新开发工具。",
+      "url": "https://brew.sh/"
+    },
+    {
+      "title": "IrnBru 如何让用户确认智能体的工具权限",
+      "description": "他用软件包安装场景演示在哪里检查工具调用，以及哪些操作需要先向用户申请权限。",
+      "url": "https://mxcl.dev/irnbru/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T00:50:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3374231",
+    "https://x.com/mxcl",
+    "https://x.com/mxcl/status/2135780132224966783",
+    "https://mxcl.dev/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

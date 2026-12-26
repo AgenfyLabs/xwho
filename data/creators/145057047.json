@@ -1,0 +1,32 @@
+{
+  "x_user_id": "145057047",
+  "handle": "minimaxir",
+  "display_name": "Max Woolf",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Image generation",
+    "Model evaluation",
+    "Data science"
+  ],
+  "summary": "数据科学家和技术作者，通过多次生成实验比较图像模型在光线、风格和细节上的表现。",
+  "verified_works": [
+    {
+      "title": "用生成样本检查 Nano Banana 3 的画面质感",
+      "description": "他把提示词和生成图放在一起，讨论画面里的光照和表面质感为什么容易显得不自然。",
+      "url": "https://minimaxir.com/2026/12/nano-banana-3/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T05:36:16+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/145057047",
+    "https://x.com/minimaxir",
+    "https://x.com/minimaxir/status/2134764847908986919"
+  ],
+  "service_board": null,
+  "language": "en"
+}

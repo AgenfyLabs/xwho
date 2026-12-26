@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1544726597093163011",
+  "handle": "RussTedrake",
+  "display_name": "Russ Tedrake",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "researcher"
+  ],
+  "sub_tags": [
+    "Robotics",
+    "MIT",
+    "Robot learning"
+  ],
+  "summary": "麻省理工学院教授、Walden Robotics 联合创始人，研究机器人操作和学习，公开课程讲义与演讲记录。",
+  "verified_works": [
+    {
+      "title": "Robotic Manipulation 的抓取与控制讲义",
+      "description": "他用抓取任务串起感知、运动规划和控制，讲解怎样确定机械手靠近物体和实际抓取时的位置。",
+      "url": "https://manipulation.csail.mit.edu/"
+    },
+    {
+      "title": "机器人如何在工厂里学习",
+      "description": "他在机器人学习会议的演讲回顾里，介绍团队怎样从工厂中持续运行的机器人部署中积累经验。",
+      "url": "https://x.com/RussTedrake/status/2121287267377668556"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-14T01:01:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1544726597093163011",
+    "https://x.com/RussTedrake",
+    "https://x.com/RussTedrake/status/2121287267377668556",
+    "https://groups.csail.mit.edu/locomotion/russt.html"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,39 @@
+{
+  "x_user_id": "10162102",
+  "handle": "jerome_etienne",
+  "display_name": "Jerome Etienne",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "AR.js",
+    "AI coding",
+    "开源"
+  ],
+  "summary": "开发浏览器增强现实库 AR.js 和处理软件问题的智能体工具，关注怎样让代码更容易维护。",
+  "verified_works": [
+    {
+      "title": "用智能体处理软件问题的 issue_autofix",
+      "description": "这个 Claude Code 插件读取加了指定标签的 GitHub 问题，为每项修正生成独立的拉取请求，由维护者审阅。",
+      "url": "https://github.com/jeromeetienne/issue_autofix"
+    },
+    {
+      "title": "AR.js 的网页增强现实实现",
+      "description": "开发者可以用这个库给网页加入由标记图案或地理位置触发的增强现实体验。",
+      "url": "https://github.com/jeromeetienne/AR.js"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-10T18:08:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/10162102",
+    "https://x.com/jerome_etienne",
+    "https://x.com/jerome_etienne/status/2130967903339946221"
+  ],
+  "service_board": null,
+  "language": "en"
+}

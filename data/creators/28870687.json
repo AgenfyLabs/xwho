@@ -1,0 +1,35 @@
+{
+  "x_user_id": "28870687",
+  "handle": "taylorotwell",
+  "display_name": "Taylor Otwell",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Laravel",
+    "PHP",
+    "AI SDK"
+  ],
+  "summary": "创建 Laravel，参与构建从 Web 应用框架到在 PHP 项目中调用 AI 的开发工具。",
+  "verified_works": [
+    {
+      "title": "Laravel 团队的 AI SDK",
+      "description": "这个官方软件包在同一接口下提供智能体、检索和多媒体功能，方便开发者在 PHP 项目里切换模型提供方。",
+      "url": "https://laravel.com/ai"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T05:48:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/28870687",
+    "https://x.com/taylorotwell",
+    "https://x.com/taylorotwell/status/2136579844242801150",
+    "https://laravel.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

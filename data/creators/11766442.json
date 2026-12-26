@@ -1,0 +1,41 @@
+{
+  "x_user_id": "11766442",
+  "handle": "dennybritz",
+  "display_name": "Denny Britz",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author",
+    "researcher"
+  ],
+  "sub_tags": [
+    "Reinforcement learning",
+    "Python",
+    "Machine translation"
+  ],
+  "summary": "曾在 Google AI 研究机器翻译和强化学习，编写算法练习，用游戏中的决策问题解释学习过程。",
+  "verified_works": [
+    {
+      "title": "强化学习算法的 Python 实现与练习",
+      "description": "代码库收录算法实现、练习和参考解法，读者可以逐步对照理论和程序。",
+      "url": "https://github.com/dennybritz/reinforcement-learning"
+    },
+    {
+      "title": "用强化学习分析游戏道具制作的选择",
+      "description": "他把道具制作拆成一连串有不确定结果的选择，讨论如何用学习算法寻找策略。",
+      "url": "https://dennybritz.com/posts/poe-crafting/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-07-31T12:22:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/11766442",
+    "https://x.com/dennybritz",
+    "https://x.com/dennybritz/status/2083045521426722828",
+    "https://dennybritz.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

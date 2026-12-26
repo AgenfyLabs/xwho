@@ -1,0 +1,33 @@
+{
+  "x_user_id": "5676102",
+  "handle": "shanselman",
+  "display_name": "Scott Hanselman",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Hanselminutes",
+    "Podcasting",
+    "Software engineering"
+  ],
+  "summary": "在微软和 GitHub 从事软件工程工作，长期主持技术访谈节目 Hanselminutes。",
+  "verified_works": [
+    {
+      "title": "配有逐集文字稿的 Hanselminutes 技术访谈",
+      "description": "他邀请嘉宾讨论软件开发与技术实践，节目页把访谈录音和文字稿放在同一个播放器中。",
+      "url": "https://hanselminutes.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T05:46:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/5676102",
+    "https://x.com/shanselman",
+    "https://x.com/shanselman/status/2136216926452068580",
+    "https://www.hanselman.com/about/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

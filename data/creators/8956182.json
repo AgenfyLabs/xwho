@@ -1,0 +1,35 @@
+{
+  "x_user_id": "8956182",
+  "handle": "Hadley",
+  "display_name": "Hadley Harris",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "investor"
+  ],
+  "sub_tags": [
+    "Eniac",
+    "Machine learning",
+    "Infrastructure"
+  ],
+  "summary": "Eniac 联合创始人，研究机器学习团队如何把模型部署到实际产品中。",
+  "verified_works": [
+    {
+      "title": "从 TrueFoundry 看机器学习平台的分工",
+      "description": "他在投资分析中讨论如何把基础设施配置和部署接入已有工具，减少数据科学家反复处理的工作。",
+      "url": "https://www.eniac.vc/writings/why-we-invested-in-truefoundry"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T22:53:12+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/8956182",
+    "https://x.com/Hadley",
+    "https://x.com/Hadley/status/2133938637293424732"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,33 @@
+{
+  "x_user_id": "400286802",
+  "handle": "cassidoo",
+  "display_name": "Cassidy Williams",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Blogvent",
+    "Developer experience",
+    "Writing"
+  ],
+  "summary": "软件开发者和技术作者，持续撰写编程博客，记录怎样把日常经验整理成短文。",
+  "verified_works": [
+    {
+      "title": "Cassidy 的 Blogvent 每日写作复盘",
+      "description": "她回顾连续写作时如何赶上每天的截稿时间，并把这一季的文章按顺序整理出来。",
+      "url": "https://cassidoo.co/post/blogvent-wrap-up-2026/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T09:07:44+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/400286802",
+    "https://x.com/cassidoo",
+    "https://x.com/cassidoo/status/2136267615739806089",
+    "https://cassidoo.co/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

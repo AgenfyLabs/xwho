@@ -1,0 +1,34 @@
+{
+  "x_user_id": "14642896",
+  "handle": "petewarden",
+  "display_name": "Pete Warden",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Useful Sensors",
+    "Edge AI",
+    "Translation"
+  ],
+  "summary": "Useful Sensors 的硬件创业者，写作主题包括怎样让语音翻译在独立设备上运行。",
+  "verified_works": [
+    {
+      "title": "开源翻译器为什么要用一台带屏幕的小设备",
+      "description": "他比较了耳机和独立设备的使用方式，说明团队为何选择无需联网、能用屏幕展示译文的设计。",
+      "url": "https://petewarden.com/2023/10/16/why-were-building-an-open-source-universal-translator/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-02-03T02:07:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14642896",
+    "https://x.com/petewarden",
+    "https://x.com/petewarden/status/2018385725713166458"
+  ],
+  "service_board": null,
+  "language": "en"
+}

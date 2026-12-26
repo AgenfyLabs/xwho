@@ -1,0 +1,41 @@
+{
+  "x_user_id": "10230812",
+  "handle": "josevalim",
+  "display_name": "José Valim",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Elixir",
+    "Tidewave",
+    "Chonk"
+  ],
+  "summary": "Elixir 语言创建者，在 Dashbit 参与开发 Tidewave 和管理 GitHub 通知的 Chonk。",
+  "verified_works": [
+    {
+      "title": "在运行中的应用里使用 Tidewave 编程助手",
+      "description": "团队把编程智能体接到浏览器中的应用，让它能查看当前界面，参与设计、开发和测试。",
+      "url": "https://tidewave.ai/"
+    },
+    {
+      "title": "在 Chonk 里用键盘处理 GitHub 通知",
+      "description": "他在发布帖中介绍本地同步、快速查看代码差异以及键盘导航如何串起通知处理流程。",
+      "url": "https://x.com/josevalim/status/2130350580749205674"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-09T01:15:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/10230812",
+    "https://x.com/josevalim",
+    "https://x.com/josevalim/status/2130350580749205674",
+    "https://dashbit.co/",
+    "https://elixir-lang.org/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

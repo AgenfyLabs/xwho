@@ -1,0 +1,39 @@
+{
+  "x_user_id": "35803",
+  "handle": "mattt",
+  "display_name": "Mattt",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "iMCP",
+    "macOS",
+    "MCP"
+  ],
+  "summary": "从事设备端 AI 的开源开发，维护让助手与 Mac 本地应用协作的 iMCP。",
+  "verified_works": [
+    {
+      "title": "用 iMCP 连接 Mac 中的信息和提醒事项",
+      "description": "这个 macOS 应用提供 MCP 服务，让兼容的助手能在用户允许的范围内调用本地应用。",
+      "url": "https://github.com/mattt/iMCP"
+    },
+    {
+      "title": "iMCP 如何限制日历的可修改范围",
+      "description": "他在版本说明中介绍如何指定应用能修改的日历，或将改动范围限制为 iMCP 自己创建的事件。",
+      "url": "https://x.com/mattt/status/2133932907597353300"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T22:30:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/35803",
+    "https://x.com/mattt",
+    "https://x.com/mattt/status/2133932907597353300"
+  ],
+  "service_board": null,
+  "language": "en"
+}

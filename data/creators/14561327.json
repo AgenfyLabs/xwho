@@ -1,0 +1,40 @@
+{
+  "x_user_id": "14561327",
+  "handle": "dhh",
+  "display_name": "David Heinemeier Hansson",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Ruby on Rails",
+    "Omarchy",
+    "Linux"
+  ],
+  "summary": "创建 Ruby on Rails 框架和 Linux 桌面项目 Omarchy，在 37signals 担任技术负责人。",
+  "verified_works": [
+    {
+      "title": "Ruby on Rails 的全栈应用框架",
+      "description": "框架把模板渲染、数据库操作和后台任务等 Web 应用常用能力放入一套约定中。",
+      "url": "https://rubyonrails.org/"
+    },
+    {
+      "title": "Omarchy 的 Linux 桌面配置",
+      "description": "这个项目把主题、快捷操作和软件工具整理成一套可安装的 Linux 桌面环境。",
+      "url": "https://omarchy.org/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T04:47:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14561327",
+    "https://x.com/dhh",
+    "https://x.com/dhh/status/2136202072861348342",
+    "https://dhh.dk/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

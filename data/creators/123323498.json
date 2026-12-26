@@ -1,0 +1,39 @@
+{
+  "x_user_id": "123323498",
+  "handle": "jashkenas",
+  "display_name": "Jeremy Ashkenas",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "CoffeeScript",
+    "Underscore.js",
+    "JavaScript"
+  ],
+  "summary": "创作 CoffeeScript 和 Underscore.js，探索用不同的语法和工具函数简化 JavaScript 开发。",
+  "verified_works": [
+    {
+      "title": "把 CoffeeScript 源码编译为 JavaScript",
+      "description": "他设计的语言提供另一套语法，通过编译器生成可在 JavaScript 环境中执行的代码。",
+      "url": "https://github.com/jashkenas/coffeescript"
+    },
+    {
+      "title": "Underscore.js 的函数式编程工具",
+      "description": "他把常用的集合遍历、筛选和转换操作整理为 JavaScript 工具函数。",
+      "url": "https://github.com/jashkenas/underscore"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-12T00:05:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/123323498",
+    "https://x.com/jashkenas",
+    "https://x.com/jashkenas/status/2098442869874831469"
+  ],
+  "service_board": null,
+  "language": "en"
+}
