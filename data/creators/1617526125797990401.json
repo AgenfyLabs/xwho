@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1617526125797990401",
+  "handle": "sksuvorovas",
+  "display_name": "Lana Suvorova",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Mobile apps",
+    "Product design",
+    "Consumer software"
+  ],
+  "summary": "软件创办人，参与制作双人问答应用 Romcall，设计让伴侣每天猜测彼此答案的互动。",
+  "verified_works": [
+    {
+      "title": "Romcall 双人问答应用",
+      "description": "两个人回答同一道日常问题，各自猜测对方的选择，再一起查看结果。",
+      "url": "https://apps.apple.com/us/app/romcall/id6780857635"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T14:47:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1617526125797990401",
+    "https://x.com/sksuvorovas",
+    "https://x.com/sksuvorovas/status/2136353030161539282"
+  ],
+  "service_board": null,
+  "language": "en"
+}

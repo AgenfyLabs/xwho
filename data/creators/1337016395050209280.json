@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1337016395050209280",
+  "handle": "heyalizaid",
+  "display_name": "Ali Zaid",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "YouTube",
+    "Image generation",
+    "Creator tools"
+  ],
+  "summary": "创办 ThumblifyAI，开发帮助视频创作者保持频道缩略图风格一致的工具。",
+  "verified_works": [
+    {
+      "title": "ThumblifyAI 缩略图风格训练",
+      "description": "让创作者用参考图片设置自己的视觉风格，再用于下一批 YouTube 视频封面。",
+      "url": "https://www.thumblifyai.com/train-ai"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T15:22:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1337016395050209280",
+    "https://x.com/heyalizaid",
+    "https://x.com/heyalizaid/status/2136724197183537281",
+    "https://x.com/heyalizaid/status/1969038353963028522",
+    "https://launch-daddy.com/%40alizaid"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,35 @@
+{
+  "x_user_id": "714888021154377728",
+  "handle": "ssabojka",
+  "display_name": "Alex",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "iOS",
+    "Fitness apps",
+    "计算机视觉"
+  ],
+  "summary": "iOS 开发者，业余制作自己的应用，记录了如何为训练应用 Samurai Rise 开发网页。",
+  "verified_works": [
+    {
+      "title": "Samurai Rise 训练应用的网页设计",
+      "description": "为这款用 iPhone 相机计数的俯卧撑应用制作介绍页。应用把训练记录转为角色进度。",
+      "url": "https://apps.apple.com/pl/app/push-up-arena-samurai-rise/id6800380229"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-02T22:21:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/714888021154377728",
+    "https://x.com/ssabojka",
+    "https://x.com/ssabojka/status/2106026797473149012",
+    "https://x.com/ssabojka/status/2099411336681681115"
+  ],
+  "service_board": null,
+  "language": "en"
+}

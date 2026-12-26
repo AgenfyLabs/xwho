@@ -14,6 +14,16 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "博物馆照片、档案说明、图像描述": "Museum photographs, archive captions, image descriptions",
+  "MCP 调用、模型用量、本地分析": "MCP calls, model usage, local analysis",
+  "贡献者问答、文档检索、Matrix 机器人": "Contributor questions, document search, Matrix bot",
+  "视频缩略图、参考图片、频道风格": "Video thumbnails, reference images, channel style",
+  "通话转写、会议笔记、任务提取": "Call transcription, meeting notes, task extraction",
+  "语音记录、视频日记、内容整理": "Voice notes, daily vlogs, recording cleanup",
+  "品牌提及、来源对比、AI 答案查询": "Brand mentions, citation comparison, answer queries",
+  "网站引用、可见度、内容分析": "Site citations, visibility, content analysis",
+  "企业后训练、专用模型、部署评估": "Enterprise post-training, specialized models, deployment evaluation",
+  "网页截图、变化比对、历史记录": "Page captures, visual changes, screenshot history",
   "本地照片搜索、视频缩略图、Mac 素材库": "On-device photo search, video thumbnails, Mac media libraries",
   "搜索词分析、页面调整、流量跟踪": "Search queries, page edits, traffic tracking",
   "企业知识、业务流程、智能体权限": "Enterprise knowledge, business processes, agent permissions",

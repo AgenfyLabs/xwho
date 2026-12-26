@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1238137020",
+  "handle": "sridharfyi",
+  "display_name": "Sridhar Arunagiri",
+  "vertical": "finance",
+  "role_tags": [
+    "founder",
+    "investor"
+  ],
+  "sub_tags": [
+    "Startups",
+    "Health technology",
+    "Venture capital"
+  ],
+  "summary": "16VC 创办人及普通合伙人，以第一人称回顾早期医疗软件创业和管理投资机构的经验。",
+  "verified_works": [
+    {
+      "title": "从 Famwork 到 Beta.ai 的创业回顾",
+      "description": "回顾自己探索医疗软件和 AI 的早期经历，以及没有及时记录产品开发过程带来的问题。",
+      "url": "https://sridharstartupinsights.substack.com/p/i-built-an-ai-company-before-chatgpt"
+    },
+    {
+      "title": "16VC 创办人的运营反思",
+      "description": "从创办人角度回应早期团队招聘方式受到的质疑，解释后续调整。",
+      "url": "https://sridharstartupinsights.substack.com/p/i-founded-16vc-what-happened-what"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T01:30:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1238137020",
+    "https://x.com/sridharfyi",
+    "https://x.com/sridharfyi/status/2136877201098469596"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -467,6 +467,14 @@ const associations = [
   ["2013369544639684608", ["MailBridge"]],
   ["374020612", ["Ferrel", "UXMagic"]],
   ["1777423933647503360", ["Amatra"]],
+  ["703548055", ["Caption Creator"]],
+  ["2096953966663745536", ["Pulse SDK"]],
+  ["1496443494776205316", ["maubot-fedora-contrib"]],
+  ["1337016395050209280", ["ThumblifyAI"]],
+  ["791392986", ["Superscribe", "VoxConvo"]],
+  ["2354260247", ["MentionsAPI", "LandKit"]],
+  ["57283046", ["Gyde"]],
+  ["1421843768475533315", ["Captureze"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -1002,6 +1010,16 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Ferrel.ai")).toEqual(["Ferrel"]);
   expect(names("UXMagic.ai")).toEqual(["UXMagic"]);
   expect(names("Amatra.ai")).toEqual(["Amatra"]);
+  expect(names("CaptionCreator")).toEqual(["Caption Creator"]);
+  expect(names("PulseSDK")).toEqual(["Pulse SDK"]);
+  expect(names("FedoraContribBot")).toEqual(["maubot-fedora-contrib"]);
+  expect(names("Thumblify AI")).toEqual(["ThumblifyAI"]);
+  expect(names("Super Scribe")).toEqual(["Superscribe"]);
+  expect(names("Vox Convo")).toEqual(["VoxConvo"]);
+  expect(names("Mentions API")).toEqual(["MentionsAPI"]);
+  expect(names("LandKit.pro")).toEqual(["LandKit"]);
+  expect(names("GydeAI")).toEqual(["Gyde"]);
+  expect(names("Captureze.com")).toEqual(["Captureze"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

@@ -1,0 +1,46 @@
+{
+  "x_user_id": "57283046",
+  "handle": "getprasannav",
+  "display_name": "Prasanna Vaidya",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Model training",
+    "Enterprise AI",
+    "Podcast"
+  ],
+  "summary": "Gyde 联合创办人兼 CEO，关注企业专用模型的训练和部署，也主持 GydeBites 访谈。",
+  "verified_works": [
+    {
+      "title": "Gyde 企业模型后训练平台",
+      "description": "基于企业工作场景和数据对模型进行后训练，并支持部署和持续改进。",
+      "url": "https://gyde.ai/"
+    },
+    {
+      "title": "用 AI 制订软件培训计划",
+      "description": "介绍软件使用培训的类型、规划步骤和 AI 工具可参与的环节。",
+      "url": "https://blog.gyde.ai/software-training-plan/"
+    },
+    {
+      "title": "GydeBites 对话 Allison Sadler",
+      "description": "与嘉宾讨论跨地区团队如何兼顾统一培训标准和各地需求，以及如何用模拟练习巩固学习。",
+      "url": "https://gyde.ai/resources/podcast/lessons-from-leading-learning-for-a-global-service-organization"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-07-11T12:05:44+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/57283046",
+    "https://x.com/getprasannav",
+    "https://x.com/getprasannav/status/2075793638207136100",
+    "https://gyde.ai/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

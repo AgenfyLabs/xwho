@@ -1,0 +1,39 @@
+{
+  "x_user_id": "2096953966663745536",
+  "handle": "seelimdev",
+  "display_name": "Selim Enes",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "MCP",
+    "TypeScript",
+    "开源"
+  ],
+  "summary": "开发开源的 Pulse SDK，记录 MCP 工具调用和模型用量，并写作讨论工具接口的设计。",
+  "verified_works": [
+    {
+      "title": "Pulse SDK 工具调用分析",
+      "description": "允许 TypeScript 应用在本地观察 MCP 调用，并附上模型服务返回的用量数据。",
+      "url": "https://github.com/selimeneserd/pulse-sdk"
+    },
+    {
+      "title": "从 Blender MCP 看工具设计",
+      "description": "以 Blender 为例解释 MCP 服务与常规接口的区别，并讨论如何判断一项工具有没有被有效使用。",
+      "url": "https://medium.com/@sellimenes/mcp-servers-explained-blender-mcp-and-mcp-analytics-925066c9b74e"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-07T15:15:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2096953966663745536",
+    "https://x.com/seelimdev",
+    "https://x.com/seelimdev/status/2107731499395211336"
+  ],
+  "service_board": null,
+  "language": "en"
+}

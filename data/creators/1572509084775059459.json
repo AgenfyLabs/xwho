@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1572509084775059459",
+  "handle": "sheftydesign",
+  "display_name": "Sherif Alabi",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Web design",
+    "Framer",
+    "CMS"
+  ],
+  "summary": "CraftVra 创办人，设计并开发 Framer 模板，把工作室的项目展示和商品目录放在同一个网站里。",
+  "verified_works": [
+    {
+      "title": "NuvraInterior 设计工作室模板",
+      "description": "用独立的案例页面和内容管理系统，把室内设计图片、项目叙述与商店放到同一套模板中。",
+      "url": "https://craftvra.com/entire-collection/nuvra"
+    },
+    {
+      "title": "CraftVra 工作室网站设计案例",
+      "description": "在 Framer 作品库展示工作室网站的布局与界面设计。",
+      "url": "https://www.framer.com/community/gallery/craftvra-studio/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T17:32:40+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1572509084775059459",
+    "https://x.com/sheftydesign",
+    "https://x.com/sheftydesign/status/2136394687808409664",
+    "https://craftvra.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

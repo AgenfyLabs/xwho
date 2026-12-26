@@ -1,0 +1,47 @@
+{
+  "x_user_id": "2354260247",
+  "handle": "Nikhonit",
+  "display_name": "Nikhil Kumar",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "AI search",
+    "API",
+    "SEO"
+  ],
+  "summary": "创办 MentionsAPI 和 LandKit，开发比较不同 AI 搜索服务如何提及品牌和引用网站的工具。",
+  "verified_works": [
+    {
+      "title": "MentionsAPI 品牌提及查询",
+      "description": "对不同问答引擎提出相同问题，返回回答中出现的品牌、顺序和来源信息。",
+      "url": "https://mentionsapi.com/"
+    },
+    {
+      "title": "LandKit 搜索可见度分析",
+      "description": "把各个助手的回答、引用页面与品牌出现情况放在一起比较。",
+      "url": "https://landkit.pro/"
+    },
+    {
+      "title": "LandKit 结构化数据检查器",
+      "description": "从指定网页中提取 JSON-LD，检查缺少的字段与语法问题。",
+      "url": "https://landkit.pro/free-tools/schema-validator/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T23:28:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2354260247",
+    "https://x.com/Nikhonit",
+    "https://x.com/Nikhonit/status/2135759350824399063",
+    "https://mentionsapi.com/about",
+    "https://landkit.pro/about/",
+    "https://x.com/Nikhonit/status/2135264032500351416"
+  ],
+  "service_board": null,
+  "language": "en"
+}

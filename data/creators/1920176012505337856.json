@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1920176012505337856",
+  "handle": "timhrtmann",
+  "display_name": "Tim Hartmann",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Product design",
+    "Figma",
+    "Coffee"
+  ],
+  "summary": "界面工程师，自主开发咖啡收藏应用 Broffee，也公开了企业培训产品的界面设计过程。",
+  "verified_works": [
+    {
+      "title": "Broffee 咖啡收藏应用",
+      "description": "保存喝过的咖啡，关注烘焙商并发现新推出的豆款。",
+      "url": "https://broffee.de/"
+    },
+    {
+      "title": "Dgree 员工培训界面案例",
+      "description": "展示他主导的 Figma 草图和交互设计，说明如何呈现课程安排、学习兴趣和进度。",
+      "url": "https://timhartmann.eu/showcase/dgree"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-29T19:15:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1920176012505337856",
+    "https://x.com/timhrtmann",
+    "https://x.com/timhrtmann/status/2104892791574925429",
+    "https://x.com/timhrtmann/status/2099601559621402847"
+  ],
+  "service_board": null,
+  "language": "en"
+}
