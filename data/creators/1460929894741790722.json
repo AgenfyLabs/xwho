@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1460929894741790722",
+  "handle": "itsujas",
+  "display_name": "Ujas Patel",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "innerstory",
+    "iOS",
+    "Speech recognition"
+  ],
+  "summary": "独立开发者，制作了支持语音、手写页面和键盘输入的 iPhone 日记应用 innerstory。",
+  "verified_works": [
+    {
+      "title": "把口述和纸质笔记收入 innerstory 日记",
+      "description": "应用在手机上转写口述内容，也能辨认拍下的手写页，让使用者搜索文字并保留原图。",
+      "url": "https://apps.apple.com/us/app/innerstory/id6812745350"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-29T20:07:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1460929894741790722",
+    "https://x.com/itsujas",
+    "https://x.com/itsujas/status/2104905916529418598"
+  ],
+  "service_board": null,
+  "language": "en"
+}

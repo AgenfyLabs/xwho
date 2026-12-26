@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1917818664801206272",
+  "handle": "MRehan_5",
+  "display_name": "Rehan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Rankdawn",
+    "SelfPDF",
+    "AI search"
+  ],
+  "summary": "开发 AI 搜索分析工具 Rankdawn 和浏览器里的文档工具 SelfPDF，记录软件从想法到上线的过程。",
+  "verified_works": [
+    {
+      "title": "用 Rankdawn 查看 AI 回答提到了哪些品牌",
+      "description": "工具把客户常问的问题分别交给多个助手，列出回答中出现的品牌，让团队比较不同问题下的差异。",
+      "url": "https://rankdawn.com/"
+    },
+    {
+      "title": "SelfPDF 的浏览器端文件处理实现",
+      "description": "他把 PDF 处理放在浏览器端完成，公开了这套工具的实现代码。",
+      "url": "https://github.com/Rehanbuilds/selfpdf"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T14:48:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1917818664801206272",
+    "https://x.com/MRehan_5",
+    "https://x.com/MRehan_5/status/2136715680930308557",
+    "https://x.com/MRehan_5/status/2118918834899849644",
+    "https://rehanbuilds.xyz/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

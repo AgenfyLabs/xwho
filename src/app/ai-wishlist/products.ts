@@ -529,6 +529,16 @@ const products: (Product & { ownerId: string })[] = [
     topics: "视频制作、技能安装、设计流程", aliases: "AICanvas Video Skill 视频制作" },
   { name: "WasItAIGenerated", icon: "wasitaigenerated", category: "模型与 API", ownerId: "1570889834876526595",
     topics: "多媒体检测、结果解释、接口调用", aliases: "Was It AI Generated 多媒体检测" },
+  { name: "Rankdawn", icon: "rankdawn", category: "AI 助手", ownerId: "1917818664801206272",
+    topics: "买家问题、品牌提及、竞品差异", aliases: "Rank Dawn 买家问题" },
+  { name: "Mima", icon: "mimasocial", category: "AI 助手", ownerId: "9550352",
+    topics: "社交动态、跨平台阅读、智能体上下文", aliases: "Mima Social 跨平台阅读" },
+  { name: "TwinTone", icon: "twintone", category: "AI 助手", ownerId: "1354758335720009728",
+    topics: "虚拟主播、直播问答、对话记忆", aliases: "Twin Tone 直播问答" },
+  { name: "AI co-scientist", icon: "aicoscientist", category: "AI 助手", ownerId: "97205267",
+    topics: "科研假设、方案评议、文献线索", aliases: "Google AI CoScientist 科研假设" },
+  { name: "AMIE", icon: "amieresearch", category: "模型与 API", ownerId: "97205267",
+    topics: "模拟问诊、沟通评测、医学对话研究", aliases: "Google Research AMIE 模拟问诊" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

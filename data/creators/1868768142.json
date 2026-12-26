@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1868768142",
+  "handle": "EliasDaler",
+  "display_name": "Elias Daler",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Vulkan",
+    "Lua",
+    "Game development"
+  ],
+  "summary": "游戏开发者，制作面向早期主机的游戏，也写游戏引擎开发和过场动画编程教程。",
+  "verified_works": [
+    {
+      "title": "从学习 Vulkan 到写出一个小游戏引擎",
+      "description": "他以自己写的引擎和两个游戏示例为线索，记录学习图形接口和组织渲染代码的过程。",
+      "url": "https://edw.is/learning-vulkan/"
+    },
+    {
+      "title": "用 Lua 编排游戏过场中的动作顺序",
+      "description": "他用 Lua 代码比较不同的动作编排方式，展示如何让一段动作完成后再开始下一段。",
+      "url": "https://edw.is/how-to-implement-action-sequences-and-cutscenes/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T09:45:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1868768142",
+    "https://x.com/EliasDaler",
+    "https://x.com/EliasDaler/status/2135914830766707108",
+    "https://edw.is/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

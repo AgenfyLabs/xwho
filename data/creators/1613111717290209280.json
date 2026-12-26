@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1613111717290209280",
+  "handle": "Ahmadullah_Faiz",
+  "display_name": "Qais",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "WindowShot",
+    "Windows",
+    "Screen recording"
+  ],
+  "summary": "独立开发 Windows 录屏软件 WindowShot，关注怎样在演示时突出鼠标操作和画面细节。",
+  "verified_works": [
+    {
+      "title": "WindowShot 的自动缩放与录屏布局",
+      "description": "录制桌面时可以同时加入摄像头和声音，软件会自动放大操作区域，也允许手动指定镜头。",
+      "url": "https://windowshot.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T18:44:09+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1613111717290209280",
+    "https://x.com/Ahmadullah_Faiz",
+    "https://x.com/Ahmadullah_Faiz/status/2136775065115013269",
+    "https://x.com/Ahmadullah_Faiz/status/2124763766843949287"
+  ],
+  "service_board": null,
+  "language": "en"
+}

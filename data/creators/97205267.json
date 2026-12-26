@@ -1,0 +1,41 @@
+{
+  "x_user_id": "97205267",
+  "handle": "vivnat",
+  "display_name": "Vivek Natarajan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "AI co-scientist",
+    "AMIE",
+    "Google DeepMind"
+  ],
+  "summary": "Google DeepMind 研究员，参与带领 AI co-scientist 的科学协作研究，并共同负责 AMIE 医学对话研究。",
+  "verified_works": [
+    {
+      "title": "AI co-scientist 如何提出和比较科研假设",
+      "description": "他和 Juraj Gottweis 介绍了多个智能体如何围绕一个研究问题提出方案、相互评议，并把候选假设交给科学家判断。",
+      "url": "https://www.research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/"
+    },
+    {
+      "title": "用模拟对话评估 AMIE 的研究设计",
+      "description": "他和 Alan Karthikesalingam 介绍了研究团队怎样通过模拟问诊，分别考察系统提问、整理信息和沟通的表现。",
+      "url": "https://research.google/blog/amie-a-research-ai-system-for-diagnostic-medical-reasoning-and-conversations/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T02:50:20+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/97205267",
+    "https://x.com/vivnat",
+    "https://x.com/vivnat/status/2136172642730434876",
+    "https://x.com/vivnat/status/2056848687326982503",
+    "https://research.google/people/106654/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

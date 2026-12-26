@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1354758335720009728",
+  "handle": "jamesrowdyy",
+  "display_name": "James Rowdy",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "TwinTone",
+    "AI avatars",
+    "Live streaming"
+  ],
+  "summary": "开发 AI 直播产品 TwinTone，写过团队从外部服务转向自研虚拟主播引擎的经历。",
+  "verified_works": [
+    {
+      "title": "TwinTone 的虚拟主播与实时问答",
+      "description": "虚拟主播在直播中介绍商品，根据观众在聊天区提出的问题作答。",
+      "url": "https://twintone.ai/"
+    },
+    {
+      "title": "TwinTone 为什么自研虚拟形象引擎",
+      "description": "他记录了团队为直播服务加入用量管理和对话记忆的过程，解释外部供应商的限制如何影响技术选择。",
+      "url": "https://jamesrowdy.com/blog/building-the-machine/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T09:18:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1354758335720009728",
+    "https://x.com/jamesrowdyy",
+    "https://x.com/jamesrowdyy/status/2136632692938797453",
+    "https://jamesrowdy.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
