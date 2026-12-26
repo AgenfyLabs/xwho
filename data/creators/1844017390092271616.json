@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1844017390092271616",
+  "handle": "adriamatz",
+  "display_name": "Adrià Martinez",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Feeqd",
+    "SwiftUI",
+    "MCP"
+  ],
+  "summary": "开发 iOS 应用和反馈工具 Feeqd，分享怎样让用户直接在应用里提需求，再交给编程助手整理。",
+  "verified_works": [
+    {
+      "title": "Feeqd 应用反馈工作台",
+      "description": "汇总应用里的功能请求、投票和对话，开发者可以让编程助手整理优先事项并起草回复。",
+      "url": "https://feeqd.com/"
+    },
+    {
+      "title": "FeeqdKit 接入组件",
+      "description": "为 SwiftUI 应用提供建议板和问题反馈界面，让用户在使用产品时就能描述问题。",
+      "url": "https://github.com/adriamatz/FeeqdKit"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T18:01:41+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1844017390092271616",
+    "https://x.com/adriamatz",
+    "https://x.com/adriamatz/status/2136764376862666923",
+    "https://x.com/adriamatz/status/2080576591231377713"
+  ],
+  "service_board": null,
+  "language": "en"
+}

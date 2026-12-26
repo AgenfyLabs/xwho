@@ -14,6 +14,20 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "应用反馈、需求投票、回复草稿": "In-app feedback, feature votes, draft replies",
+  "巡演行程、任务分工、记录确认": "Tour schedules, team tasks, record confirmation",
+  "图案生成、风格选择、位置预览": "Design generation, style choices, placement previews",
+  "图片识别、昆虫资料、个人图鉴": "Photo identification, insect details, personal collections",
+  "组件挑选、无障碍检查、源码安装": "Component selection, accessibility checks, source installation",
+  "词汇复习、发音听辨、主动写作": "Vocabulary review, listening practice, written recall",
+  "域名构思、注册查询、价格对比": "Domain ideas, availability checks, price comparisons",
+  "草稿改写、团队审阅、发布安排": "Draft revisions, team review, post scheduling",
+  "议题分析、文件定位、修改步骤": "Issue analysis, affected files, proposed changes",
+  "课程文字稿、段落检索、学习问答": "Course transcripts, passage retrieval, study questions",
+  "仓库文档、变更更新、引用问答": "Repository documentation, change tracking, cited answers",
+  "页面文案、转化检查、搜索分析": "Page copy, conversion reviews, search analysis",
+  "执行跟踪、运行规则、记录复核": "Execution traces, runtime rules, audit records",
+  "视频开场、留存分析、修改建议": "Video openings, retention analysis, editing suggestions",
   "行程草拟、同行投票、费用分摊": "Itinerary drafts, group voting, shared expenses",
   "照片录入、份量修改、记录回看": "Photo entries, portion edits, log history",
   "终端编程、会话记录、工具权限": "Terminal coding, session history, tool permissions",

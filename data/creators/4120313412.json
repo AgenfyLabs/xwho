@@ -1,0 +1,35 @@
+{
+  "x_user_id": "4120313412",
+  "handle": "codebyjorge",
+  "display_name": "Jorge Avila",
+  "vertical": "general",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "TickTod",
+    "iOS"
+  ],
+  "summary": "独立开发者，利用工作之余制作 TickTod，把家庭日常活动的时间安排变成孩子能看懂的倒计时。",
+  "verified_works": [
+    {
+      "title": "TickTod 图形倒计时",
+      "description": "用颜色和图形显示剩余时间，可以为上学准备、收拾房间和阅读等活动保存常用计时设置。",
+      "url": "https://ticktod.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-08T08:32:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/4120313412",
+    "https://x.com/codebyjorge",
+    "https://x.com/codebyjorge/status/2130098254604087670",
+    "https://apps.apple.com/us/app/visual-timer-for-kids-ticktod/id6761225306"
+  ],
+  "service_board": null,
+  "language": "en"
+}

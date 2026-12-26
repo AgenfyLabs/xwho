@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1534123807262253057",
+  "handle": "addy_devx",
+  "display_name": "Addy",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "OtakuProfile",
+    "Web apps"
+  ],
+  "summary": "软件工程师，参与开发 OtakuProfile，为动画爱好者制作观看记录和作品收藏工具。",
+  "verified_works": [
+    {
+      "title": "OtakuProfile 动画观看记录工具",
+      "description": "记录追看的动画、整理喜爱作品，在个人页面展示观看偏好与徽章。",
+      "url": "https://otakuprofile.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-27T18:01:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1534123807262253057",
+    "https://x.com/addy_devx",
+    "https://x.com/addy_devx/status/2126255015631159674",
+    "https://x.com/addy_devx/status/2117908324867829925"
+  ],
+  "service_board": null,
+  "language": "en"
+}

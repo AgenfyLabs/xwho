@@ -1,0 +1,45 @@
+{
+  "x_user_id": "1457655137334333444",
+  "handle": "AleksaMiti1",
+  "display_name": "Aleksa Mitić",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Masters AI",
+    "Cloudflare",
+    "RAG"
+  ],
+  "summary": "软件工程师，开发课程问答工具 Masters AI，撰文解释如何管理对话状态和编程助手的上下文。",
+  "verified_works": [
+    {
+      "title": "Masters AI 课程问答",
+      "description": "从 Frontend Masters 的课程文字稿中检索相关段落，再结合课程内容回答学习问题。",
+      "url": "https://github.com/alexomon018/masters-ai"
+    },
+    {
+      "title": "把课程问答迁到 Cloudflare",
+      "description": "解释如何把聊天逻辑移到 Workers，用独立的 Durable Object 保存每一条会话的状态。",
+      "url": "https://www.mitic.dev/n/masters-ai-v2"
+    },
+    {
+      "title": "Claude Code 上下文管理笔记",
+      "description": "拆解提示、历史消息和工具调用如何共同组成编程助手可见的上下文。",
+      "url": "https://www.mitic.dev/n/guide-to-claude"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T16:24:46+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1457655137334333444",
+    "https://x.com/AleksaMiti1",
+    "https://x.com/AleksaMiti1/status/2136739986582180204",
+    "https://mitic.dev/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

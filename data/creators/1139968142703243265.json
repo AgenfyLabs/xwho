@@ -1,0 +1,46 @@
+{
+  "x_user_id": "1139968142703243265",
+  "handle": "atakaneryildiz",
+  "display_name": "Atakan Eryıldız",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "TourSync",
+    "iOS",
+    "Flutter"
+  ],
+  "summary": "移动应用开发者，负责 TourSync 的移动端和网页端开发，也制作图案预览和昆虫识别应用。",
+  "verified_works": [
+    {
+      "title": "TourSync 巡演管理平台",
+      "description": "把演出、行程和分工放在同一处。助手会询问缺少的信息，待用户确认后再写入计划。",
+      "url": "https://toursyncapp.com/"
+    },
+    {
+      "title": "Tattooist 图案预览",
+      "description": "从文字或参考图生成纹身图案，再用照片预览图案放在不同位置的样子。",
+      "url": "https://apps.apple.com/us/app/tattooist-ai-tattoo-design/id6744621155"
+    },
+    {
+      "title": "Insect Identifier 昆虫观察工具",
+      "description": "通过照片查询昆虫信息，把不同时间的观察结果存入个人图鉴。",
+      "url": "https://apps.apple.com/tr/app/insect-identifier-bug-ai/id6748743841"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-23T16:57:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1139968142703243265",
+    "https://x.com/atakaneryildiz",
+    "https://x.com/atakaneryildiz/status/2113555517218115698",
+    "https://x.com/atakaneryildiz/status/2109576094366232992",
+    "https://github.com/atakaneryldz"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,43 @@
+{
+  "x_user_id": "361311792",
+  "handle": "akacoding",
+  "display_name": "Alika",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Domainiom",
+    "Postivate",
+    "Web analytics"
+  ],
+  "summary": "全栈开发者，运营域名构思工具 Domainiom 和跨平台内容工作台 Postivate，也展示网站分析工具的开发过程。",
+  "verified_works": [
+    {
+      "title": "Domainiom 域名构思工具",
+      "description": "根据一句话的项目描述提出域名建议，结合可注册状态和不同服务商的价格做比较。",
+      "url": "https://domainiom.com/"
+    },
+    {
+      "title": "Postivate 社交内容工作台",
+      "description": "按账号语气改写草稿，针对不同平台调整内容，并在团队审阅后安排发布时间。",
+      "url": "https://postivate.com/"
+    },
+    {
+      "title": "网站分析工具开发预览",
+      "description": "用界面截图展示自己正在开发的网站分析工具。",
+      "url": "https://x.com/akacoding/status/2120203322250436703"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T17:03:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/361311792",
+    "https://x.com/akacoding",
+    "https://x.com/akacoding/status/2136024920001790220",
+    "https://x.com/akacoding/status/2120203322250436703"
+  ],
+  "service_board": null,
+  "language": "en"
+}

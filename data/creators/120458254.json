@@ -1,0 +1,40 @@
+{
+  "x_user_id": "120458254",
+  "handle": "alexprokhorov",
+  "display_name": "Alex Prokhorov",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Startfrom",
+    "Framer",
+    "Astro"
+  ],
+  "summary": "Startfrom 创始人，设计跨框架的网站模板，也分享团队制作交互原型的过程。",
+  "verified_works": [
+    {
+      "title": "Startfrom 网站模板",
+      "description": "先选网站设计，再选择 Framer、Astro 或 Next.js 版本，保留相同的视觉布局。",
+      "url": "https://startfrom.co/"
+    },
+    {
+      "title": "可以拨动的光线界面",
+      "description": "把页面顶部的光线当作琴弦处理，演示用户拨动光线时发出声音的交互。",
+      "url": "https://x.com/alexprokhorov/status/2136039634626891846"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T16:51:09+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/120458254",
+    "https://x.com/alexprokhorov",
+    "https://x.com/alexprokhorov/status/2136384240413442338",
+    "https://x.com/alexprokhorov/status/2109919524149776896"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,47 @@
+{
+  "x_user_id": "1409436325",
+  "handle": "AdiKumarSaroj",
+  "display_name": "Aditya Kumar Saroj",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "researcher"
+  ],
+  "sub_tags": [
+    "Traccia",
+    "Algen.AI",
+    "智能体"
+  ],
+  "summary": "Algen.AI 联合创始人兼工程负责人，参与 Traccia 开发与研究，关注如何记录、评估和检查智能体执行的操作。",
+  "verified_works": [
+    {
+      "title": "Traccia 智能体运行管理",
+      "description": "查看智能体的执行步骤和工具调用，在运行时检查规则，事后按记录复核。",
+      "url": "https://traccia.ai/"
+    },
+    {
+      "title": "基于 OpenTelemetry 的智能体治理研究",
+      "description": "与团队合著论文，解释 Traccia 如何利用 OpenTelemetry 记录并检查 AI 系统的活动。",
+      "url": "https://arxiv.org/abs/2607.14309"
+    },
+    {
+      "title": "AgentStripes 成熟度评估方法",
+      "description": "团队提出按证据强弱评估智能体发布版本的方法，分别检查工程实践与运行保障。",
+      "url": "https://arxiv.org/abs/2610.18603"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T12:12:54+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1409436325",
+    "https://x.com/AdiKumarSaroj",
+    "https://x.com/AdiKumarSaroj/status/2136676602700546360",
+    "https://algen.ai/",
+    "https://x.com/AdiKumarSaroj/status/2124197192839962689"
+  ],
+  "service_board": null,
+  "language": "en"
+}

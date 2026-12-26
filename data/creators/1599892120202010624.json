@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1599892120202010624",
+  "handle": "alexsofroniev",
+  "display_name": "Alex Sofroniev",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "ShipDocs",
+    "Documentation"
+  ],
+  "summary": "独立创始人，开发 ShipDocs，为团队整理私有代码仓库的技术文档和问答资料。",
+  "verified_works": [
+    {
+      "title": "ShipDocs 仓库文档助手",
+      "description": "根据私有仓库生成文档，随代码变化更新内容，并在回答问题时给出来源。",
+      "url": "https://shipdocs.sh/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-10T03:47:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1599892120202010624",
+    "https://x.com/alexsofroniev",
+    "https://x.com/alexsofroniev/status/2130751288346386566",
+    "https://x.com/alexsofroniev/status/2100191118591656334"
+  ],
+  "service_board": null,
+  "language": "en"
+}

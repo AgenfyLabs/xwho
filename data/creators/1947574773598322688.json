@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1947574773598322688",
+  "handle": "antoni_mal",
+  "display_name": "Antoni Malinowski",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Rentgen",
+    "Chromium",
+    "Firefox"
+  ],
+  "summary": "软件开发者，参与开源浏览器扩展 Rentgen 的 Chromium 适配，关注网站数据流向的可视化。",
+  "verified_works": [
+    {
+      "title": "Rentgen 浏览器适配记录",
+      "description": "介绍把 Firefox 扩展带到 Chromium 的工作，并说明这部分仍处于测试阶段。",
+      "url": "https://x.com/antoni_mal/status/2111931534391263718"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-02T06:16:37+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1947574773598322688",
+    "https://x.com/antoni_mal",
+    "https://x.com/antoni_mal/status/2117017997894127970",
+    "https://antonimalinowski.pl/",
+    "https://git.internet-czas-dzialac.pl/icd/rentgen"
+  ],
+  "service_board": null,
+  "language": "en"
+}

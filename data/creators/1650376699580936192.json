@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1650376699580936192",
+  "handle": "codebydinil",
+  "display_name": "Dinil",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Sona UI",
+    "React",
+    "MCP"
+  ],
+  "summary": "开发动画组件库 Sona UI，记录如何改进文档、无障碍支持和减少动态效果的选项。",
+  "verified_works": [
+    {
+      "title": "Sona UI 动画组件库",
+      "description": "展示 React 组件的动画和交互细节，并说明在用户偏好减少动画时如何调整。",
+      "url": "https://sonaui.com/"
+    },
+    {
+      "title": "Sona UI 编程助手指南",
+      "description": "说明如何按意图和无障碍要求挑选组件，再通过组件注册表安装源代码。",
+      "url": "https://www.sonaui.com/docs/ai-agents"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-13T18:32:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1650376699580936192",
+    "https://x.com/codebydinil",
+    "https://x.com/codebydinil/status/2121189401279803492",
+    "https://x.com/codebydinil/status/2098985582114582893"
+  ],
+  "service_board": null,
+  "language": "en"
+}
