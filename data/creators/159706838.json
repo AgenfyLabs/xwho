@@ -1,0 +1,40 @@
+{
+  "x_user_id": "159706838",
+  "handle": "ivandotge",
+  "display_name": "Ivan Golovach",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "macOS",
+    "YetiShot",
+    "MealMark"
+  ],
+  "summary": "软件工程师和 CitrusGate 创始人，开发后台窗口截图工具 YetiShot 和饮食记录应用 MealMark。",
+  "verified_works": [
+    {
+      "title": "用 YetiShot 截取被遮挡的 Mac 窗口",
+      "description": "网页演示中，浏览器被另一个应用遮住。用户输入窗口标题的一部分就能截取完整窗口，再把截图粘贴到正在写的内容里。",
+      "url": "https://yetishot.com/"
+    },
+    {
+      "title": "MealMark 的饮食日记和记录导出",
+      "description": "使用者可以按时间记下餐食和身体感受，搜索过去吃过的食物，再把记录导出为表格或报告。",
+      "url": "https://usemealmark.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-12T07:54:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/159706838",
+    "https://x.com/ivandotge",
+    "https://x.com/ivandotge/status/2131538225990869448",
+    "https://citrusgate.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,34 @@
+{
+  "x_user_id": "19533660",
+  "handle": "mikegyi",
+  "display_name": "Mike Gyi",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "TownSpot",
+    "Calendars",
+    "Product design"
+  ],
+  "summary": "TownSpot 创始人和设计师，为当地居民设计按城镇和街区查找活动的日历。",
+  "verified_works": [
+    {
+      "title": "TownSpot 的城镇活动日历与街区筛选",
+      "description": "当地居民先选择所在城镇，查看该地区的活动，再用街区筛选缩小范围，寻找住处附近的安排。",
+      "url": "https://townspot.co/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T18:23:20+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/19533660",
+    "https://x.com/mikegyi",
+    "https://x.com/mikegyi/status/2136769826651885851"
+  ],
+  "service_board": null,
+  "language": "en"
+}

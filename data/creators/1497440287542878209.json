@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1497440287542878209",
+  "handle": "umairalidev",
+  "display_name": "Umair Ali",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Flutter",
+    "Android",
+    "Resumify"
+  ],
+  "summary": "移动应用开发者，使用 Flutter 制作工具，在自己的项目复盘中比较不同应用的设计和发布过程。",
+  "verified_works": [
+    {
+      "title": "在 Resumify 中按履历格式排版并导出 PDF",
+      "description": "他介绍过自己制作 Europass 简历工具的经历。应用让求职者选择简历结构与排版模板，并把填写的内容导出为 PDF。",
+      "url": "https://play.google.com/store/apps/details?id=com.umair.europasscv"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T14:14:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1497440287542878209",
+    "https://x.com/umairalidev",
+    "https://x.com/umairalidev/status/2135620132596560231",
+    "https://umairali.dev/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

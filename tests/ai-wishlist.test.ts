@@ -183,6 +183,13 @@ const associations = [
   ["860831697796988928", ["Verant"]],
   ["1239560555314040833", ["AgentForge"]],
   ["1776717530968502272", ["Zeda", "Short.now"]],
+  ["2079461324808224769", ["Humanize AI Writer"]],
+  ["1764526695711748096", ["TokenNations"]],
+  ["3286871", ["AgentCenter"]],
+  ["1131141644097642497", ["Braus"]],
+  ["22621006", ["Retrospecty"]],
+  ["1821706269012398080", ["GigScout"]],
+  ["5408192", ["Bold Video"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -391,6 +398,13 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Agent Forge")).toEqual(["AgentForge"]);
   expect(names("跨窗口队列")).toEqual(["Zeda"]);
   expect(names("竖屏构图")).toEqual(["Short.now"]);
+  expect(names("增删对照")).toEqual(["Humanize AI Writer"]);
+  expect(names("Token Nations")).toEqual(["TokenNations"]);
+  expect(names("端口占用")).toEqual(["AgentCenter"]);
+  expect(names("Braus AI")).toEqual(["Braus"]);
+  expect(names("失败案例")).toEqual(["Retrospecty"]);
+  expect(names("职位重排")).toEqual(["GigScout"]);
+  expect(names("BoldVideo")).toEqual(["Bold Video"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

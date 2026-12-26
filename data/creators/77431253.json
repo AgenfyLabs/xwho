@@ -1,0 +1,33 @@
+{
+  "x_user_id": "77431253",
+  "handle": "pasmichal_",
+  "display_name": "Michał Pasierbski",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Google ADK",
+    "智能体",
+    "Customer support"
+  ],
+  "summary": "带队在 Google 开发技术支持智能体，撰文拆解自动查证、起草回复与人工审阅各自负责的环节。",
+  "verified_works": [
+    {
+      "title": "Google 技术支持智能体如何准备待审回复",
+      "description": "案例从一封技术咨询邮件讲起。智能体读取往来内容、检查相关产品记录并整理草稿，支持人员在回复客户前完成审核。",
+      "url": "https://practicallyagents.com/case-studies/google-ai-support-agent/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T04:21:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/77431253",
+    "https://x.com/pasmichal_",
+    "https://x.com/pasmichal_/status/2135108410265788890",
+    "https://practicallyagents.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

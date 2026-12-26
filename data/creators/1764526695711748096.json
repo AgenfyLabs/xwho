@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1764526695711748096",
+  "handle": "KaiOrozobekov",
+  "display_name": "Kai4ik",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "TokenNations",
+    "GitHub",
+    "CLI"
+  ],
+  "summary": "独立开发 TokenNations，让使用 AI 编程的人把自己的用量汇总到按国家划分的榜单。",
+  "verified_works": [
+    {
+      "title": "TokenNations 怎样汇总 AI 编程用量",
+      "description": "作者用排行界面解释参与流程。开发者选择国家、连接 GitHub，再通过命令行工具把用量加入相应分组。",
+      "url": "https://x.com/KaiOrozobekov/status/2099522881999061214"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-14T23:37:16+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1764526695711748096",
+    "https://x.com/KaiOrozobekov",
+    "https://x.com/KaiOrozobekov/status/2099522881999061214"
+  ],
+  "service_board": null,
+  "language": "en"
+}

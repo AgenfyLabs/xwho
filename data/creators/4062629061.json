@@ -1,0 +1,35 @@
+{
+  "x_user_id": "4062629061",
+  "handle": "pigg_thomas",
+  "display_name": "Thomas Pigg",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "macOS",
+    "Daydream Police",
+    "Productivity"
+  ],
+  "summary": "独立开发苹果平台应用，设计了可以为每次专注计时单独选择工作软件的 Daydream Police。",
+  "verified_works": [
+    {
+      "title": "Daydream Police 的专注计划和应用提醒",
+      "description": "用户为一段工作写下任务、设定时长和休息，再选出允许使用的应用。长时间没有操作或切换到其他应用时，计时器会给出提醒。",
+      "url": "https://apps.apple.com/us/app/daydream-police-focus-timer/id6800204292"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T18:07:54+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/4062629061",
+    "https://x.com/pigg_thomas",
+    "https://x.com/pigg_thomas/status/2136041166777000253",
+    "https://x.com/pigg_thomas/status/2135678355022151884"
+  ],
+  "service_board": null,
+  "language": "en"
+}
