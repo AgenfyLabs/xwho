@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1599526746117722112",
+  "handle": "SabrinaSwenso11",
+  "display_name": "Sabrina Swenson",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Film production",
+    "智能体",
+    "Media workflow"
+  ],
+  "summary": "Swenson Media 创办人和执行制片人，参与开发连接剧本修订、排期和素材检索的 FAST/OS。",
+  "verified_works": [
+    {
+      "title": "FAST/OS 影视制作工作流",
+      "description": "将剧本变动关联到拍摄日程与预算，支持按台词定位原始片段，并由制片人员确认变更。",
+      "url": "https://swensonmedia.com/ai/index.html"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-14T01:48:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1599526746117722112",
+    "https://x.com/SabrinaSwenso11",
+    "https://x.com/SabrinaSwenso11/status/2132170916998316036",
+    "https://x.com/SabrinaSwenso11/status/2131810071839744252"
+  ],
+  "service_board": null,
+  "language": "en"
+}

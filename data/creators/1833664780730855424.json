@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1833664780730855424",
+  "handle": "kylebegeman",
+  "display_name": "Kyle Begeman",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "iOS",
+    "SwiftUI",
+    "Mobile apps"
+  ],
+  "summary": "独立开发者和 Apple 平台工程师，在项目案例中拆解原生应用、网页和后端的重建工作。",
+  "verified_works": [
+    {
+      "title": "Embrace 宠物保险应用重构",
+      "description": "介绍自己从初版到重构版的开发工作，以及如何用 SwiftUI 和可组合架构重新实现界面。",
+      "url": "https://kylebegeman.com/embrace.html"
+    },
+    {
+      "title": "AspectAvy 移动端和网页端重建",
+      "description": "回顾重写滑雪行程规划应用的 iOS 和网页界面，以及为两端搭建后端与部署环境的过程。",
+      "url": "https://kylebegeman.com/aspectavy.html"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T04:02:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1833664780730855424",
+    "https://x.com/kylebegeman",
+    "https://x.com/kylebegeman/status/2136553088836042998",
+    "https://kylebegeman.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

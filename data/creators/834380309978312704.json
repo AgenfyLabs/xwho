@@ -1,0 +1,41 @@
+{
+  "x_user_id": "834380309978312704",
+  "handle": "JeremyLasne",
+  "display_name": "Jeremy Lasne",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Mobile apps",
+    "Email",
+    "Product development"
+  ],
+  "summary": "与内容创作者合作开发移动应用，记录产品合作模式和邮件分组实验。",
+  "verified_works": [
+    {
+      "title": "从单独做应用到与创作者合作",
+      "description": "复盘一款应用有用户却未盈利的经历，说明自己为何开始与创作者共同开发移动产品。",
+      "url": "https://x.com/JeremyLasne/status/2123101427677765906"
+    },
+    {
+      "title": "邮件名单分组实验",
+      "description": "记录对订阅者分组前后邮件打开情况的变化，并提出在下一次发送时检验能否复现。",
+      "url": "https://x.com/JeremyLasne/status/2133844911891882319"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T17:16:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/834380309978312704",
+    "https://x.com/JeremyLasne",
+    "https://x.com/JeremyLasne/status/2134578716034687327",
+    "https://x.com/JeremyLasne/status/2123101427677765906",
+    "https://jeremylasne.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

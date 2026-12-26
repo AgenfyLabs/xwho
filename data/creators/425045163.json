@@ -1,0 +1,40 @@
+{
+  "x_user_id": "425045163",
+  "handle": "Mohit__M",
+  "display_name": "Mohit Mandalia",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Android",
+    "Audio",
+    "Local models"
+  ],
+  "summary": "开发 Android 键盘录音应用，尝试用本地模型实现辅助工具，公开记录原型的响应速度。",
+  "verified_works": [
+    {
+      "title": "Piano 手机键盘录音应用",
+      "description": "提供钢琴、电钢琴和合成器等音色，支持在手机上录制、循环播放与叠加片段。",
+      "url": "https://play.google.com/store/apps/details?id=com.mohitmandalia.piano"
+    },
+    {
+      "title": "本地模型助手原型",
+      "description": "展示使用 Qwen 等本地模型开发的原型，记录目前遇到的响应延迟。",
+      "url": "https://x.com/Mohit__M/status/2134817687737905543"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T01:10:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/425045163",
+    "https://x.com/Mohit__M",
+    "https://x.com/Mohit__M/status/2136147535769059459",
+    "https://x.com/Mohit__M/status/2134817687737905543"
+  ],
+  "service_board": null,
+  "language": "en"
+}

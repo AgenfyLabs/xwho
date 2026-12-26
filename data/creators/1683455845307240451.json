@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1683455845307240451",
+  "handle": "ivanmessinait",
+  "display_name": "Ivan Messina",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Web hosting",
+    "WordPress",
+    "Billing"
+  ],
+  "summary": "主机服务商 SupportHost 创办人，分享远程经营经验和替换旧计费系统的开发进展。",
+  "verified_works": [
+    {
+      "title": "SupportHost 网站托管服务",
+      "description": "为网站提供共享主机、WordPress 托管和独立服务器等部署选项。",
+      "url": "https://supporthost.com/"
+    },
+    {
+      "title": "远程运营与计费系统重建",
+      "description": "讲述怎样安排远程管理工作，并把日常运营之外的时间用于开发新计费系统。",
+      "url": "https://x.com/ivanmessinait/status/2114388622073880956"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T06:58:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1683455845307240451",
+    "https://x.com/ivanmessinait",
+    "https://x.com/ivanmessinait/status/2133698284070092821",
+    "https://supporthost.com/about-us/",
+    "https://supporthost.com/supporthost-history/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

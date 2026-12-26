@@ -14,6 +14,23 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "人脉整理、会前准备、跟进草稿": "Professional connections, meeting prep, follow-up drafts",
+  "多账号日历、内容草稿、审批权限": "Account calendars, post drafts, publishing permissions",
+  "饮食记录、营养估算、手动修正": "Meal logs, nutrition estimates, manual edits",
+  "广告数据、收入关联、投放对比": "Ad metrics, revenue context, campaign comparison",
+  "条款提取、原文引用、报告整理": "Clause extraction, source quotes, document reports",
+  "设备记录、跨夜趋势、图表解读": "CPAP records, nightly trends, chart explanations",
+  "目的地活动、周边推荐、行程组合": "Local activities, nearby places, day itineraries",
+  "话题定制、每日播客、语音播报": "Selected topics, daily podcasts, AI narration",
+  "编程评测、农场模拟、模型对比": "Coding benchmarks, farm simulation, model comparisons",
+  "技能分组、环境切换、按项目启用": "Skill groups, environment switching, per-project activation",
+  "剧本变更、排期调整、对白检索": "Script revisions, scheduling, dialogue search",
+  "智能体托管、模型选择、上下文管理": "Agent hosting, model selection, context management",
+  "封面设计、脚本编写、拍摄清单": "Thumbnail design, scripting, shot lists",
+  "谈话笔记、近况整理、跟进话题": "Conversation notes, personal updates, follow-up topics",
+  "页面截图、元数据、正文提取": "Screenshots, metadata, page text extraction",
+  "本地抠图、人脸模糊、截图排版": "Local cutouts, face blurring, screenshot layouts",
+  "语气匹配、内容起草、多渠道排期": "Voice matching, post drafting, scheduling by channel",
   "项目配置、测试约定、问题分拣": "Project setup, test conventions, issue triage",
   "社区实验、组件编写、路由与状态管理": "Community experiment, components, routing and state",
   "客服收件箱、资料问答、人工接手": "Support inbox, grounded replies, human handoff",

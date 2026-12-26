@@ -1,0 +1,51 @@
+{
+  "x_user_id": "1546431284041469952",
+  "handle": "RichDevLab",
+  "display_name": "Richard Thomas",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "智能体",
+    "Developer tools",
+    "AI benchmarks"
+  ],
+  "summary": "开发智能体技能管理器和远程开发工具，并通过编程游戏测试模型的学习和规划能力。",
+  "verified_works": [
+    {
+      "title": "FarmerBench 编程游戏评测",
+      "description": "让模型从新的游戏存档起步，在相同的游戏时长内编写代码经营农场，再对照各自的进展。",
+      "url": "https://farmerbench.dev/"
+    },
+    {
+      "title": "skillenv 技能环境管理器",
+      "description": "把编程智能体的技能按用途分组，在不同项目中启用需要的那一组。",
+      "url": "https://github.com/thewelshrich/skillenv"
+    },
+    {
+      "title": "Schooner 远程开发工具",
+      "description": "组合 SSH、Git 工作树和 tmux 会话，让开发者断开电脑后仍能接续远程工作。",
+      "url": "https://github.com/thewelshrich/schooner"
+    },
+    {
+      "title": "AgentStrike 团队策略原型",
+      "description": "在这个在建项目中，玩家自己编写队伍策略或交给编程智能体实现，再看回放检查结果。",
+      "url": "https://x.com/RichDevLab/status/2136785967310585946"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T19:27:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1546431284041469952",
+    "https://x.com/RichDevLab",
+    "https://x.com/RichDevLab/status/2136785967310585946",
+    "https://github.com/thewelshrich",
+    "https://github.com/thewelshrich/skillenv/commit/f52d6c306848e574df0204ce3d92ac5e5585cae1"
+  ],
+  "service_board": null,
+  "language": "en"
+}

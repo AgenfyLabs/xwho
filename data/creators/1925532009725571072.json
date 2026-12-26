@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1925532009725571072",
+  "handle": "JaniBangiev",
+  "display_name": "Jani Bangiev (Term)",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "MCP",
+    "智能体",
+    "Social media"
+  ],
+  "summary": "Picmim 联合创办人兼技术负责人，开发让 AI 助手读取社交账号排期、准备草稿和分析发布效果的工具。",
+  "verified_works": [
+    {
+      "title": "Picmim 社交内容工作区",
+      "description": "让创作者通过智能体在一个工作区查看多个账号的内容、排期和表现。",
+      "url": "https://picmim.com/agents"
+    },
+    {
+      "title": "Picmim 的 MCP 接口",
+      "description": "区分查看数据与修改内容的权限，让用户按需开放起草、编辑或安排发布时间的操作。",
+      "url": "https://picmim.com/mcp-server/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T01:30:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1925532009725571072",
+    "https://x.com/JaniBangiev",
+    "https://x.com/JaniBangiev/status/2136877223873319365",
+    "https://x.com/JaniBangiev/status/2136831918486269961",
+    "https://picmim.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
