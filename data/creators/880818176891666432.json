@@ -1,0 +1,34 @@
+{
+  "x_user_id": "880818176891666432",
+  "handle": "qhkmdev9",
+  "display_name": "Qaiyyum Hakimi",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "ZeptoBot",
+    "Rust",
+    "macOS"
+  ],
+  "summary": "开发 ZeptoBot 原型，尝试让语音指令、视觉信息和 macOS 辅助功能接口一起驱动桌面操作。",
+  "verified_works": [
+    {
+      "title": "用语音控制桌面的 ZeptoBot 实验",
+      "description": "这个早期项目尝试将口头请求转换成点击按钮、填写表单和切换应用等操作。作者和仓库都明确说明它仍处于实验阶段。",
+      "url": "https://github.com/qhkm/zeptobot"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T23:17:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/880818176891666432",
+    "https://x.com/qhkmdev9",
+    "https://x.com/qhkmdev9/status/2133219892065436063"
+  ],
+  "service_board": null,
+  "language": "en"
+}

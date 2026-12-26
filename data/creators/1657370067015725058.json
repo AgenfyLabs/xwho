@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1657370067015725058",
+  "handle": "dev_coma",
+  "display_name": "Coma",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Search Console",
+    "智能体",
+    "SEO"
+  ],
+  "summary": "软件和 AI 工程师，在自己的项目上试验如何从搜索记录中选择值得写的新页面。",
+  "verified_works": [
+    {
+      "title": "从搜索词到合并请求的每周实验",
+      "description": "智能体每周从 Search Console 找出已有关注的查询，起草指南或工具页面，提交改动，等自动检查通过后合并并请求索引。",
+      "url": "https://x.com/dev_coma/status/2126063146095841675"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T18:58:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1657370067015725058",
+    "https://x.com/dev_coma",
+    "https://x.com/dev_coma/status/2136416268022423922"
+  ],
+  "service_board": null,
+  "language": "en"
+}

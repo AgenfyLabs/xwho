@@ -102,6 +102,15 @@ const associations = [
   ["970370468472483840", ["Keyfold"]],
   ["2009454565524164611", ["ConvoSparr"]],
   ["1807062940748816384", ["AEOFlow"]],
+  ["1649703014377070592", ["Widgets For Notion", "PocketClaw"]],
+  ["2053081827942838279", ["phaseproof"]],
+  ["1453603946791120896", ["Wimi"]],
+  ["2017072359115509760", ["Potluck"]],
+  ["1206350354541101057", ["Launchverse"]],
+  ["1849513610382352384", ["UniPrep"]],
+  ["16550586", ["UserLoop"]],
+  ["753034490", ["dectus", "lottum"]],
+  ["1915114021990346752", ["VeloxDB"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(2, "0")}`, display_name: `Person ${String(index).padStart(2, "0")}`, language: "en",
@@ -214,6 +223,17 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Keyfold")).toEqual(["Keyfold"]);
   expect(names("Convo Sparr")).toEqual(["ConvoSparr"]);
   expect(names("AEO Flow")).toEqual(["AEOFlow"]);
+  expect(names("WidgetsForNotion")).toEqual(["Widgets For Notion"]);
+  expect(names("Pocket Claw")).toEqual(["PocketClaw"]);
+  expect(names("Phase Proof")).toEqual(["phaseproof"]);
+  expect(names("Wimi CLI")).toEqual(["Wimi"]);
+  expect(names("Potluck AI")).toEqual(["Potluck"]);
+  expect(names("Launch Verse")).toEqual(["Launchverse"]);
+  expect(names("Uni Prep")).toEqual(["UniPrep"]);
+  expect(names("User Loop")).toEqual(["UserLoop"]);
+  expect(names("视频赞助")).toEqual(["dectus"]);
+  expect(names("房地产文档")).toEqual(["lottum"]);
+  expect(names("Velox DB")).toEqual(["VeloxDB"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

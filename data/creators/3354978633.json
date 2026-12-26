@@ -1,0 +1,39 @@
+{
+  "x_user_id": "3354978633",
+  "handle": "mcflyDev",
+  "display_name": "Gautier",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "ApparenceKit",
+    "KUBBO",
+    "Flutter"
+  ],
+  "summary": "独立开发 Flutter 项目模板 ApparenceKit 和习惯追踪工具 KUBBO，后者把日常任务与一座中世纪城镇的建设连起来。",
+  "verified_works": [
+    {
+      "title": "用 ApparenceKit 组织 Flutter 应用的通用模块",
+      "description": "他把不同项目里反复用到的登录、新手引导、订阅和通知流程整理成可复用的起始模板。",
+      "url": "https://apparencekit.dev/"
+    },
+    {
+      "title": "把每日习惯变成 KUBBO 城镇的建设进度",
+      "description": "用户在任务界面记录习惯，完成后积累经验，再到地图上查看自己的中世纪城镇如何发展。",
+      "url": "https://kubbo.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-10T22:01:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3354978633",
+    "https://x.com/mcflyDev",
+    "https://x.com/mcflyDev/status/2098049129188675655"
+  ],
+  "service_board": null,
+  "language": "en"
+}

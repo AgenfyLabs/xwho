@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1915114021990346752",
+  "handle": "abenezer_dev",
+  "display_name": "Beni Dev",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "VeloxDB",
+    "MCP",
+    "SQL"
+  ],
+  "summary": "开发开源数据库客户端 VeloxDB，关注如何把数据库的读取权限和执行修改的决定分开交给智能体与用户。",
+  "verified_works": [
+    {
+      "title": "用 VeloxDB 为编程助手选择只读连接",
+      "description": "他介绍了内置的 MCP 服务。用户选择可共享的连接，助手建议的修改会在客户端中打开为 SQL，等待用户处理。",
+      "url": "https://x.com/abenezer_dev/status/2136420486418747394"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T15:56:36+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1915114021990346752",
+    "https://x.com/abenezer_dev",
+    "https://x.com/abenezer_dev/status/2136732899059581163",
+    "https://veloxdb.dev/",
+    "https://github.com/veloxbase/veloxdb",
+    "https://x.com/velox_db/status/2136419945898823815"
+  ],
+  "service_board": null,
+  "language": "en"
+}
