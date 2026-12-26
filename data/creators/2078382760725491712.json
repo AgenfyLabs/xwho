@@ -1,0 +1,38 @@
+{
+  "x_user_id": "2078382760725491712",
+  "handle": "AndreUxStudio",
+  "display_name": "Andre",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "n8n",
+    "AI",
+    "Automation"
+  ],
+  "summary": "开发自动化工作流，用流程图记录 AI 处理文档和根据知识库回复客户问题的步骤。",
+  "verified_works": [
+    {
+      "title": "从文档上传到字段校验和入库",
+      "description": "流程先读取文件并提取数据，再根据校验结果分流。通过检查的数据写入 Airtable，未通过的记录转向通知环节。",
+      "url": "https://x.com/AndreUxStudio/status/2131360649217253863"
+    },
+    {
+      "title": "用知识库为 WhatsApp 客服生成回复",
+      "description": "工作流从客户消息开始，在 Pinecone 中搜索知识库，调用模型生成回应，再由消息节点发送给客户。",
+      "url": "https://x.com/AndreUxStudio/status/2131360024651829520"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-11T20:09:12+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2078382760725491712",
+    "https://x.com/AndreUxStudio",
+    "https://x.com/AndreUxStudio/status/2131360649217253863",
+    "https://x.com/AndreUxStudio/status/2090380287913980123"
+  ],
+  "service_board": null,
+  "language": "en"
+}

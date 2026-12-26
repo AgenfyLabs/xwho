@@ -1,0 +1,41 @@
+{
+  "x_user_id": "17432774",
+  "handle": "bradshannon",
+  "display_name": "Brad Shannon",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "智能体",
+    "Vitly",
+    "Agent Action Firewall"
+  ],
+  "summary": "软件工程负责人，开发智能体操作审批工具和聚会选址应用，也是酒店评论服务 GuestGem 的联合创办人。",
+  "verified_works": [
+    {
+      "title": "为智能体执行的操作设置人工审批",
+      "description": "Agent Action Firewall 的早期版本按团队规则检查智能体拟执行的操作，遇到需要人确认的情况会先请求审批，并保存操作记录。",
+      "url": "https://agentactionfirewall.com/"
+    },
+    {
+      "title": "用 Vitly 比较大家到会面地点的路程",
+      "description": "Vitly 根据多位参与者的出发地点寻找中间区域，推荐附近的餐馆和咖啡馆，并列出每个人预计花在路上的时间。",
+      "url": "https://getvitly.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-07-18T04:33:46+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/17432774",
+    "https://x.com/bradshannon",
+    "https://x.com/bradshannon/status/2078216611631145287",
+    "https://bradshannon.me/",
+    "https://www.guestgem.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

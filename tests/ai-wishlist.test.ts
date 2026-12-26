@@ -141,6 +141,16 @@ const associations = [
   ["2542929338", ["Social Kirin"]],
   ["2049950519108464640", ["Viewlio"]],
   ["875727883444129792", ["Invited"]],
+  ["1720579445440860160", ["BetterImage"]],
+  ["1116458034505629696", ["Concord AI"]],
+  ["809034664090464256", ["Genlook"]],
+  ["237830227", ["RapidForm"]],
+  ["1353447414624116736", ["RedditGrow"]],
+  ["856505068299747328", ["noodlbox"]],
+  ["1202617234109194240", ["ShipSafe AI"]],
+  ["17432774", ["Agent Action Firewall", "Vitly"]],
+  ["1366404877", ["Melso"]],
+  ["2092362966889111552", ["Acquire Scout"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -300,6 +310,17 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("SocialKirin")).toEqual(["Social Kirin"]);
   expect(names("观众留存")).toEqual(["Viewlio"]);
   expect(names("Invited Labs")).toEqual(["Invited"]);
+  expect(names("Better Image")).toEqual(["BetterImage"]);
+  expect(names("ConcordAI")).toEqual(["Concord AI"]);
+  expect(names("Gen Look")).toEqual(["Genlook"]);
+  expect(names("Rapid Form")).toEqual(["RapidForm"]);
+  expect(names("Reddit Grow")).toEqual(["RedditGrow"]);
+  expect(names("Noodl Box")).toEqual(["noodlbox"]);
+  expect(names("ShipSafeAI")).toEqual(["ShipSafe AI"]);
+  expect(names("AgentActionFirewall")).toEqual(["Agent Action Firewall"]);
+  expect(names("会面选址")).toEqual(["Vitly"]);
+  expect(names("Melso AI")).toEqual(["Melso"]);
+  expect(names("AcquireScout")).toEqual(["Acquire Scout"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

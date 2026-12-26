@@ -1,0 +1,40 @@
+{
+  "x_user_id": "809034664090464256",
+  "handle": "thibault_mthh",
+  "display_name": "Thibault Mthh",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Genlook",
+    "Shopify",
+    "Hardware"
+  ],
+  "summary": "独立创办服装试穿工具 Genlook，也记录自己在深圳制作桌面空气质量传感器的过程。",
+  "verified_works": [
+    {
+      "title": "用顾客照片和商品图生成试穿预览",
+      "description": "Genlook 在 Shopify 等店铺的商品页接收顾客照片，配合商家已有的服装图片生成试穿效果。顾客更换商品时可沿用同一张照片。",
+      "url": "https://genlook.app/"
+    },
+    {
+      "title": "在深圳组装桌面空气质量传感器原型",
+      "description": "他展示了从定制电路板到数控加工铝制外壳的过程，记录电子部件和外壳如何组合成桌面原型。",
+      "url": "https://x.com/thibault_mthh/status/2132775616395022405"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T17:27:05+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/809034664090464256",
+    "https://x.com/thibault_mthh",
+    "https://x.com/thibault_mthh/status/2136030894397722900"
+  ],
+  "service_board": null,
+  "language": "en"
+}

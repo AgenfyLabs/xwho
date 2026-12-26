@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1411057329169182720",
+  "handle": "arminayat",
+  "display_name": "Armin Ayat",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "智能体",
+    "AGENTS.md",
+    "软件工程"
+  ],
+  "summary": "软件工程师、技术负责人和创办人，写作关注团队如何让编程助手沿用之前的工程决策和修复经验。",
+  "verified_works": [
+    {
+      "title": "让编程助手在项目里留下可复用的经验",
+      "description": "他把架构决策、接口约定和已知问题放进仓库，说明如何按前后端分别维护文档，并在每次改动后更新团队共用的记录。",
+      "url": "https://x.com/arminayat/status/2077402550958272547"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T01:55:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1411057329169182720",
+    "https://x.com/arminayat",
+    "https://x.com/arminayat/status/2132897466311733703"
+  ],
+  "service_board": null,
+  "language": "en"
+}

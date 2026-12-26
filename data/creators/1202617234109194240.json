@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1202617234109194240",
+  "handle": "BendikMatej",
+  "display_name": "Matej Bendík",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "MakeDock",
+    "ShipSafe AI",
+    "软件工程"
+  ],
+  "summary": "软件工程师，开发了让团队跟踪 AI 编程项目上线检查的 ShipSafe AI，也制作生成桌面图标栏图片的工具。",
+  "verified_works": [
+    {
+      "title": "用 ShipSafe AI 跟踪应用上线前的复核",
+      "description": "他把检查记录、修改审批和复测结果集中在 Notion 中，给使用 Codex、Claude Code 或 Cursor 的开发者提供同一套留存证据和报告的流程。",
+      "url": "https://www.matejbendik.com/products/shipsafe-ai"
+    },
+    {
+      "title": "拖动图标制作 macOS 风格的程序坞图片",
+      "description": "MakeDock 允许使用者拖放图标改变应用次序，再以 PNG 或 SVG 格式导出排好的图像。",
+      "url": "https://github.com/MatejBendik/MakeDock"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T00:29:29+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1202617234109194240",
+    "https://x.com/BendikMatej",
+    "https://x.com/BendikMatej/status/2136499581546283463",
+    "https://matejbendik.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

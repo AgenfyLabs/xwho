@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1391307893308153858",
+  "handle": "DevvratHans",
+  "display_name": "Devvrat Hans",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Aback Tools",
+    "Aback Chess",
+    "Web apps"
+  ],
+  "summary": "创办 Aback Group，开发在线文件转换工具和从国际象棋对局中生成练习题的复盘应用。",
+  "verified_works": [
+    {
+      "title": "用 Aback Tools 调整图片格式与文件大小",
+      "description": "这套网页工具包含 PNG 转 JPG 和 HEIC 转 JPG。转换 PNG 时可用滑块调整输出质量，比较画质和文件大小。",
+      "url": "https://abacktools.com/"
+    },
+    {
+      "title": "把棋局中的失误变成 Aback Chess 练习题",
+      "description": "棋手导入棋谱后可以逐步回看落子评价，并把自己下错的局面变成练习题，再次尝试选择下一步棋。",
+      "url": "https://abackchess.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T22:26:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1391307893308153858",
+    "https://x.com/DevvratHans",
+    "https://x.com/DevvratHans/status/2136106129755357669",
+    "https://aback.group/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

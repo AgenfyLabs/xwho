@@ -1,0 +1,34 @@
+{
+  "x_user_id": "237830227",
+  "handle": "venelinkochev",
+  "display_name": "Venelin K.",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "RapidForm",
+    "MCP",
+    "Web forms"
+  ],
+  "summary": "利用工作之余独立开发软件，关注怎样把网页表单的制作、嵌入和提交处理连起来。",
+  "verified_works": [
+    {
+      "title": "从一句需求到嵌入网页的 RapidForm 表单",
+      "description": "使用者描述想收集的信息，工具生成表单和嵌入代码，并接收提交结果。开发者也可以通过 MCP 在 Claude 或 Cursor 中创建表单。",
+      "url": "https://rapidform.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T23:02:46+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/237830227",
+    "https://x.com/venelinkochev",
+    "https://x.com/venelinkochev/status/2136477759748628803"
+  ],
+  "service_board": null,
+  "language": "en"
+}
