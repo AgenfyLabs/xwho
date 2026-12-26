@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1270285122298957825",
+  "handle": "louisagareiss",
+  "display_name": "Louisa Gareiss",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "iOS",
+    "Garden of Sound",
+    "Game design"
+  ],
+  "summary": "iOS 工程师、Komorebi Labs 创办人，用首款游戏 Garden of Sound 探索如何让音乐节奏和屏幕上的花朵彼此呼应。",
+  "verified_works": [
+    {
+      "title": "轻触光点让 Garden of Sound 里的花朵开放",
+      "description": "玩家跟着节奏轻触移动的光点，每次触碰都会奏响音符，让花园里的植物绽放。切换场景时，背景声也会从海浪变成雨声等不同的环境音。",
+      "url": "https://apps.apple.com/ie/app/garden-of-sound/id6836462641"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T11:48:58+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1270285122298957825",
+    "https://x.com/louisagareiss",
+    "https://x.com/louisagareiss/status/2134496252759003493"
+  ],
+  "service_board": null,
+  "language": "en"
+}

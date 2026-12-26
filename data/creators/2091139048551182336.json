@@ -1,0 +1,39 @@
+{
+  "x_user_id": "2091139048551182336",
+  "handle": "MaikelHajiabadi",
+  "display_name": "Maikel Hajiabadi",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "KiwiDesk",
+    "macOS",
+    "Window management"
+  ],
+  "summary": "独立开发 KiwiCanopy 旗下的 Mac 工具，研究窗口布局怎样适应显示器数量的变化。",
+  "verified_works": [
+    {
+      "title": "让 KiwiDesk 在单屏和双屏之间沿用一份配置",
+      "description": "他在平铺式窗口管理器中调整配置方式。用户可以接上第二台显示器再拔掉，前后都用同一份布局配置。",
+      "url": "https://x.com/MaikelHajiabadi/status/2128074651402186904"
+    },
+    {
+      "title": "给 KiwiDesk 的外观选择器配上不同的预览图",
+      "description": "他为每个内置外观准备了一幅配图，在图里藏入应用标志，展示了用户切换外观时如何通过图片辨认不同选项。",
+      "url": "https://x.com/MaikelHajiabadi/status/2134081005124497706"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T08:18:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2091139048551182336",
+    "https://x.com/MaikelHajiabadi",
+    "https://x.com/MaikelHajiabadi/status/2134081005124497706"
+  ],
+  "service_board": null,
+  "language": "en"
+}

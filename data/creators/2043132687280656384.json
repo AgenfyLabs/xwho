@@ -1,0 +1,32 @@
+{
+  "x_user_id": "2043132687280656384",
+  "handle": "amanobviously",
+  "display_name": "Aman",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "MegaKit",
+    "CSS",
+    "Web tools"
+  ],
+  "summary": "制作网页工具集 MegaKit，把设计和日常工作中常见的换算做成可以在浏览器里直接调整的计算器。",
+  "verified_works": [
+    {
+      "title": "用 MegaKit 把像素字号换算成相对单位",
+      "description": "在图片与设计工具中输入像素数和基础字号，换算器会列出对应的 rem、em、点数和百分比，并给出可复制的 CSS 字号声明。",
+      "url": "https://megakit.online/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T09:32:27+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2043132687280656384",
+    "https://x.com/amanobviously",
+    "https://x.com/amanobviously/status/2136636223775211878"
+  ],
+  "service_board": null,
+  "language": "en"
+}

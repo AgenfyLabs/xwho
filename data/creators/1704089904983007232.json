@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1704089904983007232",
+  "handle": "WilliamQubits",
+  "display_name": "William Mabotja",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "ChatView",
+    "智能体",
+    "Mobile development"
+  ],
+  "summary": "开发 ChatView，把编程助手等待人工确认的步骤移到手机上，写下离开电脑后如何跟进代码改动。",
+  "verified_works": [
+    {
+      "title": "在手机上审阅编程助手的修改",
+      "description": "William 记录了自己的工作流程。终端里的助手继续执行任务，需要确认时，他用 ChatView 查看进展、审阅改动并决定是否允许下一步操作。",
+      "url": "https://medium.com/@williammabotjaeng/how-i-code-from-my-phone-820b12d54d4d"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T21:46:41+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1704089904983007232",
+    "https://x.com/WilliamQubits",
+    "https://x.com/WilliamQubits/status/2136096226206441747"
+  ],
+  "service_board": null,
+  "language": "en"
+}

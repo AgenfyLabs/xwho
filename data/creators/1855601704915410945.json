@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1855601704915410945",
+  "handle": "chriscompiles",
+  "display_name": "chris",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Claude Code",
+    "Linux",
+    "Omarchy"
+  ],
+  "summary": "利用业余时间制作桌面工具，尝试让 Linux 用户在 Omarchy 状态栏里用语音控制常用操作。",
+  "verified_works": [
+    {
+      "title": "从 Omarchy 状态栏用语音调整 Linux 桌面",
+      "description": "他演示了一个借助 Claude Code 制作的个人原型。按下快捷键后可以说出主题、音量或工作区调整要求，部分操作会先弹出允许或拒绝的选项。",
+      "url": "https://x.com/chriscompiles/status/2135457850256499012"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T16:55:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1855601704915410945",
+    "https://x.com/chriscompiles",
+    "https://x.com/chriscompiles/status/2136747595280142780"
+  ],
+  "service_board": null,
+  "language": "en"
+}

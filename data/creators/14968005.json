@@ -1,0 +1,32 @@
+{
+  "x_user_id": "14968005",
+  "handle": "craigss",
+  "display_name": "Craig S. Smith",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Eye On AI",
+    "Machine learning",
+    "Interviews"
+  ],
+  "summary": "长期撰写人工智能报道，在 Eye On AI 中通过采访研究者梳理技术想法是怎样形成和发展的。",
+  "verified_works": [
+    {
+      "title": "对谈 Samy 与 Yoshua Bengio 的早期神经网络合作",
+      "description": "Craig 请两兄弟回顾成长环境和早期合作，讲述两人各自的研究经历怎样在神经网络研究上交汇。",
+      "url": "https://www.eye-on.ai/podcast-012"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-03-23T23:09:20+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14968005",
+    "https://x.com/craigss",
+    "https://x.com/craigss/status/2036097974187466821"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1604780066612908032",
+  "handle": "dominik_rapacki",
+  "display_name": "Dominik Rapacki",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "meetergo",
+    "MCP",
+    "Scheduling"
+  ],
+  "summary": "创办日程预约平台 meetergo，关注如何让 AI 助手在对话中查询空档和协调改期。",
+  "verified_works": [
+    {
+      "title": "让助手用 meetergo 查询空档和调整预约",
+      "description": "平台用 MCP 向助手提供会议类型、可用时间和已有预约等信息。助手可以按要求调整时间、添加参与者或生成一次性预约链接。",
+      "url": "https://meetergo.com/en/mcp"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-07T00:06:05+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1604780066612908032",
+    "https://x.com/dominik_rapacki",
+    "https://x.com/dominik_rapacki/status/2118736688264700243",
+    "https://meetergo.com/en/authors/dominik-rapacki",
+    "https://x.com/dominik_rapacki/status/2087099023513551183"
+  ],
+  "service_board": null,
+  "language": "en"
+}

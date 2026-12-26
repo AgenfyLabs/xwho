@@ -1,0 +1,41 @@
+{
+  "x_user_id": "16618224",
+  "handle": "DilyanDimitrov",
+  "display_name": "Dilyan Dimitrov",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "LocalRemote",
+    "SFTP",
+    "RaceCalendar"
+  ],
+  "summary": "在本职工作之外开发 Mac 文件管理器和赛事日历，记录从调整双栏操作到补充赛事分类的产品变化。",
+  "verified_works": [
+    {
+      "title": "在双栏文件管理器中拖动文件到远程服务器",
+      "description": "他演示了在 Mac 上同时浏览本地文件夹和远程目录，拖放传输文件并保存常用目录组合。发布帖将工具称为 File Bridge，随后的项目链接显示为 LocalRemote。",
+      "url": "https://x.com/DilyanDimitrov/status/2099411864501489734"
+    },
+    {
+      "title": "为 RaceCalendar 增加两项赛和铁人三项",
+      "description": "看到路跑主办方在同一赛事中增加骑行和多项比赛后，他更新日历分类，让参赛者也能找到两项赛和铁人三项。",
+      "url": "https://x.com/DilyanDimitrov/status/2135819015704731758"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T03:25:09+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/16618224",
+    "https://x.com/DilyanDimitrov",
+    "https://x.com/DilyanDimitrov/status/2135819015704731758",
+    "https://x.com/DilyanDimitrov/status/2099411864501489734",
+    "https://x.com/DilyanDimitrov/status/2099411876992197037"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,33 @@
+{
+  "x_user_id": "390289138",
+  "handle": "FiloPietra",
+  "display_name": "Filippo Pietrantonio",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Rainfrog",
+    "AI",
+    "视频"
+  ],
+  "summary": "参与 Rainfrog 的视频生成工具开发，展示创意团队如何把文字描述和视觉参考组合成生成任务。",
+  "verified_works": [
+    {
+      "title": "在 Rainfrog 画布上连接创意素材与生成步骤",
+      "description": "用户把产品、风格和场景等素材节点连接到生成节点。Filippo 还用自己的作品演示团队开发的引擎如何从文字描述生成视频。",
+      "url": "https://rainfrog.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T20:36:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/390289138",
+    "https://x.com/FiloPietra",
+    "https://x.com/FiloPietra/status/2135716125086454033",
+    "https://x.com/FiloPietra/status/2133885888669290956"
+  ],
+  "service_board": null,
+  "language": "en"
+}

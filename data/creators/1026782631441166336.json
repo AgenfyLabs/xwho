@@ -1,0 +1,42 @@
+{
+  "x_user_id": "1026782631441166336",
+  "handle": "DamjanDabo",
+  "display_name": "Damjan Dabo",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "Itemlist",
+    "ReleaseRocket",
+    "iOS"
+  ],
+  "summary": "独立开发物品管理应用 Itemlist，并与 Sara 共同创办 ReleaseRocket，负责产品和市场工作。",
+  "verified_works": [
+    {
+      "title": "按房间和收纳位置查找 Itemlist 里的物品",
+      "description": "使用者可以把物品登记在房间、柜子或柜子里的箱子中，之后通过搜索查到从地点到具体收纳盒的完整路径。",
+      "url": "https://getitemlist.app/"
+    },
+    {
+      "title": "把代码版本间的改动写成发布说明草稿",
+      "description": "ReleaseRocket 读取版本标签之间的提交信息，把用户能感知的变化整理成更新日志和不同渠道的公告草稿，交给团队编辑确认。",
+      "url": "https://www.releaserocket.io/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:32:30+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1026782631441166336",
+    "https://x.com/DamjanDabo",
+    "https://x.com/DamjanDabo/status/2136530542472634855",
+    "https://dabo.dev/",
+    "https://x.com/DamjanDabo/status/2101987440131031466"
+  ],
+  "service_board": null,
+  "language": "en"
+}
