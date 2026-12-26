@@ -1,0 +1,40 @@
+{
+  "x_user_id": "2856273926",
+  "handle": "timsemelin",
+  "display_name": "Timothée Semelin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Robotics",
+    "Physical AI",
+    "Industry analysis"
+  ],
+  "summary": "ZenPAI 创办团队成员，跟踪人形机器人行业，从展会的技术议程和厂商发布的短片观察行业动向。",
+  "verified_works": [
+    {
+      "title": "CES 周边的实体 AI 议程梳理",
+      "description": "从周边活动中挑出机器人数据、模型泛化和人形机器人展示等主题。",
+      "url": "https://x.com/timsemelin/status/2136824411776851989"
+    },
+    {
+      "title": "人形机器人公司的节日短片观察",
+      "description": "比较各家厂商借节日场景展示机器人动作和个性的方式。",
+      "url": "https://x.com/timsemelin/status/2136824528785363117"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:00:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2856273926",
+    "https://x.com/timsemelin",
+    "https://x.com/timsemelin/status/2136824528785363117",
+    "https://zen-pai.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

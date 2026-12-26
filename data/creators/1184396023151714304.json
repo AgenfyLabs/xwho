@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1184396023151714304",
+  "handle": "SinaHartung",
+  "display_name": "Sina Hartung",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "AI",
+    "Workflow automation",
+    "Healthcare software"
+  ],
+  "summary": "Eureka 联合创办人兼首席运营官，团队从自身诊所的行政工作出发，开发处理预约变动和日常消息的工具。",
+  "verified_works": [
+    {
+      "title": "Eureka 诊所事务工具",
+      "description": "协助诊所处理前台消息和预约事务，并将需要专业人员确认的回复交由团队审核。",
+      "url": "https://eureka.md/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T01:03:03+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1184396023151714304",
+    "https://x.com/SinaHartung",
+    "https://x.com/SinaHartung/status/2136870420192354597",
+    "https://eureka.md/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

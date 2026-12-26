@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1162775414768635909",
+  "handle": "coderoflagos",
+  "display_name": "Opemipo Disu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Developer tools",
+    "Documentation",
+    "MCP"
+  ],
+  "summary": "Docny 创办人，开发面向软件团队的文档系统，写过作者如何在 AI 助手里查阅、编辑和发布文档的教程。",
+  "verified_works": [
+    {
+      "title": "Docny 开发文档系统介绍",
+      "description": "从软件变更与文档更新不同步的问题出发，介绍团队如何组织和维护开发文档。",
+      "url": "https://docny.io/blog/introduction-to-docny"
+    },
+    {
+      "title": "在 AI 助手中编辑 Docny 文档",
+      "description": "区分读者的只读查询与作者的编辑权限，演示如何在常用助手中更新页面。",
+      "url": "https://docny.io/blog/docs-inside-claude-chatgpt-and-cursor"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T21:06:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1162775414768635909",
+    "https://x.com/coderoflagos",
+    "https://x.com/coderoflagos/status/2136448485536956870",
+    "https://x.com/coderoflagos/status/2081673502445441142",
+    "https://docny.io/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

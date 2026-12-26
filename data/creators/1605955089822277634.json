@@ -1,0 +1,42 @@
+{
+  "x_user_id": "1605955089822277634",
+  "handle": "aschapmann",
+  "display_name": "Axel Schapmann",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "SaaS",
+    "智能体",
+    "Publishing"
+  ],
+  "summary": "独立开发多款小型软件，用 SquidX 安排社交内容，用 Fromly 把产品事件转成待审核的邮件草稿。",
+  "verified_works": [
+    {
+      "title": "SquidX 内容计划与分析",
+      "description": "在同一个工具里规划 X 内容、回看发布表现并连接 AI 助手。",
+      "url": "https://squidx.io/"
+    },
+    {
+      "title": "Fromly 事件邮件草稿",
+      "description": "根据注册、试用等事件生成邮件草稿，保留人工审核和发送步骤。",
+      "url": "https://fromly.io/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T16:55:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1605955089822277634",
+    "https://x.com/aschapmann",
+    "https://x.com/aschapmann/status/2136747805884535283",
+    "https://squidx.io/terms",
+    "https://fromly.io/terms",
+    "https://aschapmann.substack.com/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

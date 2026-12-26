@@ -1,0 +1,34 @@
+{
+  "x_user_id": "8293072",
+  "handle": "advany",
+  "display_name": "Ab Advany",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "AI",
+    "Education",
+    "SaaS"
+  ],
+  "summary": "SuperChild 创办人，为家庭和教学团队开发图卡练习工具，把日常练习拆成可以回看的小任务。",
+  "verified_works": [
+    {
+      "title": "SuperChild 图卡练习工具",
+      "description": "由 AI 读出指令，参与者在图卡中选择答案，带练人员可以查看首次作答和重试记录。",
+      "url": "https://superchild.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T00:57:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/8293072",
+    "https://x.com/advany",
+    "https://x.com/advany/status/2133245059651019227"
+  ],
+  "service_board": null,
+  "language": "en"
+}

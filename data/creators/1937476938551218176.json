@@ -1,0 +1,42 @@
+{
+  "x_user_id": "1937476938551218176",
+  "handle": "PatrickNeicu",
+  "display_name": "Patrick Neicu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Voice AI",
+    "Testing",
+    "开源"
+  ],
+  "summary": "GRAI Labs 创办人，为电话智能体设计模拟业务任务，公开了语音系统对照报告和回放调用过程的测试工具。",
+  "verified_works": [
+    {
+      "title": "GRAI Labs 电话语音对照实验",
+      "description": "用相同的模拟业务任务比较两种语音系统，检查通话过程与订单状态能否对应。",
+      "url": "https://grailabs.ai/benchmarks/gptvsgemini"
+    },
+    {
+      "title": "GRAI 语音测试工具集",
+      "description": "公开模拟任务、订单测试环境与调用检查工具，方便复查智能体做过的操作。",
+      "url": "https://github.com/patrick25076/grai-voice-bench"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-06T05:08:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1937476938551218176",
+    "https://x.com/PatrickNeicu",
+    "https://x.com/PatrickNeicu/status/2118450289233555812",
+    "https://x.com/PatrickNeicu/status/2104597124302409754",
+    "https://community.livekit.io/t/gemini-3-1-flash-live-vs-gpt-live-1-what-i-learned-from-60-phone-calls-with-open-source-evaluation-tools/2046"
+  ],
+  "service_board": null,
+  "language": "en"
+}

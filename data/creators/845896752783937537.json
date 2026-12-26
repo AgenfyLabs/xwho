@@ -1,0 +1,42 @@
+{
+  "x_user_id": "845896752783937537",
+  "handle": "Ashishgogula",
+  "display_name": "Ashish Gogula",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "React",
+    "UI design",
+    "智能体"
+  ],
+  "summary": "设计、开发并维护动画组件库 Planes，为开发者和编程智能体提供可复用的交互组件与实现规则。",
+  "verified_works": [
+    {
+      "title": "Planes 动画界面组件库",
+      "description": "提供轮播、卡片堆叠和手势控件等可加入 React 项目的动画组件。",
+      "url": "https://useplanes.com/"
+    },
+    {
+      "title": "Planes 编程智能体工具包",
+      "description": "把组件设计约定写成技能，让编程智能体按同一套交互方式实现界面。",
+      "url": "https://useplanes.com/agent-kit"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T01:58:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/845896752783937537",
+    "https://x.com/Ashishgogula",
+    "https://x.com/Ashishgogula/status/2136884249877975219",
+    "https://x.com/Ashishgogula/status/2127037425021309080",
+    "https://useplanes.com/about",
+    "https://www.ashishgogula.in/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,32 @@
+{
+  "x_user_id": "53024606",
+  "handle": "elkriefy",
+  "display_name": "Yossi Elkrief",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Browser automation",
+    "Testing",
+    "智能体"
+  ],
+  "summary": "用购物车任务比较浏览器在自动化流程里的表现，检查请求成功后智能体实际读到了哪些内容。",
+  "verified_works": [
+    {
+      "title": "购物车任务中的浏览器对照实验",
+      "description": "对照页面返回状态与实际读到的文字，展示只检查请求是否成功会漏掉的问题。",
+      "url": "https://x.com/elkriefy/status/2136895478193095096"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T02:43:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/53024606",
+    "https://x.com/elkriefy",
+    "https://x.com/elkriefy/status/2136895680215974178"
+  ],
+  "service_board": null,
+  "language": "en"
+}

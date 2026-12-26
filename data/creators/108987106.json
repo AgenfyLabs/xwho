@@ -1,0 +1,41 @@
+{
+  "x_user_id": "108987106",
+  "handle": "ali_ilhami",
+  "display_name": "Ali İlhami Öztan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "AI",
+    "SaaS",
+    "Developer experience"
+  ],
+  "summary": "Octo Studio 联合创办人，参与开发 Nuvio 的财务工具，分享如何用两个智能体步骤把团队变更记录改成用户看得懂的发布说明。",
+  "verified_works": [
+    {
+      "title": "Nuvio 财务助手与开放接口",
+      "description": "介绍财务数据问答、可调整的数据表，以及在不同工具间传递数据的接口。",
+      "url": "https://nuvio.io/nuvio-academy/introducing-nuvio-2-0"
+    },
+    {
+      "title": "从合并记录生成两版发布说明",
+      "description": "先给合并的改动分类并交由团队复核，再用这份记录生成用户能看懂的更新说明。",
+      "url": "https://x.com/ali_ilhami/status/2136493704500162980"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T05:16:03+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/108987106",
+    "https://x.com/ali_ilhami",
+    "https://x.com/ali_ilhami/status/2136571698929426762",
+    "https://x.com/ali_ilhami/status/2136493704500162980",
+    "https://nuvio.io/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
