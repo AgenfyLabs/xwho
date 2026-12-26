@@ -220,6 +220,11 @@ const associations = [
   ["14280661", ["OpenCog Hyperon"]],
   ["22113265", ["Un-0"]],
   ["19739933", ["Zoom AI Companion"]],
+  ["942412840673169408", ["Statefold"]],
+  ["68904398", ["Sound Native"]],
+  ["122679255", ["Monocards"]],
+  ["1887872383748636672", ["SoftSync"]],
+  ["104504161", ["ask.recipes"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -466,6 +471,11 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Open Cog Hyperon")).toEqual(["OpenCog Hyperon"]);
   expect(names("振荡器模型")).toEqual(["Un-0"]);
   expect(names("Zoom Companion")).toEqual(["Zoom AI Companion"]);
+  expect(names("State Fold")).toEqual(["Statefold"]);
+  expect(names("SoundNative")).toEqual(["Sound Native"]);
+  expect(names("品牌样式")).toEqual(["Monocards"]);
+  expect(names("跟进审批")).toEqual(["SoftSync"]);
+  expect(names("个人食谱集")).toEqual(["ask.recipes"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

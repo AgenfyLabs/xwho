@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1850106688227213312",
+  "handle": "erildox",
+  "display_name": "Erildo",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Cogit",
+    "JavaScript",
+    "开源"
+  ],
+  "summary": "开发开源项目 Cogit，探索怎样按合作偏好寻找联合创始人和组建团队。",
+  "verified_works": [
+    {
+      "title": "Cogit 的联合创始人匹配设计",
+      "description": "他在仓库说明中介绍了项目的缘起和匹配方式，并列出团队成员通过投票参与决策的设计。",
+      "url": "https://github.com/Erildo/cofounders"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T13:24:46+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1850106688227213312",
+    "https://x.com/erildox",
+    "https://x.com/erildox/status/2135245137756164119"
+  ],
+  "service_board": null,
+  "language": "en"
+}

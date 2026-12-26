@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1479460496",
+  "handle": "afkashish",
+  "display_name": "Ashish Kumar",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "React Native",
+    "timbre",
+    "Vento"
+  ],
+  "summary": "开发跨平台移动应用，作品包括 React Native 播放引擎 timbre 和离线记账应用 Vento。",
+  "verified_works": [
+    {
+      "title": "timbre 的跨平台播放引擎与媒体会话",
+      "description": "他让 iOS 和 Android 共用 libmpv 播放核心，单独管理媒体会话，让应用界面关闭后仍能从锁屏控制播放。",
+      "url": "https://afkcodes.github.io/timbre/"
+    },
+    {
+      "title": "Vento 的本地记账和预算分析",
+      "description": "用户可以在手机上离线记录交易、查看支出趋势并管理不同预算。",
+      "url": "https://vento.money/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T15:14:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1479460496",
+    "https://x.com/afkashish",
+    "https://x.com/afkashish/status/2136722177793626163",
+    "https://afk.codes/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

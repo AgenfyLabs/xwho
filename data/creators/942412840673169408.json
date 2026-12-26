@@ -1,0 +1,37 @@
+{
+  "x_user_id": "942412840673169408",
+  "handle": "zxcodes",
+  "display_name": "Mohammed Farmaan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Statefold",
+    "Git",
+    "智能体"
+  ],
+  "summary": "Statefold 创始人，开发供多个编程智能体协作的云端环境，让开发者可以从手机查看运行结果。",
+  "verified_works": [
+    {
+      "title": "把本地编程任务交给 Statefold",
+      "description": "他在视频里展示如何把任务转到云端，供不同编程智能体接续处理，随后在浏览器里检查修改和预览。",
+      "url": "https://x.com/zxcodes/status/2134131199476134368"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T17:32:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/942412840673169408",
+    "https://x.com/zxcodes",
+    "https://x.com/zxcodes/status/2136757012386209973",
+    "https://x.com/zxcodes/status/2134131199476134368",
+    "https://farmaan.dev/work",
+    "https://statefold.sh/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
