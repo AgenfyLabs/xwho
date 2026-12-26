@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1691821349566631936",
+  "handle": "mmaazkhanhere",
+  "display_name": "Mian Maaz Ullah Khan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "RAG",
+    "智能体",
+    "Evaluation"
+  ],
+  "summary": "编写检索增强生成的评测工具，并用多智能体辩论实验观察模型怎样检索资料、构建论点和评价回答。",
+  "verified_works": [
+    {
+      "title": "RAG Config Lab 检索配置评测",
+      "description": "仓库提供评测脚本、基准数据和 Streamlit 界面，方便比较不同检索设计对准确性和运行表现的影响。",
+      "url": "https://github.com/mmaazkhanhere/rag-config-lab"
+    },
+    {
+      "title": "AI Debate Arena 智能体辩论实验",
+      "description": "多个智能体借助网页检索准备论据，按回合辩论，再由独立的评委智能体给出评价。",
+      "url": "https://github.com/mmaazkhanhere/debate-agents"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T03:17:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1691821349566631936",
+    "https://x.com/mmaazkhanhere",
+    "https://x.com/mmaazkhanhere/status/2135092187356680591",
+    "https://github.com/mmaazkhanhere"
+  ],
+  "service_board": null,
+  "language": "en"
+}

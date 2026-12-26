@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1740615395642421248",
+  "handle": "Misbahtwts",
+  "display_name": "Misbah",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Kiki",
+    "macOS",
+    "智能体"
+  ],
+  "summary": "开发 Mac 助手原型 Kiki，尝试把对话、屏幕访问和操作确认放在屏幕顶部的交互界面里。",
+  "verified_works": [
+    {
+      "title": "Kiki 的 Mac 交互原型",
+      "description": "演示展示了屏幕顶部的角色界面。作者说明，设计上由用户主动开启屏幕查看，并在修改前确认。",
+      "url": "https://x.com/Misbahtwts/status/2136762540969636038"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T21:44:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1740615395642421248",
+    "https://x.com/Misbahtwts",
+    "https://x.com/Misbahtwts/status/2136820526769398224"
+  ],
+  "service_board": null,
+  "language": "en"
+}

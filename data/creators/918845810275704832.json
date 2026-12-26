@@ -1,0 +1,38 @@
+{
+  "x_user_id": "918845810275704832",
+  "handle": "technicalyblond",
+  "display_name": "Sammii",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Web animation",
+    "Interaction design",
+    "Prototyping"
+  ],
+  "summary": "设计可交互的网页小样，把抽出卡片、撕下纸张等日常动作做成可以用手势控制的界面。",
+  "verified_works": [
+    {
+      "title": "网页上的皮革卡包",
+      "description": "演示点击卡包中的一张卡片时，卡片如何从夹层中滑出并停在上方。",
+      "url": "https://x.com/technicalyblond/status/2136522383733174656"
+    },
+    {
+      "title": "可撕取的便笺本交互",
+      "description": "用户拉动最上面的一页，界面根据拖拽动作表现纸张与便笺本分离的过程。",
+      "url": "https://x.com/technicalyblond/status/2136159997167833378"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:00:05+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/918845810275704832",
+    "https://x.com/technicalyblond",
+    "https://x.com/technicalyblond/status/2136522383733174656",
+    "https://sammii.dev/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

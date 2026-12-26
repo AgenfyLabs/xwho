@@ -1,0 +1,35 @@
+{
+  "x_user_id": "911084322274213888",
+  "handle": "krishnapro_",
+  "display_name": "Krishna Kumar",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Java",
+    "Spring Boot",
+    "PostgreSQL"
+  ],
+  "summary": "数据工程师，搭建数据处理流程，用 Java 和 PostgreSQL 开发可供多人分享笔记的后端。",
+  "verified_works": [
+    {
+      "title": "NotesCollab 笔记共享后端",
+      "description": "项目使用 Spring Boot 实现创建和共享笔记的服务，将笔记数据存入 PostgreSQL。",
+      "url": "https://github.com/Krishnapro/notescollab"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-14T15:37:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/911084322274213888",
+    "https://x.com/krishnapro_",
+    "https://x.com/krishnapro_/status/2132379318219313327",
+    "https://github.com/krishnapro"
+  ],
+  "service_board": null,
+  "language": "en"
+}

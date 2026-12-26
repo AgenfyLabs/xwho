@@ -1,0 +1,32 @@
+{
+  "x_user_id": "966312825584082944",
+  "handle": "pparik__",
+  "display_name": "Parik",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Data visualization",
+    "Generative art",
+    "AI tools"
+  ],
+  "summary": "把日常网络行为做成动态可视化实验，尝试用运动轨迹表达哪些习惯经常同时出现。",
+  "verified_works": [
+    {
+      "title": "用螺旋轨迹呈现数字习惯",
+      "description": "这段实验视频用螺旋上的点传递不同活动的信号，观察哪些行为经常成对发生。",
+      "url": "https://x.com/pparik__/status/2134748894596632660"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T04:32:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/966312825584082944",
+    "https://x.com/pparik__",
+    "https://x.com/pparik__/status/2134748894596632660"
+  ],
+  "service_board": null,
+  "language": "en"
+}

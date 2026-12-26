@@ -1,0 +1,50 @@
+{
+  "x_user_id": "2859390582",
+  "handle": "mikedutuandu",
+  "display_name": "Mike Du",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "DeskKeeper",
+    "SiteSeed",
+    "AI writing"
+  ],
+  "summary": "独立开发 DeskKeeper、SiteSeed 等工具，将客服答疑、文章撰写和短视频制作中的重复工作交给软件处理。",
+  "verified_works": [
+    {
+      "title": "DeskKeeper 客服机器人更新",
+      "description": "他记录了如何把实时通话接入聊天窗口，让机器人从团队的回复中学习，以及上线后遇到的通话故障。",
+      "url": "https://x.com/mikedutuandu/status/2131947427259183338"
+    },
+    {
+      "title": "SiteSeed 文章规划与发布",
+      "description": "根据网站主题规划文章，生成初稿、检查内容并将文章发布到用户自己的网站。",
+      "url": "https://siteseed.ai/"
+    },
+    {
+      "title": "StreakPlan 短视频剪辑",
+      "description": "工具从脚本和拍摄计划开始，辅助选择片段、添加字幕并生成短片封面。",
+      "url": "https://streakplan.com/"
+    },
+    {
+      "title": "HookPlaybook 写作草稿工具",
+      "description": "用户选择所在领域的热门帖文，参考其表达结构并按自己的口吻生成草稿。",
+      "url": "https://hookplaybook.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-13T11:00:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2859390582",
+    "https://x.com/mikedutuandu",
+    "https://x.com/mikedutuandu/status/2131947427259183338",
+    "https://mikedutuandu.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

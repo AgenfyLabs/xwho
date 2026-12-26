@@ -324,6 +324,14 @@ const associations = [
   ["2110241", ["HiDock"]],
   ["1004659232631861248", ["SnapPile"]],
   ["1316064120", ["Rehearse"]],
+  ["2859390582", ["DeskKeeper", "SiteSeed", "StreakPlan", "HookPlaybook"]],
+  ["485519497", ["Codex Limits", "Murmurd"]],
+  ["1691821349566631936", ["RAG Config Lab", "AI Debate Arena"]],
+  ["2591804196", ["NoBurn"]],
+  ["1946270459110301696", ["Orchestrator"]],
+  ["1444536780372467722", ["Nova"]],
+  ["3827710402", ["Guard Skills", "Delegate Skills"]],
+  ["1733127218987982849", ["Customa"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -688,6 +696,20 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("会议录音转写")).toEqual(["HiDock"]);
   expect(names("截图栈")).toEqual(["SnapPile"]);
   expect(names("演讲语速分析")).toEqual(["Rehearse"]);
+  expect(names("团队回复学习")).toEqual(["DeskKeeper"]);
+  expect(names("站点文章规划")).toEqual(["SiteSeed"]);
+  expect(names("短视频片段挑选")).toEqual(["StreakPlan"]);
+  expect(names("热门表达结构")).toEqual(["HookPlaybook"]);
+  expect(names("额度重置预测")).toEqual(["Codex Limits"]);
+  expect(names("团队异步简报")).toEqual(["Murmurd"]);
+  expect(names("检索配置评测")).toEqual(["RAG Config Lab"]);
+  expect(names("辩论评委")).toEqual(["AI Debate Arena"]);
+  expect(names("客户调用预算")).toEqual(["NoBurn"]);
+  expect(names("智能体执行路径")).toEqual(["Orchestrator"]);
+  expect(names("手机提醒助手")).toEqual(["Nova"]);
+  expect(names("智能体改动复审")).toEqual(["Guard Skills"]);
+  expect(names("命令行任务分派")).toEqual(["Delegate Skills"]);
+  expect(names("扫码问候")).toEqual(["Customa"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);
@@ -701,7 +723,9 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Person 0001")).toEqual(["Claude Code"]);
   expect(names("Person 0101")).toEqual(["usectl"]);
   expect(names("@MAKER_0103")).toEqual(["Liza AI"]);
-  expect(names("usage limits")).toEqual(["Codex"]);
+  expect(names("usage limits")).toEqual(["Codex", "Codex Limits", "NoBurn"]);
+  expect(names("CodexLimits")).toEqual(["Codex Limits"]);
+  expect(names("Codex Limits")).toEqual(["Codex", "Codex Limits"]);
   expect(names("用量限制")).toEqual(["Codex"]);
   expect(filterWishes(entries, "Gemini", "AI 助手").map(item => item.name)).toEqual(["Gemini App"]);
   expect(filterWishes(entries, "Gemini", "模型与 API").map(item => item.name)).toEqual(["Gemini API"]);
@@ -719,7 +743,11 @@ it("中英文草稿都只提及当前账号和所选产品，打开 X 编辑器"
       expect(text.match(/@/g)).toHaveLength(1);
       expect(text).toContain(entry.name);
       expect(text).toContain(language === "zh" ? "希望" : "love to see");
-      expect(text).not.toContain(entry.name === "Codex" ? "ChatGPT" : "Codex");
+      // Product names may overlap, for example Codex and Codex Limits.
+      const expected = language === "zh"
+        ? `@${entry.handle} 我想给 ${entry.name} 提个建议，希望能 `
+        : `@${entry.handle} One thing I’d love to see in ${entry.name} is `;
+      expect(text).toBe(expected);
     }
   }
 });

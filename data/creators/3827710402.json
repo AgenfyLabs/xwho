@@ -1,0 +1,41 @@
+{
+  "x_user_id": "3827710402",
+  "handle": "NagdyWP",
+  "display_name": "Ahmed Nagdy",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Guard Skills",
+    "Delegate Skills",
+    "WordPress"
+  ],
+  "summary": "开发 WordPress 插件和编程智能体工具，将任务分派、改动检查与人工决定是否合并分成不同步骤。",
+  "verified_works": [
+    {
+      "title": "Guard Skills 代码复查技能",
+      "description": "让智能体在完成任务后再检查一次改动，针对生成代码、测试和文档中的常见疏漏安排不同检查。",
+      "url": "https://github.com/amElnagdy/guard-skills"
+    },
+    {
+      "title": "Delegate Skills 编程任务分派",
+      "description": "用户可把已安装的命令行工具按功能开发、测试和界面等任务分组，让不同智能体完成改动后再集中审阅。",
+      "url": "https://github.com/amElnagdy/delegate-skills"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T03:36:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3827710402",
+    "https://x.com/NagdyWP",
+    "https://x.com/NagdyWP/status/2136184353478906047",
+    "https://github.com/amElnagdy",
+    "https://nagdy.me/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
