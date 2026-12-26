@@ -1,0 +1,33 @@
+{
+  "x_user_id": "15668072",
+  "handle": "jlengstorf",
+  "display_name": "Jason Lengstorf",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "CodeTV",
+    "Web Dev Challenge",
+    "视频"
+  ],
+  "summary": "为 CodeTV 制作开发者节目，让不同工程师在同一组限制条件下各自完成应用。",
+  "verified_works": [
+    {
+      "title": "用向量检索寻找相关视频的开发挑战",
+      "description": "这一期要求参与者用向量数据库开发聊天以外的 AI 应用。Jason 做了一个寻找相关视频的原型，并公开源代码。",
+      "url": "https://codetv.dev/series/web-dev-challenge/s1/dont-build-another-effin-chatbot"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T03:58:44+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15668072",
+    "https://x.com/jlengstorf",
+    "https://x.com/jlengstorf/status/2136189854451155205",
+    "https://github.com/learnwithjason/wdc-not-another-chatbot"
+  ],
+  "service_board": null,
+  "language": "en"
+}

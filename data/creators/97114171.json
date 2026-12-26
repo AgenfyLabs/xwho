@@ -1,0 +1,34 @@
+{
+  "x_user_id": "97114171",
+  "handle": "QuinnyPig",
+  "display_name": "Corey Quinn",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "AWS",
+    "FinOps",
+    "Podcast"
+  ],
+  "summary": "Duckbill 联合创始人，主持 Screaming in the Cloud，从工程团队的实际选择讨论云服务成本。",
+  "verified_works": [
+    {
+      "title": "与 Deana Solis 讨论把工作负载迁出云端",
+      "description": "他采访 FinOps 工程师 Deana Solis，讨论团队衡量云开支的方式，以及决定是否迁回自有基础设施时需要考虑的因素。",
+      "url": "https://www.lastweekinaws.com/podcast/screaming-in-the-cloud/cloud-repatriation-because-conspiracy-theories-are-cheaper-with-deana-solis/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T06:31:45+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/97114171",
+    "https://x.com/QuinnyPig",
+    "https://x.com/QuinnyPig/status/2136590749471039546"
+  ],
+  "service_board": null,
+  "language": "en"
+}

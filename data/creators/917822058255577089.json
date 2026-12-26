@@ -1,0 +1,46 @@
+{
+  "x_user_id": "917822058255577089",
+  "handle": "d__raptis",
+  "display_name": "Jim Raptis",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "BrandBird",
+    "AI Selfie Studio",
+    "Design"
+  ],
+  "summary": "独立设计工程师，开发截图编辑器 BrandBird、AI Selfie Studio 和可调节的渐变图形工具。",
+  "verified_works": [
+    {
+      "title": "可调节流动效果的网格渐变着色器",
+      "description": "他在演示中切换多个预设并调整流动渐变，展示同一工具如何生成不同的动态背景。",
+      "url": "https://x.com/d__raptis/status/2067978388162363548"
+    },
+    {
+      "title": "用 BrandBird 给截图设计背景和透视",
+      "description": "编辑器可以在产品截图后面加入渐变背景，并通过三维倾斜改变截图的展示角度。",
+      "url": "https://www.brandbird.app/"
+    },
+    {
+      "title": "AI Selfie Studio 的人像样式选择",
+      "description": "用户选择样式并上传自拍照，应用根据选择生成人像照片。",
+      "url": "https://www.aiselfie.studio/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T17:57:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/917822058255577089",
+    "https://x.com/d__raptis",
+    "https://x.com/d__raptis/status/2136400844572819625",
+    "https://www.jimraptis.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

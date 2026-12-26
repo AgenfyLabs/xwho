@@ -1,0 +1,40 @@
+{
+  "x_user_id": "26957643",
+  "handle": "kylegalbraith",
+  "display_name": "Kyle Galbraith",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Depot",
+    "Docker",
+    "CI"
+  ],
+  "summary": "Depot 联合创始人，开发远程镜像构建和持续集成基础设施。",
+  "verified_works": [
+    {
+      "title": "和搭档一起开发远程 Docker 构建服务",
+      "description": "他回顾了两人利用业余时间开发 Depot 的过程。开发者可以把镜像构建交给远程机器处理。",
+      "url": "https://x.com/kylegalbraith/status/1521161459220180992"
+    },
+    {
+      "title": "为 Depot 代码审查设置检查范围",
+      "description": "他所在的团队推出了按规则审阅代码的智能体。项目成员指定各自要检查的问题和触发事件，再查看审阅结果。",
+      "url": "https://depot.dev/blog/now-available-review-agents"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T04:28:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/26957643",
+    "https://x.com/kylegalbraith",
+    "https://x.com/kylegalbraith/status/2136559783822147785",
+    "https://depot.dev/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

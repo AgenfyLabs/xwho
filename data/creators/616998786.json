@@ -1,0 +1,42 @@
+{
+  "x_user_id": "616998786",
+  "handle": "jyangballin",
+  "display_name": "John Yang",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "SWE-agent",
+    "ProgramBench",
+    "智能体"
+  ],
+  "summary": "研究编程智能体如何解决软件问题，共同开发了 SWE-agent 和测试整套程序生成能力的 ProgramBench。",
+  "verified_works": [
+    {
+      "title": "让智能体从可执行文件出发重建程序",
+      "description": "这套评测向智能体提供编译后的程序和文档，要求它们在没有起始代码的情况下实现相同的行为。",
+      "url": "https://programbench.com/"
+    },
+    {
+      "title": "SWE-agent 如何为语言模型设计编程接口",
+      "description": "他与合作者研究文件检索、修改和运行测试的交互方式如何影响模型修复软件问题的能力。",
+      "url": "https://arxiv.org/abs/2405.15793"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T14:37:22+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/616998786",
+    "https://x.com/jyangballin",
+    "https://x.com/jyangballin/status/2135988184232444048",
+    "https://x.com/jyangballin/status/2051677497562210552",
+    "https://john-b-yang.github.io/",
+    "https://github.com/SWE-agent/SWE-agent"
+  ],
+  "service_board": null,
+  "language": "en"
+}

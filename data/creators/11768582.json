@@ -1,0 +1,40 @@
+{
+  "x_user_id": "11768582",
+  "handle": "garrytan",
+  "display_name": "Garry Tan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "gstack",
+    "GBrain",
+    "智能体"
+  ],
+  "summary": "Y Combinator 负责人，开发开源工具 gstack 和 GBrain，让编程助手参与设计讨论、代码审查和团队决策记录。",
+  "verified_works": [
+    {
+      "title": "用 gstack 分开检查需求、代码和提交",
+      "description": "他将开发过程中的不同任务做成独立命令，让助手先追问设计选择，再复核代码修改并列出已做的检查。",
+      "url": "https://github.com/garrytan/gstack"
+    },
+    {
+      "title": "让不同助手查到同一条决策记录",
+      "description": "GBrain 将决策保存在 Markdown 中，另一款助手可以通过 MCP 或命令行检索记录及其出处。",
+      "url": "https://github.com/garrytan/gbrain"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T03:11:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/11768582",
+    "https://x.com/garrytan",
+    "https://x.com/garrytan/status/2136540370943246390"
+  ],
+  "service_board": null,
+  "language": "en"
+}

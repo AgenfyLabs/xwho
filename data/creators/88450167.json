@@ -1,0 +1,35 @@
+{
+  "x_user_id": "88450167",
+  "handle": "wilbertliu",
+  "display_name": "Wilbert Liu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Rinhelp",
+    "Customer support",
+    "智能体"
+  ],
+  "summary": "自筹资金开发 Rinhelp，把小团队使用的客服收件箱、帮助中心和 AI 智能体放到一起。",
+  "verified_works": [
+    {
+      "title": "Rinhelp 怎样从网站内容搭出帮助台",
+      "description": "团队提供网站和文档地址后，可以预览从现有材料生成的帮助中心、客服聊天组件和收件箱。",
+      "url": "https://rinhelp.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T15:52:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/88450167",
+    "https://x.com/wilbertliu",
+    "https://x.com/wilbertliu/status/2136007198350426187",
+    "https://x.com/wilbertliu/status/2113270165102326010"
+  ],
+  "service_board": null,
+  "language": "en"
+}

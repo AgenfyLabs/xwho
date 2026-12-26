@@ -225,6 +225,14 @@ const associations = [
   ["122679255", ["Monocards"]],
   ["1887872383748636672", ["SoftSync"]],
   ["104504161", ["ask.recipes"]],
+  ["616998786", ["SWE-agent", "ProgramBench"]],
+  ["917822058255577089", ["AI Selfie Studio"]],
+  ["11768582", ["gstack", "GBrain"]],
+  ["81185431", ["NEAR AI Cloud", "NEAR AI Private Chat"]],
+  ["16520821", ["Amp"]],
+  ["26957643", ["Depot Review Agents"]],
+  ["289403", ["Superpowers"]],
+  ["88450167", ["Rinhelp"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -476,6 +484,17 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("品牌样式")).toEqual(["Monocards"]);
   expect(names("跟进审批")).toEqual(["SoftSync"]);
   expect(names("个人食谱集")).toEqual(["ask.recipes"]);
+  expect(names("SWEagent")).toEqual(["SWE-agent"]);
+  expect(names("程序重建")).toEqual(["ProgramBench"]);
+  expect(names("人像风格")).toEqual(["AI Selfie Studio"]);
+  expect(names("需求推敲")).toEqual(["gstack"]);
+  expect(names("决策检索")).toEqual(["GBrain"]);
+  expect(names("环境证明")).toEqual(["NEAR AI Cloud"]);
+  expect(names("隐私对话")).toEqual(["NEAR AI Private Chat"]);
+  expect(names("AmpCode")).toEqual(["Amp"]);
+  expect(names("审查范围")).toEqual(["Depot Review Agents"]);
+  expect(names("技能组合")).toEqual(["Superpowers"]);
+  expect(names("Rin Help")).toEqual(["Rinhelp"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

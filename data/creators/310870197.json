@@ -1,0 +1,36 @@
+{
+  "x_user_id": "310870197",
+  "handle": "mattklein123",
+  "display_name": "Matt Klein",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Envoy",
+    "Cloud infrastructure",
+    "开源"
+  ],
+  "summary": "开源代理 Envoy 的创建者，长期开发处理云端服务通信的基础设施。",
+  "verified_works": [
+    {
+      "title": "Envoy 的边缘代理与服务间通信",
+      "description": "这个代理可以部署在应用入口或服务之间，统一处理来自外部的请求和服务间流量。",
+      "url": "https://github.com/envoyproxy/envoy"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T08:01:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/310870197",
+    "https://x.com/mattklein123",
+    "https://x.com/mattklein123/status/2132989372253479050",
+    "https://mattklein123.dev/about/",
+    "https://www.envoyproxy.io/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

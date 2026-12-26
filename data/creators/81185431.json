@@ -1,0 +1,41 @@
+{
+  "x_user_id": "81185431",
+  "handle": "ilblackdragon",
+  "display_name": "Illia Polosukhin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "NEAR AI",
+    "Transformer",
+    "Inference"
+  ],
+  "summary": "NEAR AI 创始人，参与提出 Transformer 架构，现专注于让用户核实模型处理数据的环境。",
+  "verified_works": [
+    {
+      "title": "用注意力机制构建 Transformer",
+      "description": "他参与撰写的论文提出只依靠注意力机制处理序列的模型架构，并用机器翻译实验评估效果。",
+      "url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "title": "NEAR AI Cloud 与 Private Chat 的推理环境",
+      "description": "他和团队介绍了模型推理服务与聊天应用的设计，说明用户如何查看处理请求的硬件环境证明。",
+      "url": "https://near.ai/blog/introducing-near-ai-cloud-private-chat"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T08:01:54+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/81185431",
+    "https://x.com/ilblackdragon",
+    "https://x.com/ilblackdragon/status/2136251051523416192",
+    "https://near.ai/company",
+    "https://x.com/ilblackdragon/status/2135004610435985426"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1374841081293021188",
+  "handle": "ErikSchluntz",
+  "display_name": "Erik Schluntz",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Transformer",
+    "Chess",
+    "Machine learning"
+  ],
+  "summary": "工程师和创业者，记录如何把国际象棋棋盘转换成适合 Transformer 训练的数据。",
+  "verified_works": [
+    {
+      "title": "从棋盘编码到排查棋类模型的训练异常",
+      "description": "他在预训练复盘中解释棋盘如何切分为输入单元，以及怎样分析训练中突然出现的波动和长时间的停滞。",
+      "url": "https://x.com/ErikSchluntz/status/2127223989349327263"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-30T10:11:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1374841081293021188",
+    "https://x.com/ErikSchluntz",
+    "https://x.com/ErikSchluntz/status/2127223989349327263",
+    "https://erikschluntz.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,34 @@
+{
+  "x_user_id": "81497619",
+  "handle": "mbrandonw",
+  "display_name": "Brandon Williams",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Swift",
+    "CompilationTesting",
+    "API"
+  ],
+  "summary": "参与开发 Swift 测试工具 CompilationTesting，关注怎样在编译阶段排除不合法的 API 用法。",
+  "verified_works": [
+    {
+      "title": "在 Swift 测试中验证错误用法不能编译",
+      "description": "他参与开发的工具让库作者为本应被编译器拒绝的代码编写测试，避免修改接口后意外放行这些调用。",
+      "url": "https://github.com/pointfreeco/swift-compilation-testing"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-08T01:42:37+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/81497619",
+    "https://x.com/mbrandonw",
+    "https://x.com/mbrandonw/status/2129995008031781085"
+  ],
+  "service_board": null,
+  "language": "en"
+}

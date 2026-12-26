@@ -1,0 +1,36 @@
+{
+  "x_user_id": "289403",
+  "handle": "obra",
+  "display_name": "Jesse Vincent",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Superpowers",
+    "智能体",
+    "开源"
+  ],
+  "summary": "Prime Radiant 创始人，创建 Superpowers，把软件开发方法拆成可组合的编程智能体技能。",
+  "verified_works": [
+    {
+      "title": "用 Superpowers 把开发步骤组合成技能",
+      "description": "他把不同阶段的做法写成可单独调用的技能，配上指导智能体何时使用它们的初始说明，供不同的编程助手采用。",
+      "url": "https://github.com/obra/superpowers"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T12:07:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/289403",
+    "https://x.com/obra",
+    "https://x.com/obra/status/2135225790216233116",
+    "https://blog.fsck.com/about/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
