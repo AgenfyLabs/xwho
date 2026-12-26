@@ -1,0 +1,36 @@
+{
+  "x_user_id": "159337660",
+  "handle": "bcherny",
+  "display_name": "Boris Cherny",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Anthropic",
+    "Claude Code",
+    "AI 编程",
+    "代码审查"
+  ],
+  "summary": "在 Anthropic 创建了 Claude Code。他以自己的日常开发为例，讲解怎样让 Claude 并行处理编程任务、验证修改和审查代码。",
+  "verified_works": [
+    {
+      "title": "Boris Cherny 的 Claude Code 工作流",
+      "description": "从本地终端切换到云端项目，介绍自动模式的使用方式，以及怎样给 Claude 提供端到端测试环境。",
+      "url": "https://x.com/bcherny/status/2135821781680509089"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 727156,
+    "as_of": "2026-12-26T10:25:07+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T01:26:27+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/159337660",
+    "https://x.com/bcherny",
+    "https://x.com/bcherny/status/2136513920458514691"
+  ],
+  "service_board": null,
+  "language": "en"
+}

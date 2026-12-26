@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1500838394",
+  "handle": "gaojingyu",
+  "display_name": "高静宇 | AI 落地",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AI 产品",
+    "企业软件",
+    "智能体",
+    "GPT Live"
+  ],
+  "summary": "做过企业软件开发和产品管理，自述曾主导智能体平台落地。他通过 AI 陪学等实测，讨论产品如何判断用户何时需要帮助。",
+  "verified_works": [
+    {
+      "title": "用 GPT Live 陪学，孩子停笔时 AI 该开口吗？",
+      "description": "记录陪学过程中 AI 频繁打断的问题，讨论怎样区分思考与走神，以及如何在报告中区分自主纠错和提示后纠错。",
+      "url": "https://x.com/gaojingyu/status/2134269979700998348"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 11232,
+    "as_of": "2026-12-26T10:24:59+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T08:55:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1500838394",
+    "https://x.com/gaojingyu",
+    "https://x.com/gaojingyu/status/2136626945882456167"
+  ],
+  "service_board": null,
+  "language": "zh"
+}

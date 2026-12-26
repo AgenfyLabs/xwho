@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1902919415928328192",
+  "handle": "Ronny_MiniMax",
+  "display_name": "RonnyHe",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "MiniMax Code",
+    "DeerFlow",
+    "AI Agent",
+    "交互设计"
+  ],
+  "summary": "MiniMax Code 研发负责人，自述为开源智能体项目 DeerFlow 的共同作者。在 X 上演示编程智能体和对话界面的新功能。",
+  "verified_works": [
+    {
+      "title": "MiniMax Code 的 Living UI 演示",
+      "description": "展示如何把生成的界面直接放进对话中，让用户在聊天时操作和试用。",
+      "url": "https://x.com/Ronny_MiniMax/status/2136038810404434397"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 18450,
+    "as_of": "2026-12-26T10:25:07+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T23:29:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1902919415928328192",
+    "https://x.com/Ronny_MiniMax",
+    "https://x.com/Ronny_MiniMax/status/2136484581411111069",
+    "https://x.com/Ronny_MiniMax/status/2082252999536300193"
+  ],
+  "service_board": null,
+  "language": "en"
+}

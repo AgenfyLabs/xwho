@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1086145626633494528",
+  "handle": "_mohansolo",
+  "display_name": "Varun Mohan",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Google DeepMind",
+    "Antigravity",
+    "编程智能体",
+    "多模型协作"
+  ],
+  "summary": "在 Google DeepMind 负责 Antigravity，分享如何把编程任务分给多个模型，以及如何用手机管理远程智能体。",
+  "verified_works": [
+    {
+      "title": "Antigravity 怎样协调多个模型完成编程任务",
+      "description": "在 Google 访谈中讲解怎样分配规划、执行和测试工作，以及跨代码库管理任务的方式。",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+    },
+    {
+      "title": "Antigravity 移动端的远程操作",
+      "description": "介绍 Android 和 iOS 应用如何管理远程智能体、远程控制开发环境。",
+      "url": "https://x.com/_mohansolo/status/2135072489416048738"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": {
+    "count": 208570,
+    "as_of": "2026-12-26T10:25:37+08:00"
+  },
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T14:48:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1086145626633494528",
+    "https://x.com/_mohansolo",
+    "https://x.com/_mohansolo/status/2136353322076643684"
+  ],
+  "service_board": null,
+  "language": "en"
+}
