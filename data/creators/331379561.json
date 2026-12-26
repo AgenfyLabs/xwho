@@ -1,0 +1,35 @@
+{
+  "x_user_id": "331379561",
+  "handle": "tdinh_me",
+  "display_name": "Tony Dinh",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "TypingMind",
+    "DevUtils",
+    "应用 AI",
+    "开发工具"
+  ],
+  "summary": "开发了 TypingMind 和 DevUtils，记录自己从受雇的软件工程师转向独立开发的经历。",
+  "verified_works": [
+    {
+      "title": "从辞职到做出 TypingMind",
+      "description": "复盘独立开发初期的产品选择，记录怎样试做 TypingMind 原型，以及为什么要为已有产品寻找新的收入来源。",
+      "url": "https://news.tonydinh.com/p/my-solopreneur-story-zero-to-45kmo"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T18:46:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/331379561",
+    "https://x.com/tdinh_me",
+    "https://x.com/tdinh_me/status/2136050900691300727"
+  ],
+  "service_board": null,
+  "language": "en"
+}

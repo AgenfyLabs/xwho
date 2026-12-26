@@ -1,0 +1,38 @@
+{
+  "x_user_id": "33836629",
+  "handle": "karpathy",
+  "display_name": "Andrej Karpathy",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Claude",
+    "AI 编程",
+    "游戏",
+    "信息检索"
+  ],
+  "summary": "用 Claude 做周末项目，把美国公开数据变成可以玩的地图，也试着从 Hacker News 的讨论中筛选视频。",
+  "verified_works": [
+    {
+      "title": "用美国公开数据做游戏地图",
+      "description": "演示如何让 Claude 把美国政府发布的数据放进一张策略游戏地图。",
+      "url": "https://x.com/karpathy/status/2125779541952246039"
+    },
+    {
+      "title": "HackerTube 的视频筛选方法",
+      "description": "让 Claude 从 Hacker News 评论里找出读者反复推荐的视频，试验另一种选片方式。",
+      "url": "https://x.com/karpathy/status/2116957135661945283"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-26T10:31:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/33836629",
+    "https://x.com/karpathy",
+    "https://x.com/karpathy/status/2125779541952246039"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,35 @@
+{
+  "x_user_id": "162124540",
+  "handle": "gdb",
+  "display_name": "Greg Brockman",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "OpenAI",
+    "OpenAI Gym",
+    "评测"
+  ],
+  "summary": "联合创办 OpenAI 并担任总裁，参与设计用于比较强化学习算法的 Gym 工具包。",
+  "verified_works": [
+    {
+      "title": "OpenAI Gym 设计白皮书",
+      "description": "合著白皮书介绍怎样为不同测试任务提供统一接口，让研究人员比较算法表现。",
+      "url": "https://arxiv.org/abs/1606.01540"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T03:38:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/162124540",
+    "https://x.com/gdb",
+    "https://x.com/gdb/status/2136547262516117781"
+  ],
+  "service_board": null,
+  "language": "en"
+}

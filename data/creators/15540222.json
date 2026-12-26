@@ -1,0 +1,32 @@
+{
+  "x_user_id": "15540222",
+  "handle": "rauchg",
+  "display_name": "Guillermo Rauch",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Vercel",
+    "开发者体验",
+    "软件工程"
+  ],
+  "summary": "担任 Vercel 首席执行官，分享从代码构建完成到访客能打开网页之间的工程细节。",
+  "verified_works": [
+    {
+      "title": "Vercel 如何衡量部署等待时间",
+      "description": "拆解构建结束后的部署流程，说明团队用哪个时间段衡量新版本上线的速度。",
+      "url": "https://x.com/rauchg/status/2136240031555858900"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T04:29:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15540222",
+    "https://x.com/rauchg",
+    "https://x.com/rauchg/status/2136559869088117084"
+  ],
+  "service_board": null,
+  "language": "en"
+}

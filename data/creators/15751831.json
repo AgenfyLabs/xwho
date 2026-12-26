@@ -1,0 +1,35 @@
+{
+  "x_user_id": "15751831",
+  "handle": "yukez",
+  "display_name": "Yuke Zhu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "UT Austin",
+    "NVIDIA",
+    "SuperSONIC",
+    "Robotics"
+  ],
+  "summary": "在得克萨斯大学奥斯汀分校任教，联合带领英伟达 GEAR 团队，研究人形机器人的移动与操作。",
+  "verified_works": [
+    {
+      "title": "用同一套控制策略开柜、取物、上楼",
+      "description": "介绍团队开发的 SuperSONIC 全身控制器，展示机器人如何边走边搬运物品。",
+      "url": "https://x.com/yukez/status/2134099146722439485"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T09:31:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15751831",
+    "https://x.com/yukez",
+    "https://x.com/yukez/status/2134099146722439485"
+  ],
+  "service_board": null,
+  "language": "en"
+}
