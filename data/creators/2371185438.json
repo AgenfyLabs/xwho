@@ -1,0 +1,40 @@
+{
+  "x_user_id": "2371185438",
+  "handle": "akashp1712",
+  "display_name": "Akash Panchal",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "LiveKit",
+    "智能体",
+    "视频"
+  ],
+  "summary": "AI 工程师，开发接听未接来电的语音助手和通过对话修改视频的开源工具。",
+  "verified_works": [
+    {
+      "title": "Evercall 怎样把来电变成预约",
+      "description": "他用 LiveKit 实现来电处理流程，让语音助手询问服务需求和地址，再把预约时段或回电请求交给店主。",
+      "url": "https://evercall.app/"
+    },
+    {
+      "title": "用对话修改 VibeFrames 的视频内容",
+      "description": "他让 Mastra 智能体把用户描述转换成结构化的画面安排，再调用工具修改视频中的具体元素。",
+      "url": "https://github.com/akashp1712/vibeframes"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T21:57:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2371185438",
+    "https://x.com/akashp1712",
+    "https://x.com/akashp1712/status/2134286905961546081",
+    "https://akashpanchal.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

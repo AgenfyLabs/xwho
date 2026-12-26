@@ -457,6 +457,18 @@ const products: (Product & { ownerId: string })[] = [
     topics: "文档聚类、主题提取、关键词权重", aliases: "BER Topic 文档聚类" },
   { name: "Adaption", icon: "adaption", category: "模型与 API", ownerId: "731538535795163136",
     topics: "数据集优化、模型定制、持续学习", aliases: "Adaption Labs AutoScientist 数据集优化" },
+  { name: "Senix", icon: "senix", category: "编程工具", ownerId: "1981320910154924032",
+    topics: "行为变化、风险标签、文件定位", aliases: "Senix 风险标签" },
+  { name: "VibeFrames", icon: "vibeframes", category: "AI 助手", ownerId: "2371185438",
+    topics: "对话剪辑、画面布局、视频导出", aliases: "Vibe Frames 对话剪辑" },
+  { name: "Evercall", icon: "evercall", category: "AI 助手", ownerId: "2371185438",
+    topics: "来电分流、服务区域、上门预约", aliases: "Ever Call 来电分流" },
+  { name: "OpenCog Hyperon", icon: "opencoghyperon", category: "编程工具", ownerId: "14280661",
+    topics: "知识表示、推理方法、框架集成", aliases: "Open Cog Hyperon 知识表示" },
+  { name: "Un-0", icon: "unzero", category: "模型与 API", ownerId: "22113265",
+    topics: "振荡器模型、图像生成、计算效率", aliases: "Unconventional AI 振荡器模型" },
+  { name: "Zoom AI Companion", icon: "zoomcompanion", category: "AI 助手", ownerId: "19739933",
+    topics: "会议笔记、语音转写、摘要质量", aliases: "Zoom Companion 会议笔记" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

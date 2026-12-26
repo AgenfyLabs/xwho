@@ -1,0 +1,33 @@
+{
+  "x_user_id": "167089528",
+  "handle": "peteratmsr",
+  "display_name": "Peter Lee",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Microsoft Research",
+    "AI research",
+    "Podcasting"
+  ],
+  "summary": "曾任微软科学部门总裁，主持关于生成式 AI 与科研实践的对话，回顾早期模型评估经历。",
+  "verified_works": [
+    {
+      "title": "回顾研究团队最初接触 GPT-4 的经历",
+      "description": "他在系列节目的开篇回忆研究人员如何在模型公开前试用 GPT-4，并解释写完第一本书后为什么重新审视当时的问题。",
+      "url": "https://www.microsoft.com/en-us/research/podcast/the-ai-revolution-in-medicine-revisited-an-introduction/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-20T19:05:51+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/167089528",
+    "https://x.com/peteratmsr",
+    "https://x.com/peteratmsr/status/2112500538914848939",
+    "https://x.com/peteratmsr/status/2105402274713305153"
+  ],
+  "service_board": null,
+  "language": "en"
+}
