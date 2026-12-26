@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1903060381",
+  "handle": "tlakomy",
+  "display_name": "Tomasz Łakomy",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AWS CDK",
+    "GraphQL",
+    "TypeScript"
+  ],
+  "summary": "工程师和编程讲师，制作在 AWS 上构建 GraphQL 服务的 TypeScript 示例。",
+  "verified_works": [
+    {
+      "title": "用 AWS CDK 和 Apollo Server 构建 GraphQL 示例",
+      "description": "他把教程对应的项目放在代码仓库中，演示如何把 Apollo Server 与 Lambda 组合起来，用 CDK 定义部署所需的资源。",
+      "url": "https://github.com/tlakomy/cdk-graphql-lambda-example"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T17:38:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1903060381",
+    "https://x.com/tlakomy",
+    "https://x.com/tlakomy/status/2136758421269397717",
+    "https://tlakomy.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

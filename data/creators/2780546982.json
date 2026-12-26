@@ -1,0 +1,35 @@
+{
+  "x_user_id": "2780546982",
+  "handle": "alexwestco",
+  "display_name": "Alex West",
+  "vertical": "general",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Not Business Advice",
+    "SaaS",
+    "Product development"
+  ],
+  "summary": "独立开发者，把日常记录整理成 Not Business Advice 系列，复盘自己试做和放弃的项目。",
+  "verified_works": [
+    {
+      "title": "Screaming into the Void 里的早期项目取舍",
+      "description": "他按时间回顾最初两年的个人项目，描述发布后没有反响时怎样判断是否继续投入。",
+      "url": "https://alexwest.co/book-one"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T18:44:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2780546982",
+    "https://x.com/alexwestco",
+    "https://x.com/alexwestco/status/2136050296740630870",
+    "https://x.com/alexwestco/status/2074500691914022957"
+  ],
+  "service_board": null,
+  "language": "en"
+}

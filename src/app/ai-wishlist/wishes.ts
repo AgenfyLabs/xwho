@@ -14,6 +14,17 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "文件定位、代码修改、测试反馈": "File search, code edits, test feedback",
+  "程序重建、行为对照、评测任务": "Program reconstruction, behaviour comparison, evaluation tasks",
+  "自拍输入、人像风格、成片效果": "Selfie input, portrait styles, image quality",
+  "需求推敲、代码检查、提交说明": "Design questions, code checks, pull request notes",
+  "决策检索、引用出处、跨助手记忆": "Decision search, citations, memory across agents",
+  "模型推理、环境证明、接口集成": "Model inference, environment attestations, API integration",
+  "隐私对话、模型选择、请求验证": "Private chats, model selection, request verification",
+  "模型切换、任务分配、改动审查": "Model switching, task delegation, change review",
+  "审查范围、触发条件、检查报告": "Review scope, event triggers, findings",
+  "技能组合、调用时机、开发流程": "Skill composition, invocation timing, development workflow",
+  "帮助中心、网页对话、共享收件箱": "Help centre, website chat, shared inbox",
   "云端任务、智能体交接、移动预览": "Cloud tasks, switching agents, mobile previews",
   "口语练习、表达纠正、个人复习卡": "Speaking practice, phrasing feedback, personal flashcards",
   "品牌样式、设计模板、智能体填充": "Brand styling, design templates, agent-assisted layouts",

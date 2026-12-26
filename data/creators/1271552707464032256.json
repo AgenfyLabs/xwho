@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1271552707464032256",
+  "handle": "ShunyuYao12",
+  "display_name": "Shunyu Yao",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "ReAct",
+    "Tree of Thoughts",
+    "智能体"
+  ],
+  "summary": "研究语言智能体如何交替推理和行动，以及怎样比较不同的解题路径。",
+  "verified_works": [
+    {
+      "title": "ReAct 如何交替进行推理与行动",
+      "description": "他与合作者让语言模型交替生成推理步骤和外部操作，再根据观察到的结果调整后续行动。",
+      "url": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "title": "用 Tree of Thoughts 比较不同解题路径",
+      "description": "论文把中间推理表示成不同分支，让模型在继续探索前评估候选步骤，并在需要时回溯。",
+      "url": "https://arxiv.org/abs/2305.10601"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T08:28:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1271552707464032256",
+    "https://x.com/ShunyuYao12",
+    "https://x.com/ShunyuYao12/status/2136257793661563391",
+    "https://ysymyth.github.io/",
+    "https://github.com/ysymyth/ReAct"
+  ],
+  "service_board": null,
+  "language": "en"
+}

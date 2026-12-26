@@ -1,0 +1,36 @@
+{
+  "x_user_id": "16520821",
+  "handle": "beyang",
+  "display_name": "Beyang Liu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Amp",
+    "Sourcegraph",
+    "智能体"
+  ],
+  "summary": "Sourcegraph 和 Amp 联合创始人，分享如何分配编程任务、检查界面变化和审阅智能体提交的代码。",
+  "verified_works": [
+    {
+      "title": "Beyang 怎样审查 Amp 做出的改动",
+      "description": "他按问题类型选择模型，先看截图和视频确认用户体验，再按提交顺序检查代码差异。",
+      "url": "https://ampcode.com/docs/using-amp/beyang"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T08:59:09+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/16520821",
+    "https://x.com/beyang",
+    "https://x.com/beyang/status/2136627846219243944",
+    "https://ampcode.com/about",
+    "https://sourcegraph.com/blog/why-sourcegraph-and-amp-are-becoming-independent-companies"
+  ],
+  "service_board": null,
+  "language": "en"
+}

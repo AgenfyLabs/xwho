@@ -1,0 +1,38 @@
+{
+  "x_user_id": "11374142",
+  "handle": "bphogan",
+  "display_name": "Brian P. Hogan",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "tmux",
+    "教程",
+    "软件工程"
+  ],
+  "summary": "编写面向程序员的实操教材，覆盖终端工作环境、编程练习和学习新语言的方法。",
+  "verified_works": [
+    {
+      "title": "用 tmux 管理多个终端会话",
+      "description": "他从拆分窗格和切换会话讲起，接着演示如何用脚本恢复开发环境和与他人远程协作。",
+      "url": "https://pragprog.com/titles/bhtmux2/tmux-2/"
+    },
+    {
+      "title": "用一组编程练习熟悉新语言",
+      "description": "这本书把需求写成可以反复实现的小程序题，读者可以在换用另一门语言时重新解决相同的问题。",
+      "url": "https://pragprog.com/titles/bhwb/exercises-for-programmers/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-15T11:23:41+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/11374142",
+    "https://x.com/bphogan",
+    "https://x.com/bphogan/status/2132677951434948747",
+    "https://bphogan.com/publications/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

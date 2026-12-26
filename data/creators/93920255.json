@@ -1,0 +1,35 @@
+{
+  "x_user_id": "93920255",
+  "handle": "mattiasgeniar",
+  "display_name": "Mattias Geniar",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Oh Dear",
+    "SaaS",
+    "Monitoring"
+  ],
+  "summary": "独立开发并运营软件服务，制作网站与 API 监控工具 Oh Dear。",
+  "verified_works": [
+    {
+      "title": "用 Oh Dear 检查站点可用性和接口响应",
+      "description": "除了跟踪网站中断，开发者还可以检查接口返回值，并监测服务器和端口是否可达。",
+      "url": "https://ohdear.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T16:02:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/93920255",
+    "https://x.com/mattiasgeniar",
+    "https://x.com/mattiasgeniar/status/2136734317065777570",
+    "https://ma.ttias.be/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
