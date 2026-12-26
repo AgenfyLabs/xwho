@@ -1,0 +1,42 @@
+{
+  "x_user_id": "1495844054474452995",
+  "handle": "emeeliojohann",
+  "display_name": "Emilio Johann",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "SERPsmith",
+    "FocusClaw",
+    "智能体"
+  ],
+  "summary": "创办 SERPsmith，也开发项目任务工具 FocusClaw，关注人在什么环节检查智能体的写作成果和工作进度。",
+  "verified_works": [
+    {
+      "title": "SERPsmith 的资料核对和发布后检查",
+      "description": "他把文章选题、证据核对、编写和发布分成可逐步检查的环节，发布完成后还要复查实际页面。",
+      "url": "https://serpsmith.app/"
+    },
+    {
+      "title": "FocusClaw 为人和智能体共享任务记录",
+      "description": "项目状态保存在本地数据库里。人可以在界面查看任务，智能体则通过接口读取同一份项目记录，接续未完成的工作。",
+      "url": "https://focusclaw.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T08:31:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1495844054474452995",
+    "https://x.com/emeeliojohann",
+    "https://x.com/emeeliojohann/status/2136620759548067887",
+    "https://serpsmith.app/about/",
+    "https://x.com/emeeliojohann/status/2136589805613924667"
+  ],
+  "service_board": null,
+  "language": "en"
+}

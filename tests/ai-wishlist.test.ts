@@ -172,6 +172,17 @@ const associations = [
   ["2088116129625681920", ["Versadox"]],
   ["2091890499154042880", ["built.new"]],
   ["1912705085651709952", ["Lyvia"]],
+  ["1789602756170264578", ["Devo"]],
+  ["1495844054474452995", ["SERPsmith", "FocusClaw"]],
+  ["1253785522331365376", ["Repo-st"]],
+  ["1885670320880922625", ["Krawlup"]],
+  ["1038673047685746688", ["Clicky for Mac (VamC)"]],
+  ["1136925724810653696", ["Conch"]],
+  ["2015849083391397888", ["Billionhands"]],
+  ["1352883189556137985", ["Grammar"]],
+  ["860831697796988928", ["Verant"]],
+  ["1239560555314040833", ["AgentForge"]],
+  ["1776717530968502272", ["Zeda", "Short.now"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -367,6 +378,19 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("简历检查")).toEqual(["Versadox"]);
   expect(names("BuiltNew")).toEqual(["built.new"]);
   expect(names("Lyvia Art")).toEqual(["Lyvia"]);
+  expect(names("应用诊断")).toEqual(["Devo"]);
+  expect(names("发布后检查")).toEqual(["SERPsmith"]);
+  expect(names("Focus Claw")).toEqual(["FocusClaw"]);
+  expect(names("版本日志")).toEqual(["Repo-st"]);
+  expect(names("Krawl Up")).toEqual(["Krawlup"]);
+  expect(names("光标动画")).toEqual(["Clicky for Mac (VamC)"]);
+  expect(names("Conch Agent")).toEqual(["Conch"]);
+  expect(names("榜单初稿")).toEqual(["Billionhands"]);
+  expect(names("讨论画布")).toEqual(["Grammar"]);
+  expect(names("Verant AI")).toEqual(["Verant"]);
+  expect(names("Agent Forge")).toEqual(["AgentForge"]);
+  expect(names("跨窗口队列")).toEqual(["Zeda"]);
+  expect(names("竖屏构图")).toEqual(["Short.now"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

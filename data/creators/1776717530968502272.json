@@ -1,0 +1,42 @@
+{
+  "x_user_id": "1776717530968502272",
+  "handle": "halpindev",
+  "display_name": "Alex",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Zeda",
+    "Short.now",
+    "视频"
+  ],
+  "summary": "独立创业者，开发短视频剪辑工具 Short.now，也在 Zed 基础上制作了便于同时跟踪多个编程智能体的 Zeda。",
+  "verified_works": [
+    {
+      "title": "Zeda 在侧边栏汇总等待处理的编程任务",
+      "description": "他为 Zed 改写了线程侧边栏，用状态标识区分正在运行和等待批准的任务，还能跨窗口查看需要响应的项目。",
+      "url": "https://github.com/alehano/zeda"
+    },
+    {
+      "title": "Short.now 从长视频中选择竖屏片段",
+      "description": "工具寻找适合单独成片的段落，为片段生成字幕，再把画面调整为竖屏构图。",
+      "url": "https://short.now/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-08T01:34:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1776717530968502272",
+    "https://x.com/halpindev",
+    "https://x.com/halpindev/status/2129992893582733362",
+    "https://x.com/halpindev/status/2071960772205224264"
+  ],
+  "service_board": null,
+  "language": "en"
+}

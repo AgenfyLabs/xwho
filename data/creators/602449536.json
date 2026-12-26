@@ -1,0 +1,33 @@
+{
+  "x_user_id": "602449536",
+  "handle": "the1danielkim",
+  "display_name": "Daniel",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Nown",
+    "Digital wellbeing",
+    "Mobile apps"
+  ],
+  "summary": "与搭档共同开发 Nown，把冲浪时远离手机的体验带回日常生活，让朋友一起安排少看屏幕的时间。",
+  "verified_works": [
+    {
+      "title": "Nown 记录已经离开应用多久",
+      "description": "他展示了限制应用后的计时界面。数字从开始限制的时刻向上累加，让用户看到自己已经坚持了多久。",
+      "url": "https://x.com/the1danielkim/status/2109308612569182639"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-11T23:42:16+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/602449536",
+    "https://x.com/the1danielkim",
+    "https://x.com/the1danielkim/status/2109308612569182639",
+    "https://x.com/the1danielkim/status/2084475448772137064"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1861729920038346752",
+  "handle": "taoofdev",
+  "display_name": "TaoOfDev",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "JavaScript",
+    "SQL",
+    "开源"
+  ],
+  "summary": "以 hiddentao 的名字发布 JavaScript 开源库，分别处理 SQL 查询拼接和字符串相似度计算。",
+  "verified_works": [
+    {
+      "title": "用 Squel 分步构建 SQL 查询",
+      "description": "开发者用 JavaScript 指定数据表、字段和条件，再让库生成对应的查询字符串。",
+      "url": "https://github.com/hiddentao/squel"
+    },
+    {
+      "title": "fast-levenshtein 的字符串编辑距离",
+      "description": "这个库用插入、删除和替换字符所需的最少次数，衡量两个字符串有多大差别。",
+      "url": "https://github.com/hiddentao/fast-levenshtein"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T15:48:03+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1861729920038346752",
+    "https://x.com/taoofdev",
+    "https://x.com/taoofdev/status/2136368358388019575",
+    "https://hiddentao.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

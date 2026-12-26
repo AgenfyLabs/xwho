@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1967916494081204225",
+  "handle": "TVanWelsenes",
+  "display_name": "Thomas van Welsenes",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Learn Farsi",
+    "Language learning",
+    "Web apps"
+  ],
+  "summary": "独立开发波斯语学习应用 Learn Farsi，分享从个人学习需求出发设计字母、词汇和语法课程的过程。",
+  "verified_works": [
+    {
+      "title": "Learn Farsi 的波斯文字母和词汇课程",
+      "description": "他在课程页解释了自己找不到合适入门材料的经历。学习者可以从辨认波斯字母开始，再结合录音练习单词和句子。",
+      "url": "https://learnfarsi.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T23:00:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1967916494081204225",
+    "https://x.com/TVanWelsenes",
+    "https://x.com/TVanWelsenes/status/2136477066749186208",
+    "https://x.com/TVanWelsenes/status/2136243023294112093"
+  ],
+  "service_board": null,
+  "language": "en"
+}

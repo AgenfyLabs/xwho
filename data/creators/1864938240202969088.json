@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1864938240202969088",
+  "handle": "alexsssaint",
+  "display_name": "Alex Saint",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "3D",
+    "Meshy",
+    "Game development"
+  ],
+  "summary": "直播制作游戏，也尝试把生成式三维模型、语音和口型同步用在互动场景中。",
+  "verified_works": [
+    {
+      "title": "The Last Lantern 的归家场景和三维建模",
+      "description": "作品从一扇没有亮灯的窗户讲起。作者展示了为游戏创作赛制作的场景，并说明如何通过 fal 调用 Meshy 制作模型。",
+      "url": "https://x.com/alexsssaint/status/2134245540699549954"
+    },
+    {
+      "title": "多种模型扮演小镇居民的模拟视频",
+      "description": "他把同一种模型扮演所有居民的情形与混合模型的小镇并排讨论，演示虚拟居民如何互动，配上合成语音和同步口型。",
+      "url": "https://x.com/alexsssaint/status/2136741248815992919"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T16:29:47+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1864938240202969088",
+    "https://x.com/alexsssaint",
+    "https://x.com/alexsssaint/status/2136741248815992919"
+  ],
+  "service_board": null,
+  "language": "en"
+}

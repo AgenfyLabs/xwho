@@ -1,0 +1,37 @@
+{
+  "x_user_id": "2015849083391397888",
+  "handle": "giovanitier",
+  "display_name": "Giovani Tier",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Product design",
+    "Billionhands",
+    "SaaS"
+  ],
+  "summary": "主导过 Billionhands 的 AI 排名交互设计与 Factorial 的岗位目录设计，研究软件替人起草后，哪些决定仍要交给用户。",
+  "verified_works": [
+    {
+      "title": "Billionhands 如何把榜单决定权留给作者",
+      "description": "在这份设计复盘里，他说明为什么只让 AI 提供榜单初稿，由作者选择条目、调整排名并决定是否发布。",
+      "url": "https://giovanitier.com/billionhands/"
+    },
+    {
+      "title": "Factorial 如何按岗位安排新员工设置",
+      "description": "他把人事团队原本需要在多处重复设置的规则，整理成由岗位和职级共同决定的分配方式，并讨论不同规模公司的差异。",
+      "url": "https://giovanitier.com/factorial/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-04T17:41:37+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2015849083391397888",
+    "https://x.com/giovanitier",
+    "https://x.com/giovanitier/status/2117915159226171444"
+  ],
+  "service_board": null,
+  "language": "en"
+}

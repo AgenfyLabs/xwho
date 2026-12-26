@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1038673047685746688",
+  "handle": "cheruku_vamsi",
+  "display_name": "VamC",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "macOS",
+    "Clicky",
+    "Voice UI"
+  ],
+  "summary": "基于 Clicky 开源项目改做 Mac 桌面助手，把语音交互和指向屏幕内容的动画放在光标旁。",
+  "verified_works": [
+    {
+      "title": "用光标动作区分 Clicky 的聆听和思考状态",
+      "description": "他的版本在听到用户说话时做出侧耳的动作，处理问题时向上看，遇到不确定的情况则耸肩。",
+      "url": "https://x.com/cheruku_vamsi/status/2133682249673449974"
+    },
+    {
+      "title": "Mac 上用语音提问和屏幕标注的演示",
+      "description": "演示中的助手会在光标附近指向相关位置，一边讲解一边画出标记。作者在后续说明里注明了原版开源项目。",
+      "url": "https://x.com/cheruku_vamsi/status/2134514131185398005"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T13:00:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1038673047685746688",
+    "https://x.com/cheruku_vamsi",
+    "https://x.com/cheruku_vamsi/status/2134514131185398005",
+    "https://x.com/cheruku_vamsi/status/2134514131999076549"
+  ],
+  "service_board": null,
+  "language": "en"
+}
