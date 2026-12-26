@@ -1,0 +1,41 @@
+{
+  "x_user_id": "704604120913555457",
+  "handle": "manthanguptaa",
+  "display_name": "Manthan Gupta",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Apple Silicon",
+    "Go",
+    "语言模型",
+    "软件工程"
+  ],
+  "summary": "为 Apple Silicon 编写模型推理实验工具，也用 Go 实现网络服务的负载均衡。",
+  "verified_works": [
+    {
+      "title": "让编程智能体反复测试推理改动",
+      "description": "在本地让智能体修改推理流程，测量生成速度，用 Git 提交记录每轮实验的改动。",
+      "url": "https://github.com/manthanguptaa/Auto-Inference-Optimiser"
+    },
+    {
+      "title": "带健康检查的 Go 负载均衡器",
+      "description": "把请求分发给多台后端服务器，通过周期性检查维护可用的服务器列表。",
+      "url": "https://github.com/manthanguptaa/load-balancer"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T14:27:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/704604120913555457",
+    "https://x.com/manthanguptaa",
+    "https://x.com/manthanguptaa/status/2136710496820818031",
+    "https://github.com/manthanguptaa"
+  ],
+  "service_board": null,
+  "language": "en"
+}

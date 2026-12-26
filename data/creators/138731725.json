@@ -1,0 +1,35 @@
+{
+  "x_user_id": "138731725",
+  "handle": "ronaldlangeveld",
+  "display_name": "Ronald Langeveld",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Kamal",
+    "Docker",
+    "Ruby on Rails"
+  ],
+  "summary": "开发自托管的 Kamal 部署面板，也公开记录自己学习制作 iPhone 应用的过程。",
+  "verified_works": [
+    {
+      "title": "查看单台服务器上的 Kamal 部署",
+      "description": "kamal·ui 直接读取 Docker 的运行状态，把应用、配套服务和代理的情况放进同一个面板。",
+      "url": "https://github.com/ronaldlangeveld/kamal-ui"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-25T13:50:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/138731725",
+    "https://x.com/ronaldlangeveld",
+    "https://x.com/ronaldlangeveld/status/2125467135145320516"
+  ],
+  "service_board": null,
+  "language": "en"
+}

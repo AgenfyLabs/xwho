@@ -1,0 +1,33 @@
+{
+  "x_user_id": "394221688",
+  "handle": "sspaeti",
+  "display_name": "Simon Späti",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "DuckDB",
+    "Python",
+    "数据分析"
+  ],
+  "summary": "以可运行的查询案例讲解数据工程，关注如何定义可复用的维度和指标。",
+  "verified_works": [
+    {
+      "title": "用 DuckDB 分析纽约出租车行程",
+      "description": "以行程和区域数据为例，演示怎样用语义层组织字段、定义度量并运行分析。",
+      "url": "https://github.com/sspaeti/semantic-layer-duckdb"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-25T16:24:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/394221688",
+    "https://x.com/sspaeti",
+    "https://x.com/sspaeti/status/2103400127343796691",
+    "https://github.com/sspaeti"
+  ],
+  "service_board": null,
+  "language": "en"
+}

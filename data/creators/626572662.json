@@ -1,0 +1,35 @@
+{
+  "x_user_id": "626572662",
+  "handle": "a_shimanski",
+  "display_name": "Artyom Shimanski",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Chat to Markdown",
+    "Obsidian",
+    "Markdown"
+  ],
+  "summary": "开发 Chat to Markdown，把分散的 AI 对话变成可以在本地笔记库检索和关联的资料。",
+  "verified_works": [
+    {
+      "title": "把 AI 对话自动保存为 Obsidian 笔记",
+      "description": "演示怎样将 ChatGPT 和 Claude 对话写入笔记库，保留属性和标签，并从每日笔记链接到对应对话。",
+      "url": "https://x.com/a_shimanski/status/2128823164494913840"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-04T20:06:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/626572662",
+    "https://x.com/a_shimanski",
+    "https://x.com/a_shimanski/status/2128823164494913840",
+    "https://chattomarkdown.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

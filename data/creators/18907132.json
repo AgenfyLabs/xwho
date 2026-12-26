@@ -1,0 +1,36 @@
+{
+  "x_user_id": "18907132",
+  "handle": "maxberggren",
+  "display_name": "Max Berggren",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Jotite",
+    "Linux",
+    "Markdown",
+    "GTK"
+  ],
+  "summary": "开发 Linux 笔记工具 Jotite，尝试在写作时直接显示 Markdown 的排版效果。",
+  "verified_works": [
+    {
+      "title": "在 Linux 上边写边看 Markdown 排版",
+      "description": "项目用 GTK 实现轻量笔记界面，附有操作演示和本地安装说明。",
+      "url": "https://github.com/maxberggren/jotite"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-13T19:11:30+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/18907132",
+    "https://x.com/maxberggren",
+    "https://x.com/maxberggren/status/2132070905019003381",
+    "https://github.com/maxberggren"
+  ],
+  "service_board": null,
+  "language": "en"
+}

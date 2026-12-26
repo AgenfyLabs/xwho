@@ -1,0 +1,33 @@
+{
+  "x_user_id": "2930544074",
+  "handle": "petecodes",
+  "display_name": "Pete",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "High Signal",
+    "SaaS",
+    "MRR"
+  ],
+  "summary": "撰写 High Signal，面向独立创业者解释订阅业务的收入指标和用户留存。",
+  "verified_works": [
+    {
+      "title": "给独立创业者的 SaaS 术语表",
+      "description": "区分月度与年度经常性收入，解释客户流失、关键绩效指标和产品驱动增长等概念。",
+      "url": "https://www.highsignal.io/saas-acronyms-cheat-sheet-25-terms-you-need-to-know/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T22:46:30+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2930544074",
+    "https://x.com/petecodes",
+    "https://x.com/petecodes/status/2133936952235659580",
+    "https://www.highsignal.io/about/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

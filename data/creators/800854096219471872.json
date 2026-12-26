@@ -1,0 +1,35 @@
+{
+  "x_user_id": "800854096219471872",
+  "handle": "Yuchenj_UW",
+  "display_name": "Yuchen Jin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "llm.c",
+    "Databricks",
+    "GPT-2",
+    "HellaSwag"
+  ],
+  "summary": "曾联合创办 Hyperbolic，在 Databricks 从事 AI 系统和产品开发，分享语言模型训练实验。",
+  "verified_works": [
+    {
+      "title": "用 llm.c 训练 GPT-2 的实验记录",
+      "description": "记录调整学习率后的训练过程，按训练进度对照模型在 HellaSwag 上的表现。",
+      "url": "https://x.com/Yuchenj_UW/status/1796963544883409044"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T13:01:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/800854096219471872",
+    "https://x.com/Yuchenj_UW",
+    "https://x.com/Yuchenj_UW/status/2136326549842649213"
+  ],
+  "service_board": null,
+  "language": "en"
+}

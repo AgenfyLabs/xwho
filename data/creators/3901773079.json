@@ -1,0 +1,32 @@
+{
+  "x_user_id": "3901773079",
+  "handle": "MattVidPro",
+  "display_name": "MattVidPro",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Unreal Engine",
+    "AI",
+    "视频"
+  ],
+  "summary": "用游戏原型演示 AI 辅助开发，关注物体运动和材质受光后的视觉效果。",
+  "verified_works": [
+    {
+      "title": "在虚幻引擎里模拟果冻的运动和透光",
+      "description": "展示借助模型制作的游戏原型，演示软体变形和光线穿过半透明黏液时的散射效果。",
+      "url": "https://x.com/MattVidPro/status/2135530145222214046"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T08:17:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3901773079",
+    "https://x.com/MattVidPro",
+    "https://x.com/MattVidPro/status/2135530145222214046"
+  ],
+  "service_board": null,
+  "language": "en"
+}

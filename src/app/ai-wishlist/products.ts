@@ -107,6 +107,12 @@ const products: (Product & { ownerId: string })[] = [
     topics: "土耳其语对话、口语纠错、词汇复习", aliases: "Turkish Fluent 土耳其语学习" },
   { name: "Français Avec Marcel", icon: "marcel", category: "AI 助手", ownerId: "2786008474",
     topics: "法语拼写、听写练习、语法讲解", aliases: "Francais avec Marcel 法语学习" },
+  { name: "Inbox Zero", icon: "inboxzero", category: "AI 助手", ownerId: "158899715",
+    topics: "邮件分类、回复草稿、附件整理", aliases: "InboxZero getinboxzero 收件箱" },
+  { name: "Rakazo", icon: "rakazo", category: "AI 助手", ownerId: "158899715",
+    topics: "团队对话、模型选择、智能体记忆", aliases: "Rakazo Chat 自托管对话" },
+  { name: "Chat to Markdown", icon: "chattomarkdown", category: "AI 助手", ownerId: "626572662",
+    topics: "对话导出、笔记属性、每日链接", aliases: "ChatToMarkdown Obsidian 对话转笔记" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

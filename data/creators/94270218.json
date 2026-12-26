@@ -1,0 +1,40 @@
+{
+  "x_user_id": "94270218",
+  "handle": "moranWeber",
+  "display_name": "Moran Weber",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Women on Stage",
+    "LLM",
+    "软件工程"
+  ],
+  "summary": "创办 Women on Stage，结合软件开发经验，讲解怎样向语言模型交代任务背景，也分享技术演讲的排练方法。",
+  "verified_works": [
+    {
+      "title": "给语言模型讲清问题的来龙去脉",
+      "description": "在 Reversim 演讲中，Weber 借用程序员向橡皮鸭解释问题的做法，介绍怎样识别和补充模型缺少的背景。",
+      "url": "https://x.com/moranWeber/status/2135292410624414115"
+    },
+    {
+      "title": "把软件测试方法用在演讲排练上",
+      "description": "在 Women on Stage 的主题演讲中，借用软件测试的思路，把准备和排练拆成可以重复执行的步骤。",
+      "url": "https://www.womenonstage.net/event-details/iwd-2026"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T16:32:37+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/94270218",
+    "https://x.com/moranWeber",
+    "https://x.com/moranWeber/status/2135292410624414115",
+    "https://www.womenonstage.net/speakers/moran-weber"
+  ],
+  "service_board": null,
+  "language": "en"
+}

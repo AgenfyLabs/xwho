@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1544387652811493377",
+  "handle": "mreflow",
+  "display_name": "Matt Wolfe",
+  "vertical": "media",
+  "role_tags": [],
+  "sub_tags": [
+    "DeepMind",
+    "LLM",
+    "视频"
+  ],
+  "summary": "制作 AI 访谈，向研究者追问语言模型怎样运作，以及团队如何处理安全风险。",
+  "verified_works": [
+    {
+      "title": "与 Demis Hassabis 讨论模型内部机制",
+      "description": "Wolfe 追问研究人员对模型内部过程了解多少，以及怎样设置防护措施来降低风险。",
+      "url": "https://www.youtube.com/watch?v=Gc_EWijTx9o"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T01:56:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1544387652811493377",
+    "https://x.com/mreflow",
+    "https://x.com/mreflow/status/2136158997845856506",
+    "https://x.com/mreflow/status/1925367840284320084"
+  ],
+  "service_board": null,
+  "language": "en"
+}

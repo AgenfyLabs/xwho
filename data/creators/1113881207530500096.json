@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1113881207530500096",
+  "handle": "NeuralNine",
+  "display_name": "Florian Dedov",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Python",
+    "neuralintents",
+    "教程"
+  ],
+  "summary": "制作 Python 和 AI 编程教程，开发 neuralintents 演示聊天助手如何识别意图并调用函数。",
+  "verified_works": [
+    {
+      "title": "用 Python 连接用户意图和处理函数",
+      "description": "用一个简单的对话助手演示怎样从意图样例训练模型，再把特定请求交给对应函数处理。",
+      "url": "https://github.com/NeuralNine/neuralintents"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T18:26:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1113881207530500096",
+    "https://x.com/NeuralNine",
+    "https://x.com/NeuralNine/status/2135683437935649065",
+    "https://github.com/NeuralNine"
+  ],
+  "service_board": null,
+  "language": "en"
+}

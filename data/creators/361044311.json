@@ -1,0 +1,42 @@
+{
+  "x_user_id": "361044311",
+  "handle": "deedydas",
+  "display_name": "Deedy Das",
+  "vertical": "general",
+  "role_tags": [
+    "investor"
+  ],
+  "sub_tags": [
+    "Menlo Ventures",
+    "AI",
+    "SaaS",
+    "LaTeX"
+  ],
+  "summary": "在 Menlo Ventures 研究 AI 和企业软件投资，参与撰写企业 AI 报告，也公开过面向技术学生的简历模板。",
+  "verified_works": [
+    {
+      "title": "企业怎样分配 AI 应用与基础设施预算",
+      "description": "与同事合写报告，对照企业部署模型、使用编程工具和购买智能体应用的支出。",
+      "url": "https://menlovc.com/wp-content/uploads/2026/11/menlo_ventures_enterprise_ai_report-2026-110326.pdf"
+    },
+    {
+      "title": "给计算机专业学生的双栏简历模板",
+      "description": "用 XeTeX 在一页内排布教育背景、技能和项目经历，提供两种模板。",
+      "url": "https://github.com/deedy/Deedy-Resume"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T20:07:16+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/361044311",
+    "https://x.com/deedydas",
+    "https://x.com/deedydas/status/2136433594147242325",
+    "https://menlovc.com/team/deedy-das/",
+    "https://github.com/deedy"
+  ],
+  "service_board": null,
+  "language": "en"
+}

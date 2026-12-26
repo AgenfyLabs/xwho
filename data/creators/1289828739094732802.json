@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1289828739094732802",
+  "handle": "liamottley_",
+  "display_name": "Liam Ottley",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "智能体",
+    "No-code",
+    "教程"
+  ],
+  "summary": "制作 AI 智能体和自动化课程，通过动手搭建案例讲解无代码工具的选择与使用。",
+  "verified_works": [
+    {
+      "title": "从零搭建无代码智能体",
+      "description": "介绍智能体的组成，再用具体任务演示如何把各个组件连起来。",
+      "url": "https://www.youtube.com/watch?v=w0H1-b044KY"
+    },
+    {
+      "title": "工作流和智能体分别适合什么任务",
+      "description": "从自动化的运行方式讲起，对照常用工具，说明固定工作流和智能体在任务执行上的差别。",
+      "url": "https://www.youtube.com/watch?v=5TxSqvPbnWw"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T07:58:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1289828739094732802",
+    "https://x.com/liamottley_",
+    "https://x.com/liamottley_/status/2134800754536001866"
+  ],
+  "service_board": null,
+  "language": "en"
+}
