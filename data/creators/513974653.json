@@ -1,0 +1,34 @@
+{
+  "x_user_id": "513974653",
+  "handle": "aleckrem",
+  "display_name": "Alec Kremins",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "RallyUp",
+    "B2B"
+  ],
+  "summary": "创办 RallyUp，撰写企业如何利用创始人经验和自有数据规划内容的案例。",
+  "verified_works": [
+    {
+      "title": "PrettyDamnQuick 内容策略案例",
+      "description": "记录团队如何把创始人的经历与结账流程数据分成不同选题，再观察读者对两类内容的反应。",
+      "url": "https://rallyup.team/case-studies/prettydamnquick.html"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-28T07:00:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/513974653",
+    "https://x.com/aleckrem",
+    "https://x.com/aleckrem/status/2104345338676990224",
+    "https://www.rallyup.team/authors/alec-kremins.html"
+  ],
+  "service_board": null,
+  "language": "en"
+}

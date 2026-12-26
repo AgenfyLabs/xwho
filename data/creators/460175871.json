@@ -1,0 +1,34 @@
+{
+  "x_user_id": "460175871",
+  "handle": "tbayazitoglu",
+  "display_name": "Tolga Bayazitoglu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Agentic Development Framework",
+    "智能体",
+    "软件工程"
+  ],
+  "summary": "云与数据架构师，开发给编程智能体分配职责、组织验证与发布工作的项目模板。",
+  "verified_works": [
+    {
+      "title": "Agentic Development Framework 开发模板",
+      "description": "将需求、技术规划、实现和验证分配给不同角色，提供可复用的项目结构和持续集成模板。",
+      "url": "https://github.com/tolgalogy/agentic-development-framework"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-14T22:56:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/460175871",
+    "https://x.com/tbayazitoglu",
+    "https://x.com/tbayazitoglu/status/2099512524819365987"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,33 @@
+{
+  "x_user_id": "2012425082027532288",
+  "handle": "hazem_ozmen",
+  "display_name": "Hazem Oz",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Outfitcast",
+    "iOS",
+    "Weather"
+  ],
+  "summary": "开发 iPhone 应用 Outfitcast，把当天的天气预报与日历安排放在一起给出穿搭建议。",
+  "verified_works": [
+    {
+      "title": "Outfitcast 天气穿搭应用",
+      "description": "根据不同活动的时间展示预报和相应穿搭，让用户提前考虑午间外出与晚间返程的温差。",
+      "url": "https://outfitcast.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T20:30:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2012425082027532288",
+    "https://x.com/hazem_ozmen",
+    "https://x.com/hazem_ozmen/status/2136076934870167688",
+    "https://x.com/hazem_ozmen/status/2115420822542356906"
+  ],
+  "service_board": null,
+  "language": "en"
+}

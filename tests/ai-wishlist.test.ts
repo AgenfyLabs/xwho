@@ -397,6 +397,14 @@ const associations = [
   ["1828743658994040833", ["VOKS"]],
   ["456966378", ["RealtyOps"]],
   ["3159091102", ["Dezygn"]],
+  ["1381246436973686788", ["Lumah"]],
+  ["299607676", ["DerrickCPP"]],
+  ["1837022309800103936", ["BotSees", "SnapCanvas"]],
+  ["460175871", ["Agentic Development Framework"]],
+  ["1348438177", ["VamosPRO"]],
+  ["1071513904705081346", ["Queryna"]],
+  ["1653468054708207643", ["Esquseo"]],
+  ["1010237522843197440", ["Agentic UI"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -847,6 +855,15 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Voks Voice")).toEqual(["VOKS"]);
   expect(names("Realty Ops")).toEqual(["RealtyOps"]);
   expect(names("Dezygn Awa")).toEqual(["Dezygn"]);
+  expect(names("Lumah Journal")).toEqual(["Lumah"]);
+  expect(names("Derrick.cpp")).toEqual(["DerrickCPP"]);
+  expect(names("Bot Sees")).toEqual(["BotSees"]);
+  expect(names("Snap Canvas")).toEqual(["SnapCanvas"]);
+  expect(names("Tolga ADF")).toEqual(["Agentic Development Framework"]);
+  expect(names("板式网球")).toEqual(["VamosPRO"]);
+  expect(names("Queryna MCP")).toEqual(["Queryna"]);
+  expect(names("Esquseo AI")).toEqual(["Esquseo"]);
+  expect(names("AgenticUI")).toEqual(["Agentic UI"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

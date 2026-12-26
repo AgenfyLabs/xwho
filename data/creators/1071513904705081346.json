@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1071513904705081346",
+  "handle": "okan_karadmn",
+  "display_name": "Okan Karaduman",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Queryna",
+    "Sidefold",
+    "MCP"
+  ],
+  "summary": "软件工程师，开发营销监测工具 Queryna 和面向创作者的发布平台 Sidefold。",
+  "verified_works": [
+    {
+      "title": "Queryna 营销监测工具",
+      "description": "关联搜索、访问分析和广告数据，通过 MCP 为智能体提供站点检查结果和关键词研究资料。",
+      "url": "https://queryna.com/"
+    },
+    {
+      "title": "Sidefold 创作者发布平台",
+      "description": "将作品、推荐内容和电子书放在创作者页面上，让读者在同一处浏览和交流。",
+      "url": "https://sidefold.co/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T10:04:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1071513904705081346",
+    "https://x.com/okan_karadmn",
+    "https://x.com/okan_karadmn/status/2136644240717541779",
+    "https://okankaradmn.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

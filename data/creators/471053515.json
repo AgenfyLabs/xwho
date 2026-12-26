@@ -1,0 +1,31 @@
+{
+  "x_user_id": "471053515",
+  "handle": "Ali_Homsi",
+  "display_name": "Ali",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Grok",
+    "教程"
+  ],
+  "summary": "软件工程师，分享如何从日常对话里的反复修改提炼出可复用的助手指令。",
+  "verified_works": [
+    {
+      "title": "从后续修改整理 Grok 指令",
+      "description": "建议回看一段已经得到满意结果的对话，找出经常重复的补充要求，再按任务整理设置。",
+      "url": "https://x.com/Ali_Homsi/status/2132434332551672150"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T00:00:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/471053515",
+    "https://x.com/Ali_Homsi",
+    "https://x.com/Ali_Homsi/status/2136854654717665457"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,41 @@
+{
+  "x_user_id": "299607676",
+  "handle": "debamitro",
+  "display_name": "Debamitro Chakraborti",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "DerrickCPP",
+    "C++",
+    "HTML Drive"
+  ],
+  "summary": "独立开发 C++ 代码评审助手 DerrickCPP，也制作了在线编辑和发布文档的 HTML Drive。",
+  "verified_works": [
+    {
+      "title": "DerrickCPP 代码评审助手",
+      "description": "调用语言模型审阅 C++ 代码，按读者的经验程度调整反馈方式，并保留评审记录。",
+      "url": "https://derrickcpp.com/"
+    },
+    {
+      "title": "HTML Drive 文件编辑器",
+      "description": "在浏览器中编辑 Google Drive 里的 HTML 和 Markdown 文件，再将选定的内容发布为网页。",
+      "url": "https://html-drive.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T04:22:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/299607676",
+    "https://x.com/debamitro",
+    "https://x.com/debamitro/status/2136558327446548678",
+    "https://x.com/derrickcppai"
+  ],
+  "service_board": null,
+  "language": "en"
+}
