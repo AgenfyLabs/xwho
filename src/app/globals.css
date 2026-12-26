@@ -564,3 +564,70 @@ blockquote { font-size: 1.1rem; line-height: 1.9; margin: 1rem 0; padding-left: 
 @media (max-width: 480px) {
   .agent-decision .actions { flex-direction: column-reverse; align-items: stretch; }
 }
+
+/* Site language stays accessible even when the navigation collapses. */
+.ui-language {
+  display: inline-flex; align-items: center; justify-content: center; gap: .35rem; flex: none;
+  color: #38424d; font-size: .9rem; font-weight: 550; min-height: 40px; padding: 0 .25rem;
+}
+.ui-language:hover { color: var(--blue); }
+.scope-label { font-size: .85rem; color: var(--muted); }
+:lang(en) .hero h1 span { padding: 0; }
+html[lang=en] .browse-links .track-nav a:first-child { width: 9rem; }
+html[lang=en] .main-nav { margin-left: clamp(.5rem, 1.8vw, 2rem); gap: clamp(1rem, 2vw, 1.8rem); }
+html[lang=en] .tabs button { padding-inline: .55rem; }
+html[lang=en] .card-edition small { line-height: 1.35; }
+html[lang=en] .search-options { column-gap: .65rem; }
+html[lang=en] .actions, html[lang=en] .section-head { flex-wrap: wrap; }
+html[lang=en] .creator-list { --columns: minmax(0, 1.2fr) 7.3rem minmax(0, 2.2fr) 6.2rem 8rem; }
+html[lang=en] .card-actions { justify-content: flex-end; }
+html[lang=en] .directory-tools > .actions { margin-left: auto; }
+@media (max-width: 1150px) {
+  .header-inner { gap: .85rem; }
+  .github-nav { display: none; }
+  .ui-language { margin-left: auto; }
+  .header-inner .profile-nav { margin-left: 0; }
+  html[lang=en] .main-nav { margin-left: .2rem; gap: .95rem; }
+}
+@media (min-width: 761px) and (max-width: 900px) {
+  .header-inner .brand { font-size: 1.5rem; }
+  .header-inner .brand svg { width: 25px; }
+  .header-inner .profile-nav { padding-inline: .65rem; font-size: .83rem; }
+  .header-inner .profile-nav svg, .ui-language svg { display: none; }
+  html[lang=en] .main-nav a { font-size: .83rem; }
+}
+@media (max-width: 760px) {
+  .header-inner { gap: .65rem; }
+  .ui-language { font-size: .84rem; }
+  html[lang=en] .main-nav { margin-left: 0; gap: .1rem; }
+  html[lang=en] .hero h1 { font-size: clamp(1.4rem, 6.35vw, 2.4rem); }
+  html[lang=en] .hero p { max-width: 26em; }
+  .scope-label { font-size: .8rem; }
+  .search-mode { flex-basis: 100%; justify-content: center; }
+  html[lang=en] .browse-links .track-nav a:first-child { width: 100%; }
+  html[lang=en] .site-footer { justify-content: center; }
+  html[lang=en] .site-footer .brand { width: 100%; justify-content: center; }
+}
+@media (max-width: 480px) {
+  .header-inner { gap: .4rem; }
+  .profile-nav svg { display: none; }
+  .ui-language { padding-inline: .1rem; }
+  html[lang=en] .language-switch button { padding-inline: .47rem; font-size: .77rem; }
+  html[lang=en] .directory-tools .actions { gap: .35rem; }
+  html[lang=en] .directory-tools select { font-size: .78rem; padding-left: .5rem; }
+  html[lang=en] .sort-label svg { display: none; }
+  html[lang=en] .filter-toggle { padding-inline: .55rem; }
+  html[lang=en] .site-footer { column-gap: .85rem; }
+}
+@media (max-width: 375px) {
+  .ui-language svg, html[lang=en] .filter-toggle svg { display: none; }
+  .header-inner .profile-nav { padding-inline: .55rem; font-size: .8rem; }
+  html[lang=en] .scope-label { width: 100%; }
+}
+@media (min-width: 761px) and (max-width: 980px) {
+  .header-inner { gap: .65rem; }
+  .header-inner .profile-nav svg, .ui-language svg { display: none; }
+  .header-inner .main-nav { gap: .7rem; margin-left: 0; }
+  html[lang=en] .header-inner .main-nav { gap: .7rem; }
+  .header-inner .main-nav a { font-size: .83rem; }
+}

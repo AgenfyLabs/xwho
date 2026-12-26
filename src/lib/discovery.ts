@@ -1,6 +1,7 @@
+import { i18n, type Locale } from "./i18n/shared";
 import { publicCreators } from "./data";
 import { verticalNames, verticals, type Creator, type Vertical } from "./schema";
-import { clipText, creatorPath, eventsDescription, siteDescription, siteOrigin, siteTitle } from "./seo";
+import { clipText, creatorPath, eventsDescription, siteDescription, siteOrigin, siteTitle, siteCopy, collectionCopy } from "./seo";
 
 export const tracksPath = "/tracks";
 export const tracksTitle = "按赛道浏览";
@@ -84,14 +85,14 @@ export function tracksCrumbs(): Crumb[] {
   ];
 }
 
-export function breadcrumbJsonLd(items: Crumb[]) {
+export function breadcrumbJsonLd(items: Crumb[], locale: Locale = "zh") {
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: items.map((item, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      name: item.name,
+      name: item.path.startsWith("/creator/") ? item.name : i18n(locale).label(item.name),
       item: absoluteUrl(item.path),
     })),
   };
@@ -99,13 +100,13 @@ export function breadcrumbJsonLd(items: Crumb[]) {
 
 const websiteRef = { "@type": "WebSite", name: siteTitle, url: siteOrigin };
 
-export function organizationJsonLd() {
+export function organizationJsonLd(locale: Locale = "zh") {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: siteTitle,
+    name: siteCopy(locale).title,
     url: siteOrigin,
-    description: siteDescription,
+    description: siteCopy(locale).description,
     sameAs: ["https://github.com/AgenfyLabs/xwho"],
   };
 }
@@ -123,32 +124,33 @@ function itemList(items: { name: string; path: string }[]) {
   };
 }
 
-export function tracksJsonLd() {
+export function tracksJsonLd(locale: Locale = "zh") {
+  const page = collectionCopy(tracksTitle, tracksDescription, tracksPath, locale);
   return {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: tracksTitle,
+    name: page.title,
     url: absoluteUrl(tracksPath),
-    description: tracksDescription,
-    inLanguage: "zh-CN",
-    isPartOf: { ...websiteRef },
+    description: page.description,
+    inLanguage: siteCopy(locale).lang,
+    isPartOf: { ...websiteRef, name: siteCopy(locale).title },
     mainEntity: itemList(verticals.map(vertical => ({
-      name: verticalNames[vertical],
+      name: i18n(locale).label(verticalNames[vertical]),
       path: categoryPath(vertical),
     }))),
   };
 }
 
-export function categoryJsonLd(vertical: Vertical, creators: Creator[]) {
+export function categoryJsonLd(vertical: Vertical, creators: Creator[], locale: Locale = "zh") {
   const people = creatorsInVertical(creators, vertical);
   return {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: verticalNames[vertical],
+    name: i18n(locale).label(verticalNames[vertical]),
     url: absoluteUrl(categoryPath(vertical)),
-    description: categoryDescription(vertical, people.length),
-    inLanguage: "zh-CN",
-    isPartOf: { ...websiteRef },
+    description: collectionCopy(verticalNames[vertical], categoryDescription(vertical, people.length), categoryPath(vertical), locale).description,
+    inLanguage: siteCopy(locale).lang,
+    isPartOf: { ...websiteRef, name: siteCopy(locale).title },
     mainEntity: itemList(people.map(creator => ({
       name: creator.display_name,
       path: creatorPath(creator),

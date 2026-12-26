@@ -1,3 +1,4 @@
+import { getI18n } from "@/lib/i18n/server";
 import { notFound, permanentRedirect } from "next/navigation";
 import { RankingArticle } from "@/components/ranking";
 import { readDataset } from "@/lib/data";
@@ -13,6 +14,7 @@ export function generateStaticParams() {
 export const dynamicParams = false;
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string; page: string }> }) {
+  const { locale } = await getI18n();
   const { slug, page: raw } = await params;
   const parsed = loadBoardPage(readDataset().creators, slug, raw);
   if (!parsed) notFound();
@@ -20,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: rankingPageTitle(parsed.ranking, parsed.page),
     description: rankingPageDescription(parsed.ranking, parsed.page),
     path: rankingPagePath(parsed.ranking.path, parsed.page),
-  });
+  }, locale);
 }
 
 export default async function RankingLeaf({ params }: { params: Promise<{ slug: string; page: string }> }) {

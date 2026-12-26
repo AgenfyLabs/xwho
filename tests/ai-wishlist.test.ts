@@ -1,5 +1,6 @@
 import { existsSync } from "node:fs";
-import { createElement } from "react";
+import { i18n } from "../src/lib/i18n/shared";
+import * as language from "../src/lib/i18n/server";
 import { renderToStaticMarkup } from "react-dom/server";
 import { afterEach, expect, it, vi } from "vitest";
 import WishlistPage from "../src/app/ai-wishlist/page";
@@ -50,6 +51,7 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("谷歌 api")).toEqual(["Gemini API"]);
   expect(names("@MAKER_3")).toEqual(["Google AI Studio", "Gemini API"]);
   expect(names("Person 1")).toEqual(["Claude Code"]);
+  expect(names("usage limits")).toEqual(["Codex"]);
   expect(names("用量限制")).toEqual(["Codex"]);
   expect(filterWishes(entries, "Gemini", "AI 助手").map(item => item.name)).toEqual(["Gemini App"]);
   expect(filterWishes(entries, "Gemini", "模型与 API").map(item => item.name)).toEqual(["Gemini API"]);
@@ -72,11 +74,13 @@ it("中英文草稿都只提及当前账号和所选产品，打开 X 编辑器"
   }
 });
 
-it("改名后名片、预填账号和结构化数据同步更新，隐藏时全部撤下", () => {
+it("改名后名片、预填账号和结构化数据同步更新，隐藏时全部撤下", async () => {
   const visible = { ...people[0], handle: "Renamed_X", display_name: "New Name" };
   const hidden = { ...people[3], claim_status: "hidden" as const };
   vi.spyOn(data, "readDataset").mockReturnValue({ creators: [visible, hidden], milestones: [] });
-  const html = renderToStaticMarkup(createElement(WishlistPage));
+  vi.spyOn(language, "getI18n").mockResolvedValue(i18n("en"));
+  const html = renderToStaticMarkup(await WishlistPage());
+  expect(html).toContain("AI product wishlist");
   expect(html).toContain('href="/creator/Renamed_X"');
   expect(html).toContain("https://xwho.org/creator/Renamed_X");
   expect(html).toContain('"numberOfItems":2');

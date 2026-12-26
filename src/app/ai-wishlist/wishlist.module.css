@@ -155,3 +155,12 @@
   .contact { gap: .5rem; }
   .contact a:last-child { padding-inline: .58rem; font-size: .82rem; }
 }
+
+:global(html[lang=en]) .toolbar { flex-wrap: wrap; }
+:global(html[lang=en]) .filters { flex-wrap: wrap; }
+:global(html[lang=en]) .options { flex-wrap: wrap; }
+:global(html[lang=en]) .card .contact { flex-wrap: wrap; }
+@media (max-width: 400px) {
+  :global(html[lang=en]) .options { gap: .5rem; }
+  :global(html[lang=en]) .filters button { padding-inline: .35rem; font-size: .79rem; }
+}

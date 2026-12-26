@@ -1,3 +1,4 @@
+import { matchesTranslation } from "@/lib/i18n/editorial";
 import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
@@ -39,7 +40,11 @@ export function readJson(filename: string): unknown {
   catch (cause) { throw new Error(`无法读取 JSON 文件 ${filename}`, { cause }); }
 }
 
+// Hosted deployments contain an immutable Git snapshot. Do not cache claim state or local edits.
+let bundled: Dataset | undefined;
 export function readDataset(root = dataRoot()): Dataset {
+  const immutable = process.env.VERCEL === "1" && process.env.NODE_ENV === "production" && root === dataRoot();
+  if (immutable && bundled) return bundled;
   const dir = path.join(root, "creators");
   const files = readdirSync(dir, { withFileTypes: true })
     .filter(entry => entry.name !== ".gitkeep" && entry.name !== ".DS_Store")
@@ -47,7 +52,9 @@ export function readDataset(root = dataRoot()): Dataset {
       if (!entry.isFile() || !/^\d+\.json$/.test(entry.name)) throw new Error(`无效创作者文件名 · ${entry.name}`);
       return { filename: entry.name, value: readJson(path.join(dir, entry.name)) };
     });
-  return validateDataset(files, readJson(path.join(root, "milestones.json")));
+  const dataset = validateDataset(files, readJson(path.join(root, "milestones.json")));
+  if (immutable) bundled = dataset;
+  return dataset;
 }
 
 // A plain membership landing page may be an editorial source, but is not a public work.
@@ -102,7 +109,7 @@ export function matchingCreators(creators: Creator[], query: DirectoryQuery) {
     if (query.open && !board?.open_for_collab) return false;
     if (query.deep && c.verification_tier !== "deep-verified") return false;
     if (exactHandle) return c.handle.toLowerCase() === exactHandle;
-    return !needle || [c.display_name, c.handle, c.summary, ...c.sub_tags, ...c.verified_works.map(w => w.title), board?.pitch]
+    return !needle || matchesTranslation(c, needle) || [c.display_name, c.handle, c.summary, ...c.sub_tags, ...c.verified_works.map(w => w.title), board?.pitch]
       .some(field => field?.toLowerCase().includes(needle));
   });
 }

@@ -1,3 +1,5 @@
+import { localDirectory } from "@/lib/i18n/editorial";
+import { getI18n } from "@/lib/i18n/server";
 import Link from "next/link";
 import { Directory } from "@/components/directory";
 import { JsonLd } from "@/components/json-ld";
@@ -7,24 +9,29 @@ import { publishedRankings, rankingsPath } from "@/lib/rankings";
 import { indexableMetadata, websiteJsonLd } from "@/lib/seo";
 import { verticalNames, verticals } from "@/lib/schema";
 
-export const metadata = indexableMetadata({ path: "/" });
+export async function generateMetadata() {
+  const { locale } = await getI18n();
+  return indexableMetadata({ path: "/" }, locale);
+}
 
-export default function Home() {
+export default async function Home() {
+  const { t, label, locale } = await getI18n();
   const creators = readDataset().creators;
-  const initial = directory(creators);
+  const initial = directory(creators, { lang: locale });
+  const zh = verticalCounts(creators, "zh");
   return <>
-    <JsonLd data={websiteJsonLd()} />
-    <JsonLd data={organizationJsonLd()} />
-    <Directory initial={initial} counts={{ zh: initial.counts, en: verticalCounts(creators, "en"), all: verticalCounts(creators, "all") }} />
+    <JsonLd data={websiteJsonLd(locale)} />
+    <JsonLd data={organizationJsonLd(locale)} />
+    <Directory initial={localDirectory(initial, locale)} counts={{ zh, en: verticalCounts(creators, "en"), all: verticalCounts(creators, "all") }} />
     <div className="browse-links">
-      <nav className="track-nav" aria-label="按赛道查看全部创作者">
-        <Link href="/tracks">中文赛道</Link>
-        {verticals.map(v => <Link key={v} href={categoryPath(v)}>{verticalNames[v]}<span>{initial.counts[v]}</span></Link>)}
+      <nav className="track-nav" aria-label={t("按赛道查看全部创作者")}>
+        <Link href="/tracks">{t("中文赛道")}</Link>
+        {verticals.map(v => <Link key={v} href={categoryPath(v)}>{label(verticalNames[v])}<span>{zh[v]}</span></Link>)}
       </nav>
-      <nav className="track-nav" aria-label="排行榜">
-        <Link href={rankingsPath}>中文排行榜</Link>
+      <nav className="track-nav" aria-label={t("排行榜")}>
+        <Link href={rankingsPath}>{t("中文排行榜")}</Link>
         {publishedRankings(creators).filter(ranking => ranking.kind === "board").map(ranking =>
-          <Link key={ranking.id} href={ranking.path}>{ranking.navLabel}<span>{ranking.creators.length}</span></Link>)}
+          <Link key={ranking.id} href={ranking.path}>{label(ranking.navLabel)}<span>{ranking.creators.length}</span></Link>)}
       </nav>
     </div>
   </>;

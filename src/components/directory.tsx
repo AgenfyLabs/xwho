@@ -1,5 +1,6 @@
 "use client";
 
+import { useI18n } from "@/components/locale";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, ArrowUpDown, Check, LayoutGrid, List, Search, SlidersHorizontal, Sparkles, X } from "lucide-react";
@@ -11,13 +12,14 @@ import { roleNames, roles, verticalNames, verticals } from "@/lib/schema";
 import { CreatorCard } from "./creator-card";
 import { Empty } from "./empty";
 
-const suggestions = ["AI Agent", "独立开发", "出海增长", "比特币", "播客"];
-const switches = [["accepting", "可站内提问"], ["claimedFirst", "已认领优先"], ["open", "正在接合作"], ["deep", "只看深度核验"]] as const;
-const views = [["list", "列表视图", List], ["grid", "卡片视图", LayoutGrid]] as const;
-
-const languages = [["zh", "中文"], ["en", "英文"], ["all", "全部语言"]] as const;
 export function Directory({ initial, counts }: { initial: DirectoryResult; counts?: Record<string, DirectoryResult["counts"]> }) {
-  const [filters, setFilters] = useState<Filters>(defaults);
+  const { t, label, en, locale } = useI18n();
+  const languages = [["zh", t("中文")], ["en", t("英文")], ["all", t("全部语言")]] as const;
+  const views = [["list", t("列表视图"), List], ["grid", t("卡片视图"), LayoutGrid]] as const;
+  const switches = [["accepting", t("可站内提问")], ["claimedFirst", t("已认领优先")], ["open", t("正在接合作")], ["deep", t("只看深度核验")]] as const;
+  const suggestions = ["AI Agent", t("独立开发"), t("出海增长"), t("比特币"), t("播客")];
+  const [filters, setFilters] = useState<Filters>({ ...defaults, lang: locale });
+  const initialScope = useRef(locale);
   const [result, setResult] = useState(initial);
   const [text, setText] = useState("");
   const [question, setQuestion] = useState("");
@@ -33,15 +35,16 @@ export function Directory({ initial, counts }: { initial: DirectoryResult; count
   const results = useRef<HTMLElement>(null);
   const role = roles.find(tag => tag === filters.role);
   const active = [
-    ["role", role && roleNames[role]], ["cooperation", filters.cooperation],
+    ["role", role && label(roleNames[role])], ["cooperation", filters.cooperation],
     ...switches.filter(([key]) => filters[key]),
   ] as const;
   const activeOptions = active.filter(([, label]) => label).length;
-  const query = queryFor(filters);
+  const query = queryFor(filters, true);
+  const unfiltered = query === "lang=" + locale;
 
   const scope = counts?.[filters.lang] ?? initial.counts;
-  const language = filters.lang === "all" ? "中英文" : filters.lang === "en" ? "英文" : "中文";
-  const prompts = filters.lang === "zh" ? examples : englishExamples;
+  const language = filters.lang === "all" ? t("中英文") : filters.lang === "en" ? t("英文") : t("中文");
+  const prompts = (filters.lang === "zh" ? examples : englishExamples).map(item => ({ ...item, question: label(item.question) }));
   const keywords = filters.lang === "en" ? ["FastMCP", "Claude Code", "DSPy", "Stripe"] : suggestions;
   const items = question ? matches : result.items;
   function update(next: Filters, layout = view, ask = question) {
@@ -51,7 +54,7 @@ export function Directory({ initial, counts }: { initial: DirectoryResult; count
     // Only directory keywords go into URLs. Never keep a submitted question in history.
     const url = new URL(window.location.href);
     for (const key of Object.keys(defaults)) url.searchParams.delete(key);
-    new URLSearchParams(queryFor(next)).forEach((value, key) => url.searchParams.set(key, value));
+    new URLSearchParams(queryFor(next, true)).forEach((value, key) => url.searchParams.set(key, value));
     if (layout === "grid") url.searchParams.set("view", layout);
     else url.searchParams.delete("view");
     window.history.replaceState(null, "", url);
@@ -68,7 +71,7 @@ export function Directory({ initial, counts }: { initial: DirectoryResult; count
   function reset() {
     setKeywordMode(false);
     setText("");
-    update(defaults, view, "");
+    update({ ...defaults, lang: locale }, view, "");
   }
   function submit(value: string, asQuestion = !keywordMode && isQuestion(value)) {
     const input = value.trim();
@@ -95,7 +98,7 @@ export function Directory({ initial, counts }: { initial: DirectoryResult; count
   useEffect(() => {
     function restore() {
       const params = new URLSearchParams(window.location.search);
-      const next = readFilters(params, initial.cooperationTags);
+      const next = readFilters(params, initial.cooperationTags, initialScope.current);
       setFilters(next);
       setText(next.q);
       setKeywordMode(false);
@@ -108,16 +111,21 @@ export function Directory({ initial, counts }: { initial: DirectoryResult; count
       event.preventDefault();
       search.current?.focus();
     }
-    restore();
+    // A locale refresh must not clear an unsent question or a form in progress.
+    if (initialScope.current === locale) restore();
+    else if (!new URLSearchParams(window.location.search).has("lang")) {
+      setFilters(previous => ({ ...previous, lang: locale }));
+    }
+    initialScope.current = locale;
     window.addEventListener("popstate", restore);
     window.addEventListener("keydown", shortcut);
     return () => {
       window.removeEventListener("popstate", restore);
       window.removeEventListener("keydown", shortcut);
     };
-  }, [initial]);
+  }, [locale]);
   useEffect(() => {
-    if (!query && !question) { setResult(initial); setLoading(false); setError(""); return; }
+    if (unfiltered && !question) { setResult(initial); setLoading(false); setError(""); return; }
     const controller = new AbortController();
     const signal = controller.signal;
     setLoading(true);
@@ -126,10 +134,10 @@ export function Directory({ initial, counts }: { initial: DirectoryResult; count
       try {
         if (question) {
           const { lang, vertical, role, cooperation, accepting, open, deep } = readFilters(new URLSearchParams(query), initial.cooperationTags);
-          const example = !query && examples.find(item => item.question === question);
+          const example = query === "lang=zh" && !en && examples.find(item => item.question === question);
           const response = example
             ? await fetch(`/api/recommend?example=${example.key}`, { signal })
-            : await fetch("/api/recommend", {
+            : await fetch(en ? "/api/recommend?ui=en" : "/api/recommend", {
               method: "POST", headers: { "Content-Type": "application/json" }, signal,
               body: JSON.stringify({ question, lang, vertical, role, cooperation, accepting, open, deep }),
             });
@@ -140,38 +148,41 @@ export function Directory({ initial, counts }: { initial: DirectoryResult; count
             setCoverageReason(next.coverage === "sufficient" ? "" : next.coverage_reason);
           }
         } else {
-          const response = await fetch(`/api/directory?${query}`, { signal });
+          const response = await fetch(`/api/directory?${query}&ui=${locale}`, { signal });
           if (!response.ok) throw new Error();
           const next: DirectoryResult = await response.json();
           if (!signal.aborted) setResult(next);
         }
       } catch {
-        if (!signal.aborted) setError(question ? "AI 推荐暂时不可用。" : "搜索结果暂时无法加载。");
+        if (!signal.aborted) setError(question ? t("AI 推荐暂时不可用。") : t("搜索结果暂时无法加载。"));
       } finally { if (!signal.aborted) setLoading(false); }
     }, question ? 0 : 130);
     return () => { clearTimeout(timer); controller.abort(); };
-  }, [question, query, initial, retry]);
+  }, [question, query, initial, retry, unfiltered, en, locale]);
 
   return <>
     <section className="hero" aria-labelledby="search-title">
-      <h1 id="search-title"><span>AI 解决一半的问题，</span><span>另一半，得问对人。</span></h1>
-      <p><span>从 {scope.all.toLocaleString("zh-CN")} 位{language} X 创作者中，</span><span>找到做过这件事的人。</span></p>
+      <h1 id="search-title"><span>{t("AI 解决一半的问题，")}</span><span>{t("另一半，得问对人。")}</span></h1>
+      <p>{en
+        ? <>Find people with first-hand experience among {scope.all.toLocaleString("en-US")} {filters.lang === "all" ? "creators on X" : "creators posting in " + language}.</>
+        : <><span>从 {scope.all.toLocaleString("zh-CN")} 位{language} X 创作者中，</span><span>找到做过这件事的人。</span></>}</p>
       <form role="search" className="search" onSubmit={event => { event.preventDefault(); submit(text); }}>
         {keywordMode ? <Search size={22} aria-hidden="true" /> : <Sparkles size={22} aria-hidden="true" />}
-        <input ref={search} type="search" aria-label={keywordMode ? "搜索创作者" : "输入问题，帮你找到最合适的人"} aria-keyshortcuts="/" autoComplete="off" maxLength={questionLimit}
-          placeholder={keywordMode ? "名字、作品、@账号、X 链接" : "输入问题，帮你找到最合适的人"} value={text} onChange={event => enter(event.target.value)} />
-        {text ? <button type="button" aria-label="清空搜索" className="clear-search" onClick={() => {
+        <input ref={search} type="search" aria-label={keywordMode ? t("搜索创作者") : t("输入问题，帮你找到最合适的人")} aria-keyshortcuts="/" autoComplete="off" maxLength={questionLimit}
+          placeholder={keywordMode ? t("名字、作品、@账号、X 链接") : t("输入问题，帮你找到最合适的人")} value={text} onChange={event => enter(event.target.value)} />
+        {text ? <button type="button" aria-label={t("清空搜索")} className="clear-search" onClick={() => {
           enter(""); search.current?.focus();
         }}><X size={18} aria-hidden="true" /></button> : <kbd aria-hidden="true">/</kbd>}
-        <button type="submit" className="btn primary">{keywordMode ? "搜索" : "找人"} <ArrowRight size={17} aria-hidden="true" /></button>
+        <button type="submit" className="btn primary">{keywordMode ? t("搜索") : t("找人")} <ArrowRight size={17} aria-hidden="true" /></button>
       </form>
-      <div className="suggestions" role="group" aria-label={keywordMode ? "试试这些关键词" : "试试这些问题"}>
-        <span>试试</span>{keywordMode ? keywords.map(q =>
+      <div className="suggestions" role="group" aria-label={keywordMode ? t("试试这些关键词") : t("试试这些问题")}>
+        <span>{t("试试")}</span>{keywordMode ? keywords.map(q =>
           <button type="button" key={q} onClick={() => submit(q, false)}><span aria-hidden="true">#</span>{q}</button>)
           : prompts.map(item => <button type="button" key={item.key} onClick={() => submit(item.question, true)}>{item.question}</button>)}
       </div>
       <div className="search-options">
-        <div role="group" aria-label="创作者内容语言" className="language-switch">
+        <span className="scope-label">{en ? "Posts in" : "发帖语言"}</span>
+        <div role="group" aria-label={t("创作者内容语言")} className="language-switch">
           {languages.map(([value, label]) => <button key={value} type="button" aria-pressed={filters.lang === value}
             onClick={() => change("lang", value)}>{label}</button>)}
         </div>
@@ -180,36 +191,36 @@ export function Directory({ initial, counts }: { initial: DirectoryResult; count
           update({ ...filters, page: 1, q: "" }, view, "");
           setKeywordMode(!keywordMode);
           search.current?.focus();
-        }}>{keywordMode ? "按问题找人" : "按名字、作品或 X 链接搜索"}</button>
+        }}>{keywordMode ? t("按问题找人") : t("按名字、作品或 X 链接搜索")}</button>
       </div>
     </section>
 
-    <section ref={results} className="directory" tabIndex={-1} aria-label="创作者搜索结果">
+    <section ref={results} className="directory" tabIndex={-1} aria-label={t("创作者搜索结果")}>
       <div className="directory-tools">
-        <div className="tabs" role="group" aria-label="按赛道筛选">
+        <div className="tabs" role="group" aria-label={t("按赛道筛选")}>
           {(["", ...verticals] as const).map(v => <button type="button" key={v} aria-pressed={filters.vertical === v}
-            onClick={() => change("vertical", v)}>{v ? verticalNames[v] : "全部"}<span>{v ? scope[v] : scope.all}</span></button>)}
+            onClick={() => change("vertical", v)}>{v ? label(verticalNames[v]) : t("全部")}<span>{v ? scope[v] : scope.all}</span></button>)}
         </div>
         <div className="actions">
           <button type="button" className="btn filter-toggle" aria-expanded={filtersOpen} aria-controls="directory-filters" onClick={() => setFiltersOpen(!filtersOpen)}>
-            <SlidersHorizontal size={15} aria-hidden="true" />筛选{activeOptions > 0 && <span>{activeOptions}</span>}
+            <SlidersHorizontal size={15} aria-hidden="true" />{t("筛选")}{activeOptions > 0 && <span>{activeOptions}</span>}
           </button>
-          {!question && <label className="sort-label"><ArrowUpDown aria-hidden="true" size={15} /><span className="sr-only">排序</span>
+          {!question && <label className="sort-label"><ArrowUpDown aria-hidden="true" size={15} /><span className="sr-only">{t("排序")}</span>
             <select value={filters.sort} onChange={e => change("sort", e.target.value)}>
-              <option value="tier">深度核验优先</option><option value="followers">粉丝从高到低</option><option value="active">最近活跃</option>
+              <option value="tier">{t("深度核验优先")}</option><option value="followers">{t("粉丝从高到低")}</option><option value="active">{t("最近活跃")}</option>
             </select>
           </label>}
-          <div className="view-toggle" role="group" aria-label="显示方式">{views.map(([id, title, Icon]) =>
+          <div className="view-toggle" role="group" aria-label={t("显示方式")}>{views.map(([id, title, Icon]) =>
             <button type="button" key={id} aria-label={title} title={title} aria-pressed={id === view} onClick={() => update(filters, id)}>
               <Icon size={17} aria-hidden="true" />
             </button>)}</div>
         </div>
       </div>
       <div id="directory-filters" className="directory-filters" hidden={!filtersOpen}>
-        <label><span className="sr-only">身份背景</span><select value={filters.role} onChange={e => change("role", e.target.value)}>
-          <option value="">全部身份</option>{roles.map(t => <option key={t} value={t}>{roleNames[t]}</option>)}</select></label>
-        <label><span className="sr-only">合作标签</span><select disabled={!initial.cooperationTags.length} value={filters.cooperation} onChange={e => change("cooperation", e.target.value)}>
-          <option value="">{initial.cooperationTags.length ? "全部合作标签" : "暂无合作标签"}</option>{initial.cooperationTags.map(t => <option key={t}>{t}</option>)}</select></label>
+        <label><span className="sr-only">{t("身份背景")}</span><select value={filters.role} onChange={e => change("role", e.target.value)}>
+          <option value="">{t("全部身份")}</option>{roles.map(t => <option key={t} value={t}>{label(roleNames[t])}</option>)}</select></label>
+        <label><span className="sr-only">{t("合作标签")}</span><select disabled={!initial.cooperationTags.length} value={filters.cooperation} onChange={e => change("cooperation", e.target.value)}>
+          <option value="">{initial.cooperationTags.length ? t("全部合作标签") : t("暂无合作标签")}</option>{initial.cooperationTags.map(t => <option key={t}>{t}</option>)}</select></label>
         <div className="switches">
           {switches.filter(([key]) => !question || key !== "claimedFirst").map(([key, name]) =>
             <label key={key} className="check"><input type="checkbox" checked={filters[key]} onChange={e => change(key, e.target.checked)} />
@@ -217,51 +228,51 @@ export function Directory({ initial, counts }: { initial: DirectoryResult; count
         </div>
       </div>
       {question && <div className="question-heading">
-        <h2><Sparkles size={18} aria-hidden="true" />AI 推荐</h2>
+        <h2><Sparkles size={18} aria-hidden="true" />{t("AI 推荐")}</h2>
         <span>{question}</span>
-        <button type="button" className="text-link" onClick={() => { search.current?.focus(); search.current?.select(); }}>修改问题</button>
+        <button type="button" className="text-link" onClick={() => { search.current?.focus(); search.current?.select(); }}>{t("修改问题")}</button>
       </div>}
-      {(query || question) && <div className="result-info">
-        <span role="status">{error ? "搜索失败" : loading ? question ? "正在匹配公开档案和作品…" : "正在筛选…"
-          : question ? matches.length ? `推荐 ${matches.length} 人，按问题匹配度排序` : "暂无合适人选" : `找到 ${result.total} 位创作者`}</span>
+      {(!unfiltered || question) && <div className="result-info">
+        <span role="status">{error ? t("搜索失败") : loading ? question ? t("正在匹配公开档案和作品…") : t("正在筛选…")
+          : question ? matches.length ? (en ? `${matches.length} ${matches.length === 1 ? "match" : "matches"}, ranked by relevance` : `推荐 ${matches.length} 人，按问题匹配度排序`) : t("暂无合适人选") : (en ? `${result.total} ${result.total === 1 ? "creator" : "creators"} found` : `找到 ${result.total} 位创作者`)}</span>
         {filters.q.trim() && !question && result.total > 0 && !loading && !filters.q.startsWith("@") && !xHandleFromLink(filters.q) && filters.q.length <= questionLimit &&
-          <button type="button" className="text-link" onClick={() => submit(filters.q, true)}>按问题推荐</button>}
-        {filters.q.trim() && <button type="button" className="query-tag" aria-label="移除关键词" onClick={() => enter("")}>
+          <button type="button" className="text-link" onClick={() => submit(filters.q, true)}>{t("按问题推荐")}</button>}
+        {filters.q.trim() && <button type="button" className="query-tag" aria-label={t("移除关键词")} onClick={() => enter("")}>
           <span>{filters.q}</span><X size={14} aria-hidden="true" /></button>}
         {active.map(([key, label]) => label && <button type="button" className="query-tag" key={key}
-          aria-label={`移除筛选 ${label}`} onClick={() => change(key, defaults[key])}>
+          aria-label={(en ? `Remove filter ${label}` : `移除筛选 ${label}`)} onClick={() => change(key, defaults[key])}>
           <span>{label}</span><X size={14} aria-hidden="true" /></button>)}
-        <button className="text-link" type="button" onClick={reset}>重置</button>
+        <button className="text-link" type="button" onClick={reset}>{t("重置")}</button>
       </div>}
       {question && !error && !loading && matches.length > 0 && coverageReason &&
-        <p className="meta coverage-reason">{coverageReason}</p>}
+        <p className="meta coverage-reason">{label(coverageReason)}</p>}
       <div aria-busy={loading}>
-        {error ? <div className="notice" role="alert">{error} <button className="text-link" onClick={() => setRetry(n => n + 1)}>重试</button></div>
+        {error ? <div className="notice" role="alert">{error} <button className="text-link" onClick={() => setRetry(n => n + 1)}>{t("重试")}</button></div>
           : loading && (question || result.items.some(c => filters.lang !== "all" && c.language !== filters.lang)) ? <div className="matching" aria-hidden="true" />
           : items.length ? <div className={view === "list" ? "creator-list" : "card-grid"}>
-            {view === "list" && <div className="list-labels" aria-hidden="true"><span>创作者</span><span>赛道</span><span>{question ? "推荐依据与作品" : "简介与代表作"}</span><span>粉丝快照</span><span>操作</span></div>}
+            {view === "list" && <div className="list-labels" aria-hidden="true"><span>{t("创作者")}</span><span>{t("赛道")}</span><span>{question ? t("推荐依据与作品") : t("简介与代表作")}</span><span>{t("粉丝快照")}</span><span>{t("操作")}</span></div>}
             {items.map((c, index) => {
               const match = question ? matches[index] : undefined;
               return <CreatorCard key={c.x_user_id} c={c} question={question} reason={match?.reason} relatedWork={match?.relatedWork} />;
             })}
           </div>
-          : filters.accepting ? <Empty kind="search" title="暂时没人符合这些接问条件">
-            可查看其他创作者的作品，或选择在 X 上公开提问。{" "}
-            <button type="button" className="text-link" onClick={() => change("accepting", false)}>取消「可站内提问」筛选</button>
+          : filters.accepting ? <Empty kind="search" title={t("暂时没人符合这些接问条件")}>
+            {t("可查看其他创作者的作品，或选择在 X 上公开提问。")}{" "}
+            <button type="button" className="text-link" onClick={() => change("accepting", false)}>{t("取消「可站内提问」筛选")}</button>
           </Empty>
-          : question ? <Empty kind="search" title="没有足够的相关资料">{coverageReason} {filters.lang !== "all" &&
-            <button type="button" className="text-link" onClick={() => change("lang", "all")}>搜索全部语言</button>} {activeOptions + Number(!!filters.vertical) > 0 &&
-            <button type="button" className="text-link" onClick={() => update({ ...defaults, lang: filters.lang })}>移除其他筛选</button>}</Empty>
-          : scope.all ? <Empty kind="search" title="没有匹配的创作者">{filters.lang !== "all" &&
-            <button type="button" className="text-link" onClick={() => change("lang", "all")}>搜索全部语言</button>} {filters.q && !xHandleFromLink(filters.q) && !filters.q.startsWith("@") && filters.q.length <= questionLimit &&
-            <button className="text-link" onClick={() => submit(filters.q, true)}>按问题推荐</button>} <button className="text-link" onClick={reset}>清除筛选</button></Empty>
-          : <Empty title="暂时没有公开名片">前往<Link className="text-link" href="/dashboard">我的名片</Link>，提交你的第一件代表作。</Empty>}
+          : question ? <Empty kind="search" title={t("没有足够的相关资料")}>{label(coverageReason)} {filters.lang !== "all" &&
+            <button type="button" className="text-link" onClick={() => change("lang", "all")}>{t("搜索全部语言")}</button>} {activeOptions + Number(!!filters.vertical) > 0 &&
+            <button type="button" className="text-link" onClick={() => update({ ...defaults, lang: filters.lang })}>{t("移除其他筛选")}</button>}</Empty>
+          : scope.all ? <Empty kind="search" title={t("没有匹配的创作者")}>{filters.lang !== "all" &&
+            <button type="button" className="text-link" onClick={() => change("lang", "all")}>{t("搜索全部语言")}</button>} {filters.q && !xHandleFromLink(filters.q) && !filters.q.startsWith("@") && filters.q.length <= questionLimit &&
+            <button className="text-link" onClick={() => submit(filters.q, true)}>{t("按问题推荐")}</button>} <button className="text-link" onClick={reset}>{t("清除筛选")}</button></Empty>
+          : <Empty title={t("暂时没有公开名片")}>{t("前往")}<Link className="text-link" href="/dashboard">{t("我的名片")}</Link>{t("，提交你的第一件代表作。")}</Empty>}
       </div>
-      {!question && !error && result.total > 0 && <div className="pagination"><span>{loading ? "正在筛选…" : `显示 ${result.offset + 1}–${result.offset + result.items.length} / ${result.total} 人`}</span>
+      {!question && !error && result.total > 0 && <div className="pagination"><span>{loading ? t("正在筛选…") : (en ? `Showing ${result.offset + 1}–${result.offset + result.items.length} / ${result.total} ${result.total === 1 ? "creator" : "creators"}` : `显示 ${result.offset + 1}–${result.offset + result.items.length} / ${result.total} 人`)}</span>
         {result.pages > 1 && <div className="actions">
-          <button className="btn small" disabled={loading || result.page <= 1} onClick={() => turnPage(result.page - 1)}>上一页</button>
+          <button className="btn small" disabled={loading || result.page <= 1} onClick={() => turnPage(result.page - 1)}>{t("上一页")}</button>
           <span>{result.page} / {result.pages}</span>
-          <button className="btn small" disabled={loading || result.page >= result.pages} onClick={() => turnPage(result.page + 1)}>下一页</button>
+          <button className="btn small" disabled={loading || result.page >= result.pages} onClick={() => turnPage(result.page + 1)}>{t("下一页")}</button>
         </div>}</div>}
     </section>
   </>;

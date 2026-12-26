@@ -54,8 +54,8 @@ it("IndexNow 每批不超过 10000 条，并带上 host、key 与 keyLocation", 
   });
 });
 
-it("页面使用 zh-CN，并声明同时适用于电脑和手机", () => {
+it("页面根据界面语言使用 en 或 zh-CN，并声明同时适用于电脑和手机", () => {
   const layout = readFileSync(new URL("../src/app/layout.tsx", import.meta.url), "utf8");
-  expect(layout).toContain('lang="zh-CN"');
+  expect(layout).toContain('lang={en ? "en" : "zh-CN"}');
   expect(layout).toContain('"applicable-device": "pc,mobile"');
 });
