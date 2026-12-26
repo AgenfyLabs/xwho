@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1653468054708207643",
+  "handle": "iliadubovtsev",
+  "display_name": "Iliá Dubovtsev",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Esquseo",
+    "Privacy"
+  ],
+  "summary": "从隐私专业工作的重复任务出发，独立开发 Esquseo 来整理供应商公开资料。",
+  "verified_works": [
+    {
+      "title": "Esquseo 独立开发手记",
+      "description": "从分散的登记信息和供应商公开声明出发，记录如何用 AI 辅助检索并在报告中说明其使用方式。",
+      "url": "https://x.com/iliadubovtsev/status/2072693493722484804"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T23:21:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1653468054708207643",
+    "https://x.com/iliadubovtsev",
+    "https://x.com/iliadubovtsev/status/2136844942160904660"
+  ],
+  "service_board": null,
+  "language": "en"
+}

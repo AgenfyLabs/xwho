@@ -1,0 +1,34 @@
+{
+  "x_user_id": "737457704",
+  "handle": "ibrahimwasim240",
+  "display_name": "Ibrahim Wasim",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Motion graphics",
+    "Claude"
+  ],
+  "summary": "从事游戏设计与制作管理，业余独立开发，尝试用 Claude 将技能介绍做成动态简历。",
+  "verified_works": [
+    {
+      "title": "用 Claude 制作动态简历",
+      "description": "展示一段根据已有技能说明生成的个人作品短片，附上描述画面用途与时长的原始指令。",
+      "url": "https://x.com/ibrahimwasim240/status/2103943233432940763"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-27T04:22:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/737457704",
+    "https://x.com/ibrahimwasim240",
+    "https://x.com/ibrahimwasim240/status/2103943233432940763",
+    "https://x.com/ibrahimwasim240/status/2100877514532921680"
+  ],
+  "service_board": null,
+  "language": "en"
+}

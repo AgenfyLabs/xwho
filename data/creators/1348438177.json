@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1348438177",
+  "handle": "ImPeteris",
+  "display_name": "Peteris Ozolins",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "VamosPRO",
+    "计算机视觉",
+    "Padel"
+  ],
+  "summary": "开发板式网球分析工具 VamosPRO，用计算机视觉帮助球员回看站位与移动。",
+  "verified_works": [
+    {
+      "title": "VamosPRO 板式网球分析",
+      "description": "从比赛录像中生成球员移动热图，对照搭档的位置和双方在网前的时间，辅助赛后复盘。",
+      "url": "https://vamospro.io/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T21:13:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1348438177",
+    "https://x.com/ImPeteris",
+    "https://x.com/ImPeteris/status/2135725394980376680",
+    "https://x.com/ImPeteris/status/2117200340722266349"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1781009683743997952",
+  "handle": "ziwenxu_",
+  "display_name": "Ziwen",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Rust",
+    "3D",
+    "Rendering"
+  ],
+  "summary": "自写 Rust 游戏引擎，用旧金山街景演示实时渲染，并分享如何改善光照、反射和材质。",
+  "verified_works": [
+    {
+      "title": "Rust 引擎中的旧金山街景",
+      "description": "结合街道画面解释间接光照、色调映射和车窗反射怎样改变物体的质感与空间关系。",
+      "url": "https://x.com/ziwenxu_/status/2136739087134425347"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T16:21:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1781009683743997952",
+    "https://x.com/ziwenxu_",
+    "https://x.com/ziwenxu_/status/2136739087134425347"
+  ],
+  "service_board": null,
+  "language": "en"
+}

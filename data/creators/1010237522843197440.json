@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1010237522843197440",
+  "handle": "alexgilev",
+  "display_name": "Alex",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Agentic UI",
+    "React",
+    "TypeScript"
+  ],
+  "summary": "创办 Agentic UI，为使用 AI 开发界面的团队整理 React 组件和页面示例。",
+  "verified_works": [
+    {
+      "title": "Agentic UI 设计系统",
+      "description": "用 React 与 TypeScript 提供从基础控件到组合组件的目录，并整理可供开发工具读取的组件清单。",
+      "url": "https://agenticui.dev/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T08:11:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1010237522843197440",
+    "https://x.com/alexgilev",
+    "https://x.com/alexgilev/status/2136615846596215064",
+    "https://x.com/alexgilev/status/2124895197385609705"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,46 @@
+{
+  "x_user_id": "1837022309800103936",
+  "handle": "_Garg_Sarthak",
+  "display_name": "Sarthak Garg",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "BotSees",
+    "SnapCanvas",
+    "Windows"
+  ],
+  "summary": "制作网站内容检查工具 BotSees、Windows 截图软件 SnapCanvas 和统计短视频浏览次数的扩展。",
+  "verified_works": [
+    {
+      "title": "BotSees 网页内容对照",
+      "description": "并排比较浏览器渲染结果和直接返回的网页内容，帮助站长发现依赖脚本显示的段落。",
+      "url": "https://botsees.vercel.app/"
+    },
+    {
+      "title": "SnapCanvas 截图编辑器",
+      "description": "在不同缩放设置的显示器上按原始分辨率截图，并支持标注和本地 AI 图像增强。",
+      "url": "https://github.com/Sarthak-Build/snapcanvas"
+    },
+    {
+      "title": "短视频浏览计数扩展",
+      "description": "在浏览器的 YouTube Shorts 页面显示当天划过的短视频数量。",
+      "url": "https://github.com/Sarthak-Build/shorts-scroll-counter"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-02T22:20:09+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1837022309800103936",
+    "https://x.com/_Garg_Sarthak",
+    "https://x.com/_Garg_Sarthak/status/2128132113442746486",
+    "https://x.com/_Garg_Sarthak/status/2120929113301282979",
+    "https://github.com/Sarthak-Build"
+  ],
+  "service_board": null,
+  "language": "en"
+}

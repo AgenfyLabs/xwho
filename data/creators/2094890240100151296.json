@@ -1,0 +1,34 @@
+{
+  "x_user_id": "2094890240100151296",
+  "handle": "dan_mallatt",
+  "display_name": "Dan Mallatt",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "BayBoard",
+    "Scheduling"
+  ],
+  "summary": "经营汽车维修店并创办 BayBoard，把店内工位排程和技师分工做成软件。",
+  "verified_works": [
+    {
+      "title": "BayBoard 汽修工位排程",
+      "description": "将待分配的维修任务、工位占用和技师的工时安排放到同一个排程面板上。",
+      "url": "https://bayboard.io/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T04:42:56+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2094890240100151296",
+    "https://x.com/dan_mallatt",
+    "https://x.com/dan_mallatt/status/2136563366101684247",
+    "https://x.com/dan_mallatt/status/2095193318623945179"
+  ],
+  "service_board": null,
+  "language": "en"
+}

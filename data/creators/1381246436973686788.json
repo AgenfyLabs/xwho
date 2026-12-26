@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1381246436973686788",
+  "handle": "cinamarina",
+  "display_name": "Marina Cina",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Lumah",
+    "Journaling"
+  ],
+  "summary": "曾创办 Mailead，现开发结合声音和练习的 AI 日志应用 Lumah。",
+  "verified_works": [
+    {
+      "title": "Lumah 日志应用",
+      "description": "用户记录当下的感受，应用根据这次记录推荐声音和配套练习。",
+      "url": "https://lumah.org/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T19:19:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1381246436973686788",
+    "https://x.com/cinamarina",
+    "https://x.com/cinamarina/status/2134247253015773329",
+    "https://x.com/cinamarina/status/2009307509656272896"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -14,6 +14,15 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "日志记录、声音选择、练习推荐": "Journal entries, sound choices, exercise suggestions",
+  "代码评审、反馈深度、评审记录": "Code review, feedback depth, review history",
+  "网页原文、渲染对比、内容检查": "Page source, rendering comparisons, content checks",
+  "多屏截图、画面标注、本地增强": "Multi-display capture, annotations, local enhancement",
+  "角色分工、验证规则、项目模板": "Agent roles, verification rules, project templates",
+  "移动热图、站位统计、赛后复盘": "Movement heatmaps, positioning stats, match reviews",
+  "营销数据、站点监测、关键词研究": "Marketing data, site monitoring, keyword research",
+  "供应商资料、公开登记、报告说明": "Vendor details, public registers, report disclosures",
+  "界面组件、页面示例、组件清单": "Interface components, screen examples, component manifests",
   "网页监测、搜索任务、品牌表现": "Page monitoring, search tasks, brand visibility",
   "线索预览、消息草稿、发送审批": "Prospect previews, message drafts, send approvals",
   "会议需求、用户故事、待办审核": "Meeting requirements, user stories, backlog review",
