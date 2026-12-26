@@ -1,0 +1,44 @@
+{
+  "x_user_id": "435945593",
+  "handle": "devdef",
+  "display_name": "Alex Spirin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "视频",
+    "开源",
+    "Image stylization"
+  ],
+  "summary": "Alex Spirin 开发视频风格化工具 WarpFusion 和图像转换模型 ArcaneGAN，也整理用于训练漫画人像转换模型的配对图像。",
+  "verified_works": [
+    {
+      "title": "WarpFusion 视频风格化",
+      "description": "公开的计算笔记本和示例参数展示如何对视频应用风格转换，并比较不同设置的效果。",
+      "url": "https://github.com/Sxela/WarpFusion"
+    },
+    {
+      "title": "ArcaneGAN 图像风格转换",
+      "description": "仓库提供风格转换模型及演示笔记本，展示如何将其应用到静态画面和视频。",
+      "url": "https://github.com/Sxela/ArcaneGAN"
+    },
+    {
+      "title": "face2comics 配对图像集",
+      "description": "把人像与对应的漫画风格画面配成数据对，供图像转换模型训练使用。",
+      "url": "https://github.com/Sxela/face2comics"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:54:51+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/435945593",
+    "https://x.com/devdef",
+    "https://x.com/devdef/status/2136536164496466201"
+  ],
+  "service_board": null,
+  "language": "en"
+}

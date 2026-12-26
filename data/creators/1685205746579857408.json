@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1685205746579857408",
+  "handle": "kaif9998",
+  "display_name": "Kaif",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Motion graphics",
+    "AI 编程",
+    "Product design"
+  ],
+  "summary": "Bildr Studio 创始人 Kaif 用编程工具试做动态图形，公开从文字要求到成片的操作步骤。",
+  "verified_works": [
+    {
+      "title": "用 Fable 写代码制作动态短片",
+      "description": "他展示用 Claude Code 制作的模型换代主题短片，并在回复中列出生成和修改动画的两步提示。",
+      "url": "https://x.com/kaif9998/status/2119903824848761287"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:05:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1685205746579857408",
+    "https://x.com/kaif9998",
+    "https://x.com/kaif9998/status/2136825708915859811",
+    "https://bildr.studio/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -14,6 +14,13 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "城市活动、日历订阅、MCP 查询": "Local events, calendar subscriptions, MCP queries",
+  "视频风格化、示例参数、效果对比": "Video stylization, example settings, effect comparisons",
+  "图像风格、视频转换、模型演示": "Image styles, video transformation, model demos",
+  "手机推理、分层存储、内存压缩": "Mobile inference, storage tiers, memory compression",
+  "文本转语音、情绪表达、对话语调": "Text to speech, expressive delivery, conversational tone",
+  "企业工作流、客户服务、业务估价": "Enterprise workflows, customer service, job estimates",
+  "表单描述、字段校验、选项生成": "Form descriptions, field validation, dropdown options",
   "室内照片、装修风格、空间改造": "Interior photos, design styles, room redesign",
   "老照片修复、人像清晰度、效果对照": "Old photo restoration, portrait detail, image comparisons",
   "需求描述、应用生成、浏览器预览": "App descriptions, code generation, browser previews",

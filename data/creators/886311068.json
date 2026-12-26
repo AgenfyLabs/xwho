@@ -1,0 +1,41 @@
+{
+  "x_user_id": "886311068",
+  "handle": "SamuelZengML",
+  "display_name": "Samuel Zeng",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "researcher"
+  ],
+  "sub_tags": [
+    "On-device AI",
+    "Edge0",
+    "Inference"
+  ],
+  "summary": "Edge0 创始人 Samuel Zeng 研究如何在内存有限的设备上运行语言模型，并展示了不依赖云端的交互原型。",
+  "verified_works": [
+    {
+      "title": "Edge0 端侧内存管理",
+      "description": "研究报告介绍团队如何通过分层存储、状态压缩和可预测的数据访问，在手机上运行语言模型。",
+      "url": "https://edge0.ai/research/edge0-memory-wall"
+    },
+    {
+      "title": "端侧全双工交互原型",
+      "description": "Zeng 展示了无需上传屏幕内容的本地交互模型，并说明团队仍在做发布前的优化。",
+      "url": "https://x.com/SamuelZengML/status/2135767412859703695"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T00:00:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/886311068",
+    "https://x.com/SamuelZengML",
+    "https://x.com/SamuelZengML/status/2135767412859703695",
+    "https://x.com/SamuelZengML/status/2097861839287927139"
+  ],
+  "service_board": null,
+  "language": "en"
+}

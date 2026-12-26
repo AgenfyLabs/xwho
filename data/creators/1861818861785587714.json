@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1861818861785587714",
+  "handle": "JaydenDavisNC",
+  "display_name": "Jayden Davis",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Three.js",
+    "AI 编程",
+    "Game prototypes"
+  ],
+  "summary": "Jayden Davis 测试编程模型如何生成浏览器游戏，并公开录屏和可试玩的版本。",
+  "verified_works": [
+    {
+      "title": "Three.js 第一人称游戏演示",
+      "description": "他展示了由 Fable 生成的三维场景和角色动作，并在后续原帖中提供了可试玩的版本。",
+      "url": "https://x.com/JaydenDavisNC/status/2120306434575392793"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T08:38:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1861818861785587714",
+    "https://x.com/JaydenDavisNC",
+    "https://x.com/JaydenDavisNC/status/2136622746456956985",
+    "https://x.com/JaydenDavisNC/status/2120553643741188162"
+  ],
+  "service_board": null,
+  "language": "en"
+}

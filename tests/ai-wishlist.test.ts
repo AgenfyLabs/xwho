@@ -519,6 +519,12 @@ const associations = [
   ["2914778029", ["KRNL OS"]],
   ["1658829246", ["Embo Cortex"]],
   ["229021888", ["prompts.chat"]],
+  ["2036503273591676928", ["Pune Events"]],
+  ["435945593", ["WarpFusion", "ArcaneGAN"]],
+  ["886311068", ["Edge0"]],
+  ["2015234942213783552", ["Miso One"]],
+  ["706960089257787392", ["Ciridae"]],
+  ["481229497", ["FormNX"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -1115,6 +1121,13 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("KRNL Studio")).toEqual(["KRNL OS"]);
   expect(names("Cortex Humanoid")).toEqual(["Embo Cortex"]);
   expect(names("FKA Prompts")).toEqual(["prompts.chat"]);
+  expect(names("Pune Calendar")).toEqual(["Pune Events"]);
+  expect(names("Warp Fusion")).toEqual(["WarpFusion"]);
+  expect(names("Arcane GAN")).toEqual(["ArcaneGAN"]);
+  expect(names("Edge Zero")).toEqual(["Edge0"]);
+  expect(names("Miso Labs")).toEqual(["Miso One"]);
+  expect(names("Ciridae Business")).toEqual(["Ciridae"]);
+  expect(names("FormNX AI")).toEqual(["FormNX"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

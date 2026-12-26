@@ -1,0 +1,41 @@
+{
+  "x_user_id": "706960089257787392",
+  "handle": "JackSoslow",
+  "display_name": "Jack Soslow",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Enterprise AI",
+    "Automation",
+    "Ciridae"
+  ],
+  "summary": "Jack Soslow 是 Ciridae 联合创始人兼 CEO。他与团队将 AI 引入企业日常业务，讨论如何用自然语言描述流程例外。",
+  "verified_works": [
+    {
+      "title": "Ciridae 企业业务平台",
+      "description": "平台把 AI 模块用于客户支持、估价和开票等日常业务，按不同行业组织工作流程。",
+      "url": "https://www.ciridae.com/"
+    },
+    {
+      "title": "用自然语言表达业务规则",
+      "description": "Soslow 在介绍团队文章时分析了手工编码行业知识的局限，以及自然语言如何帮助业务人员描述规则。",
+      "url": "https://www.linkedin.com/posts/jack-soslow-a19280108_natural-language-is-the-new-ontology-ciridae-activity-7495603751034974208-Vh_x"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-13T02:16:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/706960089257787392",
+    "https://x.com/JackSoslow",
+    "https://x.com/JackSoslow/status/2120943911086813491",
+    "https://ciridae.com/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}
