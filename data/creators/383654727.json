@@ -1,0 +1,38 @@
+{
+  "x_user_id": "383654727",
+  "handle": "xavierbroutin",
+  "display_name": "Xavier Broutin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "AI",
+    "ChatGPT",
+    "Supermaven"
+  ],
+  "summary": "在里昂独立开发软件，记录从亲手写代码到更多负责系统设计和指导编程智能体的转变。",
+  "verified_works": [
+    {
+      "title": "从对话辅助编程到负责系统设计",
+      "description": "他按时间顺序回顾了几段经历，从用 ChatGPT 解答编程问题，到在风格一致的代码库中使用自动补全，再到尝试智能体。",
+      "url": "https://x.com/xavierbroutin/status/2100239118403870934"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-16T23:03:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/383654727",
+    "https://x.com/xavierbroutin",
+    "https://x.com/xavierbroutin/status/2100239118403870934",
+    "https://x.com/xavierbroutin/status/2100239121348227378",
+    "https://x.com/xavierbroutin/status/2100239123692847489",
+    "https://x.com/xavierbroutin/status/2100239126029009358"
+  ],
+  "service_board": null,
+  "language": "en"
+}

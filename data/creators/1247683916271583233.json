@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1247683916271583233",
+  "handle": "RaphaelAubryy",
+  "display_name": "Raphael Aubry",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Howseen AI",
+    "Claude Code",
+    "Motion design"
+  ],
+  "summary": "创办 Howseen AI，研究品牌在 AI 回答中的出现方式，也公开了用 Claude Code 制作动效的工作流程。",
+  "verified_works": [
+    {
+      "title": "用 Howseen AI 对照品牌出现情况和引用来源",
+      "description": "工具围绕潜在买家的问题收集不同助手的回答，对照其中提到的品牌和支持这些回答的网页。",
+      "url": "https://howseen.ai/"
+    },
+    {
+      "title": "先检查关键画面再渲染整段动效",
+      "description": "他把制作经验整理成开源工具，先设计节奏并渲染少量静帧供人检查，确认构图后再生成完整视频。",
+      "url": "https://github.com/howseen-ai/claude-motion-design"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T01:31:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1247683916271583233",
+    "https://x.com/RaphaelAubryy",
+    "https://x.com/RaphaelAubryy/status/2136152925877440922",
+    "https://x.com/RaphaelAubryy/status/2104502744010629269"
+  ],
+  "service_board": null,
+  "language": "en"
+}

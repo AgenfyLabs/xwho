@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1453702821963091971",
+  "handle": "LeonidShoresh",
+  "display_name": "Leonid Shoresh",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "ShonyLabs",
+    "AsaphOS",
+    "SaaS"
+  ],
+  "summary": "制作网站分析工具 ShonyLabs 和社群管理软件 AsaphOS，公开记录小型软件产品的开发进展。",
+  "verified_works": [
+    {
+      "title": "把 ShonyLabs 的会话回放和订单归因放在一起",
+      "description": "他介绍了自己团队如何把访问过程和订单来源摆在一起，方便运营者对照一次访问是否带来了购买。",
+      "url": "https://x.com/LeonidShoresh/status/2136052946244919792"
+    },
+    {
+      "title": "在 AsaphOS 中统筹社群活动和志愿者",
+      "description": "组织者可以维护成员名单和角色，安排小组活动、接受报名并协调志愿者的工作。",
+      "url": "https://asaphos.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T03:25:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1453702821963091971",
+    "https://x.com/LeonidShoresh",
+    "https://x.com/LeonidShoresh/status/2136543901066448960"
+  ],
+  "service_board": null,
+  "language": "en"
+}

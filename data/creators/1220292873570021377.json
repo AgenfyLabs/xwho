@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1220292873570021377",
+  "handle": "komalpvoiceai",
+  "display_name": "Komal P",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Dialog365",
+    "SIPRTC",
+    "Voice AI"
+  ],
+  "summary": "创办语音通信平台 SIPRTC 和联络中心工具 Dialog365，分享号码迁移、按量计费和通话质量监控中的实际问题。",
+  "verified_works": [
+    {
+      "title": "在 Dialog365 中把 AI 通话转给人工座席",
+      "description": "产品演示以订单咨询为例，展示语音助手如何接待来电，再将转写文本和对话摘要随通话交给人工座席。",
+      "url": "https://dialog365.ai/"
+    },
+    {
+      "title": "在 SIPRTC 中为实时通话接入语音助手",
+      "description": "平台提供语音与消息接口、实时音频流和浏览器中的通话演示，让开发者了解语音智能体怎样参与通话。",
+      "url": "https://siprtc.io/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-15T10:09:37+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1220292873570021377",
+    "https://x.com/komalpvoiceai",
+    "https://x.com/komalpvoiceai/status/2110553652851290385"
+  ],
+  "service_board": null,
+  "language": "en"
+}

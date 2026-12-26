@@ -1,0 +1,33 @@
+{
+  "x_user_id": "2085766391148507137",
+  "handle": "Pranavkerg",
+  "display_name": "Pranav",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Cartha",
+    "智能体",
+    "Developer tools"
+  ],
+  "summary": "开发 Cartha，关注智能体调用工具之前的预算检查、策略和审批流程。",
+  "verified_works": [
+    {
+      "title": "在 Cartha 中为智能体操作设置审批条件",
+      "description": "他用退款、订阅修改和更新记录等场景演示如何在执行前检查策略、预算及所需的审批。",
+      "url": "https://x.com/Pranavkerg/status/2136035934366015622"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T17:47:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2085766391148507137",
+    "https://x.com/Pranavkerg",
+    "https://x.com/Pranavkerg/status/2136035934366015622",
+    "https://cartha.in/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

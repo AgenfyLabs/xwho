@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1893332594223349760",
+  "handle": "kien_hoang18",
+  "display_name": "Kien Hoang",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Wishlyr",
+    "App design"
+  ],
+  "summary": "独立制作日常生活应用，作品 Wishlyr 在用户看中商品和决定购买之间留出一段考虑时间。",
+  "verified_works": [
+    {
+      "title": "把想买的商品放入 Wishlyr 的等待清单",
+      "description": "用户用图片和链接保存想买的东西，等待期满再决定。放弃购买的商品可以记入省下的开支。",
+      "url": "https://wishlyr.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T17:00:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1893332594223349760",
+    "https://x.com/kien_hoang18",
+    "https://x.com/kien_hoang18/status/2136386714276958553"
+  ],
+  "service_board": null,
+  "language": "en"
+}

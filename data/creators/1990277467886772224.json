@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1990277467886772224",
+  "handle": "robingeekydev",
+  "display_name": "Robin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "AutoDocParse",
+    "YouTubeTranscriptGenie",
+    "Document AI"
+  ],
+  "summary": "独立开发文档处理和字幕工具，作品包括将文件整理成结构化字段的 AutoDocParse 和提取视频文字的 YouTubeTranscriptGenie。",
+  "verified_works": [
+    {
+      "title": "按字段可信度复核 AutoDocParse 的文档提取结果",
+      "description": "团队可以选择模板或定义提取字段。工具按字段标出可信程度，把需要人工核对的内容放进待审列表，再导出结构化数据。",
+      "url": "https://autodocparse.com/"
+    },
+    {
+      "title": "在 YouTubeTranscriptGenie 中整理视频字幕",
+      "description": "工具根据视频链接展示文字稿，用户可以复制、下载或翻译提取到的字幕。",
+      "url": "https://youtubetranscriptgenie.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-15T15:26:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1990277467886772224",
+    "https://x.com/robingeekydev",
+    "https://x.com/robingeekydev/status/2132738988280799440"
+  ],
+  "service_board": null,
+  "language": "en"
+}

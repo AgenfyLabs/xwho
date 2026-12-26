@@ -126,6 +126,21 @@ const associations = [
   ["1870642493693583360", ["Be Underwater"]],
   ["1473541605726601216", ["Moonrank"]],
   ["1279674074382209025", ["WarmDesk"]],
+  ["1528394805650370561", ["PlanMoon"]],
+  ["2056846581333135361", ["QueryDive"]],
+  ["1990277467886772224", ["AutoDocParse"]],
+  ["1883961278869204993", ["Agent Office", "shepetal", "jerrycan"]],
+  ["1660291137825808386", ["Crosspublish"]],
+  ["2091148207518552064", ["AppsGolem"]],
+  ["2085766391148507137", ["Cartha"]],
+  ["2053647894641561600", ["Bonds"]],
+  ["1220292873570021377", ["Dialog365", "SIPRTC"]],
+  ["1343307080413929473", ["Alfera"]],
+  ["1247683916271583233", ["Howseen AI"]],
+  ["1753930671557406720", ["AlphaMa"]],
+  ["2542929338", ["Social Kirin"]],
+  ["2049950519108464640", ["Viewlio"]],
+  ["875727883444129792", ["Invited"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -267,6 +282,24 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("BeUnderwater")).toEqual(["Be Underwater"]);
   expect(names("Moon Rank")).toEqual(["Moonrank"]);
   expect(names("Warm Desk")).toEqual(["WarmDesk"]);
+  expect(names("Plan Moon")).toEqual(["PlanMoon"]);
+  expect(names("Query Dive")).toEqual(["QueryDive"]);
+  expect(names("Auto Doc Parse")).toEqual(["AutoDocParse"]);
+  expect(names("AgentOffice")).toEqual(["Agent Office"]);
+  expect(names("Shepetal")).toEqual(["shepetal"]);
+  expect(names("Jerry Can")).toEqual(["jerrycan"]);
+  expect(names("Cross Publish")).toEqual(["Crosspublish"]);
+  expect(names("Apps Golem")).toEqual(["AppsGolem"]);
+  expect(names("Cartha")).toEqual(["Cartha"]);
+  expect(names("Bonds Chat")).toEqual(["Bonds"]);
+  expect(names("Dialog 365")).toEqual(["Dialog365"]);
+  expect(names("SIP RTC")).toEqual(["SIPRTC"]);
+  expect(names("Alfera")).toEqual(["Alfera"]);
+  expect(names("HowseenAI")).toEqual(["Howseen AI"]);
+  expect(names("Alpha Mothers")).toEqual(["AlphaMa"]);
+  expect(names("SocialKirin")).toEqual(["Social Kirin"]);
+  expect(names("观众留存")).toEqual(["Viewlio"]);
+  expect(names("Invited Labs")).toEqual(["Invited"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

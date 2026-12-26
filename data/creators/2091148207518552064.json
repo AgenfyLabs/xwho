@@ -1,0 +1,41 @@
+{
+  "x_user_id": "2091148207518552064",
+  "handle": "philippenamias",
+  "display_name": "Philippe",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "AppsCyborg",
+    "AppsGolem",
+    "MCP"
+  ],
+  "summary": "独立开发日常文件工具和视频工具，分别通过 AppsCyborg 和 AppsGolem 提供文档转换与片段剪辑。",
+  "verified_works": [
+    {
+      "title": "用 AppsCyborg 转换和拆解文档",
+      "description": "浏览器工具可在文档、电子书和图片格式间转换，也可以压缩 PDF 或提取其中的图片和文字。",
+      "url": "https://appscyborg.com/"
+    },
+    {
+      "title": "通过 AppsGolem 从开发工具中剪辑视频片段",
+      "description": "除了网页中的剪辑界面，项目还提供 API 和 MCP 接口，让开发者从代码或智能体中发起剪辑。",
+      "url": "https://appsgolem.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T21:32:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2091148207518552064",
+    "https://x.com/philippenamias",
+    "https://x.com/philippenamias/status/2133918235917439410",
+    "https://x.com/philippenamias/status/2100265067824443819"
+  ],
+  "service_board": null,
+  "language": "en"
+}
