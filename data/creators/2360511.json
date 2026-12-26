@@ -1,0 +1,37 @@
+{
+  "x_user_id": "2360511",
+  "handle": "mpjme",
+  "display_name": "mpj",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Fun Fun Function",
+    "D3.js",
+    "Data visualization"
+  ],
+  "summary": "数据工程师、编程节目 Fun Fun Function 创作者，通过 Dirty D3 系列讲解数据可视化中的插值。",
+  "verified_works": [
+    {
+      "title": "Dirty D3 的插值入门",
+      "description": "第三集从两个值之间的过渡入手，解释可视化程序如何算出中间状态。",
+      "url": "https://x.com/mpjme/status/1924587290468176374"
+    },
+    {
+      "title": "用 D3 计算数字之间的过渡",
+      "description": "下一集把前一讲的概念落到代码里，演示如何用 D3 的插值函数处理数字。",
+      "url": "https://x.com/mpjme/status/1927031983344857088"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-05-04T14:45:37+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2360511",
+    "https://x.com/mpjme",
+    "https://x.com/mpjme/status/2051191500998848804"
+  ],
+  "service_board": null,
+  "language": "en"
+}

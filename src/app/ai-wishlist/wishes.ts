@@ -14,6 +14,10 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "邮件草稿、序列编排、MCP 工具": "Email drafts, sequence design, MCP tools",
+  "页面编辑、数据库操作、权限范围": "Page editing, database actions, permission scope",
+  "旧系统梳理、需求变更、行为验证": "Legacy systems, specification changes, behavior checks",
+  "本地测试、构建缓存、智能体检查": "Local tests, build caching, agent checks",
   "模型切换、写作语气、并排比较": "Model switching, writing styles, side-by-side comparisons",
   "简历编辑、岗位关键词、项目描述": "Resume editing, job keywords, project descriptions",
   "实际任务、对比测试、交付物检查": "Real-world tasks, model comparisons, output checks",

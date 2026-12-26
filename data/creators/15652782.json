@@ -1,0 +1,41 @@
+{
+  "x_user_id": "15652782",
+  "handle": "ahmetb",
+  "display_name": "Ahmet Alp Balkan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Kubernetes",
+    "GPU infrastructure",
+    "Inference"
+  ],
+  "summary": "在 Baseten 开发推理所需的 GPU 调度基础设施，也制作切换 Kubernetes 集群和查看资源关系的工具。",
+  "verified_works": [
+    {
+      "title": "切换集群与命名空间的 kubectx 和 kubens",
+      "description": "两款命令行工具分别处理 kubectl 的上下文切换和命名空间选择。",
+      "url": "https://github.com/ahmetb/kubectx"
+    },
+    {
+      "title": "用 kubectl-tree 查看资源关系",
+      "description": "插件读取 Kubernetes 对象之间的所有权引用，按树形结构展示相关资源。",
+      "url": "https://github.com/ahmetb/kubectl-tree"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T07:14:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15652782",
+    "https://x.com/ahmetb",
+    "https://x.com/ahmetb/status/2135514397326061845",
+    "https://ahmet.im/",
+    "https://github.com/ahmetb"
+  ],
+  "service_board": null,
+  "language": "en"
+}

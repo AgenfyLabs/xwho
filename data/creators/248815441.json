@@ -1,0 +1,35 @@
+{
+  "x_user_id": "248815441",
+  "handle": "robconery",
+  "display_name": "Rob Conery",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Kōlea",
+    "Cloudflare Workers",
+    "MCP"
+  ],
+  "summary": "创办 Tekpub，开发自托管邮件系统 Kōlea，记录怎样把邮件发布和自动化工具接到自己的工作流程。",
+  "verified_works": [
+    {
+      "title": "自托管邮件系统 Kōlea",
+      "description": "项目把批量通讯、按计划发送的系列邮件、事务通知和博客放在一个 Cloudflare Worker 中，也提供供智能体起草邮件的 MCP 接口。",
+      "url": "https://github.com/robconery/kolea"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-29T07:40:15+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/248815441",
+    "https://x.com/robconery",
+    "https://x.com/robconery/status/2093483831441629493"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,34 @@
+{
+  "x_user_id": "7408642",
+  "handle": "thepixelgeek",
+  "display_name": "pixelgeek",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "NovaUp",
+    "Product design",
+    "Journaling"
+  ],
+  "summary": "参与创办设计工作室，开发日常记录应用 NovaUp，探索怎样把零散的个人进展整理成回顾。",
+  "verified_works": [
+    {
+      "title": "用 NovaUp 记录每天完成的小事",
+      "description": "用户可以随手记下当天完成的事，再按周、月或年回看这些记录。",
+      "url": "https://www.novaup.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T14:41:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/7408642",
+    "https://x.com/thepixelgeek",
+    "https://x.com/thepixelgeek/status/2136351706619523140"
+  ],
+  "service_board": null,
+  "language": "en"
+}

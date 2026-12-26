@@ -1,0 +1,45 @@
+{
+  "x_user_id": "1493071",
+  "handle": "maryrosecook",
+  "display_name": "Mary Rose Cook",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Notion Agent",
+    "Fountain",
+    "JavaScript"
+  ],
+  "summary": "在 Notion 参与开发智能体，个人作品包括手机上的游戏制作工具 Fountain 和用 JavaScript 实现的 Gitlet。",
+  "verified_works": [
+    {
+      "title": "参与开发 Notion Agent",
+      "description": "她参与的智能体项目利用工作区上下文编辑页面和数据库，并沿用当前用户的访问权限。",
+      "url": "https://www.notion.com/help/notion-agent"
+    },
+    {
+      "title": "为 Fountain 写下开发目标",
+      "description": "她把手机游戏制作工具的目标、假设和待解问题写进文档，再从智能体做出的方案中挑选可用的改动。",
+      "url": "https://x.com/maryrosecook/status/2135428099923935706"
+    },
+    {
+      "title": "用 JavaScript 实现 Gitlet",
+      "description": "她通过重写 Git 的基本操作，解释工作目录、索引和提交对象之间的关系。",
+      "url": "https://github.com/maryrosecook/gitlet"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T01:31:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1493071",
+    "https://x.com/maryrosecook",
+    "https://x.com/maryrosecook/status/2135428099923935706",
+    "https://maryrosecook.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

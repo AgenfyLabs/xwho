@@ -1,0 +1,40 @@
+{
+  "x_user_id": "340387261",
+  "handle": "GavinSBaker",
+  "display_name": "Gavin Baker",
+  "vertical": "general",
+  "role_tags": [
+    "investor"
+  ],
+  "sub_tags": [
+    "AI infrastructure",
+    "Semiconductors",
+    "Data centers"
+  ],
+  "summary": "研究 AI 基础设施和半导体产业，在公开访谈中讨论计算需求、内存供应和数据中心建设。",
+  "verified_works": [
+    {
+      "title": "对比两轮基础设施建设",
+      "description": "在与 David George 的对谈中，他对比早期电信网络建设和当前 AI 基础设施的需求来源。",
+      "url": "https://atreidesmgmt.com/gavin-baker-on-why-todays-ai-build-out-differs-from-the-year-2000/"
+    },
+    {
+      "title": "从电力和晶圆看 AI 算力供给",
+      "description": "他在访谈中讨论 GPU、内存和电力供应如何影响可用算力。",
+      "url": "https://atreidesmgmt.com/ai-market-jitters/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T22:52:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/340387261",
+    "https://x.com/GavinSBaker",
+    "https://x.com/GavinSBaker/status/2135750455443521890",
+    "https://atreidesmgmt.com/team/gavin-baker/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,39 @@
+{
+  "x_user_id": "99973385",
+  "handle": "brian_d_vaughn",
+  "display_name": "Brian Vaughn",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "React",
+    "Virtualization",
+    "Accessibility"
+  ],
+  "summary": "编写 React 组件，处理长列表的渲染性能、可调整面板布局和键盘操作。",
+  "verified_works": [
+    {
+      "title": "可调整布局的 React 面板组件",
+      "description": "组件支持按组排列面板、调整网格大小和在工作区内移动标签页。",
+      "url": "https://github.com/bvaughn/react-resizable-panels"
+    },
+    {
+      "title": "长列表渲染工具 react-window",
+      "description": "它只渲染长列表中当前需要显示的部分，限制界面要同时处理的元素数量。",
+      "url": "https://github.com/bvaughn/react-window"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-28T23:15:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/99973385",
+    "https://x.com/brian_d_vaughn",
+    "https://x.com/brian_d_vaughn/status/2126696366642540678"
+  ],
+  "service_board": null,
+  "language": "en"
+}

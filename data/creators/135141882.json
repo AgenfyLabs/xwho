@@ -1,0 +1,40 @@
+{
+  "x_user_id": "135141882",
+  "handle": "JulianGarnier",
+  "display_name": "Julian Garnier",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Anime.js",
+    "Animation",
+    "JavaScript"
+  ],
+  "summary": "开发网页动画引擎 Anime.js，把代码编写和浏览器中的可视化调整结合起来。",
+  "verified_works": [
+    {
+      "title": "网页动画引擎 Anime.js",
+      "description": "引擎通过统一接口控制 CSS、SVG 和 JavaScript 对象的属性随时间变化。",
+      "url": "https://github.com/juliangarnier/anime"
+    },
+    {
+      "title": "Anime.js 第五版可视化编辑器演示",
+      "description": "作者演示如何在浏览器里调整动画细节并保存编辑结果。",
+      "url": "https://x.com/JulianGarnier/status/2127813577386156501"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-02T01:14:24+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/135141882",
+    "https://x.com/JulianGarnier",
+    "https://x.com/JulianGarnier/status/2127813577386156501",
+    "https://animejs.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

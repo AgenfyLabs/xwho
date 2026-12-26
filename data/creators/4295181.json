@@ -1,0 +1,40 @@
+{
+  "x_user_id": "4295181",
+  "handle": "chriseidhof",
+  "display_name": "Chris Eidhof",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "SwiftUI",
+    "iOS",
+    "教程"
+  ],
+  "summary": "联合创办 objc.io，制作交互式 SwiftUI 指南，也写自己在有编程助手的环境下怎样继续学习。",
+  "verified_works": [
+    {
+      "title": "交互式 SwiftUI 布局指南",
+      "description": "通过可调整的示例展示视图尺寸、对齐和安全区域如何影响界面布局。",
+      "url": "https://www.swiftuifieldguide.com/"
+    },
+    {
+      "title": "暂时放下编程助手的学习实验",
+      "description": "作者讲述自己重新手写代码的过程，讨论哪些环节需要亲自练习才能真正理解。",
+      "url": "https://chris.eidhof.nl/post/learning-in-the-age-of-llms"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-06-02T16:34:47+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/4295181",
+    "https://x.com/chriseidhof",
+    "https://x.com/chriseidhof/status/2061728221687632065",
+    "https://chris.eidhof.nl/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

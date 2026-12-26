@@ -1,0 +1,40 @@
+{
+  "x_user_id": "813333008",
+  "handle": "sarah_edo",
+  "display_name": "Sarah Drasner",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Chrome",
+    "JavaScript",
+    "CSS Grid"
+  ],
+  "summary": "在 Chrome 负责 AI 与 Web 生态方向的技术工作，也开发交互式工具帮助程序员理解网页布局和数组方法。",
+  "verified_works": [
+    {
+      "title": "网页网格布局工具 CSS Grid Generator",
+      "description": "用户选定网格的行列数、单位和尺寸后，工具会生成相应的 CSS 代码。",
+      "url": "https://github.com/sdras/cssgridgenerator"
+    },
+    {
+      "title": "按用途寻找数组方法的 Array Explorer",
+      "description": "工具从开发者想完成的操作出发，逐步缩小范围，帮助选择适合的数组方法。",
+      "url": "https://github.com/sdras/array-explorer"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-04-08T22:34:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/813333008",
+    "https://x.com/sarah_edo",
+    "https://x.com/sarah_edo/status/2041887347068080128",
+    "https://sarah.dev/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "257765996",
+  "handle": "markdalgleish",
+  "display_name": "Mark Dalgleish",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "CSS Modules",
+    "Vanilla Extract",
+    "React Router"
+  ],
+  "summary": "共同创建 CSS Modules 和 Vanilla Extract，致力于让样式与组件一起维护，也参与 React Router 开发。",
+  "verified_works": [
+    {
+      "title": "CSS Modules 的局部样式规则",
+      "description": "这套规则默认把类名和动画名限制在当前文件内，降低不同组件意外重名的可能。",
+      "url": "https://github.com/css-modules/css-modules"
+    },
+    {
+      "title": "用 TypeScript 编写样式的 Vanilla Extract",
+      "description": "工具允许开发者用 TypeScript 编写局部样式和变量，在构建阶段生成静态样式表。",
+      "url": "https://github.com/vanilla-extract-css/vanilla-extract"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-07T08:37:37+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/257765996",
+    "https://x.com/markdalgleish",
+    "https://x.com/markdalgleish/status/2118865420791001312",
+    "https://x.com/markdalgleish/status/1945599695243677959"
+  ],
+  "service_board": null,
+  "language": "en"
+}

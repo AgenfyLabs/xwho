@@ -1,0 +1,41 @@
+{
+  "x_user_id": "225097272",
+  "handle": "yegor256",
+  "display_name": "Yegor Bugayenko",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Java",
+    "Software testing",
+    "Object-oriented design"
+  ],
+  "summary": "创办 Elegant Objects，开发面向对象的 Java 框架，写书讨论如何设计更有效的软件测试。",
+  "verified_works": [
+    {
+      "title": "面向对象的 Java 框架 Takes",
+      "description": "项目展示怎样用 Java 对象组织 Web 应用中的请求处理和响应生成。",
+      "url": "https://github.com/yegor256/takes"
+    },
+    {
+      "title": "Angry Tests 第二卷",
+      "description": "他介绍自己测试专著的续篇，延续第一卷关于如何设计高质量测试用例的讨论。",
+      "url": "https://x.com/yegor256/status/2058614937782477011"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-05-25T02:23:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/225097272",
+    "https://x.com/yegor256",
+    "https://x.com/yegor256/status/2058614937782477011",
+    "https://www.yegor256.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

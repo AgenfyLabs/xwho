@@ -1,0 +1,40 @@
+{
+  "x_user_id": "2444171906",
+  "handle": "HayaOdeh",
+  "display_name": "Haya Odeh",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Replit",
+    "Product design",
+    "AI coding"
+  ],
+  "summary": "Replit 联合创始人，负责产品设计，关注设计师和工程师怎样围绕同一个应用原型协作。",
+  "verified_works": [
+    {
+      "title": "Replit 的产品设计",
+      "description": "作为联合创始人和设计师，她参与构建把应用创建、测试和运行放在同一个工作区里的产品。",
+      "url": "https://replit.com/"
+    },
+    {
+      "title": "从设计师角度回顾 Replit 的协作设计",
+      "description": "她回顾与工程师合作时的沟通难点，解释为什么两个团队都需要看到同一份实现。",
+      "url": "https://x.com/HayaOdeh/status/2031758939843637364"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T13:26:40+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2444171906",
+    "https://x.com/HayaOdeh",
+    "https://x.com/HayaOdeh/status/2133433675396288708",
+    "https://replit.com/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

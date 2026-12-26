@@ -1,0 +1,37 @@
+{
+  "x_user_id": "9551792",
+  "handle": "solomonstre",
+  "display_name": "Solomon Hykes",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Dagger",
+    "Docker",
+    "CI"
+  ],
+  "summary": "创办 Docker，后来联合创办 Dagger，开发可供程序员和编程智能体共同使用的持续集成工具。",
+  "verified_works": [
+    {
+      "title": "持续集成平台 Dagger",
+      "description": "团队可以在开发机和持续集成服务器上运行同一套构建与测试步骤，检查人和智能体提交的代码。",
+      "url": "https://github.com/dagger/dagger"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T02:10:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/9551792",
+    "https://x.com/solomonstre",
+    "https://x.com/solomonstre/status/2132901211988975618",
+    "https://dagger.io/",
+    "https://dagger.io/blog/infrared-100/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,41 @@
+{
+  "x_user_id": "7618412",
+  "handle": "erikras",
+  "display_name": "Erik Rasmussen",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Final Form",
+    "React",
+    "TypeScript"
+  ],
+  "summary": "创建 Final Form 和 Redux Form，研究怎样把表单状态与界面更新分开，也记录维护旧项目的经验。",
+  "verified_works": [
+    {
+      "title": "基于订阅的表单库 Final Form",
+      "description": "组件可以订阅表单状态的特定部分，减少无关字段变化带来的重复更新。",
+      "url": "https://github.com/final-form/final-form"
+    },
+    {
+      "title": "把 Final Form 迁移到 TypeScript",
+      "description": "作者记录如何为一组相互关联的表单模块更新语言和类型支持。",
+      "url": "https://erikras.com/blog/final-form-to-typescript"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T18:43:54+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/7618412",
+    "https://x.com/erikras",
+    "https://x.com/erikras/status/2136775001982603736",
+    "https://erikras.com/",
+    "https://github.com/redux-form/redux-form"
+  ],
+  "service_board": null,
+  "language": "en"
+}

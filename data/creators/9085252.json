@@ -1,0 +1,38 @@
+{
+  "x_user_id": "9085252",
+  "handle": "rogie",
+  "display_name": "Rogie",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Figma",
+    "Product design",
+    "Illustration"
+  ],
+  "summary": "在 Figma 从事产品设计，参与制作插画工具和着色器，也独立发布用噪声和纹理处理图层的插件。",
+  "verified_works": [
+    {
+      "title": "参与设计 Figma Draw",
+      "description": "他参与设计的插画工具让创作者直接在设计文件里绘制和调整图形。",
+      "url": "https://www.figma.com/draw/"
+    },
+    {
+      "title": "Figma 图层插件 Noise & Texture",
+      "description": "插件可以给选中的图层或图片添加可调节的纹理、图案和渐变。",
+      "url": "https://rog.ie/noise-and-texture/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T10:04:45+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/9085252",
+    "https://x.com/rogie",
+    "https://x.com/rogie/status/2134832416078622909",
+    "https://rog.ie/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

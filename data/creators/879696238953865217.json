@@ -1,0 +1,38 @@
+{
+  "x_user_id": "879696238953865217",
+  "handle": "lydiahallie",
+  "display_name": "Lydia Hallie",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Claude Code",
+    "JavaScript",
+    "React"
+  ],
+  "summary": "在 Anthropic 的 Claude Code 团队工作，也用问答和示例代码讲解 JavaScript 运行规则与 React 设计模式。",
+  "verified_works": [
+    {
+      "title": "带解析的 JavaScript 进阶问题集",
+      "description": "题集通过代码片段让读者预测执行结果，再解释背后的语言规则，并注明题目使用的语言版本背景。",
+      "url": "https://github.com/lydiahallie/javascript-questions"
+    },
+    {
+      "title": "JavaScript 与 React 模式课程代码",
+      "description": "这个课程配套仓库公开了教学网站的代码，供读者对照研讨课中的模式实例。",
+      "url": "https://github.com/lydiahallie/javascript-react-patterns"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T08:52:45+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/879696238953865217",
+    "https://x.com/lydiahallie",
+    "https://x.com/lydiahallie/status/2135176684181893471",
+    "https://github.com/lydiahallie"
+  ],
+  "service_board": null,
+  "language": "en"
+}
