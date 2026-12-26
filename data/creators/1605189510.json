@@ -1,0 +1,43 @@
+{
+  "x_user_id": "1605189510",
+  "handle": "_pi0_",
+  "display_name": "Pooya Parsa",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Nitro",
+    "H3",
+    "TypeScript"
+  ],
+  "summary": "开发 Nitro 和 H3 等服务端工具，关注如何让 Web 接口在不同运行环境中复用。",
+  "verified_works": [
+    {
+      "title": "Nitro 服务端工具",
+      "description": "为接口和全栈应用提供统一的服务端构建与部署方式，开发时还可直接调用路由做测试。",
+      "url": "https://github.com/nitrojs/nitro"
+    },
+    {
+      "title": "H3 轻量 HTTP 框架",
+      "description": "使用基于 Web 标准的请求和响应接口，在不同服务端运行环境中处理 HTTP 请求。",
+      "url": "https://github.com/h3js/h3"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T02:18:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1605189510",
+    "https://x.com/_pi0_",
+    "https://x.com/_pi0_/status/2136164679093268518",
+    "https://github.com/vuejs/docs/blob/main/src/about/team/members-partner.json",
+    "https://nitro.build/blog/v3",
+    "https://github.com/h3js/h3/commit/20bf346b7886d174625351db1f84d28a41d17853",
+    "https://github.com/pi0"
+  ],
+  "service_board": null,
+  "language": "en"
+}

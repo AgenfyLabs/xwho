@@ -437,6 +437,8 @@ const associations = [
   ["1768960564070424576", ["Evidella", "App Preview Video"]],
   ["993110802", ["Excerpo AI"]],
   ["1107539185563590656", ["seenode"]],
+  ["894590724322213888", ["Anthony Fu’s Skills"]],
+  ["1514266603080548357", ["vue-skills"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -935,6 +937,8 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("App Preview Skill")).toEqual(["App Preview Video"]);
   expect(names("ExcerpoAI")).toEqual(["Excerpo AI"]);
   expect(names("seenode MCP")).toEqual(["seenode"]);
+  expect(names("Antfu Skills")).toEqual(["Anthony Fu’s Skills"]);
+  expect(names("VueJS AI Skills")).toEqual(["vue-skills"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

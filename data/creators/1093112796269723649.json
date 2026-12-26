@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1093112796269723649",
+  "handle": "MariaLamardo",
+  "display_name": "Maria Lamardo",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Accessibility",
+    "Vue",
+    "Focus management"
+  ],
+  "summary": "无障碍项目负责人，参与 Vue 无障碍文档编写，用代码示例演示界面焦点管理。",
+  "verified_works": [
+    {
+      "title": "Vue 无障碍文档修订",
+      "description": "在 Vue 官方文档仓库中修订无障碍开发指南，提交中保留了更改前后的内容。",
+      "url": "https://github.com/vuejs/docs/commit/3174e3a36790519703beeb26f6f33434ab249b63"
+    },
+    {
+      "title": "Vue 焦点管理示例",
+      "description": "提供可在本地运行的 Vue 示例，让开发者观察页面中的焦点移动。",
+      "url": "https://github.com/mlama007/FocusManagement"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-03-13T03:22:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1093112796269723649",
+    "https://x.com/MariaLamardo",
+    "https://x.com/MariaLamardo/status/2032175474076418101",
+    "https://github.com/mlama007",
+    "https://github.com/vuejs/docs/blob/main/src/about/team/members-partner.json"
+  ],
+  "service_board": null,
+  "language": "en"
+}

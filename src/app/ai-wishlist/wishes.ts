@@ -14,6 +14,8 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "项目配置、测试约定、问题分拣": "Project setup, test conventions, issue triage",
+  "社区实验、组件编写、路由与状态管理": "Community experiment, components, routing and state",
   "客服收件箱、资料问答、人工接手": "Support inbox, grounded replies, human handoff",
   "页面标记、截图反馈、编程助手": "Page markers, screenshot reports, coding agents",
   "应用模板、更新流程、发布检查": "Mac templates, app updates, release checks",

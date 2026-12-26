@@ -1,0 +1,49 @@
+{
+  "x_user_id": "894590724322213888",
+  "handle": "antfu7",
+  "display_name": "Anthony Fu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "VueUse",
+    "TypeScript",
+    "智能体"
+  ],
+  "summary": "Vue 核心成员和 VueUse 作者，开发前端组合式工具，也把自己的工程实践整理成编程智能体技能。",
+  "verified_works": [
+    {
+      "title": "Anthony Fu 编程智能体技能集",
+      "description": "把本人在项目配置、测试和问题分拣方面的做法写成可供编程智能体使用的操作说明。",
+      "url": "https://github.com/antfu/skills"
+    },
+    {
+      "title": "VueUse 组合式工具库",
+      "description": "通过可组合的函数，让 Vue 组件复用浏览器状态、事件监听和传感器数据处理逻辑。",
+      "url": "https://github.com/vueuse/vueuse"
+    },
+    {
+      "title": "Vue Demi 兼容层",
+      "description": "为同时支持 Vue 2 和 Vue 3 的库提供统一导入入口，按项目依赖切换实现。",
+      "url": "https://github.com/vueuse/vue-demi"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-19T22:45:58+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/894590724322213888",
+    "https://x.com/antfu7",
+    "https://x.com/antfu7/status/2112193543360094476",
+    "https://github.com/vuejs/docs/blob/main/src/about/team/members-core.json",
+    "https://vueuse.org/functions",
+    "https://github.com/antfu/skills/commit/50deaeb269d80d92db7a2c5a677290309ae307fc",
+    "https://github.com/vueuse/vueuse/commit/bc6afc1428086d1b269d79f1c8ad4c22c7e8a05a",
+    "https://github.com/vueuse/vue-demi/commit/4513510385f1c6a221c12cae28e0d3f33443e170"
+  ],
+  "service_board": null,
+  "language": "en"
+}

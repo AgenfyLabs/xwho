@@ -1,0 +1,40 @@
+{
+  "x_user_id": "244965762",
+  "handle": "rickyfm",
+  "display_name": "Rick Hanlon",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "React",
+    "Server Components",
+    "Technical writing"
+  ],
+  "summary": "React 团队成员，制作服务端组件的交互示例，编写界面过渡与组件状态管理文档。",
+  "verified_works": [
+    {
+      "title": "React 服务端组件交互示例",
+      "description": "为 React 官方文档补充可运行的沙盒，供读者修改服务端组件并观察输出。",
+      "url": "https://github.com/reactjs/react.dev/commit/427f24d694674be458f0fe7cb97ab1c8fe736586"
+    },
+    {
+      "title": "视图过渡与 Activity 联用说明",
+      "description": "记录页面在显示与隐藏之间切换时，如何将 ViewTransition 和 Activity 放在一起使用。",
+      "url": "https://github.com/reactjs/react.dev/commit/dfa152be0757a0fa2df4974564628c5a9ffbced7"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T22:32:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/244965762",
+    "https://x.com/rickyfm",
+    "https://x.com/rickyfm/status/2134295776532561982",
+    "https://react.dev/community/team"
+  ],
+  "service_board": null,
+  "language": "en"
+}

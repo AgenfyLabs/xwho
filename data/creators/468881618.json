@@ -1,0 +1,41 @@
+{
+  "x_user_id": "468881618",
+  "handle": "pikax_dev",
+  "display_name": "Carlos Rodrigues",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Vue",
+    "TypeScript",
+    "Composition API"
+  ],
+  "summary": "Vue 核心成员，改进组件和插槽的类型推断，开发可复用的组合式函数库。",
+  "verified_works": [
+    {
+      "title": "Vue 组合式函数集",
+      "description": "将防抖、日期处理等常见操作封装为带有类型说明和示例的组合式函数。",
+      "url": "https://github.com/pikax/vue-composable"
+    },
+    {
+      "title": "Vue 组件公开接口类型",
+      "description": "补全全局组件和指令的类型信息，并让组件实例的类型反映 expose 指定的公开成员。",
+      "url": "https://github.com/vuejs/core/commit/4cc9ca870c37b35d0600d3a6838baf935be5b7c2"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-29T18:14:45+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/468881618",
+    "https://x.com/pikax_dev",
+    "https://x.com/pikax_dev/status/2093643508951212082",
+    "https://github.com/vuejs/docs/blob/main/src/about/team/members-core.json",
+    "https://github.com/vuejs/core/commit/213eba479ce080efc1053fe636f6be4a4c889b44"
+  ],
+  "service_board": null,
+  "language": "en"
+}
