@@ -1,0 +1,37 @@
+{
+  "x_user_id": "480233486",
+  "handle": "voidisomorphism",
+  "display_name": "Taras",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Agent Swarm",
+    "Cursor",
+    "MCP",
+    "开源"
+  ],
+  "summary": "联合创办开源项目 Agent Swarm，帮助团队在编辑器里分派和跟踪多个智能体的任务。",
+  "verified_works": [
+    {
+      "title": "在编辑器里调度 Agent Swarm",
+      "description": "项目展示如何在编辑器中向正在运行的智能体下发任务、检查进度、调整指令或取消工作。",
+      "url": "https://github.com/desplega-ai/agent-swarm"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T09:47:40+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/480233486",
+    "https://x.com/voidisomorphism",
+    "https://x.com/voidisomorphism/status/2136277666642690144",
+    "https://x.com/voidisomorphism/status/2136277435452965339"
+  ],
+  "service_board": null,
+  "language": "en"
+}

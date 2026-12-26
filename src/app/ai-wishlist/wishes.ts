@@ -14,6 +14,10 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "实验追踪、训练记录、模型评测": "Experiment tracking, training logs, model evaluation",
+  "界面草图、组件生成、设计画布": "UI mockups, component generation, design canvas",
+  "个人客户管理、对话检索、跟进提醒": "Personal CRM, conversation search, follow-up reminders",
+  "任务分派、执行进度、编辑器集成": "Task assignment, progress tracking, editor integrations",
   "任务规划、本地与云端智能体、合并请求": "Task planning, local and cloud agents, pull requests",
   "对话体验、个性化、内容推荐": "Conversations, personalization, recommendations",
   "微调接口、训练数据、评测": "Fine-tuning API, training data, evaluations",

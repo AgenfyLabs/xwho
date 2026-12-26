@@ -1,0 +1,42 @@
+{
+  "x_user_id": "842560988683550721",
+  "handle": "jasonzhou1993",
+  "display_name": "Jason Zhou",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Superdesign",
+    "Treg",
+    "交互设计",
+    "智能体"
+  ],
+  "summary": "创办界面设计工具 Superdesign，也参与开发为智能体连接数据和工具的 Treg。",
+  "verified_works": [
+    {
+      "title": "Superdesign 的开源界面设计智能体",
+      "description": "展示怎样从文字需求开始制作界面草图和组件，并在设计画布上比较不同方案。",
+      "url": "https://github.com/superdesigndev/superdesign"
+    },
+    {
+      "title": "把界面设计步骤带入编程工具",
+      "description": "项目团队提供可在 Claude Code 和 Cursor 等工具中使用的设计技能，帮助开发者修改界面。",
+      "url": "https://github.com/superdesigndev/superdesign-skill"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T07:52:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/842560988683550721",
+    "https://x.com/jasonzhou1993",
+    "https://x.com/jasonzhou1993/status/2135523842080821497",
+    "https://x.com/jasonzhou1993/status/2135310644446712158"
+  ],
+  "service_board": null,
+  "language": "en"
+}

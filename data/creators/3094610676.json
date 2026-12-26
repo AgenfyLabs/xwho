@@ -1,0 +1,40 @@
+{
+  "x_user_id": "3094610676",
+  "handle": "pranavrajpurkar",
+  "display_name": "Pranav Rajpurkar",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "founder"
+  ],
+  "sub_tags": [
+    "CheXNet",
+    "计算机视觉",
+    "评测"
+  ],
+  "summary": "研究机器学习在医学图像和对话中的应用，关注模型在不同输入条件下的表现。",
+  "verified_works": [
+    {
+      "title": "CheXNet 的胸片影像研究",
+      "description": "与合作者研究如何用深度网络分析胸片，并说明团队怎样设置标注和比较任务。",
+      "url": "https://arxiv.org/abs/1711.05225"
+    },
+    {
+      "title": "追踪聊天模型在多轮问答中如何改变回答",
+      "description": "介绍团队的对话研究，观察提问者提出不同意见后，聊天模型是否改变先前回答。",
+      "url": "https://x.com/pranavrajpurkar/status/2136193427398152624"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T04:12:56+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3094610676",
+    "https://x.com/pranavrajpurkar",
+    "https://x.com/pranavrajpurkar/status/2136193427398152624"
+  ],
+  "service_board": null,
+  "language": "en"
+}

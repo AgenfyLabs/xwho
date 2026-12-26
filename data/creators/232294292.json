@@ -1,0 +1,34 @@
+{
+  "x_user_id": "232294292",
+  "handle": "GaryMarcus",
+  "display_name": "Gary Marcus",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Marcus on AI",
+    "大模型",
+    "评测"
+  ],
+  "summary": "研究深度学习的局限，持续讨论大模型扩大规模、符号推理和泛化能力之间的关系。",
+  "verified_works": [
+    {
+      "title": "对深度学习局限的系统评述",
+      "description": "回顾深度学习在语音和图像等领域的进展，逐项讨论仍未解决的问题及引入其他方法的理由。",
+      "url": "https://arxiv.org/abs/1801.00631"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T10:44:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/232294292",
+    "https://x.com/GaryMarcus",
+    "https://x.com/GaryMarcus/status/2136654277460332737"
+  ],
+  "service_board": null,
+  "language": "en"
+}

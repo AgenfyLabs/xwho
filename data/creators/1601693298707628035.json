@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1601693298707628035",
+  "handle": "rileybrown",
+  "display_name": "Riley Brown",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "V2",
+    "Claude Code",
+    "Codex",
+    "视频"
+  ],
+  "summary": "开发能与编程智能体配合的视频编辑工具 V2，关注多人怎样管理同一个视频项目的不同版本。",
+  "verified_works": [
+    {
+      "title": "为视频剪辑加入组织和分支",
+      "description": "介绍 V2 的两项协作功能，并说明如何配合 Claude Code 和 Codex 等工具使用。",
+      "url": "https://x.com/rileybrown/status/2135099983250559094"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T13:03:38+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1601693298707628035",
+    "https://x.com/rileybrown",
+    "https://x.com/rileybrown/status/2136689372737196271"
+  ],
+  "service_board": null,
+  "language": "en"
+}

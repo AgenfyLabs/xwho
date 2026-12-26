@@ -1,0 +1,41 @@
+{
+  "x_user_id": "13920962",
+  "handle": "l2k",
+  "display_name": "Lukas Biewald",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Weights & Biases",
+    "ChatGPT",
+    "机器人",
+    "评测"
+  ],
+  "summary": "联合创办机器学习实验平台 Weights & Biases，也记录自己设计、训练和改造步行机器人的过程。",
+  "verified_works": [
+    {
+      "title": "用可打印零件设计六足机器人",
+      "description": "介绍如何借助 ChatGPT 为便宜的电机和可打印零件设计六足结构，再在模拟器里训练步态。",
+      "url": "https://x.com/l2k/status/2107194851792126328"
+    },
+    {
+      "title": "第一版断腿之后的机器人改造",
+      "description": "展示第一版机器人的腿损坏后，他再次借助 GPT 制作的机器人。",
+      "url": "https://x.com/l2k/status/2107530935550071117"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-07T01:58:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/13920962",
+    "https://x.com/l2k",
+    "https://x.com/l2k/status/2107530935550071117",
+    "https://www.coreweave.com/companies/weights-and-biases"
+  ],
+  "service_board": null,
+  "language": "en"
+}

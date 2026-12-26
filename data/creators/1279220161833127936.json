@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1279220161833127936",
+  "handle": "WillettNeuro",
+  "display_name": "Frank Willett",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "BrainGate",
+    "应用研究",
+    "数据分析"
+  ],
+  "summary": "研究如何把运动和书写相关的神经信号转换为文字，也关注脑机接口在长期使用中的表现。",
+  "verified_works": [
+    {
+      "title": "BrainGate 的长期记录研究",
+      "description": "与合作者分析不同时间采集的神经信号，研究记录质量和运动解码表现随时间的变化。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099185/"
+    },
+    {
+      "title": "用手写动作相关的神经信号生成文字",
+      "description": "论文研究怎样用循环神经网络将尝试手写时的神经活动转换为文字。",
+      "url": "https://www.nature.com/articles/s41586-021-03506-2"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-29T02:40:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1279220161833127936",
+    "https://x.com/WillettNeuro",
+    "https://x.com/WillettNeuro/status/2126748092657750267",
+    "https://neuroscience.stanford.edu/people/frank-willett"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "92116069",
+  "handle": "erikbryn",
+  "display_name": "Erik Brynjolfsson",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "founder"
+  ],
+  "sub_tags": [
+    "Workhelix",
+    "数据分析",
+    "应用研究"
+  ],
+  "summary": "研究工作场所引入生成式 AI 之后，员工的工作方式和不同人群的就业情况怎样变化。",
+  "verified_works": [
+    {
+      "title": "生成式 AI 进入客服团队之后",
+      "description": "利用客服团队分批使用对话助手的过程，比较不同经验水平员工的工作表现。",
+      "url": "https://arxiv.org/abs/2304.11771"
+    },
+    {
+      "title": "从工资记录观察 AI 与就业变化",
+      "description": "与合作者比较受 AI 影响程度不同的职业，观察年轻员工与其他年龄段的就业趋势。",
+      "url": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T06:59:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/92116069",
+    "https://x.com/erikbryn",
+    "https://x.com/erikbryn/status/2135510572896813145"
+  ],
+  "service_board": null,
+  "language": "en"
+}

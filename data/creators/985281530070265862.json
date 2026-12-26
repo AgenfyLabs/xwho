@@ -1,0 +1,34 @@
+{
+  "x_user_id": "985281530070265862",
+  "handle": "dylan522p",
+  "display_name": "Dylan Patel",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "SemiAnalysis",
+    "DeepSeek",
+    "GPU"
+  ],
+  "summary": "在 SemiAnalysis 研究 AI 基础设施，分析模型训练与推理背后的算力投入。",
+  "verified_works": [
+    {
+      "title": "怎样拆解 DeepSeek 的训练与推理成本",
+      "description": "与合作者讨论 GPU 成本、训练投入和推理定价之间的区别，正文部分内容需订阅。",
+      "url": "https://newsletter.semianalysis.com/p/deepseek-debates"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T22:32:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/985281530070265862",
+    "https://x.com/dylan522p",
+    "https://x.com/dylan522p/status/2135745473017168172"
+  ],
+  "service_board": null,
+  "language": "en"
+}

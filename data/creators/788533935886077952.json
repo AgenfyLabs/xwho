@@ -1,0 +1,39 @@
+{
+  "x_user_id": "788533935886077952",
+  "handle": "sirbayes",
+  "display_name": "Kevin Patrick Murphy",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "ProbML",
+    "Bayesian ML",
+    "开源"
+  ],
+  "summary": "研究贝叶斯机器学习，编写《概率机器学习》系列教材并公开配套学习资料。",
+  "verified_works": [
+    {
+      "title": "《概率机器学习》系列教材资源",
+      "description": "把两卷教材的目录、前言、补充材料和部分习题解答放在同一个公开仓库中。",
+      "url": "https://github.com/probml/pml-book"
+    },
+    {
+      "title": "用 Python 复现概率机器学习示例",
+      "description": "公开书中示例的 Python 实现，让读者把教材中的方法和代码对照起来。",
+      "url": "https://github.com/probml/pyprobml"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T06:06:51+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/788533935886077952",
+    "https://x.com/sirbayes",
+    "https://x.com/sirbayes/status/2135859710352101415"
+  ],
+  "service_board": null,
+  "language": "en"
+}

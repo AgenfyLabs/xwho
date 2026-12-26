@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1275333333724000257",
+  "handle": "Saboo_Shubham_",
+  "display_name": "Shubham Saboo",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Awesome LLM Apps",
+    "RAG",
+    "智能体",
+    "开源"
+  ],
+  "summary": "创建开源项目 Awesome LLM Apps，用可运行的应用示例讲解智能体、工具调用和检索增强生成。",
+  "verified_works": [
+    {
+      "title": "从示例代码搭起大模型应用",
+      "description": "仓库按任务组织代码，从检索问答到多个智能体分工，附有运行说明和不同模型的接入示例。",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T08:54:41+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1275333333724000257",
+    "https://x.com/Saboo_Shubham_",
+    "https://x.com/Saboo_Shubham_/status/2136626720195391620"
+  ],
+  "service_board": null,
+  "language": "en"
+}

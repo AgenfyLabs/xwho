@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1401204486",
+  "handle": "Sentdex",
+  "display_name": "Harrison Kinsley",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Chonk",
+    "Python",
+    "机器人",
+    "教程"
+  ],
+  "summary": "用代码示例拆解神经网络的实现，也通过 Chonk 机器人展示定位和三维建图。",
+  "verified_works": [
+    {
+      "title": "Chonk 如何在陌生环境里定位",
+      "description": "清空地图后让机器人从头探索，展示它如何把激光雷达和相机读数与刚建立的环境记忆对齐。",
+      "url": "https://x.com/Sentdex/status/2134062028251918521"
+    },
+    {
+      "title": "从零实现神经网络的配套代码",
+      "description": "为书中的神经网络示例提供可单独运行和对照的代码。",
+      "url": "https://github.com/Sentdex/nnfs_book"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T07:03:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1401204486",
+    "https://x.com/Sentdex",
+    "https://x.com/Sentdex/status/2134062028251918521",
+    "https://github.com/Sentdex"
+  ],
+  "service_board": null,
+  "language": "en"
+}
