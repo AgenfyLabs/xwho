@@ -1,0 +1,36 @@
+{
+  "x_user_id": "2117014090900238336",
+  "handle": "rdegges",
+  "display_name": "Randall Degges",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "ipify",
+    "API design",
+    "Developer tools"
+  ],
+  "summary": "开发供程序查询自身公网地址的 ipify 接口，也分享用 AI 辅助开发时如何安排自己的工作。",
+  "verified_works": [
+    {
+      "title": "查询自身公网地址的 ipify",
+      "description": "这套开源服务向发起请求的程序返回它对外显示的 IP 地址。",
+      "url": "https://github.com/rdegges/ipify-api"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T03:09:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2117014090900238336",
+    "https://x.com/rdegges",
+    "https://x.com/rdegges/status/2136177471997567347",
+    "https://www.rdegges.com/",
+    "https://www.ipify.org/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

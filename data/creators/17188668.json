@@ -1,0 +1,40 @@
+{
+  "x_user_id": "17188668",
+  "handle": "kaushikgopal",
+  "display_name": "Kaushik Gopal",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "RxJava",
+    "Android",
+    "AI coding"
+  ],
+  "summary": "主持开发者播客 Fragmented，编写 Android 响应式编程示例，并记录自己使用 AI 编程工具的方式。",
+  "verified_works": [
+    {
+      "title": "从代码补全到多个智能体协作",
+      "description": "他按使用方式梳理代码补全、对话编程、智能体自主执行和多个任务并行的区别。",
+      "url": "https://kau.sh/blog/ai-programming/"
+    },
+    {
+      "title": "Android 中的 RxJava 实例",
+      "description": "示例以输入时搜索和先读缓存再请求网络为例，解释如何在应用中组织异步事件。",
+      "url": "https://github.com/kaushikgopal/RxJava-Android-Samples"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T04:22:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/17188668",
+    "https://x.com/kaushikgopal",
+    "https://x.com/kaushikgopal/status/2135470987571511569",
+    "https://kau.sh/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

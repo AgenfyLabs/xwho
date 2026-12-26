@@ -1,0 +1,36 @@
+{
+  "x_user_id": "915264349",
+  "handle": "JesseRWeigel",
+  "display_name": "Jesse R Weigel",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Local LLMs",
+    "智能体",
+    "Ollama"
+  ],
+  "summary": "用本地语言模型测试多个智能体怎样在游戏环境中分工、共享物资并记录任务进度。",
+  "verified_works": [
+    {
+      "title": "Minecraft Agent Swarm 多智能体实验",
+      "description": "开源项目通过 Ollama 调用本地模型，让不同角色分别负责探索、采集和建造，并记录共同达成的目标。",
+      "url": "https://github.com/JesseRWeigel/minecraft-agent-swarm"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T02:33:03+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/915264349",
+    "https://x.com/JesseRWeigel",
+    "https://x.com/JesseRWeigel/status/2133993964273610927",
+    "https://x.com/JesseRWeigel/status/2133994261456605452",
+    "https://github.com/JesseRWeigel"
+  ],
+  "service_board": null,
+  "language": "en"
+}

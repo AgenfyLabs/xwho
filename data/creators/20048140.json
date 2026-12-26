@@ -1,0 +1,41 @@
+{
+  "x_user_id": "20048140",
+  "handle": "thespite",
+  "display_name": "Jaume Sanchez Elias",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "WebGL",
+    "WebXR",
+    "Three.js"
+  ],
+  "summary": "从事 WebGL 和 WebXR 开发，制作三维线条渲染组件和循环动画工具。",
+  "verified_works": [
+    {
+      "title": "Three.js 线条渲染组件 MeshLine",
+      "description": "组件用朝向视点的三角形带来绘制线条，支持通过材质参数改变显示效果。",
+      "url": "https://github.com/spite/THREE.MeshLine"
+    },
+    {
+      "title": "循环动画实验工具 looper",
+      "description": "作者把单个动画循环拆成独立脚本，约定绘制函数与计时方式，便于浏览和录制。",
+      "url": "https://github.com/spite/looper"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T17:57:44+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/20048140",
+    "https://x.com/thespite",
+    "https://x.com/thespite/status/2136400995760644274",
+    "https://github.com/spite",
+    "https://clicktorelease.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

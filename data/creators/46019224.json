@@ -1,0 +1,35 @@
+{
+  "x_user_id": "46019224",
+  "handle": "ryanseys",
+  "display_name": "Ryan Seys",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "JavaScript",
+    "Astronomy",
+    "Developer tools"
+  ],
+  "summary": "开发 JavaScript 工具，作品包括可以用日期查月相、查找相邻月相变化的 Lune。",
+  "verified_works": [
+    {
+      "title": "月相计算库 Lune.js",
+      "description": "库中提供按当前时间或指定日期计算月相的接口，并给出查询前后月相的示例。",
+      "url": "https://github.com/ryanseys/lune"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-14T06:25:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/46019224",
+    "https://x.com/ryanseys",
+    "https://x.com/ryanseys/status/2110134745220989401",
+    "https://github.com/ryanseys"
+  ],
+  "service_board": null,
+  "language": "en"
+}

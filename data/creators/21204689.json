@@ -1,0 +1,40 @@
+{
+  "x_user_id": "21204689",
+  "handle": "helenhousandi",
+  "display_name": "Helen Hou-Sandí",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "WordPress",
+    "Accessibility",
+    "Open source maintenance"
+  ],
+  "summary": "担任 WordPress 核心开发者，在 GitHub 带领无障碍工程团队，写作主题包括开源维护和社区协作。",
+  "verified_works": [
+    {
+      "title": "WordPress 5.6 核心技术协调",
+      "description": "官方发布记录列出她担任核心技术负责人的分工，以及技术、设计和其他成员如何共同推进版本。",
+      "url": "https://make.wordpress.org/core/5-6/"
+    },
+    {
+      "title": "开源维护工作的乐趣",
+      "description": "她从维护 WordPress 的经历谈起，解释稳定参与问题分类、写清复现步骤为何也能帮助维护者。",
+      "url": "https://helen.blog/2026/02/the-joy-of-being-a-maintainer/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T03:00:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/21204689",
+    "https://x.com/helenhousandi",
+    "https://x.com/helenhousandi/status/2135087925318820013",
+    "https://helen.blog/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

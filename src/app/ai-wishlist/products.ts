@@ -665,6 +665,12 @@ const products: (Product & { ownerId: string })[] = [
     topics: "旧系统梳理、需求变更、行为验证", aliases: "8090 Software Factory 旧系统梳理" },
   { name: "Dagger", icon: "dagger", category: "编程工具", ownerId: "9551792",
     topics: "本地测试、构建缓存、智能体检查", aliases: "Dagger CI 本地集成测试" },
+  { name: "Minecraft Agent Swarm", icon: "mcagentswarm", category: "编程工具", ownerId: "915264349",
+    topics: "本地模型、角色分工、共享物资", aliases: "MinecraftAgentSwarm Ollama 游戏角色分工" },
+  { name: "t0ggles", icon: "t0ggles", category: "AI 助手", ownerId: "268705815",
+    topics: "项目看板、智能体任务、MCP 同步", aliases: "t0ggles AI 协作项目看板" },
+  { name: "Temporal", icon: "temporal", category: "编程工具", ownerId: "122053508",
+    topics: "智能体插件、任务恢复、版本报告", aliases: "Temporal AI Agent SDK 智能体插件版本" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

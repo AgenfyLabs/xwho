@@ -1,0 +1,41 @@
+{
+  "x_user_id": "445975809",
+  "handle": "jesse_squires",
+  "display_name": "Jesse Squires",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Swift",
+    "iOS",
+    "macOS"
+  ],
+  "summary": "独立开发 iOS 和 macOS 应用，发布过面向自雇人士的计算工具和管理界面展示的 Swift 组件。",
+  "verified_works": [
+    {
+      "title": "面向自雇人士的 Taxatio",
+      "description": "作者为美国独资经营者开发的所得税估算工具，个人更新帖记录了界面的改动。",
+      "url": "https://www.hexedbits.com/taxatio/"
+    },
+    {
+      "title": "iOS 界面展示组件 PresenterKit",
+      "description": "这个 Swift 工具库把视图控制器的展示方式封装起来，便于在不同界面复用。",
+      "url": "https://github.com/JesseSquires/PresenterKit"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-03-29T14:19:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/445975809",
+    "https://x.com/jesse_squires",
+    "https://x.com/jesse_squires/status/2038138864531869786",
+    "https://www.jessesquires.com/projects/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

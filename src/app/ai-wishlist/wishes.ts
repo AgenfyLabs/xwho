@@ -14,6 +14,9 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "本地模型、角色分工、共享物资": "Local models, agent roles, shared resources",
+  "项目看板、智能体任务、MCP 同步": "Project boards, agent tasks, MCP sync",
+  "智能体插件、任务恢复、版本报告": "Agent plugins, workflow recovery, version reporting",
   "邮件草稿、序列编排、MCP 工具": "Email drafts, sequence design, MCP tools",
   "页面编辑、数据库操作、权限范围": "Page editing, database actions, permission scope",
   "旧系统梳理、需求变更、行为验证": "Legacy systems, specification changes, behavior checks",

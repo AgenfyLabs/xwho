@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1024476612",
+  "handle": "gorhill",
+  "display_name": "R. Hill",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "uBlock Origin",
+    "Browser extensions",
+    "Content filtering"
+  ],
+  "summary": "维护浏览器内容过滤工具 uBlock Origin，向使用者解释过滤列表变化和不同版本的兼容问题。",
+  "verified_works": [
+    {
+      "title": "浏览器内容过滤器 uBlock Origin",
+      "description": "扩展在浏览器内应用过滤规则，让用户控制网页中的广告和追踪内容。",
+      "url": "https://github.com/gorhill/uBlock"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-14T22:06:47+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1024476612",
+    "https://x.com/gorhill",
+    "https://x.com/gorhill/status/2132477403272479222",
+    "https://github.com/gorhill"
+  ],
+  "service_board": null,
+  "language": "en"
+}

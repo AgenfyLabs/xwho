@@ -1,0 +1,36 @@
+{
+  "x_user_id": "5511",
+  "handle": "f",
+  "display_name": "Fred Oliveira",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "AI safety",
+    "Engineering leadership",
+    "Product design"
+  ],
+  "summary": "在 Snyk 从事 AI 风险与智能体安全工作，曾联合创办 Union，写过关于产品和工程师职业选择的文章。",
+  "verified_works": [
+    {
+      "title": "工程师如何在广度和专长间取舍",
+      "description": "他从亲自设计基础设施和解决产品问题的经历出发，讨论什么时候应该深入一个方向。",
+      "url": "https://helloform.com/blog/range-vs-specialization/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T23:06:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/5511",
+    "https://x.com/f",
+    "https://x.com/f/status/2135754016349163934",
+    "https://helloform.com/",
+    "https://helloform.com/work/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

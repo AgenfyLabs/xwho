@@ -1,0 +1,41 @@
+{
+  "x_user_id": "13818902",
+  "handle": "aaronheckmann",
+  "display_name": "Aaron Heckmann",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Mongoose",
+    "Node.js",
+    "JavaScript"
+  ],
+  "summary": "参与过 Mongoose 维护，开发处理异步状态和函数参数的 JavaScript 工具。",
+  "verified_works": [
+    {
+      "title": "异步状态工具 mpromise",
+      "description": "这个库表示尚未完成、成功和失败三种状态，并给出注册回调处理结果的示例。",
+      "url": "https://github.com/aheckmann/mpromise"
+    },
+    {
+      "title": "处理类数组参数的 sliced",
+      "description": "该工具将函数参数这类具有索引和长度的对象转换成可以操作的数组片段。",
+      "url": "https://github.com/aheckmann/sliced"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T03:38:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/13818902",
+    "https://x.com/aaronheckmann",
+    "https://x.com/aaronheckmann/status/2135097710860751344",
+    "https://github.com/aheckmann",
+    "https://github.com/Automattic/mongoose/commit/f243bc9453a3c43cd00f89d0df0f7feb097f3668"
+  ],
+  "service_board": null,
+  "language": "en"
+}

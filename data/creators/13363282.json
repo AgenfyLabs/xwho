@@ -1,0 +1,40 @@
+{
+  "x_user_id": "13363282",
+  "handle": "ericasadun",
+  "display_name": "Erica Sadun",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Swift",
+    "Mojo",
+    "教程"
+  ],
+  "summary": "编写 Swift 工具和编程语言教程，用日期计算和按日解题练习介绍语言功能与标准库。",
+  "verified_works": [
+    {
+      "title": "Swift 日期计算工具 SwiftDates",
+      "description": "工具提供日期分量、工作日和周末判断，以及计算两个日期之间间隔的函数。",
+      "url": "https://github.com/erica/SwiftDates"
+    },
+    {
+      "title": "合作编写 Advent of Mojo",
+      "description": "她与 Michael Dunn-OConnor 为编程解题活动准备教程，介绍 Mojo 语言特性和常用标准库功能。",
+      "url": "https://x.com/ericasadun/status/2120251538866335840"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-25T08:50:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/13363282",
+    "https://x.com/ericasadun",
+    "https://x.com/ericasadun/status/2125391756883873792",
+    "https://github.com/erica"
+  ],
+  "service_board": null,
+  "language": "en"
+}

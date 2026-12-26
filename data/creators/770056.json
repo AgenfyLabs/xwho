@@ -1,0 +1,41 @@
+{
+  "x_user_id": "770056",
+  "handle": "benoitc",
+  "display_name": "Benoit Chesneau",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Gunicorn",
+    "Python",
+    "Local inference"
+  ],
+  "summary": "维护 Python 服务器 Gunicorn，记录在本地运行多模态模型、处理屏幕截图和缓存上下文的实验。",
+  "verified_works": [
+    {
+      "title": "运行 Python 应用的 Gunicorn",
+      "description": "服务器通过多个工作进程处理请求，支持部署实现 WSGI 接口的 Python 应用。",
+      "url": "https://github.com/benoitc/gunicorn"
+    },
+    {
+      "title": "在本地推理中加入图像输入和后台缓存",
+      "description": "他记录在本地设备上让编程助手接收屏幕截图，同时在后台保存模型上下文的进展。",
+      "url": "https://x.com/benoitc/status/2136242100391883041"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T07:26:20+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/770056",
+    "https://x.com/benoitc",
+    "https://x.com/benoitc/status/2136242100391883041",
+    "https://github.com/benoitc"
+  ],
+  "service_board": null,
+  "language": "en"
+}

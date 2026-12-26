@@ -1,0 +1,33 @@
+{
+  "x_user_id": "7624382",
+  "handle": "auser",
+  "display_name": "Ari Lerner",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "OpenCV",
+    "TypeScript",
+    "计算机视觉"
+  ],
+  "summary": "撰写计算机视觉工程教程，探索如何在靠近数据源的位置执行图像处理任务。",
+  "verified_works": [
+    {
+      "title": "在边缘环境里使用 OpenCV",
+      "description": "他从实际的图像采集需求出发，讨论怎样把 OpenCV 接入使用 TypeScript 的应用。",
+      "url": "https://ari.io/writing/opencv-at-the-edge"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-03-19T02:00:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/7624382",
+    "https://x.com/auser",
+    "https://x.com/auser/status/2034329127113859237",
+    "https://ari.io/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

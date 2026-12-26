@@ -1,0 +1,37 @@
+{
+  "x_user_id": "13033742",
+  "handle": "msurguy",
+  "display_name": "Maks Surguy",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "DrawingBots",
+    "SVG",
+    "AI design"
+  ],
+  "summary": "在 Zillow 从事 AI 设计工具开发，也为绘图仪用户制作参数化线条和矢量图生成工具。",
+  "verified_works": [
+    {
+      "title": "用 Flow Lines 生成矢量流线",
+      "description": "用户可以分别调整两个方向的数学公式，查看线条的变化并生成 SVG 图形。",
+      "url": "https://drawingbots.com/tools/flow-lines/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T03:18:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/13033742",
+    "https://x.com/msurguy",
+    "https://x.com/msurguy/status/2135455044510314871",
+    "https://github.com/msurguy/flow-lines",
+    "https://makssurguy.com/",
+    "https://x.com/msurguy/status/1317563665420144640"
+  ],
+  "service_board": null,
+  "language": "en"
+}

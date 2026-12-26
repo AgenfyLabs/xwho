@@ -1,0 +1,40 @@
+{
+  "x_user_id": "178849006",
+  "handle": "unicodeveloper",
+  "display_name": "Prosper Otemuyiwa",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Laravel",
+    "PHP",
+    "Developer education"
+  ],
+  "summary": "开发 Laravel 扩展，撰写关于开发者成长和同事如何帮助彼此获得机会的文章。",
+  "verified_works": [
+    {
+      "title": "Laravel 的 Paystack 集成包",
+      "description": "项目把 Paystack 的支付服务封装成 Laravel 应用可以使用的 PHP 组件。",
+      "url": "https://github.com/unicodeveloper/laravel-paystack"
+    },
+    {
+      "title": "谁会为你的工作发声",
+      "description": "他讨论技术工作如何被团队看见，以及有人在关键讨论中介绍同事贡献的重要性。",
+      "url": "https://dev.to/unicodeveloper/who-is-speaking-on-your-behalf-2c5e"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:20:36+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/178849006",
+    "https://x.com/unicodeveloper",
+    "https://x.com/unicodeveloper/status/2136829535844991117",
+    "https://github.com/unicodeveloper"
+  ],
+  "service_board": null,
+  "language": "en"
+}

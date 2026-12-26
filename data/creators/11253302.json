@@ -1,0 +1,35 @@
+{
+  "x_user_id": "11253302",
+  "handle": "fxn",
+  "display_name": "Xavier Noria",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Ruby",
+    "Rails",
+    "Zeitwerk"
+  ],
+  "summary": "Rails 核心团队成员，编写 Ruby 代码加载器 Zeitwerk，关注源文件应该如何组织和自动载入。",
+  "verified_works": [
+    {
+      "title": "Ruby 代码加载器 Zeitwerk",
+      "description": "加载器通过文件路径和 Ruby 常量名之间的对应关系定位代码，支持自动加载和重新加载。",
+      "url": "https://github.com/fxn/zeitwerk"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T20:29:51+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/11253302",
+    "https://x.com/fxn",
+    "https://x.com/fxn/status/2135714503144685851",
+    "https://hashref.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

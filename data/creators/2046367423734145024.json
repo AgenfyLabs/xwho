@@ -1,0 +1,35 @@
+{
+  "x_user_id": "2046367423734145024",
+  "handle": "joehewitt",
+  "display_name": "Joe Hewitt",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Brix",
+    "Programming languages",
+    "Developer tools"
+  ],
+  "summary": "开发实验性语言 Brix，尝试把最初用于编写用户界面的语言扩展到聊天工具和开发环境。",
+  "verified_works": [
+    {
+      "title": "实验性编程语言 Brix",
+      "description": "作者公开了编译器和语言参考资料，并说明当前版本的开发状态与支持平台。",
+      "url": "https://github.com/joehewitt/brix"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-21T03:45:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2046367423734145024",
+    "https://x.com/joehewitt",
+    "https://x.com/joehewitt/status/2123865254639923521",
+    "https://github.com/joehewitt"
+  ],
+  "service_board": null,
+  "language": "en"
+}
