@@ -1,0 +1,37 @@
+{
+  "x_user_id": "38644891",
+  "handle": "microDesignn",
+  "display_name": "Martin Tonev",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Vibe Coding Plan",
+    "GitHub",
+    "Kanban",
+    "编程智能体"
+  ],
+  "summary": "创办 Vibe Coding Plan，把应用想法拆成有先后顺序的编程任务，为每一步准备提示词和审查入口。",
+  "verified_works": [
+    {
+      "title": "用看板安排智能体的任务顺序",
+      "description": "演示从规划项目到逐项执行的流程。后续任务接收前一步的结果，完成后生成可供审查的 GitHub 拉取请求。",
+      "url": "https://x.com/microDesignn/status/2106859982805209089"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T08:16:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/38644891",
+    "https://x.com/microDesignn",
+    "https://x.com/microDesignn/status/2136617044380352925",
+    "https://vibecoderplanner.com/",
+    "https://x.com/microDesignn/status/2136461970031186382"
+  ],
+  "service_board": null,
+  "language": "en"
+}

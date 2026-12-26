@@ -113,6 +113,14 @@ const products: (Product & { ownerId: string })[] = [
     topics: "团队对话、模型选择、智能体记忆", aliases: "Rakazo Chat 自托管对话" },
   { name: "Chat to Markdown", icon: "chattomarkdown", category: "AI 助手", ownerId: "626572662",
     topics: "对话导出、笔记属性、每日链接", aliases: "ChatToMarkdown Obsidian 对话转笔记" },
+  { name: "Ekly", icon: "ekly", category: "AI 助手", ownerId: "1371757592",
+    topics: "分镜设计、参考图、镜头衔接", aliases: "Ekly AI Ekly.ai 视频分镜" },
+  { name: "Vibe Coding Plan", icon: "vibecodingplan", category: "编程工具", ownerId: "38644891",
+    topics: "任务拆分、提示词顺序、代码审查", aliases: "VibeCoderPlanner Vibe Coder Planner 编程规划" },
+  { name: "Gensta.ai", icon: "gensta", category: "模型与 API", ownerId: "1133281994698371073",
+    topics: "照片动画、视频模板、生成接口", aliases: "Gensta AI Gensta API 照片动效" },
+  { name: "Draki", icon: "draki", category: "AI 助手", ownerId: "1512167175682994179",
+    topics: "会面记录、语音笔记、会后跟进", aliases: "Draki AI 个人关系管理 personal CRM" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

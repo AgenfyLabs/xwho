@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1133281994698371073",
+  "handle": "VKhodalov",
+  "display_name": "Victor Khodalov",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Gensta.ai",
+    "iOS",
+    "API",
+    "视频"
+  ],
+  "summary": "独立开发图像与视频工具 Gensta.ai，让手机用户用照片制作动画，也为开发者提供模型接口。",
+  "verified_works": [
+    {
+      "title": "从手机照片制作动态图像",
+      "description": "可以从预设模板开始，也可以自行挑选生成模型，用照片或文字制作图像和短视频。",
+      "url": "https://apps.apple.com/us/app/gensta-ai-ai-video-photo/id6758613965"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-27T21:56:29+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1133281994698371073",
+    "https://x.com/VKhodalov",
+    "https://x.com/VKhodalov/status/2104208560653844722",
+    "https://x.com/VKhodalov/status/2101004358443761859",
+    "https://gensta.ai/api",
+    "https://docs.gensta.ai/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

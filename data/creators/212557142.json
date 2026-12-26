@@ -1,0 +1,41 @@
+{
+  "x_user_id": "212557142",
+  "handle": "OliverBugar",
+  "display_name": "Oliver Bugar",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "MyChorito",
+    "Temptivo",
+    "iOS"
+  ],
+  "summary": "独立开发家务协作应用 MyChorito 和习惯记录工具 Temptivo，把日常任务拆成方便追踪的小步骤。",
+  "verified_works": [
+    {
+      "title": "让同住者按房间分配家务",
+      "description": "用户从房间清单挑选家务，分配给家庭成员或室友，按截止日期跟进任务并同步完成情况。",
+      "url": "https://apps.apple.com/us/app/mychorito/id6756527735"
+    },
+    {
+      "title": "用滑动手势记录习惯",
+      "description": "用户先设定想减少的行为及其频率，再通过上下滑动记录每次是否克制住了冲动。",
+      "url": "https://apps.apple.com/us/app/temptivo/id6806541716"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-24T23:54:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/212557142",
+    "https://x.com/OliverBugar",
+    "https://x.com/OliverBugar/status/2125256629033603374",
+    "https://x.com/OliverBugar/status/2113699978778452098",
+    "https://www.mychorito.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

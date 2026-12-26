@@ -60,6 +60,10 @@ const associations = [
   ["2786008474", ["TurkishFluent", "Français Avec Marcel"]],
   ["158899715", ["Inbox Zero", "Rakazo"]],
   ["626572662", ["Chat to Markdown"]],
+  ["1371757592", ["Ekly"]],
+  ["38644891", ["Vibe Coding Plan"]],
+  ["1133281994698371073", ["Gensta.ai"]],
+  ["1512167175682994179", ["Draki"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(2, "0")}`, display_name: `Person ${String(index).padStart(2, "0")}`, language: "en",
@@ -128,6 +132,10 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("getinboxzero")).toEqual(["Inbox Zero"]);
   expect(names("Rakazo")).toEqual(["Rakazo"]);
   expect(names("Obsidian 笔记")).toEqual(["Chat to Markdown"]);
+  expect(names("Ekly.ai")).toEqual(["Ekly"]);
+  expect(names("VibeCoderPlanner")).toEqual(["Vibe Coding Plan"]);
+  expect(names("Gensta API")).toEqual(["Gensta.ai"]);
+  expect(names("Draki 会面")).toEqual(["Draki"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

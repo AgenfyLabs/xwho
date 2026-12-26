@@ -1,0 +1,31 @@
+{
+  "x_user_id": "1832012577838403584",
+  "handle": "MdrBwl",
+  "display_name": "MdrBwl",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "3D",
+    "视频"
+  ],
+  "summary": "用生成式 AI 做三维可视化实验，发布自己制作的人体结构模型演示。",
+  "verified_works": [
+    {
+      "title": "用生成式 AI 制作解剖模型演示",
+      "description": "作者在引用另一位创作者的示例时附上自己的女性人体结构模型视频，并介绍所用的生成工具。",
+      "url": "https://x.com/MdrBwl/status/2096771110788591954"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T23:47:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1832012577838403584",
+    "https://x.com/MdrBwl",
+    "https://x.com/MdrBwl/status/2135764196579311789"
+  ],
+  "service_board": null,
+  "language": "en"
+}

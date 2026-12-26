@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1371757592",
+  "handle": "Akshtjain",
+  "display_name": "Aksht Jain",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Ekly",
+    "AI Chat Index",
+    "TypeScript",
+    "视频"
+  ],
+  "summary": "创办多媒体创作工具 Ekly，也开发浏览器扩展 AI Chat Index，让读者在长对话中快速定位消息。",
+  "verified_works": [
+    {
+      "title": "为长篇 AI 对话添加悬浮目录",
+      "description": "AI Chat Index 在浏览器中为消息建立目录，支持在 ChatGPT、Claude、Gemini 和 Grok 的对话中跳转。",
+      "url": "https://github.com/akshtjain/unifychatsmono"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-12T20:31:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1371757592",
+    "https://x.com/Akshtjain",
+    "https://x.com/Akshtjain/status/2131728641193099360",
+    "https://x.com/Akshtjain/status/2129818590723649847",
+    "https://x.com/Akshtjain/status/2110730567310606488",
+    "https://github.com/akshtjain",
+    "https://github.com/akshtjain/unifychatsmono/commit/419d9d470bac8df044504c4fd68577a0a4b8a9e0",
+    "https://www.ekly.ai/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
