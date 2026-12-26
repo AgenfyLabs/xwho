@@ -1,0 +1,41 @@
+{
+  "x_user_id": "2272488691",
+  "handle": "sanjaynela",
+  "display_name": "Sanjay",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "iOS",
+    "On-device AI",
+    "AWS"
+  ],
+  "summary": "在工作之余开发移动应用，分享如何在 iPhone 上运行语言模型，以及怎样把耗时的文档处理交给异步任务。",
+  "verified_works": [
+    {
+      "title": "iOS 端侧语言模型示例",
+      "description": "示例应用用苹果原生框架和开源运行时展示在设备上实现 AI 功能的不同路径。",
+      "url": "https://github.com/sanjaynela/iosLLmApp"
+    },
+    {
+      "title": "大文件文字识别的异步处理",
+      "description": "他以大份 PDF 为例，将文件存入 S3 并把识别任务送入 SQS，避免原请求一直等待。",
+      "url": "https://x.com/sanjaynela/status/2128525804430901571"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-04T00:24:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2272488691",
+    "https://x.com/sanjaynela",
+    "https://x.com/sanjaynela/status/2128525804430901571",
+    "https://x.com/sanjaynela/status/2126670080977362989",
+    "https://github.com/sanjaynela"
+  ],
+  "service_board": null,
+  "language": "en"
+}

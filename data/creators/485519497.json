@@ -1,0 +1,40 @@
+{
+  "x_user_id": "485519497",
+  "handle": "peteystruggles",
+  "display_name": "Petey struggles",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Codex Limits",
+    "Murmurd",
+    "AI coding"
+  ],
+  "summary": "开发 Codex 用量跟踪和异步团队协作工具，关注额度何时耗尽以及哪些工作需要同事协助。",
+  "verified_works": [
+    {
+      "title": "Codex Limits 用量跟踪",
+      "description": "工具跟踪额度消耗速度和重置窗口，帮助用户判断当前用量能否维持到下次重置。",
+      "url": "https://x.com/peteystruggles/status/2087281612061049069"
+    },
+    {
+      "title": "Murmurd 异步团队简报",
+      "description": "团队成员提交简短进度，应用标记阻碍并生成 AI 摘要，便于跨时区查看谁需要帮助。",
+      "url": "https://restruggle.com/projects/murmurd"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-12T04:54:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/485519497",
+    "https://x.com/peteystruggles",
+    "https://x.com/peteystruggles/status/2087281612061049069",
+    "https://restruggle.com/projects"
+  ],
+  "service_board": null,
+  "language": "en"
+}

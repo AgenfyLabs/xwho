@@ -1,0 +1,38 @@
+{
+  "x_user_id": "70054914",
+  "handle": "shahin43",
+  "display_name": "shah",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "OCR",
+    "Spark",
+    "Kubernetes"
+  ],
+  "summary": "开发从扫描件和数字发票提取信息的工具，公开用本地集群验证 Spark 部署的实践。",
+  "verified_works": [
+    {
+      "title": "发票与扫描件的文字提取",
+      "description": "项目讨论直接读取 PDF 文字的限制，以及如何利用光学字符识别处理发票图片和扫描件。",
+      "url": "https://github.com/shahin43/pdf_DataExtractproject"
+    },
+    {
+      "title": "在 Kubernetes 上部署 Spark 的原型",
+      "description": "从搭建本地 Spark 集群开始，记录如何为后续 Kubernetes 部署准备开发环境。",
+      "url": "https://github.com/shahin43/Spark_onK8"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T21:12:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/70054914",
+    "https://x.com/shahin43",
+    "https://x.com/shahin43/status/2136812402922471430",
+    "https://github.com/shahin43"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "2591804196",
+  "handle": "orvi_onethread",
+  "display_name": "Robat Das Orvi",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "NoBurn",
+    "APIDiffGuard",
+    "智能体"
+  ],
+  "summary": "联合开发 AgencyHandy 和 OneThread，编写 API 变更监控与 AI 调用预算工具，分享智能体可靠性设计。",
+  "verified_works": [
+    {
+      "title": "NoBurn 模型预算控制",
+      "description": "在发出模型请求前对照客户的剩余额度，方便按固定费用或点数收费的产品限制单个客户的用量。",
+      "url": "https://noburn.dev/"
+    },
+    {
+      "title": "APIDiffGuard 接口变更提醒",
+      "description": "对照实际接口响应中的字段变化，帮助开发者发现请求成功却已发生不兼容改动的情况。",
+      "url": "https://apidiffguard.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-17T07:22:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2591804196",
+    "https://x.com/orvi_onethread",
+    "https://x.com/orvi_onethread/status/2100364815193739751",
+    "https://robatdasorvi.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

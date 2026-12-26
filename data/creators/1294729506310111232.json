@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1294729506310111232",
+  "handle": "ManishBhakti",
+  "display_name": "Manish Bhaktisagar",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "VoicyOS",
+    "Android",
+    "Speech recognition"
+  ],
+  "summary": "开发 Android 离线听写键盘 VoicyOS，探索如何让手机直接处理英语和印地语输入。",
+  "verified_works": [
+    {
+      "title": "VoicyOS 离线听写内测版",
+      "description": "他在内测说明中介绍了这款键盘如何使用手机处理器完成双语听写及当前测试范围。",
+      "url": "https://x.com/ManishBhakti/status/2136531401516441652"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:35:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1294729506310111232",
+    "https://x.com/ManishBhakti",
+    "https://x.com/ManishBhakti/status/2136531401516441652"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,34 @@
+{
+  "x_user_id": "719681965474103296",
+  "handle": "Pdonelkar",
+  "display_name": "Don Phanord",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "DeskOS",
+    "macOS",
+    "Productivity"
+  ],
+  "summary": "开发工作台应用 DeskOS，把项目、任务和收入等信息放进可按需调整的桌面视图。",
+  "verified_works": [
+    {
+      "title": "DeskOS 桌面工作台",
+      "description": "发布帖展示如何连接 GitHub、Stripe 和 Linear，并选择要集中查看的项目和任务信息。",
+      "url": "https://x.com/Pdonelkar/status/2109735248221393160"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-13T03:57:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/719681965474103296",
+    "https://x.com/Pdonelkar",
+    "https://x.com/Pdonelkar/status/2109735248221393160"
+  ],
+  "service_board": null,
+  "language": "en"
+}

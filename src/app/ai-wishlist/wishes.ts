@@ -14,6 +14,20 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "团队回复学习、聊天窗口通话、业务资料": "Learning from replies, in-chat calls, company documents",
+  "文章选题、内容核对、站点发布": "Article planning, content checks, website publishing",
+  "短视频脚本、片段挑选、字幕封面": "Short video scripts, take selection, captions and covers",
+  "选题参考、表达结构、个人语气": "Topic discovery, post structure, personal voice",
+  "用量跟踪、重置时间、额度预测": "Usage tracking, reset times, quota forecasts",
+  "异步简报、阻碍提醒、进度摘要": "Async check-ins, blocker alerts, progress summaries",
+  "检索配置、准确性对比、基准数据": "Retrieval settings, accuracy comparisons, benchmark data",
+  "多方辩论、资料检索、评委反馈": "Agent debates, web research, judging feedback",
+  "模型调用、客户预算、请求限额": "Model usage, customer budgets, request limits",
+  "编程智能体、仓库分支、执行路径": "Coding agents, repository branches, executable paths",
+  "语音输入、手机提醒、消息操作": "Voice input, phone reminders, message actions",
+  "改动复审、测试质量、文档检查": "Diff reviews, test quality, documentation checks",
+  "任务分派、命令行助手、改动合并": "Task delegation, CLI assistants, merging changes",
+  "扫码问候、会员回访、奖励记录": "QR greetings, repeat visits, loyalty rewards",
   "内容技能、视频转写、跨平台检索": "Creator skills, video transcription, cross-platform research",
   "智能体授权、权限范围、MCP 接入": "Agent consent, permissions, MCP integration",
   "数据库浏览、关系图、智能体仪表盘": "Database browsing, relationship diagrams, agent-built dashboards",

@@ -1,0 +1,32 @@
+{
+  "x_user_id": "2096077635625398275",
+  "handle": "Ksuchak2001",
+  "display_name": "Krishna Suchak",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AI agents",
+    "Evaluation",
+    "Home services"
+  ],
+  "summary": "在家电维修场景测试 AI 智能体，研究技术人员上门前可以从设备类型和用户描述中判断出什么。",
+  "verified_works": [
+    {
+      "title": "用实际维修工单测试智能体",
+      "description": "他说明团队如何隐藏技师笔记和最终诊断，只提供设备信息与最初的用户描述，再把候选故障与维修结果对照。",
+      "url": "https://x.com/Ksuchak2001/status/2105035055210840411"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-30T04:40:41+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2096077635625398275",
+    "https://x.com/Ksuchak2001",
+    "https://x.com/Ksuchak2001/status/2105035055210840411"
+  ],
+  "service_board": null,
+  "language": "en"
+}

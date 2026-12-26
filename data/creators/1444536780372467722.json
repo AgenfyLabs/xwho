@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1444536780372467722",
+  "handle": "KidusYoh",
+  "display_name": "Kidus Yohannes",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Nova",
+    "Android",
+    "Voice AI"
+  ],
+  "summary": "机器学习工程师，开发 Android 语音助手 Nova，也在制作可以远程游览亚的斯亚贝巴的城市体验。",
+  "verified_works": [
+    {
+      "title": "Nova 手机语音助手",
+      "description": "用户通过文字或语音发出请求，让 Android 应用设置闹钟、添加提醒或起草短信。",
+      "url": "https://kidus-yohannes.engineer/apps/nova/"
+    },
+    {
+      "title": "亚的斯亚贝巴虚拟漫游原型",
+      "description": "在开发演示中，他展示了让尚未到访的用户远程浏览这座城市的尝试。",
+      "url": "https://x.com/KidusYoh/status/2135975835127497131"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T13:48:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1444536780372467722",
+    "https://x.com/KidusYoh",
+    "https://x.com/KidusYoh/status/2135975835127497131",
+    "https://kidus-yohannes.engineer/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

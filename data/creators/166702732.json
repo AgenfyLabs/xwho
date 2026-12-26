@@ -1,0 +1,41 @@
+{
+  "x_user_id": "166702732",
+  "handle": "rodrix2000",
+  "display_name": "Rudy Rodriguez",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Omarchy",
+    "Linux",
+    "DevOps"
+  ],
+  "summary": "DevOps 工程师，为 Omarchy 桌面编写小型应用，包括月相面板和可在本地对弈的国际象棋插件。",
+  "verified_works": [
+    {
+      "title": "Moonshot 月相面板",
+      "description": "在桌面状态栏显示月相，展开后可按所在地查询月升月落时间、月历以及月食预报。",
+      "url": "https://github.com/rodrix2000/omarchy-moonshot"
+    },
+    {
+      "title": "Omarchy Chess 桌面插件",
+      "description": "桌面棋盘支持和电脑或朋友对弈，并提供计时、合法走法提示和走棋记录。",
+      "url": "https://github.com/rodrix2000/omarchy-chess"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T00:35:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/166702732",
+    "https://x.com/rodrix2000",
+    "https://x.com/rodrix2000/status/2135413812736241717",
+    "https://rudyr.com/",
+    "https://github.com/rodrix2000"
+  ],
+  "service_board": null,
+  "language": "en"
+}

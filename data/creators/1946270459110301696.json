@@ -1,0 +1,42 @@
+{
+  "x_user_id": "1946270459110301696",
+  "handle": "Maaztwts",
+  "display_name": "Maaz",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Orchestrator",
+    "智能体",
+    "AI coding"
+  ],
+  "summary": "在 Orchestrator 参与编程智能体工具开发，并通过演示比较哪些操作可以直接执行、哪些需要用户确认。",
+  "verified_works": [
+    {
+      "title": "用 Drex 测试智能体操作决策",
+      "description": "他将一组需要判断风险的智能体操作交给模型，展示允许执行、请求确认和阻止三种结果。",
+      "url": "https://x.com/Maaztwts/status/2136149445175869941"
+    },
+    {
+      "title": "修正 Orchestrator 中的 Codex 启动路径",
+      "description": "他修改 Windows 下选择 Codex 可执行文件的逻辑，在找到多个候选路径时优先使用 npm 安装的版本。",
+      "url": "https://github.com/OrchestratorInc/agent-orchestrator/commit/aa299dbfd12c593bcf0058e3fd57b66b01a95470"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T01:18:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1946270459110301696",
+    "https://x.com/Maaztwts",
+    "https://x.com/Maaztwts/status/2136149445175869941",
+    "https://x.com/Maaztwts/status/2134335277091201117",
+    "https://github.com/somewherelostt",
+    "https://github.com/OrchestratorInc/agent-orchestrator"
+  ],
+  "service_board": null,
+  "language": "en"
+}

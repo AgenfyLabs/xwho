@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1861973316069928960",
+  "handle": "tapodhana_",
+  "display_name": "tapodhana",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Machine learning",
+    "Time series",
+    "Industrial AI"
+  ],
+  "summary": "为工业设备等物理系统训练模型，研究怎样用振动信号识别故障、怎样表达剩余寿命预测的不确定性。",
+  "verified_works": [
+    {
+      "title": "用卷积网络识别轴承故障",
+      "description": "这个教学项目直接用原始振动信号训练一维卷积网络，演示轴承故障识别的步骤。",
+      "url": "https://github.com/varchasvee108/cwru-bearing-fault-cnn"
+    },
+    {
+      "title": "设备剩余寿命与预测区间",
+      "description": "项目研究设备逐步老化时如何估计剩余运行时间，并同时说明预测值的不确定程度。",
+      "url": "https://github.com/varchasvee108/predective-maintainance"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T20:30:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1861973316069928960",
+    "https://x.com/tapodhana_",
+    "https://x.com/tapodhana_/status/2136801705845043253",
+    "https://x.com/tapodhana_/status/2136732828406845480"
+  ],
+  "service_board": null,
+  "language": "en"
+}

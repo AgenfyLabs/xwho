@@ -1,0 +1,32 @@
+{
+  "x_user_id": "2006791794013736960",
+  "handle": "seanhighness",
+  "display_name": "Sean Highness",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Quantization",
+    "Inference",
+    "Benchmarking"
+  ],
+  "summary": "比较语言模型在不同量化设置下的表现，关注压缩后的模型大小和预测结果相对原版的变化。",
+  "verified_works": [
+    {
+      "title": "Qwen 量化设置对照实验",
+      "description": "他将多组量化配置与 BF16 基准放在一起，对照模型核心占用空间和预测结果的偏差。",
+      "url": "https://x.com/seanhighness/status/2136258765855097131"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T21:36:24+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2006791794013736960",
+    "https://x.com/seanhighness",
+    "https://x.com/seanhighness/status/2136818413565804589"
+  ],
+  "service_board": null,
+  "language": "en"
+}

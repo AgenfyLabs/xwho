@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1180341234394529792",
+  "handle": "Pksingh900",
+  "display_name": "Prashant Singh",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Multi-agent systems",
+    "Memory",
+    "智能体"
+  ],
+  "summary": "写作多智能体系统的工程实践，讨论协作时哪些记忆应当保留在本地、哪些事实需要同步给其他智能体。",
+  "verified_works": [
+    {
+      "title": "多智能体系统的记忆设计",
+      "description": "文章用四个智能体回答同一问题的例子，解释各自的检索记录和团队共享的事实为何需要分开管理。",
+      "url": "https://x.com/Pksingh900/status/2099351930594357345"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T23:00:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1180341234394529792",
+    "https://x.com/Pksingh900",
+    "https://x.com/Pksingh900/status/2136839453599519130"
+  ],
+  "service_board": null,
+  "language": "en"
+}
