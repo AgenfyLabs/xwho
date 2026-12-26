@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1636019771761377282",
+  "handle": "UKKelvinLee",
+  "display_name": "Kelvin Lee",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "InterviewU",
+    "Voice AI"
+  ],
+  "summary": "独立开发语音练习工具 InterviewU，让求职者按行业和经验水平模拟面试并回顾自己的回答。",
+  "verified_works": [
+    {
+      "title": "在 InterviewU 中练习语音面试",
+      "description": "练习者选择行业和经验水平，用语音回答模拟问题，再查看与表达节奏和回答内容有关的反馈。",
+      "url": "https://kelvinlee.io/products/interviewu"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-11T19:22:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1636019771761377282",
+    "https://x.com/UKKelvinLee",
+    "https://x.com/UKKelvinLee/status/2120477195986456630",
+    "https://kelvinlee.io/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

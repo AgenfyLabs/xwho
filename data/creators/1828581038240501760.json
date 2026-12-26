@@ -1,0 +1,31 @@
+{
+  "x_user_id": "1828581038240501760",
+  "handle": "oPilot_app",
+  "display_name": "Christian Ekw",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "ReplyGuy AI",
+    "Prototyping"
+  ],
+  "summary": "开发回复写作工具 ReplyGuy AI，分享从一条已有帖子开始拟写回复的早期原型。",
+  "verified_works": [
+    {
+      "title": "ReplyGuy AI 的回复草稿原型",
+      "description": "他展示了开发中的演示界面，用户先粘贴想回应的帖子，再由工具按个人表达方式拟出回复选项。",
+      "url": "https://x.com/oPilot_app/status/2107512476330029415"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-07T00:45:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1828581038240501760",
+    "https://x.com/oPilot_app",
+    "https://x.com/oPilot_app/status/2107512476330029415"
+  ],
+  "service_board": null,
+  "language": "en"
+}

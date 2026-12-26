@@ -1,0 +1,31 @@
+{
+  "x_user_id": "2091060007064289280",
+  "handle": "ola_onlinee",
+  "display_name": "Ola",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Grok Bot",
+    "Grok"
+  ],
+  "summary": "记录自己在手机和网页上使用 Grok Bot 的过程，关注设置变化后两个界面显示的信息。",
+  "verified_works": [
+    {
+      "title": "对照 Grok Bot 在两个客户端的用量显示",
+      "description": "他更改数据分享设置后查看应用和网页上的用量计数，记录自己的账号当时看到的差异。",
+      "url": "https://x.com/ola_onlinee/status/2134535007959978116"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T14:22:58+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2091060007064289280",
+    "https://x.com/ola_onlinee",
+    "https://x.com/ola_onlinee/status/2134535007959978116"
+  ],
+  "service_board": null,
+  "language": "en"
+}

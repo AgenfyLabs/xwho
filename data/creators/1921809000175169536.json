@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1921809000175169536",
+  "handle": "aryanlabde",
+  "display_name": "Aryan",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Snibet",
+    "AI"
+  ],
+  "summary": "开发写作工具 Snibet，演示如何把未经整理的想法改写成保留个人语气的 X 短帖。",
+  "verified_works": [
+    {
+      "title": "用 Snibet 把零散想法写成短帖",
+      "description": "他在发布视频里展示编辑器，先输入想表达的内容，再选择写作方向，生成可继续修改的草稿。",
+      "url": "https://x.com/aryanlabde/status/2024363074636202491"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T14:38:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1921809000175169536",
+    "https://x.com/aryanlabde",
+    "https://x.com/aryanlabde/status/2136713282782380103",
+    "https://x.com/aryanlabde/status/2024363074636202491",
+    "https://snibet.app/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

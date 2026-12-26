@@ -1,0 +1,42 @@
+{
+  "x_user_id": "145228166",
+  "handle": "Aswin_polymath",
+  "display_name": "Aswin Manohar",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Pal",
+    "Obsidian",
+    "Gemini",
+    "Cashflow"
+  ],
+  "summary": "开发 Obsidian 插件 Pal 和记账工具 Cashflow，分别把散落的资料和银行账单整理成可核对的记录。",
+  "verified_works": [
+    {
+      "title": "用 Pal 把笔记和网页编成知识库",
+      "description": "插件用 Gemini 把笔记与网页整理成相互关联的页面，单独保留原始文件，并在侧栏回答中附上页面链接。",
+      "url": "https://github.com/AswinManohar/pal-plugin"
+    },
+    {
+      "title": "用 Cashflow 对照账单和支出记录",
+      "description": "这款记账工具提供网页和 Android 界面，用户可以导入银行 PDF 账单，逐项比对已有的支出记录。",
+      "url": "https://github.com/AswinManohar/personal_finance"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T10:26:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/145228166",
+    "https://x.com/Aswin_polymath",
+    "https://x.com/Aswin_polymath/status/2135924973520781525",
+    "https://aswinmanohar.com/",
+    "https://github.com/AswinManohar"
+  ],
+  "service_board": null,
+  "language": "en"
+}

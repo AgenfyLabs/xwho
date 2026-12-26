@@ -1,0 +1,38 @@
+{
+  "x_user_id": "3092529173",
+  "handle": "pelloiafilippo",
+  "display_name": "philip.jpg",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "CutNoodle",
+    "Focus Valley",
+    "WebAssembly"
+  ],
+  "summary": "开发浏览器工具 CutNoodle 和 Focus Valley，前者用本机处理视频，后者记录专注与休息时段。",
+  "verified_works": [
+    {
+      "title": "用 CutNoodle 在浏览器中剪掉视频停顿",
+      "description": "剪辑器在本机按音量识别静音片段，用户可以调整停顿时长和灵敏度，再检查要删除的区间。",
+      "url": "https://cut-noodle.com/remove-silence"
+    },
+    {
+      "title": "用 Focus Valley 记录专注时段",
+      "description": "计时器在专注和休息时段之间切换，将完成的专注记录换成积分，按周汇总到排行榜。",
+      "url": "https://focus-valley.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:30:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3092529173",
+    "https://x.com/pelloiafilippo",
+    "https://x.com/pelloiafilippo/status/2136529913310216662",
+    "https://cut-noodle.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

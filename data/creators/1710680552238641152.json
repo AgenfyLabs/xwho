@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1710680552238641152",
+  "handle": "SachinSidd50843",
+  "display_name": "Sachin Siddhu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Agents-Kart",
+    "Google Drive",
+    "智能体"
+  ],
+  "summary": "创办并独立开发 Agents-Kart，展示如何给智能体接入文件、执行任务和检查结果。",
+  "verified_works": [
+    {
+      "title": "在 Agents-Kart 中查看一次任务的执行过程",
+      "description": "他从控制台打开 Google Drive 文件接入界面，接着切换到任务记录，展示如何找到一次运行对应的输出。",
+      "url": "https://x.com/SachinSidd50843/status/2107907741696307344"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-08T02:55:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1710680552238641152",
+    "https://x.com/SachinSidd50843",
+    "https://x.com/SachinSidd50843/status/2107907741696307344"
+  ],
+  "service_board": null,
+  "language": "en"
+}

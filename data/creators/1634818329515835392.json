@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1634818329515835392",
+  "handle": "Elvinoace",
+  "display_name": "Elvin Omondi Juma",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Next.js",
+    "TypeScript",
+    "German Virtual School"
+  ],
+  "summary": "参与建设德语在线教学平台 German Virtual School，作品涵盖实时课堂和课后作业等学习环节。",
+  "verified_works": [
+    {
+      "title": "German Virtual School 的在线德语课堂",
+      "description": "他在作品集中介绍了这个采用 Next.js 和 TypeScript 的教育项目，学生和教师可以在同一平台使用视频课堂和作业功能。",
+      "url": "https://germanvirtualschool.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-11T23:51:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1634818329515835392",
+    "https://x.com/Elvinoace",
+    "https://x.com/Elvinoace/status/2131416706342158638",
+    "https://elvin-juma-portfolio.vercel.app/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

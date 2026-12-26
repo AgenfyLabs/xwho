@@ -64,6 +64,15 @@ const associations = [
   ["38644891", ["Vibe Coding Plan"]],
   ["1133281994698371073", ["Gensta.ai"]],
   ["1512167175682994179", ["Draki"]],
+  ["1454140604867358720", ["Global Impact AI Navigator"]],
+  ["145228166", ["Pal"]],
+  ["1803079663373123585", ["Runmeg"]],
+  ["1710680552238641152", ["Agents-Kart"]],
+  ["1636019771761377282", ["InterviewU"]],
+  ["2057389155500367872", ["SemanticFS", "Promptura"]],
+  ["81074209", ["Sectio"]],
+  ["1921809000175169536", ["Snibet"]],
+  ["1467908975056330759", ["Zevari"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(2, "0")}`, display_name: `Person ${String(index).padStart(2, "0")}`, language: "en",
@@ -136,6 +145,16 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("VibeCoderPlanner")).toEqual(["Vibe Coding Plan"]);
   expect(names("Gensta API")).toEqual(["Gensta.ai"]);
   expect(names("Draki 会面")).toEqual(["Draki"]);
+  expect(names("GIAN")).toEqual(["Global Impact AI Navigator"]);
+  expect(names("Pal Plugin")).toEqual(["Pal"]);
+  expect(names("Runmeg 视频重剪")).toEqual(["Runmeg"]);
+  expect(names("AgentsKart")).toEqual(["Agents-Kart"]);
+  expect(names("模拟面试")).toEqual(["InterviewU"]);
+  expect(names("Semantic FS")).toEqual(["SemanticFS"]);
+  expect(names("Promptura")).toEqual(["Promptura"]);
+  expect(names("Sectio 网页区块")).toEqual(["Sectio"]);
+  expect(names("Snibet")).toEqual(["Snibet"]);
+  expect(names("Zevari")).toEqual(["Zevari"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);
