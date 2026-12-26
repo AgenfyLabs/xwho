@@ -1,0 +1,44 @@
+{
+  "x_user_id": "1883961278869204993",
+  "handle": "pavelhegler",
+  "display_name": "Pavel Hegler",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Agent Office",
+    "shepetal",
+    "jerrycan"
+  ],
+  "summary": "创办 Agent Office，同时开发本机听写工具 shepetal 和面向智能体的后端框架 jerrycan。",
+  "verified_works": [
+    {
+      "title": "在 Agent Office 里为智能体设置岗位和审批人",
+      "description": "团队用岗位说明分配工作，为智能体安排汇报对象，并指定哪些任务需要先向人请求批准。",
+      "url": "https://agentofficehq.com/"
+    },
+    {
+      "title": "用 shepetal 在不同的 Mac 应用中听写",
+      "description": "用户按键说话，本地听写工具把文字放进当前应用。项目示例包括邮件、聊天消息和代码注释。",
+      "url": "https://shepetal.app/"
+    },
+    {
+      "title": "用 jerrycan 组织后端模块和测试",
+      "description": "这套 Rust 框架让编程智能体将需求整理成模块和测试，并检查租户隔离和输入验证等约定。",
+      "url": "https://jerrycan.cc/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T19:59:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1883961278869204993",
+    "https://x.com/pavelhegler",
+    "https://x.com/pavelhegler/status/2136431745968783469"
+  ],
+  "service_board": null,
+  "language": "en"
+}

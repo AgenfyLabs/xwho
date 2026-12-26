@@ -1,0 +1,38 @@
+{
+  "x_user_id": "2542929338",
+  "handle": "LaurentYew",
+  "display_name": "Laurent",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Social Kirin",
+    "SaaS",
+    "AI"
+  ],
+  "summary": "开发 Social Kirin 来处理社交账号的评论和常见问题，也记录重新创业时怎样判断需求。",
+  "verified_works": [
+    {
+      "title": "用 Social Kirin 处理重复提问和垃圾评论",
+      "description": "工具对收件箱中的消息和评论分类，过滤明显的垃圾内容，并根据品牌平时的用语回答常见问题。",
+      "url": "https://socialkirin.com/"
+    },
+    {
+      "title": "先写代码再寻找买家的教训",
+      "description": "他复盘了先投入开发、后来才询问客户是否愿意付费的经历，并列出如今筛选想法时会做的访谈和预售验证。",
+      "url": "https://x.com/LaurentYew/status/2120326140166357467"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-11T13:11:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2542929338",
+    "https://x.com/LaurentYew",
+    "https://x.com/LaurentYew/status/2120383769802646015",
+    "https://x.com/LaurentYew/status/2120262974816330003"
+  ],
+  "service_board": null,
+  "language": "en"
+}

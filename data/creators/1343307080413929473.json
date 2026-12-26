@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1343307080413929473",
+  "handle": "olivieropinotti",
+  "display_name": "Oliviero Pinotti",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Alfera",
+    "智能体",
+    "Access control"
+  ],
+  "summary": "联合开发 Alfera，研究如何让企业明确智能体可以做哪些事，哪些事要先由人审批。",
+  "verified_works": [
+    {
+      "title": "Alfera 如何把需要审批的动作交给负责人",
+      "description": "他解释了审批消息为什么要写清待执行的操作、暂缓的原因和有权批准的人，并说明团队怎样回看决策记录。",
+      "url": "https://www.alfera.ai/blog/a-permission-it-cannot-argue-with"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T01:07:03+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1343307080413929473",
+    "https://x.com/olivieropinotti",
+    "https://x.com/olivieropinotti/status/2136146647222796762",
+    "https://x.com/alfera_ai/status/2099593459023729070"
+  ],
+  "service_board": null,
+  "language": "en"
+}

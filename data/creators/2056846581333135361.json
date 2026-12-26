@@ -1,0 +1,37 @@
+{
+  "x_user_id": "2056846581333135361",
+  "handle": "MarkoCirix",
+  "display_name": "Mark",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "QueryDive",
+    "SEO",
+    "AI"
+  ],
+  "summary": "开发 QueryDive，研究不同提问方式下 AI 回答的结构和引用，也记录了寻找目标用户的过程。",
+  "verified_works": [
+    {
+      "title": "QueryDive 早期验证的三个阶段",
+      "description": "他回顾了如何从服务客户时遇到的问题出发，尝试在 X 上寻找用户，再发现关注开发过程的人与产品目标用户并不完全重合。",
+      "url": "https://x.com/MarkoCirix/status/2102119278522880120"
+    },
+    {
+      "title": "用 QueryDive 观察 AI 回答的引用方式",
+      "description": "早期产品展示如何对照不同助手的回答，查看它们引用的材料、内容结构和常见格式。",
+      "url": "https://querydive.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-22T03:34:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2056846581333135361",
+    "https://x.com/MarkoCirix",
+    "https://x.com/MarkoCirix/status/2102119278522880120"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,35 @@
+{
+  "x_user_id": "2053647894641561600",
+  "handle": "Jess_Estepa",
+  "display_name": "Jess Estepa",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Bonds",
+    "AI",
+    "Product operations"
+  ],
+  "summary": "从风险投资转到消费 AI，联合创办 Bonds 并担任运营负责人，分享小团队如何用智能体分担日常工作。",
+  "verified_works": [
+    {
+      "title": "在 Bonds 群聊中定制 AI 伙伴和小应用",
+      "description": "群聊成员可以设定聊天伙伴的个性，再让它为朋友们制作小应用，例如出游倒计时或记录连续锻炼天数的挑战。",
+      "url": "https://bonds.chat/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-08T10:32:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2053647894641561600",
+    "https://x.com/Jess_Estepa",
+    "https://x.com/Jess_Estepa/status/2130128394281234659",
+    "https://x.com/bonds_chat"
+  ],
+  "service_board": null,
+  "language": "en"
+}

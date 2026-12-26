@@ -1,0 +1,31 @@
+{
+  "x_user_id": "1509670542831501318",
+  "handle": "PiyushPitch",
+  "display_name": "Piyush",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Aloud",
+    "Text to speech"
+  ],
+  "summary": "出于想听完 X 长帖的需要，制作了可以朗读帖子和网页文章的小工具 Aloud。",
+  "verified_works": [
+    {
+      "title": "用 Aloud 收听长帖和文章",
+      "description": "页面可以输入帖子或文章链接，也提供了一小段示例文字。读者能够暂停朗读，再从中断的位置继续。",
+      "url": "https://branch-branch-tulip-ever.grok.me/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-04T03:35:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1509670542831501318",
+    "https://x.com/PiyushPitch",
+    "https://x.com/PiyushPitch/status/2128573916687839618"
+  ],
+  "service_board": null,
+  "language": "en"
+}

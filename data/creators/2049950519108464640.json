@@ -1,0 +1,32 @@
+{
+  "x_user_id": "2049950519108464640",
+  "handle": "MaxWinterL",
+  "display_name": "Max Winter-Leinweber",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Viewlio",
+    "视频",
+    "AI"
+  ],
+  "summary": "开发视频分析工具 Viewlio，把观众留存曲线与实际画面放在一起，帮助创作者复盘剪辑。",
+  "verified_works": [
+    {
+      "title": "用 Viewlio 回看观众离开的片段",
+      "description": "工具将 YouTube 留存曲线上的变化定位到视频中的具体片段，结合画面提出可能的原因和下次剪辑可尝试的调整。",
+      "url": "https://viewlio.cc/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T04:22:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2049950519108464640",
+    "https://x.com/MaxWinterL",
+    "https://x.com/MaxWinterL/status/2135471075899121731"
+  ],
+  "service_board": null,
+  "language": "en"
+}
