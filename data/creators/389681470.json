@@ -1,0 +1,40 @@
+{
+  "x_user_id": "389681470",
+  "handle": "kentcdodds",
+  "display_name": "Kent C. Dodds",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Kody",
+    "MCP",
+    "AI coding"
+  ],
+  "summary": "编程教育者，运营 Kody，分享在不同 AI 助手之间复用工具和工作内容的办法。",
+  "verified_works": [
+    {
+      "title": "Kody 怎样在多个助手之间保留工作内容",
+      "description": "它把智能体用到的记忆、软件包和任务放在同一个账户中，使用者可以从不同的 MCP 客户端访问。",
+      "url": "https://kody.codes/about"
+    },
+    {
+      "title": "避免把工作流程绑在一个编程助手上",
+      "description": "他结合视频介绍自己的做法，并解释怎样把 T3 Code 和 Devin 等工具放进同一套日常流程。",
+      "url": "https://x.com/kentcdodds/status/2132981895654936941"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T07:31:27+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/389681470",
+    "https://x.com/kentcdodds",
+    "https://x.com/kentcdodds/status/2132981895654936941",
+    "https://kentcdodds.com/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

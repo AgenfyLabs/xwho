@@ -1,0 +1,41 @@
+{
+  "x_user_id": "8038312",
+  "handle": "izs",
+  "display_name": "Isaac Z. Schlueter",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "npm",
+    "Ubqtest",
+    "Node.js"
+  ],
+  "summary": "创建 npm，维护 Node.js 工具，分享测试项目迁移和文件匹配功能的改进。",
+  "verified_works": [
+    {
+      "title": "Ubqtest 2.0 中从 Vitest 迁移的改进",
+      "description": "他在版本说明中列出转换既有 Vitest 测试时修复的问题和新增的功能。",
+      "url": "https://x.com/izs/status/2136591782385439053"
+    },
+    {
+      "title": "Node.js 中的 glob 文件匹配工具",
+      "description": "开发者可以编写路径模式查找文件，用一条规则选出位于不同目录的同类文件。",
+      "url": "https://github.com/isaacs/node-glob"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T06:35:51+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/8038312",
+    "https://x.com/izs",
+    "https://x.com/izs/status/2136591782385439053",
+    "https://izs.me/",
+    "https://github.com/isaacs/ubqtest"
+  ],
+  "service_board": null,
+  "language": "en"
+}

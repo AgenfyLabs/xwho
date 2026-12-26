@@ -1,0 +1,36 @@
+{
+  "x_user_id": "12819682",
+  "handle": "mitchellh",
+  "display_name": "Mitchell Hashimoto",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Ghostty",
+    "libghostty",
+    "Terminal"
+  ],
+  "summary": "创建终端模拟器 Ghostty，探索如何把终端能力嵌入其他应用。此前联合创办 HashiCorp。",
+  "verified_works": [
+    {
+      "title": "Ghostty 终端模拟器的源代码",
+      "description": "他发起这个开源终端项目，并将终端模拟能力整理为其他应用也能嵌入的组件。",
+      "url": "https://github.com/ghostty-org/ghostty"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T07:06:40+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/12819682",
+    "https://x.com/mitchellh",
+    "https://x.com/mitchellh/status/2135149987374027048",
+    "https://mitchellh.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

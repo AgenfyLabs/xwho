@@ -1,0 +1,35 @@
+{
+  "x_user_id": "17122701",
+  "handle": "pjreddie",
+  "display_name": "Joseph Redmon",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "YOLO",
+    "Computer vision",
+    "Object detection"
+  ],
+  "summary": "计算机视觉研究者，参与提出 YOLO 目标检测方法，公开方法说明和实验对照。",
+  "verified_works": [
+    {
+      "title": "YOLO 实时目标检测的方法与模型对照",
+      "description": "他在项目页展示如何在图像中识别并定位物体，并列出不同模型版本的实验对照。",
+      "url": "https://pjreddie.com/darknet/yolo/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-05-06T23:16:16+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/17122701",
+    "https://x.com/pjreddie",
+    "https://x.com/pjreddie/status/2052044786174177781",
+    "https://arxiv.org/abs/1506.02640"
+  ],
+  "service_board": null,
+  "language": "en"
+}

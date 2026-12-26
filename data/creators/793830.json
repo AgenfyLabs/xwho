@@ -1,0 +1,40 @@
+{
+  "x_user_id": "793830",
+  "handle": "chriscoyier",
+  "display_name": "Chris Coyier",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "CodePen",
+    "CSS",
+    "ShopTalk Show"
+  ],
+  "summary": "联合创办在线代码编辑器 CodePen，和 Dave Rupert 共同主持面向网站开发者的 ShopTalk Show。",
+  "verified_works": [
+    {
+      "title": "CodePen 的浏览器代码编辑与预览",
+      "description": "开发者可以在网页里一边写前端代码一边查看运行结果，再把示例分享给其他人。",
+      "url": "https://codepen.io/about"
+    },
+    {
+      "title": "讨论网站开发实务的 ShopTalk Show",
+      "description": "两位主持人围绕制作网站时遇到的设计和开发问题展开每周讨论。",
+      "url": "https://shoptalkshow.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T23:03:46+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/793830",
+    "https://x.com/chriscoyier",
+    "https://x.com/chriscoyier/status/2136115622979502537",
+    "https://chriscoyier.net/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

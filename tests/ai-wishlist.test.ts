@@ -250,6 +250,15 @@ const associations = [
   ["9550352", ["Mima"]],
   ["1354758335720009728", ["TwinTone"]],
   ["97205267", ["AI co-scientist", "AMIE"]],
+  ["10162102", ["issue_autofix"]],
+  ["389681470", ["Kody"]],
+  ["10230812", ["Tidewave"]],
+  ["3222018178", ["Figure Helix"]],
+  ["35803", ["iMCP"]],
+  ["28870687", ["Laravel AI SDK"]],
+  ["285428413", ["Zoo Design Studio"]],
+  ["3374231", ["IrnBru"]],
+  ["668863", ["Vercel Agent"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -532,6 +541,15 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("直播问答")).toEqual(["TwinTone"]);
   expect(names("科研假设")).toEqual(["AI co-scientist"]);
   expect(names("模拟问诊")).toEqual(["AMIE"]);
+  expect(names("问题标签")).toEqual(["issue_autofix"]);
+  expect(names("Kody Codes")).toEqual(["Kody"]);
+  expect(names("Tidewave IDE")).toEqual(["Tidewave"]);
+  expect(names("上身控制")).toEqual(["Figure Helix"]);
+  expect(names("日历授权")).toEqual(["iMCP"]);
+  expect(names("Laravel SDK")).toEqual(["Laravel AI SDK"]);
+  expect(names("Zookeeper")).toEqual(["Zoo Design Studio"]);
+  expect(names("Irn Bru")).toEqual(["IrnBru"]);
+  expect(names("生产排障")).toEqual(["Vercel Agent"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

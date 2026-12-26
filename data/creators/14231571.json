@@ -1,0 +1,34 @@
+{
+  "x_user_id": "14231571",
+  "handle": "marcoarment",
+  "display_name": "Marco Arment",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Overcast",
+    "iOS",
+    "Podcasting"
+  ],
+  "summary": "开发播客播放器 Overcast，关注长时间收听访谈时的播放节奏和人声清晰度。",
+  "verified_works": [
+    {
+      "title": "Overcast 怎样调整播客中的停顿与人声",
+      "description": "播放器能动态缩短谈话节目里的静音段落，并用人声增强功能调整收听效果。",
+      "url": "https://overcast.fm/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T04:53:03+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14231571",
+    "https://x.com/marcoarment",
+    "https://x.com/marcoarment/status/2135478747101028750"
+  ],
+  "service_board": null,
+  "language": "en"
+}

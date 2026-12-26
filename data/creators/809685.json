@@ -1,0 +1,32 @@
+{
+  "x_user_id": "809685",
+  "handle": "garybernhardt",
+  "display_name": "Gary Bernhardt",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Destroy All Software",
+    "Testing",
+    "Programming"
+  ],
+  "summary": "制作 Destroy All Software 编程视频，用具体程序讲解软件设计和自动化测试。",
+  "verified_works": [
+    {
+      "title": "Destroy All Software 的编程实录",
+      "description": "他把编程原理放进可见的实现过程，例如从零写出一个能用管道串联命令的 shell。",
+      "url": "https://www.destroyallsoftware.com/screencasts"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T08:22:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/809685",
+    "https://x.com/garybernhardt",
+    "https://x.com/garybernhardt/status/2135893860727611580"
+  ],
+  "service_board": null,
+  "language": "en"
+}

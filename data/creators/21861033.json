@@ -1,0 +1,35 @@
+{
+  "x_user_id": "21861033",
+  "handle": "photonstorm",
+  "display_name": "Richard Davey",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Phaser",
+    "HTML5",
+    "Game development"
+  ],
+  "summary": "创建并维护网页游戏框架 Phaser，分享在游戏制作中调整视觉细节和玩法的经验。",
+  "verified_works": [
+    {
+      "title": "用 Phaser 为手机和桌面浏览器制作游戏",
+      "description": "他最初独自开发和维护这个开源框架，帮助作者用 HTML5 制作可以在不同设备上运行的游戏。",
+      "url": "https://github.com/phaserjs/phaser"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-26T19:28:15+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/21861033",
+    "https://x.com/photonstorm",
+    "https://x.com/photonstorm/status/2125914526705160670",
+    "https://phaser.io/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

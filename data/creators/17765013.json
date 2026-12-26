@@ -1,0 +1,40 @@
+{
+  "x_user_id": "17765013",
+  "handle": "odersky",
+  "display_name": "Martin Odersky",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author",
+    "researcher"
+  ],
+  "sub_tags": [
+    "Scala",
+    "Programming languages",
+    "Functional programming"
+  ],
+  "summary": "Scala 首席设计师，研究编程语言，公开讨论编程工作的变化。",
+  "verified_works": [
+    {
+      "title": "Scala 的函数式编程与不可变集合",
+      "description": "他主导设计的语言在同一套语法中支持对象和函数，项目文档用集合操作演示函数式写法。",
+      "url": "https://www.scala-lang.org/"
+    },
+    {
+      "title": "Scala Days 主题演讲《编程的终结？》",
+      "description": "他公开了自己在 Scala Days 的演讲录像，围绕编程是否会终结这个问题展开讨论。",
+      "url": "https://x.com/odersky/status/2109979147019878624"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-13T20:06:44+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/17765013",
+    "https://x.com/odersky",
+    "https://x.com/odersky/status/2109979147019878624"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,36 @@
+{
+  "x_user_id": "471550563",
+  "handle": "amuellerml",
+  "display_name": "Andreas Müller",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author",
+    "researcher"
+  ],
+  "sub_tags": [
+    "scikit-learn",
+    "Python",
+    "Machine learning"
+  ],
+  "summary": "曾任 scikit-learn 核心开发者，与 Sarah Guido 合著用 Python 学习机器学习的实用教材。",
+  "verified_works": [
+    {
+      "title": "Introduction to Machine Learning with Python 的实验笔记本",
+      "description": "教材的代码库按章节提供示例和辅助工具，读者能在笔记本里运行 scikit-learn 实验。",
+      "url": "https://github.com/amueller/introduction_to_ml_with_python"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T10:28:38+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/471550563",
+    "https://x.com/amuellerml",
+    "https://x.com/amuellerml/status/2134476037031625064",
+    "https://amueller.github.io/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

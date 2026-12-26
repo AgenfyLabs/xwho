@@ -1,0 +1,36 @@
+{
+  "x_user_id": "22199970",
+  "handle": "LeaVerou",
+  "display_name": "Lea Verou",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author",
+    "researcher"
+  ],
+  "sub_tags": [
+    "CSS",
+    "Web standards",
+    "Color.js"
+  ],
+  "summary": "参与 Web 标准和可用性研究，与 Chris Lilley 共同开发 JavaScript 颜色处理库 Color.js。",
+  "verified_works": [
+    {
+      "title": "跨颜色空间转换与编辑的 Color.js",
+      "description": "两位 CSS 颜色规范编辑者把颜色空间转换和颜色调整整理成一套 JavaScript 接口。",
+      "url": "https://colorjs.io/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T23:47:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/22199970",
+    "https://x.com/LeaVerou",
+    "https://x.com/LeaVerou/status/2135039422026379469",
+    "https://lea.verou.me/projects/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
