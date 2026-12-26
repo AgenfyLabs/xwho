@@ -1,0 +1,36 @@
+{
+  "x_user_id": "710610891058716673",
+  "handle": "janleike",
+  "display_name": "Jan Leike",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Anthropic",
+    "OpenAI",
+    "DeepMind",
+    "应用研究"
+  ],
+  "summary": "在 Anthropic 研究 AI 对齐，曾在 OpenAI 和 DeepMind 工作，探索如何用人的偏好指导智能体学习。",
+  "verified_works": [
+    {
+      "title": "用人类偏好指导深度强化学习",
+      "description": "与合作者研究如何让人比较两段智能体行为，用这些选择学习奖励信号，再据此改进策略。",
+      "url": "https://arxiv.org/abs/1706.03741"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T05:48:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/710610891058716673",
+    "https://x.com/janleike",
+    "https://x.com/janleike/status/2134043129854714321",
+    "https://x.com/janleike/status/2052807760291733505"
+  ],
+  "service_board": null,
+  "language": "en"
+}

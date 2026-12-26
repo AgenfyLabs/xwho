@@ -1,0 +1,37 @@
+{
+  "x_user_id": "2815077014",
+  "handle": "chrmanning",
+  "display_name": "Christopher Manning",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Stanford",
+    "NLP",
+    "多 Agent",
+    "应用研究"
+  ],
+  "summary": "斯坦福大学自然语言处理研究者，参与研究如何组织和监督多个智能体完成复杂任务。",
+  "verified_works": [
+    {
+      "title": "同一组智能体为何会因组织方式而表现不同",
+      "description": "与合作者讨论在智能体和任务都不变时，分工与监督方式怎样影响协作结果。",
+      "url": "https://agent-sciences.org/blog/ams/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-13T11:34:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2815077014",
+    "https://x.com/chrmanning",
+    "https://x.com/chrmanning/status/2131955830237110410",
+    "https://x.com/chrmanning/status/2130910381589873127",
+    "https://arxiv.org/abs/2211.09110"
+  ],
+  "service_board": null,
+  "language": "en"
+}

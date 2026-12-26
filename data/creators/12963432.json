@@ -1,0 +1,40 @@
+{
+  "x_user_id": "12963432",
+  "handle": "mitsuhiko",
+  "display_name": "Armin Ronacher",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Flask",
+    "Python",
+    "Pi Roam",
+    "编程智能体"
+  ],
+  "summary": "创建 Python Web 框架 Flask，在 Earendil 开发工具，分享如何在 Pi Roam 中使用编程智能体。",
+  "verified_works": [
+    {
+      "title": "Python Web 框架 Flask",
+      "description": "开源仓库包含应用框架、示例和文档，展示如何把网址路由映射到处理请求的 Python 函数。",
+      "url": "https://github.com/pallets/flask"
+    },
+    {
+      "title": "Pi Roam 使用演示",
+      "description": "在视频中演示 Pi Roam 的使用方式，并说明哪些功能对自己的编程流程有帮助。",
+      "url": "https://x.com/mitsuhiko/status/2135085997801304153"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T05:01:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/12963432",
+    "https://x.com/mitsuhiko",
+    "https://x.com/mitsuhiko/status/2136568061130059792"
+  ],
+  "service_board": null,
+  "language": "en"
+}

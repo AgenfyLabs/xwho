@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1489362865215528961",
+  "handle": "NoamShazeer",
+  "display_name": "Noam Shazeer",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Transformer",
+    "T5",
+    "大模型",
+    "应用研究"
+  ],
+  "summary": "工程师和研究者，参与提出 Transformer 架构和 T5 模型，研究如何用统一的文本形式处理不同的语言任务。",
+  "verified_works": [
+    {
+      "title": "Transformer 架构中的注意力机制",
+      "description": "参与提出使用注意力机制建立序列中不同位置之间联系的架构，论文以翻译任务为例进行测试。",
+      "url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "title": "T5 如何统一语言任务的输入和输出",
+      "description": "与合作者研究如何把不同自然语言任务都写成文本输入和文本输出，从而比较迁移学习方法。",
+      "url": "https://arxiv.org/abs/1910.10683"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-06-18T08:15:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1489362865215528961",
+    "https://x.com/NoamShazeer",
+    "https://x.com/NoamShazeer/status/2067400851438932297"
+  ],
+  "service_board": null,
+  "language": "en"
+}

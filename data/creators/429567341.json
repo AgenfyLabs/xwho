@@ -1,0 +1,33 @@
+{
+  "x_user_id": "429567341",
+  "handle": "Steve_Yegge",
+  "display_name": "Steve Yegge",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Emacs",
+    "Guildhall",
+    "多 Agent",
+    "AI 编程"
+  ],
+  "summary": "软件开发者，用 Emacs 制作智能体协作工具 Guildhall，帮助自己跟踪游戏开发中的并行任务。",
+  "verified_works": [
+    {
+      "title": "在 Emacs 中跟踪多个编程智能体的进度",
+      "description": "展示开发游戏 Wyvern 时使用的界面，可以查看哪些智能体正在工作，以及它们最近一次的重要回复。",
+      "url": "https://x.com/Steve_Yegge/status/2135941605563699424"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T07:40:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/429567341",
+    "https://x.com/Steve_Yegge",
+    "https://x.com/Steve_Yegge/status/2136608128368255456"
+  ],
+  "service_board": null,
+  "language": "en"
+}

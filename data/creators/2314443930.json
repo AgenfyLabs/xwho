@@ -1,0 +1,37 @@
+{
+  "x_user_id": "2314443930",
+  "handle": "mustafasuleyman",
+  "display_name": "Mustafa Suleyman",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec",
+    "bigtech-exec"
+  ],
+  "sub_tags": [
+    "Microsoft AI",
+    "Microsoft Copilot",
+    "应用 AI"
+  ],
+  "summary": "Microsoft AI 首席执行官，负责包括 Microsoft Copilot 在内的消费端 AI 产品，撰文讨论个人助手如何融入日常生活。",
+  "verified_works": [
+    {
+      "title": "微软如何设计个人 AI 助手",
+      "description": "在介绍 Copilot 的文章中，讨论助手如何了解用户偏好、适应不同使用习惯并提供日常帮助。",
+      "url": "https://microsoft.ai/news/an-ai-companion-for-everyone/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T23:01:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2314443930",
+    "https://x.com/mustafasuleyman",
+    "https://x.com/mustafasuleyman/status/2135752556836188189",
+    "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1674028088",
+  "handle": "MishaLaskin",
+  "display_name": "Misha Laskin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Reflection",
+    "Beam",
+    "大模型",
+    "AI 政策"
+  ],
+  "summary": "联合创办 Reflection 并担任 CEO，分享 Beam 系列模型的训练进展，也讨论模型微调中的责任问题。",
+  "verified_works": [
+    {
+      "title": "Beam 2 基础模型完成预训练",
+      "description": "报告团队完成基础模型预训练，并说明团队用下一个词元的预测表现与上一代模型进行比较。",
+      "url": "https://x.com/MishaLaskin/status/2130043051955388723"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T00:12:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1674028088",
+    "https://x.com/MishaLaskin",
+    "https://x.com/MishaLaskin/status/2132871511992049828"
+  ],
+  "service_board": null,
+  "language": "en"
+}

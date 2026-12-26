@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1163786515144724485",
+  "handle": "SchmidhuberAI",
+  "display_name": "Jürgen Schmidhuber",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "RNN",
+    "应用研究",
+    "大模型"
+  ],
+  "summary": "人工智能研究者，梳理深度神经网络和循环网络的发展历史，也写作关于系统自我改进的文章。",
+  "verified_works": [
+    {
+      "title": "深度神经网络的研究脉络",
+      "description": "综述深度学习在模式识别等任务中的发展，结合早期研究解释浅层和深层学习方法的区别。",
+      "url": "https://arxiv.org/abs/1404.7828"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T18:39:45+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1163786515144724485",
+    "https://x.com/SchmidhuberAI",
+    "https://x.com/SchmidhuberAI/status/2136411569512735108"
+  ],
+  "service_board": null,
+  "language": "en"
+}

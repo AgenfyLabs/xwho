@@ -1,0 +1,35 @@
+{
+  "x_user_id": "153196789",
+  "handle": "ch402",
+  "display_name": "Chris Olah",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Anthropic",
+    "Distill",
+    "计算机视觉",
+    "应用研究"
+  ],
+  "summary": "在 Anthropic 研究神经网络内部的计算过程，参与撰写 Distill 的特征可视化文章。",
+  "verified_works": [
+    {
+      "title": "把神经网络学到的特征画出来",
+      "description": "文章用图像展示神经网络在不同层次对哪些纹理、形状和物体产生响应，解释怎样阅读这些可视化结果。",
+      "url": "https://distill.pub/2017/feature-visualization/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-05-19T00:09:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/153196789",
+    "https://x.com/ch402",
+    "https://x.com/ch402/status/2056406734454067560"
+  ],
+  "service_board": null,
+  "language": "en"
+}

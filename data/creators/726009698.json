@@ -1,0 +1,41 @@
+{
+  "x_user_id": "726009698",
+  "handle": "Prince_Canuma",
+  "display_name": "Prince Canuma",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Neywa Labs",
+    "MLX-VLM",
+    "Apple 开发",
+    "计算机视觉"
+  ],
+  "summary": "创办 Neywa Labs，开发开源项目 MLX-VLM，研究如何让个人设备在本地处理图像和文字。",
+  "verified_works": [
+    {
+      "title": "在 Mac 上运行和微调视觉语言模型",
+      "description": "展示如何通过 MLX 加载模型，让模型读取图像与文字，并用自己的数据进行微调。",
+      "url": "https://github.com/Neywa-Labs/mlx-vlm"
+    },
+    {
+      "title": "用 Swift 构建多模态应用的工具",
+      "description": "介绍团队面向个人设备的开发工具，包括用 Swift 实现的多模态引擎 Build Kit 和移动端应用。",
+      "url": "https://x.com/Prince_Canuma/status/2126075753699668241"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T01:28:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/726009698",
+    "https://x.com/Prince_Canuma",
+    "https://x.com/Prince_Canuma/status/2136514487276474640"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,37 @@
+{
+  "x_user_id": "989251872107085824",
+  "handle": "quocleix",
+  "display_name": "Quoc Le",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "founder"
+  ],
+  "sub_tags": [
+    "Discovery Loop",
+    "Seq2Seq",
+    "应用研究"
+  ],
+  "summary": "Discovery Loop 联合创始人，曾任 Google Fellow，研究序列学习和语言模型推理。",
+  "verified_works": [
+    {
+      "title": "用编码器和解码器学习翻译",
+      "description": "与 Ilya Sutskever 和 Oriol Vinyals 合作，让一个网络将句子编码为向量，再由另一个网络生成译文。",
+      "url": "https://arxiv.org/abs/1409.3215"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-03T01:11:47+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/989251872107085824",
+    "https://x.com/quocleix",
+    "https://x.com/quocleix/status/2128175308646027566",
+    "https://x.com/quocleix/status/2085034995685654889",
+    "https://arxiv.org/abs/2203.11171"
+  ],
+  "service_board": null,
+  "language": "en"
+}

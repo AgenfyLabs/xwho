@@ -1,0 +1,38 @@
+{
+  "x_user_id": "2099718780268232704",
+  "handle": "rtvn83",
+  "display_name": "Ryan Truong",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "VIClass",
+    "上下文工程",
+    "AI 编程"
+  ],
+  "summary": "开发数学教学工具 VIClass，记录在长时间编程任务中如何保留和恢复 AI 助手的上下文。",
+  "verified_works": [
+    {
+      "title": "在线数学教室 VIClass 的发布前演示",
+      "description": "在发布前分享专为数学教师开发的线上课堂工具演示。",
+      "url": "https://x.com/rtvn83/status/2112435610267115606"
+    },
+    {
+      "title": "怎样接续中断的编程对话",
+      "description": "讨论让较小的模型先概括上一轮进展的办法，以及新会话仍需重新查找部分信息的成本。",
+      "url": "https://x.com/rtvn83/status/2113994392088502755"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-24T22:01:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2099718780268232704",
+    "https://x.com/rtvn83",
+    "https://x.com/rtvn83/status/2113994392088502755",
+    "https://x.com/rtvn83/status/2112852274255208690"
+  ],
+  "service_board": null,
+  "language": "en"
+}

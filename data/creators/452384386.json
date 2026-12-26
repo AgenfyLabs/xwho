@@ -1,0 +1,36 @@
+{
+  "x_user_id": "452384386",
+  "handle": "SebastienBubeck",
+  "display_name": "Sébastien Bubeck",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "ex-bigtech"
+  ],
+  "sub_tags": [
+    "OpenAI",
+    "Microsoft",
+    "GPT-4",
+    "LLM 评测"
+  ],
+  "summary": "在 OpenAI 从事研究，曾在微软研究早期 GPT-4 的能力，关注怎样通过具体任务描述模型表现。",
+  "verified_works": [
+    {
+      "title": "从多类任务观察早期 GPT-4",
+      "description": "参与研究一个开发中的 GPT-4 版本，记录其在数学、编程等任务上的表现及暴露出的局限。",
+      "url": "https://arxiv.org/abs/2303.12712"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-13T01:37:54+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/452384386",
+    "https://x.com/SebastienBubeck",
+    "https://x.com/SebastienBubeck/status/2131805758140641629"
+  ],
+  "service_board": null,
+  "language": "en"
+}
