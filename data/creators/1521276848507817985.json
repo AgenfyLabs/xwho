@@ -1,0 +1,46 @@
+{
+  "x_user_id": "1521276848507817985",
+  "handle": "jaskirat",
+  "display_name": "Jaskirat Singh",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "FusionMCP",
+    "Arvos",
+    "Liroo"
+  ],
+  "summary": "联合创办 HumonOS，也开发面向工业设计、传感器数据和学习材料的开源工具。",
+  "verified_works": [
+    {
+      "title": "FusionMCP 参数化建模工具",
+      "description": "通过 MCP 连接多个模型服务与 Fusion 360，将设计意图转成有参数的建模操作。",
+      "url": "https://github.com/jaskirat1616/fusion360-mcp"
+    },
+    {
+      "title": "Arvos 传感器数据流",
+      "description": "把 iPhone 的运动和深度传感器数据实时传到电脑，供机器人和空间交互原型使用。",
+      "url": "https://github.com/jaskirat1616/Arvos"
+    },
+    {
+      "title": "Liroo 教学内容生成应用",
+      "description": "在 iOS 上把文字材料改编为故事、讲解或带有对话的多格漫画。",
+      "url": "https://github.com/jaskirat1616/Liroo-Project"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T13:11:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1521276848507817985",
+    "https://x.com/jaskirat",
+    "https://x.com/jaskirat/status/2136691358740144618",
+    "https://jaskirat.xyz/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

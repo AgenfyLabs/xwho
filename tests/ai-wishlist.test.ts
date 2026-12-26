@@ -405,6 +405,21 @@ const associations = [
   ["1071513904705081346", ["Queryna"]],
   ["1653468054708207643", ["Esquseo"]],
   ["1010237522843197440", ["Agentic UI"]],
+  ["1944683302419595264", ["Roamer"]],
+  ["837377461490966530", ["T1dApp"]],
+  ["2234239250", ["EchoAI"]],
+  ["1945438334966460416", ["Misaki Studio"]],
+  ["1479773051294298113", ["Idearify"]],
+  ["1521276848507817985", ["FusionMCP", "Liroo"]],
+  ["1203723517629325312", ["Mercon.ai"]],
+  ["1943716107795238915", ["myjobb AI"]],
+  ["1910356675996860416", ["Coral Terminal"]],
+  ["1856553601583460352", ["Eloqra"]],
+  ["944483519039922178", ["Faceless"]],
+  ["1018875718120296448", ["Reachlee AI"]],
+  ["1938827527994384387", ["The Artifact"]],
+  ["1791100529948479489", ["Prefer"]],
+  ["2905837002", ["Pokobot"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -864,6 +879,22 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Queryna MCP")).toEqual(["Queryna"]);
   expect(names("Esquseo AI")).toEqual(["Esquseo"]);
   expect(names("AgenticUI")).toEqual(["Agentic UI"]);
+  expect(names("Roamer Travel Planner")).toEqual(["Roamer"]);
+  expect(names("T1d App")).toEqual(["T1dApp"]);
+  expect(names("Loopxo")).toEqual(["EchoAI"]);
+  expect(names("MisakiStudio")).toEqual(["Misaki Studio"]);
+  expect(names("Spark AI")).toEqual(["Idearify"]);
+  expect(names("Fusion 360 MCP")).toEqual(["FusionMCP"]);
+  expect(names("Liroo Project")).toEqual(["Liroo"]);
+  expect(names("Mercon B2B")).toEqual(["Mercon.ai"]);
+  expect(names("myjobb.ai")).toEqual(["myjobb AI"]);
+  expect(names("Coral Mac")).toEqual(["Coral Terminal"]);
+  expect(names("Eloqra Chat")).toEqual(["Eloqra"]);
+  expect(names("Faceless.so")).toEqual(["Faceless"]);
+  expect(names("ReachleeAI")).toEqual(["Reachlee AI"]);
+  expect(names("theartifact.art")).toEqual(["The Artifact"]);
+  expect(names("TryPrefer")).toEqual(["Prefer"]);
+  expect(names("Poko Bot")).toEqual(["Pokobot"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

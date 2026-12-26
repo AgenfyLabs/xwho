@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1518573248023339008",
+  "handle": "markfrancisio",
+  "display_name": "Mark James Francis",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Croft",
+    "Hardware"
+  ],
+  "summary": "Croft 联合创始人，负责设计和制作室内跌倒提醒设备的硬件与软件原型。",
+  "verified_works": [
+    {
+      "title": "Croft 室内传感器原型",
+      "description": "原型在房间角落安装传感器，演示如何把跌倒提醒送到家属的应用和短信中。",
+      "url": "https://croftsmarthomes.co.uk/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T18:30:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1518573248023339008",
+    "https://x.com/markfrancisio",
+    "https://x.com/markfrancisio/status/2136409255637107139"
+  ],
+  "service_board": null,
+  "language": "en"
+}

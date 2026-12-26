@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1044055844525133825",
+  "handle": "vincent_maurin",
+  "display_name": "Vincent Maurin",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "swanbase",
+    "The Nest"
+  ],
+  "summary": "全栈开发者、swanbase 联合创始人，在巴黎为早期创业团队组织产品开发与获客实践。",
+  "verified_works": [
+    {
+      "title": "swanbase 的 The Nest 开发活动",
+      "description": "秋季项目以一场为期七天的线下开发活动开始，团队在巴黎试做产品、接触潜在客户并测试销售方式。",
+      "url": "https://swanbase.co/events/the-nest-paris-2026-10/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T23:18:24+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1044055844525133825",
+    "https://x.com/vincent_maurin",
+    "https://x.com/vincent_maurin/status/2136844082546618451",
+    "https://swanbase.co/equipe/",
+    "https://x.com/vincent_maurin/status/2099755006941401432"
+  ],
+  "service_board": null,
+  "language": "en"
+}

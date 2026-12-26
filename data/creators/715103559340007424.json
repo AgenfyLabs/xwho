@@ -1,0 +1,38 @@
+{
+  "x_user_id": "715103559340007424",
+  "handle": "roubalsehgal",
+  "display_name": "Roubal Sehgal",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "LaunchBoard",
+    "DevRel"
+  ],
+  "summary": "软件工程师，开发产品发布平台 LaunchBoard 和开发者关系职位站 DevRel Jobs。",
+  "verified_works": [
+    {
+      "title": "LaunchBoard 连续参与功能",
+      "description": "介绍为参与其他产品发布的用户设计连续记录，并展示如何在面板中查看进度。",
+      "url": "https://x.com/roubalsehgal/status/2068582586667176298"
+    },
+    {
+      "title": "DevRel Jobs 职位检索",
+      "description": "将开发者倡导、社区运营和开发体验等岗位集中展示，方便查找不同方向的职位。",
+      "url": "https://devreljobs.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:04:41+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/715103559340007424",
+    "https://x.com/roubalsehgal",
+    "https://x.com/roubalsehgal/status/2136825530351767666",
+    "https://x.com/roubalsehgal/status/2068582586667176298",
+    "https://launchboard.dev/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

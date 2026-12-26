@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1910356675996860416",
+  "handle": "liorpesoa",
+  "display_name": "Lior",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Coral Terminal",
+    "macOS",
+    "智能体"
+  ],
+  "summary": "开发 Mac 终端 Coral Terminal，分享如何在多个项目间跟进编程助手的任务和提问。",
+  "verified_works": [
+    {
+      "title": "Coral Terminal 编程工作区",
+      "description": "按项目组织 Claude Code 和 Codex 等工具的会话，显示哪些任务需要开发者回答。",
+      "url": "https://usecoral.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T15:32:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1910356675996860416",
+    "https://x.com/liorpesoa",
+    "https://x.com/liorpesoa/status/2136001988475154850",
+    "https://x.com/liorpesoa/status/2122606680173084866"
+  ],
+  "service_board": null,
+  "language": "en"
+}

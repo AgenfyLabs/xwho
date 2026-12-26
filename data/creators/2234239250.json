@@ -1,0 +1,41 @@
+{
+  "x_user_id": "2234239250",
+  "handle": "vijeetshah_",
+  "display_name": "Vijeet Shah",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Barqly",
+    "EchoAI",
+    "智能体"
+  ],
+  "summary": "参与外卖平台 Barqly 的多端开发，并构建开源编程智能体工具 EchoAI。",
+  "verified_works": [
+    {
+      "title": "Barqly 订单协作平台",
+      "description": "在顾客、商家、骑手和管理端之间衔接订单，设计每次交接后对应的下一步操作。",
+      "url": "https://www.barqlyapp.com/"
+    },
+    {
+      "title": "EchoAI 编程智能体",
+      "description": "提供支持多个模型服务的命令行工具，保存会话进度并按授权范围协调工具调用。",
+      "url": "https://github.com/Loopxo/echoai"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T14:08:05+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2234239250",
+    "https://x.com/vijeetshah_",
+    "https://x.com/vijeetshah_/status/2133444100980621366",
+    "https://x.com/vijeetshah_/status/2123556676972228691",
+    "https://vijeetshah.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

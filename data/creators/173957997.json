@@ -1,0 +1,33 @@
+{
+  "x_user_id": "173957997",
+  "handle": "nerijusoftas",
+  "display_name": "Nerijus",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "OpenQR",
+    "Analytics"
+  ],
+  "summary": "开发 OpenQR，让印刷品上的二维码可以继续使用，并能追踪扫码情况。",
+  "verified_works": [
+    {
+      "title": "OpenQR 可编辑二维码",
+      "description": "保留已印好的二维码，更新它指向的网址，再从后台查看扫码数据。",
+      "url": "https://openqr.io/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T06:07:11+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/173957997",
+    "https://x.com/nerijusoftas",
+    "https://x.com/nerijusoftas/status/2136222179926929853",
+    "https://x.com/nerijusoftas/status/2015772612127768601",
+    "https://x.com/nerijusoftas/status/2136071717768556814"
+  ],
+  "service_board": null,
+  "language": "en"
+}

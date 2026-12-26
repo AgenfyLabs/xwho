@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1945438334966460416",
+  "handle": "Kishan_Devani_",
+  "display_name": "Kishan Devani",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Misaki Studio",
+    "Claude",
+    "MCP"
+  ],
+  "summary": "创办 Misaki Studio，让设计师在同一项目中编辑界面、管理代码并与编程智能体协作。",
+  "verified_works": [
+    {
+      "title": "Misaki Studio 设计工作区",
+      "description": "在画布和文件树之间同步界面设计，通过 MCP 让智能体参与同一项目的修改。",
+      "url": "https://misakistudio.io/"
+    },
+    {
+      "title": "从界面卡片到上线动画",
+      "description": "演示在 Misaki Studio 中绘制卡片，再用 Claude 制作动效并把页面部署到 Vercel。",
+      "url": "https://x.com/Kishan_Devani_/status/2105288865707868539"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T00:59:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1945438334966460416",
+    "https://x.com/Kishan_Devani_",
+    "https://x.com/Kishan_Devani_/status/2135057483655950343"
+  ],
+  "service_board": null,
+  "language": "en"
+}
