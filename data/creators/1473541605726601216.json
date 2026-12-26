@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1473541605726601216",
+  "handle": "antoine_cre",
+  "display_name": "Antoine",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Moonrank",
+    "SEO",
+    "智能体"
+  ],
+  "summary": "创办 Moonrank，研究怎样从潜在客户会问的具体问题出发，比较不同品牌在 AI 搜索结果中的呈现。",
+  "verified_works": [
+    {
+      "title": "用 Moonrank 的智能体整理搜索问题和品牌对照",
+      "description": "这组工具将买家问题整理成可跟踪的清单，分析助手如何描述同类产品，并帮助编辑起草对比页和常见问题。",
+      "url": "https://www.moonrank.ai/resources/ai-visibility-squad"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T00:00:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1473541605726601216",
+    "https://x.com/antoine_cre",
+    "https://x.com/antoine_cre/status/2132868461579874786",
+    "https://x.com/antoine_cre/status/2089658126106591505",
+    "https://moonrank.ai/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

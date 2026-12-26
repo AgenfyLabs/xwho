@@ -111,9 +111,24 @@ const associations = [
   ["16550586", ["UserLoop"]],
   ["753034490", ["dectus", "lottum"]],
   ["1915114021990346752", ["VeloxDB"]],
+  ["1219421120463548416", ["own.page"]],
+  ["1688699368445235200", ["VideoDraft"]],
+  ["4240095987", ["usectl"]],
+  ["1325447074721181696", ["Julie AI"]],
+  ["1971298747905867781", ["Liza AI"]],
+  ["1968276431252959232", ["Unified AI"]],
+  ["1064943052605685760", ["ActionClip", "GoPublish", "Alt Magic"]],
+  ["946298910", ["Mindstamp"]],
+  ["1346952460196339715", ["GetTrafficFast"]],
+  ["209309032", ["Frontman"]],
+  ["1669268639982424064", ["Doodlyo"]],
+  ["1933504931979292672", ["calendar0", "ShadowGit"]],
+  ["1870642493693583360", ["Be Underwater"]],
+  ["1473541605726601216", ["Moonrank"]],
+  ["1279674074382209025", ["WarmDesk"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
-  x_user_id, handle: `Maker_${String(index).padStart(2, "0")}`, display_name: `Person ${String(index).padStart(2, "0")}`, language: "en",
+  x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
 }));
 const entries = wishlistEntries(people);
 
@@ -234,6 +249,24 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("视频赞助")).toEqual(["dectus"]);
   expect(names("房地产文档")).toEqual(["lottum"]);
   expect(names("Velox DB")).toEqual(["VeloxDB"]);
+  expect(names("ownpage")).toEqual(["own.page"]);
+  expect(names("Video Draft")).toEqual(["VideoDraft"]);
+  expect(names("Use CTL")).toEqual(["usectl"]);
+  expect(names("JulieAI")).toEqual(["Julie AI"]);
+  expect(names("LizaAI")).toEqual(["Liza AI"]);
+  expect(names("UnifiedAI")).toEqual(["Unified AI"]);
+  expect(names("Action Clip")).toEqual(["ActionClip"]);
+  expect(names("Go Publish")).toEqual(["GoPublish"]);
+  expect(names("AltMagic")).toEqual(["Alt Magic"]);
+  expect(names("Mind Stamp")).toEqual(["Mindstamp"]);
+  expect(names("Get Traffic Fast")).toEqual(["GetTrafficFast"]);
+  expect(names("Front Man")).toEqual(["Frontman"]);
+  expect(names("涂色书")).toEqual(["Doodlyo"]);
+  expect(names("Calendar Zero")).toEqual(["calendar0"]);
+  expect(names("Shadow Git")).toEqual(["ShadowGit"]);
+  expect(names("BeUnderwater")).toEqual(["Be Underwater"]);
+  expect(names("Moon Rank")).toEqual(["Moonrank"]);
+  expect(names("Warm Desk")).toEqual(["WarmDesk"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);
@@ -243,8 +276,10 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("智谱")).toEqual(["GLM"]);
   expect(names("智谱GLM")).toEqual(["GLM"]);
   expect(names("谷歌 api")).toEqual(["Gemini API"]);
-  expect(names("@MAKER_03")).toEqual(["Google AI Studio", "Gemini API"]);
-  expect(names("Person 01")).toEqual(["Claude Code"]);
+  expect(names("@MAKER_0003")).toEqual(["Google AI Studio", "Gemini API"]);
+  expect(names("Person 0001")).toEqual(["Claude Code"]);
+  expect(names("Person 0101")).toEqual(["usectl"]);
+  expect(names("@MAKER_0103")).toEqual(["Liza AI"]);
   expect(names("usage limits")).toEqual(["Codex"]);
   expect(names("用量限制")).toEqual(["Codex"]);
   expect(filterWishes(entries, "Gemini", "AI 助手").map(item => item.name)).toEqual(["Gemini App"]);

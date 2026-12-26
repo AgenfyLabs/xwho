@@ -1,0 +1,33 @@
+{
+  "x_user_id": "24723271",
+  "handle": "francisluz",
+  "display_name": "Francis",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AI",
+    "Product development"
+  ],
+  "summary": "从消费应用转向 AI 工具开发，写作时关注用户在真实任务里如何使用产品，以及这些经历怎样改变设计。",
+  "verified_works": [
+    {
+      "title": "从消费应用到 AI 工具的开发复盘",
+      "description": "他对照两段开发经历，解释为什么团队需要亲自使用产品，以及看上去合理的模型输出放到实际工作中可能出现哪些偏差。",
+      "url": "https://x.com/francisluz/status/2092668489727131965"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-27T01:40:22+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/24723271",
+    "https://x.com/francisluz",
+    "https://x.com/francisluz/status/2092668489727131965",
+    "https://x.com/francisluz/status/2092668491413205455",
+    "https://x.com/francisluz/status/2092668492923199982"
+  ],
+  "service_board": null,
+  "language": "en"
+}

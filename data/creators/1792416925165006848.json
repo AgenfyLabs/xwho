@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1792416925165006848",
+  "handle": "AkithaRandira",
+  "display_name": "Akitha Randira",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "SubChecks",
+    "SaaS"
+  ],
+  "summary": "独立开发订阅管理工具 SubChecks，把容易忘记的自动续订日期和周期性支出集中到一处。",
+  "verified_works": [
+    {
+      "title": "在 SubChecks 里查看订阅开支和续订日期",
+      "description": "面板汇总每月和每年的订阅支出，并在下一次续费前提醒用户检查仍然需要哪些服务。",
+      "url": "https://subchecks.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T10:50:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1792416925165006848",
+    "https://x.com/AkithaRandira",
+    "https://x.com/AkithaRandira/status/2136293354077831647",
+    "https://x.com/AkithaRandira/status/2092237280841015604"
+  ],
+  "service_board": null,
+  "language": "en"
+}

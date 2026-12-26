@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1971298747905867781",
+  "handle": "ArielNonelon",
+  "display_name": "Ariel Nonelon",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Liza AI",
+    "Personal finance"
+  ],
+  "summary": "创办个人记账工具 Liza AI，用文字、语音或收据照片帮助用户记录日常开支。",
+  "verified_works": [
+    {
+      "title": "在 Liza AI 核对从收据中提取的账目",
+      "description": "使用者拍下收据后，应用把识别出的消费信息填入表单。使用者可以在保存前核对金额和类别。",
+      "url": "https://lizaapp.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-03T08:27:54+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1971298747905867781",
+    "https://x.com/ArielNonelon",
+    "https://x.com/ArielNonelon/status/2128285059916714445"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1688699368445235200",
+  "handle": "charan_kilari",
+  "display_name": "Charan Kilari",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "VideoDraft",
+    "视频",
+    "智能体"
+  ],
+  "summary": "创办 VideoDraft，开发 Mac 视频工作区，把智能体处理素材和创作者手动精剪放在一起。",
+  "verified_works": [
+    {
+      "title": "在 VideoDraft 里让智能体和创作者接力剪片",
+      "description": "智能体使用项目媒体库里的画面和声音，负责初剪、字幕和混音。创作者可以在编辑器里接手，调整成片。",
+      "url": "https://videodraft.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-29T00:02:25+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1688699368445235200",
+    "https://x.com/charan_kilari",
+    "https://x.com/charan_kilari/status/2104602639694762218"
+  ],
+  "service_board": null,
+  "language": "en"
+}

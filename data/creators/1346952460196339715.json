@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1346952460196339715",
+  "handle": "EgidioSalinaro",
+  "display_name": "Egidio Salinaro",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "GetTrafficFast",
+    "SEO",
+    "WordPress"
+  ],
+  "summary": "开发并运营 GetTrafficFast，让网站运营者根据站点内容规划关键词、草拟文章和安排发布。",
+  "verified_works": [
+    {
+      "title": "从站点内容到文章排期的 GetTrafficFast 工作流",
+      "description": "工具根据网站内容生成关键词计划，参考相关搜索结果起草文章，加入站内链接，再通过 WordPress 或 webhook 发布。",
+      "url": "https://gettrafficfa.st/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-05-26T19:52:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1346952460196339715",
+    "https://x.com/EgidioSalinaro",
+    "https://x.com/EgidioSalinaro/status/2059241210988953982",
+    "https://gettrafficfa.st/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1304165967065473030",
+  "handle": "fab_rosato",
+  "display_name": "Fabio Rosato",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "AI",
+    "Prototyping"
+  ],
+  "summary": "在罗马独立创业，分享在制作产品演示稿时借助编程助手搭建静态原型的实践。",
+  "verified_works": [
+    {
+      "title": "为演示稿搭建可以截图的静态界面",
+      "description": "原先生成的截图看起来失真，他让助手搭出应用的静态界面。为了展示收到邮件的场景，还做了一个示例收件箱。",
+      "url": "https://x.com/fab_rosato/status/2102070655671808121"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-10T19:41:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1304165967065473030",
+    "https://x.com/fab_rosato",
+    "https://x.com/fab_rosato/status/2130991242485903530",
+    "https://x.com/fab_rosato/status/2096522630283051027"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,39 @@
+{
+  "x_user_id": "209309032",
+  "handle": "DanniFriedland",
+  "display_name": "Danni Friedland",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Frontman",
+    "WordPress",
+    "开源"
+  ],
+  "summary": "创办 Frontman，开发在浏览器里工作的开源编程助手，让使用者指着页面中的元素描述要改的地方。",
+  "verified_works": [
+    {
+      "title": "从浏览器中点选元素到修改源文件的 Frontman",
+      "description": "项目结合页面结构、组件树和样式信息来定位对应的源文件。用户可以直接在运行中的应用里查看改动效果。",
+      "url": "https://github.com/frontman-ai/frontman"
+    },
+    {
+      "title": "在 WordPress 里用文字说明页面改动",
+      "description": "WordPress 版让编辑人员在现有网站上说明想调整的地方，再检查结果并继续细化。文档也说明了直接修改已发布内容的情形。",
+      "url": "https://frontman.sh/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T18:18:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/209309032",
+    "https://x.com/DanniFriedland",
+    "https://x.com/DanniFriedland/status/2135681454789292125"
+  ],
+  "service_board": null,
+  "language": "en"
+}
