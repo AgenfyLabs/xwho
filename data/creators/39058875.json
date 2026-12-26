@@ -1,0 +1,35 @@
+{
+  "x_user_id": "39058875",
+  "handle": "prateekkathal",
+  "display_name": "Prateek Kathal",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Laravel",
+    "PHP",
+    "HTTP"
+  ],
+  "summary": "为 Laravel 开发网络请求工具，把设置参数、发送请求和读取响应放进便于 PHP 项目调用的接口。",
+  "verified_works": [
+    {
+      "title": "Laravel SimpleCurl 请求组件",
+      "description": "这个 PHP 包封装常用的 cURL 操作，仓库提供安装步骤和发起网络请求的代码示例。",
+      "url": "https://github.com/prateekkathal/laravel-simplecurl"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-14T03:50:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/39058875",
+    "https://x.com/prateekkathal",
+    "https://x.com/prateekkathal/status/2110095863896768747",
+    "https://github.com/prateekkathal"
+  ],
+  "service_board": null,
+  "language": "en"
+}

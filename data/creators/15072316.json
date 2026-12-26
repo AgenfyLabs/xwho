@@ -1,0 +1,40 @@
+{
+  "x_user_id": "15072316",
+  "handle": "fabpot",
+  "display_name": "Fabien Potencier",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Symfony",
+    "PHP",
+    "Composer"
+  ],
+  "summary": "Symfony 创始人和项目负责人，开发可复用的 PHP 组件，讲解应用里的依赖管理。",
+  "verified_works": [
+    {
+      "title": "Symfony 框架与独立 PHP 组件",
+      "description": "团队在同一项目中维护网页和命令行应用的框架，也让其他项目可以单独使用其中的组件。",
+      "url": "https://github.com/symfony/symfony"
+    },
+    {
+      "title": "怎样展开 Symfony 的依赖包",
+      "description": "他用 Composer 示例说明怎样把一组依赖展开到项目的配置文件中，以便逐项管理。",
+      "url": "https://fabien.potencier.org/symfony4-unpack-the-packs.html"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T23:53:44+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15072316",
+    "https://x.com/fabpot",
+    "https://x.com/fabpot/status/2134678644949725467"
+  ],
+  "service_board": null,
+  "language": "en"
+}

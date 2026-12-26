@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1214851",
+  "handle": "girishwasTaken",
+  "display_name": "Girish Lakshminarayana",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Cotton",
+    "Browser agents",
+    "Product design"
+  ],
+  "summary": "开发浏览器助手 Cotton，探索如何根据当前页面中的信息识别待办事项，帮助用户接着完成操作。",
+  "verified_works": [
+    {
+      "title": "浏览器助手 Cotton",
+      "description": "助手在用户已登录的网页里识别待办事项，减少在网页和单独的聊天窗口之间转述任务的步骤。",
+      "url": "https://www.heycotton.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T03:14:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1214851",
+    "https://x.com/girishwasTaken",
+    "https://x.com/girishwasTaken/status/2136541038970061193",
+    "https://x.com/girishwasTaken/status/2136569152991379910"
+  ],
+  "service_board": null,
+  "language": "en"
+}

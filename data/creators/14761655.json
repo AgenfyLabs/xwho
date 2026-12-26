@@ -1,0 +1,39 @@
+{
+  "x_user_id": "14761655",
+  "handle": "tenderlove",
+  "display_name": "Aaron Patterson",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Ruby",
+    "Zig",
+    "ZRuby"
+  ],
+  "summary": "用 Zig 实现 Ruby，分享把内置库装进可执行文件、安装软件包和测试运行环境的过程。",
+  "verified_works": [
+    {
+      "title": "用 Zig 编写的 ZRuby",
+      "description": "这套 Ruby 实现的仓库记录了运行时结构、构建步骤和目前支持的功能。",
+      "url": "https://github.com/tenderlove/zruby"
+    },
+    {
+      "title": "把 Ruby 内置库装进可执行文件",
+      "description": "他展示了怎样预编译内置库并随程序打包，让示例直接使用 YAML、JSON 和压缩功能。",
+      "url": "https://x.com/tenderlove/status/2135103736490160199"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T08:44:31+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14761655",
+    "https://x.com/tenderlove",
+    "https://x.com/tenderlove/status/2136261773703663747"
+  ],
+  "service_board": null,
+  "language": "en"
+}

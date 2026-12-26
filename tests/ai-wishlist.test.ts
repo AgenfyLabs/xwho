@@ -290,6 +290,18 @@ const associations = [
   ["34269907", ["OKBrain Harness"]],
   ["67653490", ["Surge AI"]],
   ["900948658299953152", ["world-taste", "pixel-taste"]],
+  ["34786569", ["Magai"]],
+  ["1227148724557598720", ["Rezi"]],
+  ["5685522", ["Grunt Bench"]],
+  ["7129932", ["MLX", "node-mlx", "Chie"]],
+  ["23302930", ["term-llm"]],
+  ["2972744345", ["Handwired"]],
+  ["14788250", ["Schematik"]],
+  ["85343092", ["WakaTime"]],
+  ["45217765", ["MechBench"]],
+  ["1214851", ["Cotton"]],
+  ["1836078160653246464", ["CrusaderBench"]],
+  ["1987422853269233707", ["RecruitAffiliates"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -617,6 +629,20 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("专家标注反馈")).toEqual(["Surge AI"]);
   expect(names("三维布景")).toEqual(["world-taste"]);
   expect(names("像素画风")).toEqual(["pixel-taste"]);
+  expect(names("并排比较语气")).toEqual(["Magai"]);
+  expect(names("岗位关键词")).toEqual(["Rezi"]);
+  expect(names("GruntBench")).toEqual(["Grunt Bench"]);
+  expect(names("统一内存计算")).toEqual(["MLX"]);
+  expect(names("NodeMLX")).toEqual(["node-mlx"]);
+  expect(names("原生聊天客户端")).toEqual(["Chie"]);
+  expect(names("TermLLM")).toEqual(["term-llm"]);
+  expect(names("可微程序转换")).toEqual(["Handwired"]);
+  expect(names("硬件接线图")).toEqual(["Schematik"]);
+  expect(names("编程用时统计")).toEqual(["WakaTime"]);
+  expect(names("模型实验调度")).toEqual(["MechBench"]);
+  expect(names("HeyCotton")).toEqual(["Cotton"]);
+  expect(names("CrusaderArena")).toEqual(["CrusaderBench"]);
+  expect(names("相似品牌研究")).toEqual(["RecruitAffiliates"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

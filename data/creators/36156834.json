@@ -1,0 +1,41 @@
+{
+  "x_user_id": "36156834",
+  "handle": "cloudhead",
+  "display_name": "Alexis Sellier",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Less",
+    "CSS",
+    "Pixel art"
+  ],
+  "summary": "参与开发样式语言 Less 和编写文档，也制作面向像素画与动画创作者的编辑器 rx。",
+  "verified_works": [
+    {
+      "title": "Less 样式语言与编译器",
+      "description": "Less 扩展了 CSS 的写法，让作者用变量、嵌套规则和混入组织样式，再编译成 CSS。",
+      "url": "https://github.com/less/less.js"
+    },
+    {
+      "title": "像素画编辑器 rx",
+      "description": "这款编辑器围绕像素绘制与逐帧动画设计，支持通过键盘命令完成编辑操作。",
+      "url": "https://github.com/cloudhead/rx"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T19:01:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/36156834",
+    "https://x.com/cloudhead",
+    "https://x.com/cloudhead/status/2135692185206960327",
+    "https://cloudhead.io/",
+    "https://lesscss.org/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

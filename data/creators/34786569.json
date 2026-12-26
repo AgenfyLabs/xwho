@@ -1,0 +1,41 @@
+{
+  "x_user_id": "34786569",
+  "handle": "DustinWStout",
+  "display_name": "Dustin W. Stout",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Magai",
+    "AI writing",
+    "Model comparison"
+  ],
+  "summary": "Magai 创始人兼首席执行官，开发能让创作者用同一段提示比较多个 AI 模型的工作区。",
+  "verified_works": [
+    {
+      "title": "在 Magai 中比较不同模型的写作语气",
+      "description": "他介绍自己为什么做并排测试，写作者可以从同一任务的多个结果里挑出语气最自然的版本。",
+      "url": "https://x.com/DustinWStout/status/2136665823695520251"
+    },
+    {
+      "title": "Magai 的多模型创作工作区",
+      "description": "工作区允许在一段对话中切换模型，并保留先前提供的写作背景。",
+      "url": "https://magai.co/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T11:30:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/34786569",
+    "https://x.com/DustinWStout",
+    "https://x.com/DustinWStout/status/2136665823695520251",
+    "https://magai.co/about/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

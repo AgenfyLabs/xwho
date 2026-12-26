@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1836078160653246464",
+  "handle": "Hesamation",
+  "display_name": "Hesam Sheikh",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "CrusaderBench",
+    "智能体",
+    "AI evaluation"
+  ],
+  "summary": "开发实时策略游戏评测工具，观察 AI 智能体怎样在不断变化的画面中分配资源和操作游戏。",
+  "verified_works": [
+    {
+      "title": "Crusader Arena 智能体测试环境",
+      "description": "开源环境把游戏截图提供给模型，让智能体使用键盘和鼠标操作，记录每次测试的过程。",
+      "url": "https://github.com/hesamsheikh/CrusaderArena"
+    },
+    {
+      "title": "CrusaderBench 模型评测结果",
+      "description": "评测页按地图和任务展示模型表现，并记录计分方式和测试环境的版本变化。",
+      "url": "https://crusbench.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:25:27+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1836078160653246464",
+    "https://x.com/Hesamation",
+    "https://x.com/Hesamation/status/2136528767673602063",
+    "https://github.com/hesamsheikh"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,34 @@
+{
+  "x_user_id": "19249356",
+  "handle": "JamesMontemagno",
+  "display_name": "James Montemagno",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "GitHub Flashback",
+    ".NET",
+    "Developer tools"
+  ],
+  "summary": "开发者社区负责人，制作 GitHub Flashback，把代码仓库、个人开发活动和 AI 使用记录做成年度回顾。",
+  "verified_works": [
+    {
+      "title": "在浏览器里制作 GitHub Flashback 年度回顾",
+      "description": "这个独立开源项目支持回顾单个公开仓库、查看开发者活动和比较两人的记录，报告在浏览器中生成。",
+      "url": "https://github.com/jamesmontemagno/github-flashback"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-15T05:19:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/19249356",
+    "https://x.com/JamesMontemagno",
+    "https://x.com/JamesMontemagno/status/2132586354920059124"
+  ],
+  "service_board": null,
+  "language": "en"
+}

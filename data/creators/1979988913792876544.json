@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1979988913792876544",
+  "handle": "GeorgeSiosi",
+  "display_name": "Siosi",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Notion",
+    "Grok",
+    "AI agents"
+  ],
+  "summary": "从系统设计角度记录自己使用 AI 助手的过程，关注不同助手怎样共享记录和任务说明。",
+  "verified_works": [
+    {
+      "title": "用 Notion 协调多个 AI 助手的实验",
+      "description": "他记录了一个为测试 Grok 建立的工作区如何逐渐变成其他助手查阅任务背景和协作说明的地方。",
+      "url": "https://x.com/GeorgeSiosi/status/2109494973465043211"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-12T12:02:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1979988913792876544",
+    "https://x.com/GeorgeSiosi",
+    "https://x.com/GeorgeSiosi/status/2109494973465043211"
+  ],
+  "service_board": null,
+  "language": "en"
+}

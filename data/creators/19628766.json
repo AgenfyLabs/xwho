@@ -1,0 +1,40 @@
+{
+  "x_user_id": "19628766",
+  "handle": "DataChaz",
+  "display_name": "Charly Wargnier",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Streamlit",
+    "RAG",
+    "Code Llama"
+  ],
+  "summary": "用 Streamlit 开发语言模型演示应用，研究如何在检索问答里收集反馈，或在网页里试用代码模型。",
+  "verified_works": [
+    {
+      "title": "带反馈功能的 Streamlit 文档问答",
+      "description": "示例用 LangChain 检索文档，把读者反馈和模型执行记录放到同一个问答流程里。",
+      "url": "https://github.com/CharlyWargnier/LangchainRAG-Trubrics-Langsmith"
+    },
+    {
+      "title": "Code Llama 网页实验台",
+      "description": "通过 DeepInfra 调用代码模型，让用户直接在 Streamlit 界面试写提示并查看生成结果。",
+      "url": "https://github.com/CharlyWargnier/CodeLlama-via-DeepInfra"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T20:31:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/19628766",
+    "https://x.com/DataChaz",
+    "https://x.com/DataChaz/status/2136802164664086791",
+    "https://www.charlywargnier.com/my-public-web-apps"
+  ],
+  "service_board": null,
+  "language": "en"
+}

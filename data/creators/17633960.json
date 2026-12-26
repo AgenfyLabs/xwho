@@ -1,0 +1,41 @@
+{
+  "x_user_id": "17633960",
+  "handle": "slicknet",
+  "display_name": "Nicholas C. Zakas",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "ESLint",
+    "JavaScript",
+    "Developer tools"
+  ],
+  "summary": "独立开发者、ESLint 创建者，编写 JavaScript 语言教程，也开发在提交前发现代码问题的工具。",
+  "verified_works": [
+    {
+      "title": "JavaScript 静态检查工具 ESLint",
+      "description": "项目允许团队自行选择规则和插件，指出代码中的问题并自动修正其中一部分。",
+      "url": "https://github.com/eslint/eslint"
+    },
+    {
+      "title": "理解 ECMAScript 6",
+      "description": "这本书用代码示例解释第六版语言标准引入的语法和对象类型。",
+      "url": "https://github.com/nzakas/understandinges6"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T03:58:23+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/17633960",
+    "https://x.com/slicknet",
+    "https://x.com/slicknet/status/2136189766853124112",
+    "https://eslint.org/team/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1227148724557598720",
+  "handle": "jacob_jacquet",
+  "display_name": "Jacob Jacquet",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Rezi",
+    "Career tools",
+    "AI writing"
+  ],
+  "summary": "创办简历工具 Rezi，记录团队在韩国创业和逐步把 AI 写作引入简历编辑的过程。",
+  "verified_works": [
+    {
+      "title": "在 Rezi 里完善工作经历",
+      "description": "编辑器将经历、项目和技能分区呈现，提示求职者判断目标岗位的关键词是否符合自己的真实经历。",
+      "url": "https://www.rezi.ai/ai-resume-builder"
+    },
+    {
+      "title": "回顾在韩国创办 Rezi 的经历",
+      "description": "他回顾搬到韩国创业的起因，讲述团队怎样从帮人写简历开始逐步开发软件。",
+      "url": "https://x.com/jacob_jacquet/status/2100183748583309696"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-16T19:23:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1227148724557598720",
+    "https://x.com/jacob_jacquet",
+    "https://x.com/jacob_jacquet/status/2100183748583309696",
+    "https://www.rezi.ai/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}
