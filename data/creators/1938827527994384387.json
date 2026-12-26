@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1938827527994384387",
+  "handle": "VinhTruongCT",
+  "display_name": "Vinh Truong",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "The Artifact",
+    "Image generation"
+  ],
+  "summary": "开发 The Artifact，为批量生成的图像保存风格规则，并逐张对照检查结果。",
+  "verified_works": [
+    {
+      "title": "The Artifact 图像风格校验",
+      "description": "在工作区设置配色和标志等约束，检查生成的图像，标记需要修改或重新生成的结果。",
+      "url": "https://theartifact.art/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T07:30:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1938827527994384387",
+    "https://x.com/VinhTruongCT",
+    "https://x.com/VinhTruongCT/status/2136243170161627334",
+    "https://x.com/VinhTruongCT/status/2042549249347563531"
+  ],
+  "service_board": null,
+  "language": "en"
+}

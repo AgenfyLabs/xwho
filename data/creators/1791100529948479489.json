@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1791100529948479489",
+  "handle": "hijavedkhatri",
+  "display_name": "Javed Khatri",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Prefer",
+    "AI search"
+  ],
+  "summary": "Prefer 联合创始人，关注企业如何查证 AI 搜索回答的内容和引用来源。",
+  "verified_works": [
+    {
+      "title": "Prefer 搜索回答分析平台",
+      "description": "对比多个 AI 搜索工具的回答，查看哪些页面被引用，找出缺少资料支持的主题。",
+      "url": "https://tryprefer.com/"
+    },
+    {
+      "title": "如何追踪 AI 回答中的引用",
+      "description": "结合搜索实例，说明如何比较回答中出现的产品、引用页面和遗漏的资料。",
+      "url": "https://tryprefer.com/blog/what-is-prefer/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T21:47:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1791100529948479489",
+    "https://x.com/hijavedkhatri",
+    "https://x.com/hijavedkhatri/status/2136821259447197882",
+    "https://tryprefer.com/authors/javed-khatri/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1499115003936399361",
+  "handle": "paschals_robert",
+  "display_name": "Pascal",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Drizzle",
+    "PostgreSQL",
+    "TypeScript"
+  ],
+  "summary": "全栈工程师，开发面向 Drizzle 的 PostgreSQL 扩展工具，并撰写有关任务队列的工程笔记。",
+  "verified_works": [
+    {
+      "title": "drizzle-pg-extras 数据库工具",
+      "description": "用 TypeScript 声明 PostgreSQL 函数、触发器、表注释和分区表等对象，补充 Drizzle 的建模能力。",
+      "url": "https://github.com/Robertpaschal/drizzle-pg-extras"
+    },
+    {
+      "title": "为队列设置背压",
+      "description": "通过工作进程、数据库和外部服务的处理上限，解释何时应让任务生产方放慢速度。",
+      "url": "https://x.com/paschals_robert/status/2136537470095536564"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T03:00:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1499115003936399361",
+    "https://x.com/paschals_robert",
+    "https://x.com/paschals_robert/status/2136537470095536564",
+    "https://github.com/Robertpaschal"
+  ],
+  "service_board": null,
+  "language": "en"
+}

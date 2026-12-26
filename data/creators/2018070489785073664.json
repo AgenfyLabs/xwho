@@ -1,0 +1,33 @@
+{
+  "x_user_id": "2018070489785073664",
+  "handle": "YevhenNL",
+  "display_name": "Yevhen",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Ski Chart",
+    "Three.js",
+    "3D"
+  ],
+  "summary": "用 Three.js 开发 Ski Chart，让滑雪者在三维地形上查看雪道每一段的坡度变化。",
+  "verified_works": [
+    {
+      "title": "Ski Chart 拉普拉涅雪道地图",
+      "description": "从拉普拉涅雪场开始，在三维地图上用颜色表示雪道沿线坡度，展示同一条雪道中的陡峭路段。",
+      "url": "https://x.com/YevhenNL/status/2126749008962183500"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T02:40:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2018070489785073664",
+    "https://x.com/YevhenNL",
+    "https://x.com/YevhenNL/status/2136170044493013140",
+    "https://skichart.com/la-plagne/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

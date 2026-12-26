@@ -1,0 +1,34 @@
+{
+  "x_user_id": "2664745387",
+  "handle": "ifahimreza",
+  "display_name": "Fahim Reza",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "GeoJSON",
+    "Geospatial data"
+  ],
+  "summary": "维护孟加拉国行政区划开源数据，整理从大区到县级的地名、邮编与边界。",
+  "verified_works": [
+    {
+      "title": "孟加拉国行政区划数据集",
+      "description": "按行政层级整理地名与邮编，提供适合在地图上绘制区域轮廓的 GeoJSON 文件。",
+      "url": "https://github.com/ifahimreza/bangladesh-geojson"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-14T09:46:37+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2664745387",
+    "https://x.com/ifahimreza",
+    "https://x.com/ifahimreza/status/2132291136027009458",
+    "https://github.com/ifahimreza"
+  ],
+  "service_board": null,
+  "language": "en"
+}

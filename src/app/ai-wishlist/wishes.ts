@@ -14,6 +14,22 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "行程草拟、同行投票、费用分摊": "Itinerary drafts, group voting, shared expenses",
+  "照片录入、份量修改、记录回看": "Photo entries, portion edits, log history",
+  "终端编程、会话记录、工具权限": "Terminal coding, session history, tool permissions",
+  "界面画布、文件同步、代码导出": "Design canvas, file sync, code export",
+  "想法梳理、反馈收集、寻找合作者": "Idea development, feedback, finding collaborators",
+  "参数建模、设计指令、工具连接": "Parametric modelling, design instructions, tool connections",
+  "文本改编、故事讲解、教学漫画": "Text adaptation, narrated stories, educational comics",
+  "客户画像、动态跟踪、沟通主题": "Buyer profiles, company signals, conversation topics",
+  "岗位匹配、简历修改、申请协助": "Job matching, résumé edits, application support",
+  "会话分组、任务跟进、待答问题": "Session groups, task status, pending questions",
+  "访客消息、对话应答、人工接手": "Visitor messages, chat replies, human handoff",
+  "脚本编写、旁白字幕、视频剪辑": "Scripts, narration and captions, video editing",
+  "知识设定、评论答复、人工接手": "Knowledge sources, comment replies, human handoff",
+  "批量出图、配色检查、风格校验": "Image batches, palette checks, style review",
+  "回答对比、来源引用、内容缺口": "Answer comparisons, source citations, content gaps",
+  "聊天任务、提醒时间、消息送达": "Chat requests, timed reminders, message delivery",
   "日志记录、声音选择、练习推荐": "Journal entries, sound choices, exercise suggestions",
   "代码评审、反馈深度、评审记录": "Code review, feedback depth, review history",
   "网页原文、渲染对比、内容检查": "Page source, rendering comparisons, content checks",

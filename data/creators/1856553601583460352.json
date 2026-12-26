@@ -1,0 +1,44 @@
+{
+  "x_user_id": "1856553601583460352",
+  "handle": "sev_tinker",
+  "display_name": "Sev Leo",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Eloqra",
+    "Skribra",
+    "iOS"
+  ],
+  "summary": "创办网站对话工具 Eloqra 和内容规划工具 Skribra，也分享在 iOS 上开发小应用的过程。",
+  "verified_works": [
+    {
+      "title": "Eloqra 站内对话工具",
+      "description": "用内嵌聊天窗口接收网站访客的问题，支持 AI 应答和人工接手。",
+      "url": "https://eloqra.app/"
+    },
+    {
+      "title": "Skribra 网站内容规划工具",
+      "description": "将相关搜索词整理成主题，安排主文章、关联文章和发布后的更新。",
+      "url": "https://skribra.com/"
+    },
+    {
+      "title": "iOS 计时记录应用原型",
+      "description": "用截图展示自己在学习 iOS 开发时制作的简洁计时记录界面。",
+      "url": "https://x.com/sev_tinker/status/2111859035154829745"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-05T01:56:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1856553601583460352",
+    "https://x.com/sev_tinker",
+    "https://x.com/sev_tinker/status/2118039712275534194"
+  ],
+  "service_board": null,
+  "language": "en"
+}

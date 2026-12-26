@@ -1,0 +1,36 @@
+{
+  "x_user_id": "842076638082936848",
+  "handle": "w_milczynska",
+  "display_name": "Wiki Milczyńska",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Moya",
+    "Voice input"
+  ],
+  "summary": "联合创办 Moya，自学编程并开发用语音或文字记录日常感受的应用。",
+  "verified_works": [
+    {
+      "title": "Moya 日常记录应用",
+      "description": "把口述或输入的内容整理成可复查的日记，支持回看过往记录并为就诊准备摘要。",
+      "url": "https://moyahealth.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:13:30+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/842076638082936848",
+    "https://x.com/w_milczynska",
+    "https://x.com/w_milczynska/status/2136827749637726389",
+    "https://x.com/w_milczynska/status/2099862099400835370",
+    "https://x.com/w_milczynska/status/2136804391092924661",
+    "https://apps.apple.com/app/id6775918109"
+  ],
+  "service_board": null,
+  "language": "en"
+}

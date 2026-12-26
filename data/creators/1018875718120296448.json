@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1018875718120296448",
+  "handle": "TusharKapil003",
+  "display_name": "Tushar Kapil",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Reachlee",
+    "Customer support"
+  ],
+  "summary": "独立开发并运营 Reachlee，负责社交账号会话工具的产品、代码和用户支持。",
+  "verified_works": [
+    {
+      "title": "Reachlee AI 评论与消息助手",
+      "description": "按照账号提供的知识和语气回答评论与消息，运营者进入对话时暂停自动回复。",
+      "url": "https://www.reachlee.co/product/reachlee-ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T23:32:15+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1018875718120296448",
+    "https://x.com/TusharKapil003",
+    "https://x.com/TusharKapil003/status/2135760402386756091",
+    "https://www.reachlee.co/about/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
