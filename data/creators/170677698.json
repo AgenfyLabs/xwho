@@ -1,0 +1,32 @@
+{
+  "x_user_id": "170677698",
+  "handle": "cedric_coroir",
+  "display_name": "Cedric",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "macOS",
+    "Godkey",
+    "Window management"
+  ],
+  "summary": "制作 Mac 窗口管理工具 Godkey，记录自己如何减少在多个窗口间反复查找、拖动和调整大小的操作。",
+  "verified_works": [
+    {
+      "title": "演示 Mac 上多个窗口的选择和重新排列",
+      "description": "他从自己经常拖动窗口的经历讲起，演示桌面上如何突出显示选中的窗口，并把不同大小的窗口重新排列在一起。",
+      "url": "https://x.com/cedric_coroir/status/2115820962998530206"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-07T16:33:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/170677698",
+    "https://x.com/cedric_coroir",
+    "https://x.com/cedric_coroir/status/2129856937785176143"
+  ],
+  "service_board": null,
+  "language": "en"
+}

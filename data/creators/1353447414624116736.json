@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1353447414624116736",
+  "handle": "victor_bigfield",
+  "display_name": "Victor",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "RedditGrow",
+    "AI",
+    "Community tools"
+  ],
+  "summary": "独立创办 RedditGrow，开发从社区讨论中找到相关话题、整理上下文供人审阅的工具。",
+  "verified_works": [
+    {
+      "title": "按讨论主题整理 Reddit 帖子和回复草稿",
+      "description": "工具列出与指定主题相关的帖子，结合原文和所在社区的规则拟写回复，让使用者对照讨论内容审阅草稿。",
+      "url": "https://redditgrow.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T16:17:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1353447414624116736",
+    "https://x.com/victor_bigfield",
+    "https://x.com/victor_bigfield/status/2136738279009743166"
+  ],
+  "service_board": null,
+  "language": "en"
+}

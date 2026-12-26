@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1442548017492418569",
+  "handle": "carsonmarz",
+  "display_name": "Carson Rodrigues",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "PolyChart",
+    "Data visualization",
+    "计算机视觉"
+  ],
+  "summary": "开发 PolyChart，研究怎样让视觉推理模型检查一张图传递的印象是否符合底层数据。",
+  "verified_works": [
+    {
+      "title": "用 PolyChart 对照图形幅度和数据变化",
+      "description": "他介绍了如何用图形变化与数据变化的比例来衡量视觉失真，并用不同图表检验模型能否辨别证据不足的结论。",
+      "url": "https://x.com/carsonmarz/status/2093422326935376277"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-29T03:35:51+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1442548017492418569",
+    "https://x.com/carsonmarz",
+    "https://x.com/carsonmarz/status/2093422326935376277",
+    "https://carsonrodrigues.com/blog/adaption-autoscientist-first-place"
+  ],
+  "service_board": null,
+  "language": "en"
+}

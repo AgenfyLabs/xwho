@@ -14,6 +14,17 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "分享卡片、链接预览、元标签": "Social cards, link previews, metadata",
+  "智能体通信、任务交接、共享状态": "Agent messaging, task handoff, shared state",
+  "服装预览、顾客照片、店铺接入": "Clothing previews, shopper photos, store integration",
+  "表单生成、网页嵌入、提交管理": "Form generation, site embedding, response management",
+  "话题筛选、讨论背景、草稿审阅": "Topic filters, discussion context, draft review",
+  "代码上下文、接口查询、项目文档": "Code context, interface lookup, project docs",
+  "上线审查、问题记录、复测报告": "Launch reviews, issue logs, retest reports",
+  "执行规则、人工确认、审计记录": "Action policies, human approval, audit trails",
+  "会面选址、路程对比、地点建议": "Meeting spots, travel times, venue suggestions",
+  "语音开票、草稿确认、账目整理": "Voice invoicing, draft review, bookkeeping",
+  "企业筛选、挂牌对照、问题起草": "Business filters, listing comparisons, draft questions",
   "需求分析、客户研究、内容规划": "Needs analysis, customer research, content planning",
   "问句对照、引用分析、内容结构": "Query comparisons, citation analysis, content structure",
   "字段提取、可信度、人工复核": "Field extraction, confidence scores, human review",

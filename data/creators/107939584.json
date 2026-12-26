@@ -1,0 +1,40 @@
+{
+  "x_user_id": "107939584",
+  "handle": "vishnu_aniyan",
+  "display_name": "Vishnu Aniyan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Formwrapper",
+    "Google Sheets",
+    "Web apps"
+  ],
+  "summary": "独立开发网页工具，作品包括把表单数据送进电子表格的 Formwrapper 和为公众活动生成个人海报的应用。",
+  "verified_works": [
+    {
+      "title": "用 Formwrapper 把网页提交结果写进 Google 表格",
+      "description": "用户可以建立在线表单，用 Google 表格保存填表结果。他还演示了将收集到的数据导出到 Excel 的操作。",
+      "url": "https://formwrapper.com/"
+    },
+    {
+      "title": "为喀拉拉邦环保活动制作个人照片卡片",
+      "description": "为 Clean Keralam Green Keralam 活动制作的网页让参与者上传照片，生成带有自己肖像和活动设计的图片。",
+      "url": "https://x.com/vishnu_aniyan/status/2131793011336167828"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-13T00:47:15+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/107939584",
+    "https://x.com/vishnu_aniyan",
+    "https://x.com/vishnu_aniyan/status/2131793011336167828",
+    "https://x.com/vishnu_aniyan/status/2130731765899960779"
+  ],
+  "service_board": null,
+  "language": "en"
+}

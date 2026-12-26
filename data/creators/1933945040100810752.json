@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1933945040100810752",
+  "handle": "A_I_Jeremiah",
+  "display_name": "A_I_Jeremiah",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "XGBoost",
+    "Streamlit",
+    "数据分析"
+  ],
+  "summary": "用 Python 研究 Instagram 帖子的互动表现，把探索性分析、预测模型比较和交互展示放在同一个项目里。",
+  "verified_works": [
+    {
+      "title": "比较 Instagram 帖子互动量的预测方法",
+      "description": "项目从历史帖子中整理出内容类别、媒体形式和流量来源等特征，对照线性回归与 XGBoost 的预测，并用 Streamlit 展示结果。",
+      "url": "https://github.com/A-I-Jeremiah/Instagram-Analytics-EDA-ML"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-04-13T20:59:14+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1933945040100810752",
+    "https://x.com/A_I_Jeremiah",
+    "https://x.com/A_I_Jeremiah/status/2043675378296799473"
+  ],
+  "service_board": null,
+  "language": "en"
+}

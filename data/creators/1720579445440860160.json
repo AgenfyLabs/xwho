@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1720579445440860160",
+  "handle": "_ksl_dev",
+  "display_name": "ksl",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "BetterImage",
+    "Open Graph",
+    "API"
+  ],
+  "summary": "独立开发 BetterImage，研究如何在文章发布时自动套用模板，生成带有各自标题的分享卡片。",
+  "verified_works": [
+    {
+      "title": "用同一套模板生成不同文章的分享图",
+      "description": "在编辑器里保存卡片样式后，把文章标题作为参数写进图片地址。发布下一篇文章时可以保留版式，只替换文字。",
+      "url": "https://betterimage.io/"
+    },
+    {
+      "title": "让编程助手检查页面的分享预览",
+      "description": "BetterImage 的 MCP 工具可以在 Cursor 或 Claude 中根据描述选择卡片样式、检查链接预览并生成页面所需的元标签。",
+      "url": "https://betterimage.io/mcp"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-03T06:59:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1720579445440860160",
+    "https://x.com/_ksl_dev",
+    "https://x.com/_ksl_dev/status/2128262865299677635"
+  ],
+  "service_board": null,
+  "language": "en"
+}

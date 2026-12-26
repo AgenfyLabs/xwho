@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1363782881068384257",
+  "handle": "AdithyaBalaji_",
+  "display_name": "Adithya Balaji",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Three.js",
+    "AI",
+    "3D"
+  ],
+  "summary": "尝试把生成式 AI 用在个人网站设计中，用 Three.js 把曾经居住过的城市地标组合成一幅街景。",
+  "verified_works": [
+    {
+      "title": "用 Three.js 拼出记忆中的城市天际线",
+      "description": "他展示了让 Opus 根据居住经历生成的微缩街景。不同城市的彩色立面、塔楼和穹顶在同一排建筑中依次出现。",
+      "url": "https://x.com/AdithyaBalaji_/status/2110044694486896782"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T18:35:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1363782881068384257",
+    "https://x.com/AdithyaBalaji_",
+    "https://x.com/AdithyaBalaji_/status/2135323234358948037"
+  ],
+  "service_board": null,
+  "language": "en"
+}

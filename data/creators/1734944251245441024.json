@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1734944251245441024",
+  "handle": "annameln27",
+  "display_name": "Anna Melnyk",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "rootd",
+    "App design"
+  ],
+  "summary": "开发食品扫描工具 rootd，关注怎样让同一件商品的展示结果反映使用者不同的饮食偏好。",
+  "verified_works": [
+    {
+      "title": "为什么 rootd 会给同一件商品不同的评分",
+      "description": "她从自己使用食品扫描工具的经历讲起，介绍如何将用户填写的饮食限制纳入商品评分界面。",
+      "url": "https://x.com/annameln27/status/2079350044990259307"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-07-21T07:37:37+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1734944251245441024",
+    "https://x.com/annameln27",
+    "https://x.com/annameln27/status/2079350044990259307",
+    "https://x.com/annameln27/status/2116272953864176030"
+  ],
+  "service_board": null,
+  "language": "en"
+}

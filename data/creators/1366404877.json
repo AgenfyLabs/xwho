@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1366404877",
+  "handle": "victorinpublic",
+  "display_name": "Victor Gonzalez",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Melso",
+    "智能体",
+    "Accounting software"
+  ],
+  "summary": "担任 Melso 创始工程师，参与开发把日常开票和记账需求接入对话界面的软件。",
+  "verified_works": [
+    {
+      "title": "通过语音请求生成 Melso 发票草稿",
+      "description": "Melso 展示了如何把一段语音中的开票要求整理成 PDF 草稿，交给使用者核对。产品把 AI 助手与专业人员的服务结合起来。",
+      "url": "https://melso.ai/en"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T20:25:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1366404877",
+    "https://x.com/victorinpublic",
+    "https://x.com/victorinpublic/status/2136438275266973837",
+    "https://victorinpublic.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
