@@ -197,6 +197,18 @@ const associations = [
   ["2018226141304070145", ["Perked"]],
   ["1680742316213141509", ["VideoTranslatorAI"]],
   ["14754929", ["ResumeGeni"]],
+  ["1711685149019062272", ["Reforgers"]],
+  ["562095541", ["UpperSearch"]],
+  ["2074044013691207680", ["Allowbar"]],
+  ["2057348338408964096", ["Sitemotion"]],
+  ["1691206731785789440", ["CharacterLab"]],
+  ["2087128985977454592", ["Timothe AI"]],
+  ["1473080211218567168", ["Ai Kosmo"]],
+  ["1296406318371102720", ["DistilBook"]],
+  ["159808434", ["Booklingua"]],
+  ["1040117906720215040", ["Celesto CI"]],
+  ["1873066818178564101", ["Freegate"]],
+  ["1475997838404370433", ["Puchi"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -419,6 +431,18 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("休眠控制")).toEqual(["Perked"]);
   expect(names("摘要格式")).toEqual(["VideoTranslatorAI"]);
   expect(names("Resume Geni")).toEqual(["ResumeGeni"]);
+  expect(names("照片建模")).toEqual(["Reforgers"]);
+  expect(names("Upper Search")).toEqual(["UpperSearch"]);
+  expect(names("终端切换")).toEqual(["Allowbar"]);
+  expect(names("网站短片")).toEqual(["Sitemotion"]);
+  expect(names("渲染评分")).toEqual(["CharacterLab"]);
+  expect(names("TimotheAI")).toEqual(["Timothe AI"]);
+  expect(names("酒店接待")).toEqual(["Ai Kosmo"]);
+  expect(names("解说稿审阅")).toEqual(["DistilBook"]);
+  expect(names("书稿翻译")).toEqual(["Booklingua"]);
+  expect(names("执行器缓存")).toEqual(["Celesto CI"]);
+  expect(names("流式回复")).toEqual(["Freegate"]);
+  expect(names("共享预算")).toEqual(["Puchi"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

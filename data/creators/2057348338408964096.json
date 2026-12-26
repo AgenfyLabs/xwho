@@ -1,0 +1,34 @@
+{
+  "x_user_id": "2057348338408964096",
+  "handle": "tronghiendev",
+  "display_name": "Hien",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Sitemotion",
+    "视频",
+    "Text to speech"
+  ],
+  "summary": "独立开发 Sitemotion，用网页本身的截图、配色和标志制作短片，并为成片加入语音旁白。",
+  "verified_works": [
+    {
+      "title": "为 Sitemotion 的网页短片加入 AI 旁白",
+      "description": "一位使用者希望给网页演示配上声音。他据此更新了从网址生成短片的流程，并放出带旁白的示例。",
+      "url": "https://x.com/tronghiendev/status/2136401817567416664"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T18:01:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2057348338408964096",
+    "https://x.com/tronghiendev",
+    "https://x.com/tronghiendev/status/2136401817567416664"
+  ],
+  "service_board": null,
+  "language": "en"
+}

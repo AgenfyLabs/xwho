@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1475997838404370433",
+  "handle": "ronchumaceiro",
+  "display_name": "Ronald Chumaceiro",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Puchi",
+    "Mobile apps",
+    "AI search"
+  ],
+  "summary": "与伴侣共同开发家庭预算应用 Puchi，也记录客户网站在 AI 搜索中被推荐和获得点击的差别。",
+  "verified_works": [
+    {
+      "title": "Puchi 用对话生成两个人的家庭预算",
+      "description": "他演示了应用如何通过几个问题收集两人的情况和金额，最后给出整个家庭可以一起查看的预算。",
+      "url": "https://x.com/ronchumaceiro/status/2131521375202656703"
+    },
+    {
+      "title": "把 ChatGPT 提及和网站点击分开统计",
+      "description": "他根据一个客户的观察记录说明，品牌出现在回答里和读者访问站点是两种不同的结果，需要分开观察。",
+      "url": "https://x.com/ronchumaceiro/status/2135385731808022712"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T22:43:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1475997838404370433",
+    "https://x.com/ronchumaceiro",
+    "https://x.com/ronchumaceiro/status/2135385731808022712",
+    "https://x.com/ronchumaceiro/status/2131521375202656703",
+    "https://getpuchi.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

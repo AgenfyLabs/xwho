@@ -1,0 +1,34 @@
+{
+  "x_user_id": "2074044013691207680",
+  "handle": "WillRogS",
+  "display_name": "Will Roger",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Allowbar",
+    "macOS",
+    "Codex"
+  ],
+  "summary": "独立开发 Mac 工具 Allowbar，让开发者在切换工作窗口时也能看到编程智能体发来的权限请求。",
+  "verified_works": [
+    {
+      "title": "Allowbar 如何显示待批准的命令",
+      "description": "Claude Code 或 Codex 请求权限时，面板会显示具体命令。使用者可以查看内容，再选择允许、拒绝或回到终端处理。",
+      "url": "https://allowbar.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T19:39:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2074044013691207680",
+    "https://x.com/WillRogS",
+    "https://x.com/WillRogS/status/2133889984062976161"
+  ],
+  "service_board": null,
+  "language": "en"
+}
