@@ -1,0 +1,34 @@
+{
+  "x_user_id": "825500256",
+  "handle": "wilczyn",
+  "display_name": "Bartosz Wilczynski",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Supaslides",
+    "Social media",
+    "Design"
+  ],
+  "summary": "独立开发 Supaslides，尝试把品牌网站上的视觉风格用于社交平台的轮播内容。",
+  "verified_works": [
+    {
+      "title": "Supaslides 动态轮播编辑器",
+      "description": "从网站提取配色、字体和文案语气，为轮播图生成初稿，支持添加动效和安排发布时间。",
+      "url": "https://supaslides.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-07-02T02:32:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/825500256",
+    "https://x.com/wilczyn",
+    "https://x.com/wilczyn/status/2072387994917691507"
+  ],
+  "service_board": null,
+  "language": "en"
+}

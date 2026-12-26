@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1767029215688286208",
+  "handle": "sauravv_x",
+  "display_name": "Saurav Singh",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Plany",
+    "智能体",
+    "Cloud computing"
+  ],
+  "summary": "参与开发 Plany，公开演示团队如何把日常软件操作交给独立运行的云端智能体。",
+  "verified_works": [
+    {
+      "title": "Plany 云端智能体",
+      "description": "用户通过消息分配任务，每个智能体在各自的云端电脑中运行，需要确认时再请用户决定。",
+      "url": "https://tryplany.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T18:47:15+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1767029215688286208",
+    "https://x.com/sauravv_x",
+    "https://x.com/sauravv_x/status/2136775846442745941",
+    "https://x.com/sauravv_x/status/2097006499847622707"
+  ],
+  "service_board": null,
+  "language": "en"
+}

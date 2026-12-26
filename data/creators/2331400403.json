@@ -1,0 +1,39 @@
+{
+  "x_user_id": "2331400403",
+  "handle": "richardpoelderl",
+  "display_name": "Richard Poelderl",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "GoLongtail",
+    "AI search",
+    "Privacy"
+  ],
+  "summary": "开发 GoLongtail，研究品牌在 AI 搜索中的呈现方式，也为提示词中的个人信息设计了遮盖工具。",
+  "verified_works": [
+    {
+      "title": "Prompt Redaction 插件",
+      "description": "他回顾了为 ChatGPT 开发的插件，解释如何在提示词中遮盖可能识别个人或客户身份的信息。",
+      "url": "https://x.com/richardpoelderl/status/2136078546141343807"
+    },
+    {
+      "title": "GoLongtail 搜索分析",
+      "description": "根据企业和相关搜索主题，比较 AI 答案中品牌与竞争对手的呈现情况。",
+      "url": "https://golongtail.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T20:36:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2331400403",
+    "https://x.com/richardpoelderl",
+    "https://x.com/richardpoelderl/status/2136078546141343807"
+  ],
+  "service_board": null,
+  "language": "en"
+}

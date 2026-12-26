@@ -1,0 +1,40 @@
+{
+  "x_user_id": "10580512",
+  "handle": "spolu",
+  "display_name": "Stanislas Polu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Dust",
+    "智能体",
+    "Enterprise AI"
+  ],
+  "summary": "Dust 联合创始人兼工程师，研究如何让团队把企业知识和应用交给各有分工的智能体使用。",
+  "verified_works": [
+    {
+      "title": "Dust 企业智能体",
+      "description": "团队可将内部知识和客户关系系统接入智能体，并在 Slack 等工作环境中调用。",
+      "url": "https://dust.tt/"
+    },
+    {
+      "title": "Dust 的专用智能体设计",
+      "description": "他在访谈中回顾创办过程，解释为什么要按具体任务给助手配置不同的知识和能力。",
+      "url": "https://dust.tt/blog/reflections-on-dusts-journey-insights-from-the-open-source-startup-podcast"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-15T05:30:22+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/10580512",
+    "https://x.com/spolu",
+    "https://x.com/spolu/status/2132589037571445150",
+    "https://x.com/spolu/status/2101702722563023103"
+  ],
+  "service_board": null,
+  "language": "en"
+}

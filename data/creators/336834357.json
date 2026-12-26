@@ -1,0 +1,40 @@
+{
+  "x_user_id": "336834357",
+  "handle": "bucky_roberts",
+  "display_name": "Bucky Roberts",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Viberr",
+    "开源",
+    "教程"
+  ],
+  "summary": "编程教程作者，公开课程配套代码和管理云端音乐专辑的 Web 应用实现。",
+  "verified_works": [
+    {
+      "title": "Viberr 云端音乐库",
+      "description": "这套示例应用展示如何建立专辑、上传歌曲，以及从不同设备访问和播放音乐。",
+      "url": "https://github.com/buckyroberts/Viberr"
+    },
+    {
+      "title": "thenewboston 编程课程源码",
+      "description": "他将多门编程教程的示例程序整理进同一仓库，方便学习者配合课程运行和修改。",
+      "url": "https://github.com/buckyroberts/Source-Code-from-Tutorials"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T12:57:09+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/336834357",
+    "https://x.com/bucky_roberts",
+    "https://x.com/bucky_roberts/status/2133788636881502386",
+    "https://github.com/buckyroberts"
+  ],
+  "service_board": null,
+  "language": "en"
+}

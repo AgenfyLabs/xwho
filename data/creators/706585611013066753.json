@@ -1,0 +1,39 @@
+{
+  "x_user_id": "706585611013066753",
+  "handle": "yannisazouz",
+  "display_name": "Yannis",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "LitPost",
+    "Notion",
+    "Claude Code"
+  ],
+  "summary": "独立开发社交发布工具 LitPost，公开介绍自己如何给 AI 起草的文章安排人工审核。",
+  "verified_works": [
+    {
+      "title": "LitPost 社交内容排期",
+      "description": "从工作动态或过往表现较好的帖子生成草稿，再为 X、LinkedIn 和 Bluesky 排期。",
+      "url": "https://litpost.app/"
+    },
+    {
+      "title": "在 Notion 审核 Claude Code 稿件",
+      "description": "他用 Claude Code 起草文章，只发布在 Notion 中审核通过的版本，并把发布状态写回看板。",
+      "url": "https://x.com/yannisazouz/status/2127089572584837253"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-30T01:17:28+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/706585611013066753",
+    "https://x.com/yannisazouz",
+    "https://x.com/yannisazouz/status/2127089572584837253"
+  ],
+  "service_board": null,
+  "language": "en"
+}

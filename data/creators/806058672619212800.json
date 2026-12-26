@@ -1,0 +1,48 @@
+{
+  "x_user_id": "806058672619212800",
+  "handle": "GuillaumeLample",
+  "display_name": "Guillaume Lample",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "researcher",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Mistral AI",
+    "XLM",
+    "Voxtral"
+  ],
+  "summary": "Mistral AI 联合创始人兼首席科学家，参与跨语言预训练研究，介绍多模态和语音模型的训练进展。",
+  "verified_works": [
+    {
+      "title": "Mistral Large 4 预览",
+      "description": "他介绍了原生多模态训练的预览模型，说明发布时强化学习阶段仍在进行。",
+      "url": "https://x.com/GuillaumeLample/status/2107461898127954001"
+    },
+    {
+      "title": "Voxtral 3.1 语音模型更新",
+      "description": "他在发布说明中分别介绍这次更新中的文本转语音和自动语音识别功能。",
+      "url": "https://x.com/GuillaumeLample/status/2135121753777348627"
+    },
+    {
+      "title": "跨语言语言模型预训练研究",
+      "description": "他和 Alexis Conneau 探讨如何用单语语料和双语平行语料预训练跨语言模型。",
+      "url": "https://arxiv.org/abs/1901.07291"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T05:14:29+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/806058672619212800",
+    "https://x.com/GuillaumeLample",
+    "https://x.com/GuillaumeLample/status/2135121753777348627",
+    "https://x.com/GuillaumeLample/status/2107461898127954001",
+    "https://mistral.ai/about/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

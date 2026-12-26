@@ -1,0 +1,41 @@
+{
+  "x_user_id": "342578839",
+  "handle": "lxbrun",
+  "display_name": "Alex LeBrun",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Nabla",
+    "AMI Labs",
+    "AI research"
+  ],
+  "summary": "AMI Labs 创始团队成员兼 CEO，曾联合创办 Nabla，转任执行董事长和首席 AI 官后继续参与 AI 战略及产品方向。",
+  "verified_works": [
+    {
+      "title": "AMI Labs 创立说明",
+      "description": "他介绍了创始团队和研究方向，说明团队希望开发能理解物理世界的 AI 系统。",
+      "url": "https://x.com/lxbrun/status/2031237426975268886"
+    },
+    {
+      "title": "Nabla 临床文书助手",
+      "description": "这款助手协助医务人员整理就诊对话，起草供本人检查的临床记录。",
+      "url": "https://nabla.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-26T18:54:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/342578839",
+    "https://x.com/lxbrun",
+    "https://x.com/lxbrun/status/2125906046862639214",
+    "https://nabla.com/press-release/nabla-appoints-brian-manning-as-chief-executive-officer-to-lead-next-phase-of-growth"
+  ],
+  "service_board": null,
+  "language": "en"
+}
