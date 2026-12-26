@@ -1,0 +1,40 @@
+{
+  "x_user_id": "98224274",
+  "handle": "omegascorp",
+  "display_name": "Hayk Hovhannisyan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "InkFish",
+    "3D",
+    "游戏",
+    "产品开发"
+  ],
+  "summary": "在 Modelence 工作，业余独立开发游戏和在线工具，分享如何改进玩法和调整产品试用方式。",
+  "verified_works": [
+    {
+      "title": "InkFish 续作的三维画面与多人玩法",
+      "description": "在续作发布前介绍对初代 InkFish 的两项改动，把画面改成三维并加入多人模式。",
+      "url": "https://x.com/omegascorp/status/2136338350680526851"
+    },
+    {
+      "title": "取消限时试用后如何保留免费体验",
+      "description": "回顾取消限时试用的决定，以及免费版本让用户继续体验基础功能的作用。",
+      "url": "https://x.com/omegascorp/status/2135245591693480332"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T13:48:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/98224274",
+    "https://x.com/omegascorp",
+    "https://x.com/omegascorp/status/2136338350680526851"
+  ],
+  "service_board": null,
+  "language": "en"
+}

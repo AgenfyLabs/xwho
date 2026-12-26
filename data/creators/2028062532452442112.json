@@ -1,0 +1,35 @@
+{
+  "x_user_id": "2028062532452442112",
+  "handle": "gamesbylevi",
+  "display_name": "Levi",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Lofi Study Room",
+    "Pomodoro",
+    "智能体",
+    "个人软件"
+  ],
+  "summary": "尝试用 AI 智能体开发个人项目，为自己的学习和工作制作线上自习室。",
+  "verified_works": [
+    {
+      "title": "带番茄钟的线上自习室",
+      "description": "分享测试自制线上自习室的经历，把番茄工作法和低保真风格的学习环境结合起来。",
+      "url": "https://x.com/gamesbylevi/status/2101155808759390504"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-20T20:46:56+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2028062532452442112",
+    "https://x.com/gamesbylevi",
+    "https://x.com/gamesbylevi/status/2101654342952702060"
+  ],
+  "service_board": null,
+  "language": "en"
+}

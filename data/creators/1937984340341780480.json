@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1937984340341780480",
+  "handle": "I71360",
+  "display_name": "Diego",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "视频",
+    "应用 AI",
+    "内容创作"
+  ],
+  "summary": "独立开发 AI 短视频制作工具，用不同角色和场景测试自己写的生成流程。",
+  "verified_works": [
+    {
+      "title": "用自制短视频工具生成角色 Milo",
+      "description": "展示他在开发短视频工具时生成的角色 Milo，并用一段短片呈现角色效果。",
+      "url": "https://x.com/I71360/status/2133965918350745820"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T19:12:24+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1937984340341780480",
+    "https://x.com/I71360",
+    "https://x.com/I71360/status/2134970233375047814"
+  ],
+  "service_board": null,
+  "language": "en"
+}

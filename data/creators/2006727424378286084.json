@@ -1,0 +1,35 @@
+{
+  "x_user_id": "2006727424378286084",
+  "handle": "andymarrows",
+  "display_name": "Andy Marrow",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Livery Build",
+    "Next.js",
+    "桌面应用",
+    "交互设计"
+  ],
+  "summary": "开发 Livery Build，也用业余项目探索桌面上的虚拟宠物怎样与文件夹和程序坞互动。",
+  "verified_works": [
+    {
+      "title": "在空文件夹里露营的桌面猫咪",
+      "description": "介绍为妹妹做的节日桌面宠物，小猫可以乘气球在屏幕上漂浮，也会停在空文件夹里。",
+      "url": "https://x.com/andymarrows/status/2135002916142338472"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T14:36:19+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2006727424378286084",
+    "https://x.com/andymarrows",
+    "https://x.com/andymarrows/status/2136350308376732031"
+  ],
+  "service_board": null,
+  "language": "en"
+}

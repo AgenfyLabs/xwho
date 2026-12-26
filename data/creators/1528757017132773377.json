@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1528757017132773377",
+  "handle": "ktzyy_",
+  "display_name": "Kimberley",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "Jiak Simi",
+    "信息检索",
+    "交互设计",
+    "应用 AI"
+  ],
+  "summary": "自学设计和插画，独立创办 Jiak Simi，分享如何排查地点推荐结果和改进设计流程。",
+  "verified_works": [
+    {
+      "title": "当地点没有出现在推荐结果里",
+      "description": "回顾多次改版之后，层层叠加的搜索逻辑如何增加了定位推荐问题的难度。",
+      "url": "https://x.com/ktzyy_/status/2134114413867409828"
+    },
+    {
+      "title": "设计师如何把 AI 加入工作流程",
+      "description": "把在新加坡 VibeCoders 活动上分享的设计流程整理成文章，介绍自己如何与 AI 一起工作。",
+      "url": "https://x.com/ktzyy_/status/2098614949123867121"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T09:50:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1528757017132773377",
+    "https://x.com/ktzyy_",
+    "https://x.com/ktzyy_/status/2136278459169316969"
+  ],
+  "service_board": null,
+  "language": "en"
+}

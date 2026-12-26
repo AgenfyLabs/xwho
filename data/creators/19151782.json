@@ -1,0 +1,33 @@
+{
+  "x_user_id": "19151782",
+  "handle": "dragosroua",
+  "display_name": "Dragos Roua",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "GGUF",
+    "MacBook Pro",
+    "Raspberry Pi",
+    "LLM 评测"
+  ],
+  "summary": "尝试在笔记本和树莓派上运行本地语言模型，分享模型量化和硬件测试过程。",
+  "verified_works": [
+    {
+      "title": "为 Mac 和树莓派制作四位量化模型",
+      "description": "为在两种硬件上测试社区合并的模型，制作四位量化版本，并说明模型文件与投影组件的区别。",
+      "url": "https://x.com/dragosroua/status/2136517598271459702"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T01:41:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/19151782",
+    "https://x.com/dragosroua",
+    "https://x.com/dragosroua/status/2136517598271459702"
+  ],
+  "service_board": null,
+  "language": "en"
+}

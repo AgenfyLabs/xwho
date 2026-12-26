@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1297442763978551296",
+  "handle": "izharahmadanish",
+  "display_name": "Izhar Ahmad Danish",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "视频",
+    "应用 AI",
+    "内容创作"
+  ],
+  "summary": "独立开发软件，尝试把产品发布片的视觉风格用于 AI 生成的旅行短片。",
+  "verified_works": [
+    {
+      "title": "用 AI 制作巴基斯坦旅游短片",
+      "description": "分享一次短片实验，用模型发布视频作视觉参考，将主题改为巴基斯坦旅行。",
+      "url": "https://x.com/izharahmadanish/status/2134876520846160197"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T13:00:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1297442763978551296",
+    "https://x.com/izharahmadanish",
+    "https://x.com/izharahmadanish/status/2134876520846160197",
+    "https://github.com/iadanish"
+  ],
+  "service_board": null,
+  "language": "en"
+}

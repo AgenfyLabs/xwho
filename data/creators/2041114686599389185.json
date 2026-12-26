@@ -1,0 +1,34 @@
+{
+  "x_user_id": "2041114686599389185",
+  "handle": "SergiuszBuilds",
+  "display_name": "Sergiusz",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Kegel Morse Hero",
+    "交互设计",
+    "个人软件"
+  ],
+  "summary": "独立开发应用，尝试把摩尔斯电码的点和划用作练习节奏，也写应用推广和翻译经历。",
+  "verified_works": [
+    {
+      "title": "把摩尔斯电码变成练习节奏",
+      "description": "介绍 Kegel Morse Hero 的交互设计，把短动作和长动作对应到点和划，拼完一个词就完成一组。",
+      "url": "https://x.com/SergiuszBuilds/status/2089668765482996201"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T03:51:22+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2041114686599389185",
+    "https://x.com/SergiuszBuilds",
+    "https://x.com/SergiuszBuilds/status/2136550390459994334"
+  ],
+  "service_board": null,
+  "language": "en"
+}

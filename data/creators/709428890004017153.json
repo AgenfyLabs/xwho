@@ -1,0 +1,37 @@
+{
+  "x_user_id": "709428890004017153",
+  "handle": "jarekceborski",
+  "display_name": "Jarek",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Kerlig",
+    "LocalCan",
+    "Journal.do",
+    "交互设计"
+  ],
+  "summary": "自筹资金开发 Mac AI 聊天工具 Kerlig、开发工具 LocalCan 和可以随手画画的日记应用 Journal.do。",
+  "verified_works": [
+    {
+      "title": "让手绘标记跟着文字一起移动",
+      "description": "用视频演示 Journal.do 如何把手绘标记固定到单词，文字重新排版时标记也会跟随移动。",
+      "url": "https://x.com/jarekceborski/status/2136022269256204491"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T20:18:03+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/709428890004017153",
+    "https://x.com/jarekceborski",
+    "https://x.com/jarekceborski/status/2136436308629127230",
+    "https://www.kerlig.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

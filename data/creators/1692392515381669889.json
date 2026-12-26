@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1692392515381669889",
+  "handle": "SaulFloresJr",
+  "display_name": "Saul Flores Jr.",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Void Lattice",
+    "Snowverlord",
+    "游戏",
+    "Apple 开发"
+  ],
+  "summary": "创办 Void Lattice，开发 iOS 游戏 Snowverlord，分享从玩法设计到设备性能测试的经历。",
+  "verified_works": [
+    {
+      "title": "如何决定第一款 iOS 游戏何时发布",
+      "description": "回顾为 Snowverlord 扩充世界地图和玩法的过程，以及自己为何决定先发布再继续改进。",
+      "url": "https://x.com/SaulFloresJr/status/2133749894578123068"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-18T16:00:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1692392515381669889",
+    "https://x.com/SaulFloresJr",
+    "https://x.com/SaulFloresJr/status/2133834653912146114"
+  ],
+  "service_board": null,
+  "language": "en"
+}

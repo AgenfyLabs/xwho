@@ -1,0 +1,35 @@
+{
+  "x_user_id": "65514305",
+  "handle": "praneybehl",
+  "display_name": "Praney Behl",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "OneMultiplier Growth",
+    "多 Agent",
+    "工作流",
+    "开发工具"
+  ],
+  "summary": "独立开发 AI 产品，关注多个智能体同时执行任务时，怎样核对每次实验的结果。",
+  "verified_works": [
+    {
+      "title": "跟踪并行智能体的实验结果",
+      "description": "用 OneMultiplier Growth 的早期界面展示多个子任务同时运行的情形，讨论怎样记录各自验证了什么。",
+      "url": "https://x.com/praneybehl/status/2136609637755699480"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T07:46:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/65514305",
+    "https://x.com/praneybehl",
+    "https://x.com/praneybehl/status/2136609637755699480"
+  ],
+  "service_board": null,
+  "language": "en"
+}

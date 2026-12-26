@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1470848234",
+  "handle": "prasann_pandya",
+  "display_name": "Prasann Pandya",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "MyReader AI",
+    "Ken",
+    "智能体",
+    "应用 AI"
+  ],
+  "summary": "开发 MyReader AI 和云端助手 Ken，探索如何让没有编程经验的用户也能把工作交给模型。",
+  "verified_works": [
+    {
+      "title": "让云端助手 Ken 处理日常任务",
+      "description": "介绍怎样把用户已有的模型订阅接入一台持续运行的云端电脑，用来编辑视频和处理邮件。",
+      "url": "https://x.com/prasann_pandya/status/2119018373560361160"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T00:03:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1470848234",
+    "https://x.com/prasann_pandya",
+    "https://x.com/prasann_pandya/status/2136493164923904100"
+  ],
+  "service_board": null,
+  "language": "en"
+}
