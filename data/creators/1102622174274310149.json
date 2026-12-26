@@ -1,0 +1,41 @@
+{
+  "x_user_id": "1102622174274310149",
+  "handle": "jsuarez",
+  "display_name": "Joseph Suarez",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "PufferLib",
+    "CUDA",
+    "Reinforcement learning"
+  ],
+  "summary": "创立 PufferAI，开发开源强化学习库 PufferLib，关注仿真和训练如何更好地利用硬件。",
+  "verified_works": [
+    {
+      "title": "PufferLib 强化学习库",
+      "description": "项目提供训练代码和游戏等模拟环境，开发者可以训练策略并观察智能体如何行动。",
+      "url": "https://github.com/PufferAI/PufferLib"
+    },
+    {
+      "title": "PufferLib 4.0 中的 CUDA 实现",
+      "description": "他回顾团队怎样定位训练瓶颈，解释为什么为网络运算编写专用内核并重新安排内存。",
+      "url": "https://puffer.ai/blog/engineering-4.0/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T02:07:06+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1102622174274310149",
+    "https://x.com/jsuarez",
+    "https://x.com/jsuarez/status/2135074597464613109",
+    "https://puffer.ai/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

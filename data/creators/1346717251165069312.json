@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1346717251165069312",
+  "handle": "model_mechanic",
+  "display_name": "Aditya Ramesh",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Robotics",
+    "CLIP",
+    "Text to image"
+  ],
+  "summary": "负责机器人方向的技术工作，曾以第一作者发表从文字描述生成图像的研究。",
+  "verified_works": [
+    {
+      "title": "文本条件下的零样本图像生成",
+      "description": "他和团队用同一个序列模型处理文字与图像表示，测试模型在新描述下的生成效果。",
+      "url": "https://arxiv.org/abs/2102.12092"
+    },
+    {
+      "title": "用 CLIP 表示分步生成图像",
+      "description": "论文把预测图像表示和解码成图分开，展示怎样保留语义和风格又让细节发生变化。",
+      "url": "https://arxiv.org/abs/2204.06125"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-06-01T00:23:35+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1346717251165069312",
+    "https://x.com/model_mechanic",
+    "https://x.com/model_mechanic/status/2061121420156137608"
+  ],
+  "service_board": null,
+  "language": "en"
+}

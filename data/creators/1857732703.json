@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1857732703",
+  "handle": "peoray_",
+  "display_name": "Emmanuel Raymond",
+  "vertical": "general",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Tapiri",
+    "Nuxt",
+    "macOS"
+  ],
+  "summary": "自筹资金开发多款软件，包括展开常用文本的 Mac 应用 Tapiri 和 Nuxt 项目起步工具。",
+  "verified_works": [
+    {
+      "title": "用 Tapiri 展开常用文本",
+      "description": "用户可以保存提示词和回复模板，输入短缩写后就在当前光标处填入完整内容。",
+      "url": "https://x.com/peoray_/status/2105718899731800192"
+    },
+    {
+      "title": "Nuxt SaaS Kit 的应用起步模板",
+      "description": "把搭建订阅应用时反复需要的功能整理成一套 Nuxt 模板，供开发者继续扩展。",
+      "url": "https://nuxtsaaskit.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-02T01:58:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1857732703",
+    "https://x.com/peoray_",
+    "https://x.com/peoray_/status/2105718899731800192",
+    "https://peoray.dev/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

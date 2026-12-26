@@ -1,0 +1,40 @@
+{
+  "x_user_id": "894667168452825088",
+  "handle": "sonyatweetybird",
+  "display_name": "Sonya Huang",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "investor"
+  ],
+  "sub_tags": [
+    "Sequoia",
+    "Generative AI",
+    "AI applications"
+  ],
+  "summary": "红杉资本投资人，与同事按使用场景梳理生成式 AI 应用，研究产品怎样解决完整的用户问题。",
+  "verified_works": [
+    {
+      "title": "按应用场景重画生成式 AI 地图",
+      "description": "她与 Pat Grady 等在文章中讨论了应用设计的起点如何从展示模型能力转向用户要完成的任务。",
+      "url": "https://sequoiacap.com/article/generative-ai-act-two/"
+    },
+    {
+      "title": "生成式 AI 在创意工作中的早期应用",
+      "description": "这篇较早的文章按内容形式整理生成工具，便于和团队后来按任务分类的研究对照。",
+      "url": "https://www.sequoiacap.com/article/generative-ai-a-creative-new-world/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T06:57:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/894667168452825088",
+    "https://x.com/sonyatweetybird",
+    "https://x.com/sonyatweetybird/status/2134060526036762991",
+    "https://www.sequoiacap.com/people/sonya-huang/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

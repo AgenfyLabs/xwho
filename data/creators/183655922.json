@@ -1,0 +1,31 @@
+{
+  "x_user_id": "183655922",
+  "handle": "NeuralBricolage",
+  "display_name": "Helena Sarin",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Generative art",
+    "Ceramics"
+  ],
+  "summary": "艺术家，把生成模型带进陶瓷创作，也记录手工塑形时作品如何一步步变化。",
+  "verified_works": [
+    {
+      "title": "把生成模型带进陶瓷工作室",
+      "description": "她以一组作品照片谈创作选择，解释自己对生成模型的兴趣既关乎形式，也关乎思考创作的方式。",
+      "url": "https://x.com/NeuralBricolage/status/2100343820265074853"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T11:49:36+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/183655922",
+    "https://x.com/NeuralBricolage",
+    "https://x.com/NeuralBricolage/status/2136670737943433709"
+  ],
+  "service_board": null,
+  "language": "en"
+}

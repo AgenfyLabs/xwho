@@ -1,0 +1,32 @@
+{
+  "x_user_id": "15484497",
+  "handle": "davidad",
+  "display_name": "davidad",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Formal epistemology",
+    "Category theory",
+    "AI"
+  ],
+  "summary": "研究信息处理系统的结构，用形式化笔记讨论人怎样表达信念并判断它们是否相容。",
+  "verified_works": [
+    {
+      "title": "用不一致程度表示信念的形式化笔记",
+      "description": "手稿给每个可能的概率分布赋予一个不一致程度，再用相加的方式合并多条信念。",
+      "url": "https://x.com/davidad/status/2082596957109760348"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-21T07:09:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15484497",
+    "https://x.com/davidad",
+    "https://x.com/davidad/status/2123916771405267376"
+  ],
+  "service_board": null,
+  "language": "en"
+}

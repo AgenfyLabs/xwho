@@ -14,6 +14,15 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "画风训练、游戏资产、三维素材": "Art style training, game assets, 3D content",
+  "助手切换、本地会话、跨工具审查": "Agent switching, local sessions, cross-tool reviews",
+  "需求拆解、验收条件、开发任务交接": "Requirements, acceptance criteria, development handoffs",
+  "跨应用听写、语音输入、文字整理": "Dictation across apps, voice input, text cleanup",
+  "内容选题、关键词研究、旧文更新": "Topic selection, keyword research, content updates",
+  "简报赞助、品牌查询、助手接入": "Newsletter sponsorships, brand searches, assistant integrations",
+  "营销文案、品牌语气、图片生成": "Marketing copy, brand voice, image generation",
+  "强化学习、仿真环境、训练性能": "Reinforcement learning, simulations, training performance",
+  "语音编程、口令识别、连续听写": "Voice coding, spoken shortcuts, streaming dictation",
   "网页摘要、翻译偏好、标签页问答": "Page summaries, translation preferences, questions about open tabs",
   "会话配色、项目图标、待处理提醒": "Session colors, project icons, attention indicators",
   "仓库分析、配置生成、审查习惯": "Repository analysis, configuration generation, review practices",

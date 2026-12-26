@@ -1,0 +1,40 @@
+{
+  "x_user_id": "2539212208",
+  "handle": "sarahcat21",
+  "display_name": "Sarah Catanzaro",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "investor"
+  ],
+  "sub_tags": [
+    "Amplify Partners",
+    "Data labeling",
+    "AI infrastructure"
+  ],
+  "summary": "Amplify Partners 普通合伙人，关注训练数据的挑选、标注方法和模型研发工具。",
+  "verified_works": [
+    {
+      "title": "为什么传统标注方式难以跟上 AI 训练需求",
+      "description": "她从众包服务的发展谈起，梳理模型学习人的偏好时仍需要哪些判断，以及传统分工的局限。",
+      "url": "https://www.amplifypartners.com/blog-posts/annotation-for-ai-doesnt-scale"
+    },
+    {
+      "title": "从 Datology 看训练数据的筛选",
+      "description": "她在投资文章里分析预训练和微调阶段挑选样本的需求，并讨论规模和数据质量的关系。",
+      "url": "https://www.amplifypartners.com/blog-posts/datology"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T02:44:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2539212208",
+    "https://x.com/sarahcat21",
+    "https://x.com/sarahcat21/status/2133996719939707162",
+    "https://www.amplifypartners.com/team/sarah-catanzaro"
+  ],
+  "service_board": null,
+  "language": "en"
+}

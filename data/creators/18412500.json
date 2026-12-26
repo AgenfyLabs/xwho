@@ -1,0 +1,36 @@
+{
+  "x_user_id": "18412500",
+  "handle": "swSalim",
+  "display_name": "Yuyu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Keyword Gap",
+    "SEO",
+    "Web apps"
+  ],
+  "summary": "在新加坡独立开发网站和工具，记录怎样为小网站找出还没覆盖的搜索词。",
+  "verified_works": [
+    {
+      "title": "用 Keyword Gap 对照两个网站的搜索词",
+      "description": "输入自己和竞争对手的域名，报告会列出对方有排名的缺失词、搜索量、难度和对应页面。",
+      "url": "https://keywordgap.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T09:06:30+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/18412500",
+    "https://x.com/swSalim",
+    "https://x.com/swSalim/status/2136267308524036400",
+    "https://www.yuurrific.com/",
+    "https://x.com/swSalim/status/2130316399377875203"
+  ],
+  "service_board": null,
+  "language": "en"
+}

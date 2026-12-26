@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1310309538",
+  "handle": "tejas3732",
+  "display_name": "Tejas Rane",
+  "vertical": "geo",
+  "role_tags": [],
+  "sub_tags": [
+    "Radar Lab",
+    "Newsletters",
+    "AI research tools"
+  ],
+  "summary": "开发 Radar Lab，通过电子简报中的赞助记录整理品牌投放情况，供研究者和 AI 助手查询。",
+  "verified_works": [
+    {
+      "title": "用 Radar Lab 对照电子简报赞助记录",
+      "description": "按品牌查看出现过的简报和相关文案，研究哪些刊物曾经多次获得同一品牌的赞助。",
+      "url": "https://getradarlab.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-26T22:02:24+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1310309538",
+    "https://x.com/tejas3732",
+    "https://x.com/tejas3732/status/2114719296115142764"
+  ],
+  "service_board": null,
+  "language": "en"
+}

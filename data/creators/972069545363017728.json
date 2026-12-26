@@ -1,0 +1,42 @@
+{
+  "x_user_id": "972069545363017728",
+  "handle": "BuildingWaves",
+  "display_name": "Kourosh Ghaffari",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Voicy",
+    "RomeoSEO",
+    "Speech recognition"
+  ],
+  "summary": "从个人和家人的实际需要出发，开发语音输入工具 Voicy 和辅助网站内容维护的 RomeoSEO。",
+  "verified_works": [
+    {
+      "title": "为家人开发的语音输入工具 Voicy",
+      "description": "从父亲使用键盘的困难讲起，说明他如何把语音输入接进平时使用的网页和应用。",
+      "url": "https://usevoicy.com/about/"
+    },
+    {
+      "title": "从自用工具到 RomeoSEO",
+      "description": "他把自己网站上重复进行的选词、内容起草与旧文更新交给一个智能体处理。",
+      "url": "https://romeoseo.com/about"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-08T15:56:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/972069545363017728",
+    "https://x.com/BuildingWaves",
+    "https://x.com/BuildingWaves/status/2130209943710323031",
+    "https://usevoicy.com/",
+    "https://romeoseo.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

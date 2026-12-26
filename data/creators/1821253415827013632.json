@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1821253415827013632",
+  "handle": "Efe_berke_c",
+  "display_name": "Efe Berke Çolaker",
+  "vertical": "general",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Data quality",
+    "SaaS",
+    "Market research"
+  ],
+  "summary": "独立开发 SaaS 产品，也写作探讨企业如何判断市场数据的来源和可信程度。",
+  "verified_works": [
+    {
+      "title": "如何辨别市场意向数据的质量",
+      "description": "在署名文章中区分直接观测、合作方汇总与广告竞价产生的数据，分析每类信息可以支持哪些判断。",
+      "url": "https://getle.ad/blog/intent-data-explained"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T05:56:51+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1821253415827013632",
+    "https://x.com/Efe_berke_c",
+    "https://x.com/Efe_berke_c/status/2132958088105795816"
+  ],
+  "service_board": null,
+  "language": "en"
+}

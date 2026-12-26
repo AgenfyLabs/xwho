@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1204607241179090944",
+  "handle": "jeffistyping",
+  "display_name": "Jeffrey Hui",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Gemini",
+    "Michelangelo",
+    "LLM evaluation"
+  ],
+  "summary": "参与 Gemini 预训练的研究工程师，和同事研究怎样衡量模型理解长篇输入的能力。",
+  "verified_works": [
+    {
+      "title": "Michelangelo 长上下文推理评测",
+      "description": "团队构造可自动评分的合成任务，检验模型能否追踪分散在长文本中的信息并推断潜在结构。",
+      "url": "https://deepmind.google/research/publications/117639/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T22:16:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1204607241179090944",
+    "https://x.com/jeffistyping",
+    "https://x.com/jeffistyping/status/2136103833403289961"
+  ],
+  "service_board": null,
+  "language": "en"
+}

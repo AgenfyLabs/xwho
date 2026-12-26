@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1401949266",
+  "handle": "builderjaydub",
+  "display_name": "JW",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "GPU",
+    "Python",
+    "Computational physics"
+  ],
+  "summary": "开发 GPU 多体物理求解器，也公开展示自己用智能体探索超导问题的实验。",
+  "verified_works": [
+    {
+      "title": "方格 Hubbard 模型的 GPU 求解器",
+      "description": "他发布的 Python 项目在单块 GPU 上做双精度计算，附带示例和一个可独立运行的小型求解器。",
+      "url": "https://github.com/wjw12/gpu-fd-parquet"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T08:04:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1401949266",
+    "https://x.com/builderjaydub",
+    "https://x.com/builderjaydub/status/2134439656305648078",
+    "https://x.com/builderjaydub/status/2124975261456511269"
+  ],
+  "service_board": null,
+  "language": "en"
+}
