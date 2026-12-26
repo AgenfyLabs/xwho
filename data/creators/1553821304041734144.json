@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1553821304041734144",
+  "handle": "ibrahembuilds",
+  "display_name": "Ibrahem Ahmed",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "CrewBot",
+    "FocusFlow",
+    "智能体"
+  ],
+  "summary": "创办 KanyouAI，制作面向团队的智能体工作区 CrewBot 和帮助个人拆解任务的 FocusFlow。",
+  "verified_works": [
+    {
+      "title": "CrewBot 如何为任务分配角色和交付物",
+      "description": "工作区先了解团队的业务，再提出智能体分工。每项任务有明确的负责人、简要说明、状态和需要产出的内容。",
+      "url": "https://github.com/ibrahembuilds/CrewBot"
+    },
+    {
+      "title": "用 FocusFlow 把目标变成可开始的任务",
+      "description": "应用通过几个问题把目标拆成子任务，使用者可以整理顺序，再用专注计时器从其中一项开始。",
+      "url": "https://ibrahemahmed.com/work/focusflow"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-16T10:33:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1553821304041734144",
+    "https://x.com/ibrahembuilds",
+    "https://x.com/ibrahembuilds/status/2133027760251773279",
+    "https://ibrahemahmed.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

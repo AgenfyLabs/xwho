@@ -1,0 +1,34 @@
+{
+  "x_user_id": "2767679609",
+  "handle": "dadhalfdev",
+  "display_name": "Marco Rodrigues",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Tuik",
+    "智能体"
+  ],
+  "summary": "创办 Tuik，为团队开发可自行部署的 AI 助手，帮助使用者查找散落在不同资料中的工作记录。",
+  "verified_works": [
+    {
+      "title": "让 Tuik 在团队自己的服务器上查找资料",
+      "description": "团队把会议记录、邮件、笔记和文档接入自己的工作环境，再向助手提问，查找分散在不同来源的信息。",
+      "url": "https://tuik.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T10:52:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2767679609",
+    "https://x.com/dadhalfdev",
+    "https://x.com/dadhalfdev/status/2135931690770145289",
+    "https://dadhalfdev.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

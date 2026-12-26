@@ -1,0 +1,32 @@
+{
+  "x_user_id": "2083704848218726400",
+  "handle": "mohabbuilds",
+  "display_name": "Mohab Abdelkarim",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "iOS",
+    "Claude Code",
+    "Codex"
+  ],
+  "summary": "学习计算机工程并开发 iOS 应用，通过自己的游戏测试记录编程智能体留下了哪些容易忽略的文件。",
+  "verified_works": [
+    {
+      "title": "游戏自动测试之后，截图去了哪里",
+      "description": "他用游戏画面拼图展示反复测试留下的文件，并建议先让助手列出占空间的目录和用途，再由人判断如何处理。",
+      "url": "https://x.com/mohabbuilds/status/2136533004390744462"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:42:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2083704848218726400",
+    "https://x.com/mohabbuilds",
+    "https://x.com/mohabbuilds/status/2136533004390744462"
+  ],
+  "service_board": null,
+  "language": "en"
+}

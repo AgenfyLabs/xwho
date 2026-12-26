@@ -1,0 +1,36 @@
+{
+  "x_user_id": "2017573759951974400",
+  "handle": "matt__makes",
+  "display_name": "Matt",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "LeadsRover",
+    "Reddit",
+    "SaaS"
+  ],
+  "summary": "创办 LeadsRover，关注怎样从社区里的求助和推荐请求中找出与产品相关的真实问题。",
+  "verified_works": [
+    {
+      "title": "LeadsRover 如何解释一条求助帖的相关性",
+      "description": "工具从网站内容提出检索词和相关社区，并为匹配的帖子给出判断依据，让团队能回看原文和上下文。",
+      "url": "https://leadsrover.io/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T15:49:58+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2017573759951974400",
+    "https://x.com/matt__makes",
+    "https://x.com/matt__makes/status/2135644068126290083",
+    "https://leadsrover.io/demo",
+    "https://x.com/matt__makes/status/2109955005369229313"
+  ],
+  "service_board": null,
+  "language": "en"
+}

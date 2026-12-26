@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1935040560370454529",
+  "handle": "amodev",
+  "display_name": "amo",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Fibonna",
+    "智能体"
+  ],
+  "summary": "创办 Fibonna，研究怎样让不同编程助手在新会话中接续之前的项目决策。",
+  "verified_works": [
+    {
+      "title": "为不同编程助手建立共享记忆的 Fibonna",
+      "description": "他在发布时说明了跨工具保存上下文的用途，让在一段对话里做出的决定可以带到后续的编程会话。",
+      "url": "https://x.com/amodev/status/2136629113616228502"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T09:17:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1935040560370454529",
+    "https://x.com/amodev",
+    "https://x.com/amodev/status/2136632407386456207",
+    "https://x.com/fibonnalabs/status/2135738929722875994"
+  ],
+  "service_board": null,
+  "language": "en"
+}

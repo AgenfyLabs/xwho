@@ -1,0 +1,43 @@
+{
+  "x_user_id": "1600587450514083851",
+  "handle": "natan_ships",
+  "display_name": "Natan Dopieralski",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "SPECTRE Legal",
+    "LLM"
+  ],
+  "summary": "共同创办 SPECTRE Legal 并担任技术负责人，记录如何在法律文档分析中减少模型误判和界面干扰。",
+  "verified_works": [
+    {
+      "title": "用 SPECTRE Legal 从案卷中追溯信息来源",
+      "description": "平台将往来信件、合同和附件里的事实依时间整理，标出材料之间的差异，供使用者回到原始文档核对。",
+      "url": "https://spectrelegal.pl/"
+    },
+    {
+      "title": "模型找到了条款，为什么却把它标为缺失",
+      "description": "他把错误追溯到分类表中的否定句和提示里缺失的说明，还发现缓存没有区分提示版本，修改后仍可能返回旧结果。",
+      "url": "https://x.com/natan_ships/status/2105432754389127451"
+    },
+    {
+      "title": "为什么把单次运行的费用移出工作界面",
+      "description": "他为按席位付费的团队制作了每次运行的费用提示，又考虑到它会让使用者误以为每次操作都要另行付费，随后撤下。",
+      "url": "https://x.com/natan_ships/status/2104711753443500496"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-01T07:01:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1600587450514083851",
+    "https://x.com/natan_ships",
+    "https://x.com/natan_ships/status/2105432754389127451"
+  ],
+  "service_board": null,
+  "language": "en"
+}

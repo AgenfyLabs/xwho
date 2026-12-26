@@ -1,0 +1,33 @@
+{
+  "x_user_id": "2098793567665729539",
+  "handle": "Bora_builds",
+  "display_name": "Bora",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Jev",
+    "TypeSafe AI",
+    "Game development"
+  ],
+  "summary": "开发网页和移动应用，尝试在交互原型里让代码处理规则，让 AI 在有效选项中作决定。",
+  "verified_works": [
+    {
+      "title": "让两个 Jev 智能体对弈四子棋",
+      "description": "他的演示让代码计算各列的实际棋局，再让智能体一次评估所有列，从中选择下一步落子位置。",
+      "url": "https://x.com/Bora_builds/status/2100562864595513450"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-17T20:29:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2098793567665729539",
+    "https://x.com/Bora_builds",
+    "https://x.com/Bora_builds/status/2100562864595513450",
+    "https://x.com/Bora_builds/status/2098799772777738349"
+  ],
+  "service_board": null,
+  "language": "en"
+}

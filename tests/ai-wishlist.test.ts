@@ -84,6 +84,17 @@ const associations = [
   ["132895688", ["Fencio"]],
   ["1979617515866062848", ["Offrun"]],
   ["1683353539312242689", ["LocalGPT"]],
+  ["1364105804996087809", ["post2all"]],
+  ["1241319991372394496", ["Stepshots"]],
+  ["2017573759951974400", ["LeadsRover"]],
+  ["1600587450514083851", ["SPECTRE Legal"]],
+  ["1935040560370454529", ["Fibonna"]],
+  ["1856625261724225536", ["HypeDesk"]],
+  ["1836438388632588288", ["Operic"]],
+  ["1765236702996840448", ["Stashr"]],
+  ["1553821304041734144", ["CrewBot", "FocusFlow"]],
+  ["544294132", ["Replyless"]],
+  ["2767679609", ["Tuik"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(2, "0")}`, display_name: `Person ${String(index).padStart(2, "0")}`, language: "en",
@@ -177,6 +188,18 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Fencio")).toEqual(["Fencio"]);
   expect(names("Offrun")).toEqual(["Offrun"]);
   expect(names("Local GPT")).toEqual(["LocalGPT"]);
+  expect(names("Post 2 All")).toEqual(["post2all"]);
+  expect(names("Stepshots")).toEqual(["Stepshots"]);
+  expect(names("Leads Rover")).toEqual(["LeadsRover"]);
+  expect(names("案卷分析")).toEqual(["SPECTRE Legal"]);
+  expect(names("Fibonna")).toEqual(["Fibonna"]);
+  expect(names("Hype Desk")).toEqual(["HypeDesk"]);
+  expect(names("Operic")).toEqual(["Operic"]);
+  expect(names("Stashr")).toEqual(["Stashr"]);
+  expect(names("Crew Bot")).toEqual(["CrewBot"]);
+  expect(names("Focus Flow")).toEqual(["FocusFlow"]);
+  expect(names("Replyless")).toEqual(["Replyless"]);
+  expect(names("Tuik")).toEqual(["Tuik"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);
