@@ -1,0 +1,39 @@
+{
+  "x_user_id": "375849578",
+  "handle": "VictorMolla14",
+  "display_name": "Víctor Mollá",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "GuruSup",
+    "MCP",
+    "Customer support"
+  ],
+  "summary": "创立 GuruSup，开发能在客服对话中调用企业工具的智能体，关注访问权限和操作记录。",
+  "verified_works": [
+    {
+      "title": "GuruSup 客服智能体",
+      "description": "把帮助台工单与企业应用连接起来，让智能体通过聊天和语音处理客户请求。",
+      "url": "https://gurusup.com/"
+    },
+    {
+      "title": "通过 MCP 连接 GuruSup",
+      "description": "他演示了怎样让不同助手共用一套企业应用连接，并在同一处管理权限、查看操作记录。",
+      "url": "https://x.com/VictorMolla14/status/2119823564178116774"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-10T00:04:56+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/375849578",
+    "https://x.com/VictorMolla14",
+    "https://x.com/VictorMolla14/status/2119823564178116774"
+  ],
+  "service_board": null,
+  "language": "en"
+}

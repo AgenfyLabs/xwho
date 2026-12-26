@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1945757732931346432",
+  "handle": "manishprod",
+  "display_name": "manishprodman",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "NoCapUtils",
+    "WebAssembly"
+  ],
+  "summary": "创办 NoCapUtils，把截图排版、文件处理和视频剪辑放到浏览器本地运行。",
+  "verified_works": [
+    {
+      "title": "NoCapUtils 本地文件工具",
+      "description": "用户可以为截图添加设备外框、裁剪视频或叠加文字，文件处理在当前设备上完成。",
+      "url": "https://nocaputils.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T08:45:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1945757732931346432",
+    "https://x.com/manishprod",
+    "https://x.com/manishprod/status/2136261894793023716"
+  ],
+  "service_board": null,
+  "language": "en"
+}

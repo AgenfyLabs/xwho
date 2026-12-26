@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1679450770448732160",
+  "handle": "xdotdan",
+  "display_name": "x.dan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Cullibrate",
+    "Photography",
+    "RAW"
+  ],
+  "summary": "创立 Cullibrate，开发帮助摄影师在大量 RAW 文件中比较和挑选照片的工作区。",
+  "verified_works": [
+    {
+      "title": "Cullibrate 照片筛选工作区",
+      "description": "摄影师可在多种浏览模式间切换，对照照片并参考 AI 的初步评估做选择。",
+      "url": "https://cullibrate.com/"
+    },
+    {
+      "title": "signed-in 命令行工具",
+      "description": "他介绍了在多台电脑和不同项目间管理编程助手登录状态的命令行工具与技能。",
+      "url": "https://x.com/xdotdan/status/2099816460457742811"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-22T13:02:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1679450770448732160",
+    "https://x.com/xdotdan",
+    "https://x.com/xdotdan/status/2102262120004079785"
+  ],
+  "service_board": null,
+  "language": "en"
+}

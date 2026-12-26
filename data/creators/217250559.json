@@ -1,0 +1,33 @@
+{
+  "x_user_id": "217250559",
+  "handle": "sflorimm",
+  "display_name": "Floro S.",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "DanteShot",
+    "AI portraits"
+  ],
+  "summary": "独立开发多款应用，目前参与制作 AI 人像工具 DanteShot。",
+  "verified_works": [
+    {
+      "title": "DanteShot 人像工具",
+      "description": "这款工具从用户提供的一张自拍生成不同风格的人像。",
+      "url": "https://danteshot.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T22:05:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/217250559",
+    "https://x.com/sflorimm",
+    "https://x.com/sflorimm/status/2136100833750032667"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1695971894418198528",
+  "handle": "berkaybakac",
+  "display_name": "Berkay Bakaç",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Android",
+    "AI coding",
+    ".NET"
+  ],
+  "summary": "软件工程师，公开记录零售终端的工程取舍和使用编程智能体交付生产代码的过程。",
+  "verified_works": [
+    {
+      "title": "编程智能体的任务边界与复核",
+      "description": "他规定各任务允许修改的范围和验收证据，让另一个模型复核重要改动，最后对照代码和测试决定是否发布。",
+      "url": "https://github.com/berkaybakac/ai-native-workflow-case-study"
+    },
+    {
+      "title": "零售查价终端案例",
+      "description": "他分析同一条码在不同门店和销售单位下的定价，以及连续扫码时如何避免较早的响应覆盖新结果。",
+      "url": "https://github.com/berkaybakac/retail-price-checker-case-study"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-16T18:01:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1695971894418198528",
+    "https://x.com/berkaybakac",
+    "https://x.com/berkaybakac/status/2100163073143083422",
+    "https://github.com/berkaybakac"
+  ],
+  "service_board": null,
+  "language": "en"
+}

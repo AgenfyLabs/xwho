@@ -1,0 +1,35 @@
+{
+  "x_user_id": "265814274",
+  "handle": "siddarthpaim",
+  "display_name": "Siddarth Pai",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Sahasranshu",
+    "Data infrastructure"
+  ],
+  "summary": "创立 Sahasranshu Technologies，参与设计把多个数据源汇入同一视图的决策支持系统。",
+  "verified_works": [
+    {
+      "title": "MSAS 海事信息整合系统",
+      "description": "团队发布的试点版本把多种船舶记录合并展示，同时保留每种解释所依据的原始数据。",
+      "url": "https://sahasranshu.com/products/msas"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-08-15T21:15:44+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/265814274",
+    "https://x.com/siddarthpaim",
+    "https://x.com/siddarthpaim/status/2088615624901902806",
+    "https://sahasranshu.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "2381762070",
+  "handle": "sabber_ahamed",
+  "display_name": "Sabber",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "founder"
+  ],
+  "sub_tags": [
+    "Ontor",
+    "Tokenization",
+    "ML"
+  ],
+  "summary": "创立 Ontor，研究对话中的语音变化，也用金融语料比较语言模型分词方案。",
+  "verified_works": [
+    {
+      "title": "金融文本上的分词表对照实验",
+      "description": "他在同一份留出文本上比较两种词表，分析序列长度、内存占用和训练计算量之间的取舍。",
+      "url": "https://x.com/sabber_ahamed/status/2122761201562333586"
+    },
+    {
+      "title": "Ontor 对话语音反馈",
+      "description": "以说话者平时的语音模式为参照，在交谈中提示声音出现的变化。",
+      "url": "https://ontor.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-18T02:38:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2381762070",
+    "https://x.com/sabber_ahamed",
+    "https://x.com/sabber_ahamed/status/2122761201562333586"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,45 @@
+{
+  "x_user_id": "2832427459",
+  "handle": "poteto",
+  "display_name": "Lauren Tan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Grok Bot",
+    "Cursor",
+    "Go"
+  ],
+  "summary": "参与 Grok Bot 开发，制作帮助开发者理解大型代码库和编排智能体的工具。",
+  "verified_works": [
+    {
+      "title": "Grok Bot 团队的开发与交付",
+      "description": "她在 AI Engineer 演讲中介绍团队如何在频繁发布的同时把关代码质量。",
+      "url": "https://x.com/poteto/status/2121673563489140863"
+    },
+    {
+      "title": "How 代码库讲解技能",
+      "description": "根据问题梳理子系统的关键概念、代码位置和执行流程，也可以进一步发起多模型评议。",
+      "url": "https://github.com/poteto/how"
+    },
+    {
+      "title": "Noodle 智能体编排",
+      "description": "这个 Go 项目以技能为单位组织智能体的协作流程。",
+      "url": "https://github.com/poteto/noodle"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T08:15:09+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2832427459",
+    "https://x.com/poteto",
+    "https://x.com/poteto/status/2136254383751098786",
+    "https://github.com/poteto"
+  ],
+  "service_board": null,
+  "language": "en"
+}

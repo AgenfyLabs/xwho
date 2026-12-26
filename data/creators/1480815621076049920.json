@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1480815621076049920",
+  "handle": "TTrimoreau",
+  "display_name": "Thomas Trimoreau",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "FounderDesk",
+    "GrowthX",
+    "SaaS"
+  ],
+  "summary": "独立创办多款软件，开发按客户追踪 AI 成本的 FounderDesk 和辅助写作排期的 GrowthX。",
+  "verified_works": [
+    {
+      "title": "FounderDesk Margin 成本分析",
+      "description": "他演示接入支付和模型服务后，如何按客户查看收入、AI 成本和利润，并为开销设限。",
+      "url": "https://x.com/TTrimoreau/status/2126375249390530643"
+    },
+    {
+      "title": "GrowthX 发帖工作台",
+      "description": "根据作者的主题方向生成帖子草稿，支持安排发布和查看内容表现。",
+      "url": "https://growthx.so/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T23:20:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1480815621076049920",
+    "https://x.com/TTrimoreau",
+    "https://x.com/TTrimoreau/status/2136844484646219825"
+  ],
+  "service_board": null,
+  "language": "en"
+}

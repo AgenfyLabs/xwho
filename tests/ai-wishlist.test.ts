@@ -332,6 +332,21 @@ const associations = [
   ["1444536780372467722", ["Nova"]],
   ["3827710402", ["Guard Skills", "Delegate Skills"]],
   ["1733127218987982849", ["Customa"]],
+  ["2331400403", ["GoLongtail"]],
+  ["706585611013066753", ["LitPost"]],
+  ["825500256", ["Supaslides"]],
+  ["349957702", ["PostFast", "SendHeron"]],
+  ["375849578", ["GuruSup"]],
+  ["2381762070", ["Ontor"]],
+  ["806058672619212800", ["Mistral Large 4", "Voxtral"]],
+  ["1526312725", ["PushyCMO"]],
+  ["10580512", ["Dust"]],
+  ["1480815621076049920", ["FounderDesk Margin", "GrowthX"]],
+  ["1679450770448732160", ["Cullibrate"]],
+  ["342578839", ["Nabla"]],
+  ["1767029215688286208", ["Plany"]],
+  ["1775774741061656576", ["Hundrd", "Routine AI"]],
+  ["2832427459", ["How for Cursor", "Noodle"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -710,6 +725,14 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("智能体改动复审")).toEqual(["Guard Skills"]);
   expect(names("命令行任务分派")).toEqual(["Delegate Skills"]);
   expect(names("扫码问候")).toEqual(["Customa"]);
+  expect(names("品牌配色与字体")).toEqual(["Supaslides"]);
+  expect(names("语音基线")).toEqual(["Ontor"]);
+  expect(names("Mistral Large")).toEqual(["Mistral Large 4"]);
+  expect(names("Voxtral 3.1")).toEqual(["Voxtral"]);
+  expect(names("临床文书助手")).toEqual(["Nabla"]);
+  expect(names("Plany Intelligence")).toEqual(["Plany"]);
+  expect(names("Poteto How")).toEqual(["How for Cursor"]);
+  expect(names("RAW 智能选片")).toEqual(["Cullibrate"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

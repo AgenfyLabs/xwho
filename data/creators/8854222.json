@@ -1,0 +1,40 @@
+{
+  "x_user_id": "8854222",
+  "handle": "auroraeosrose",
+  "display_name": "Elizabeth M Smith",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "PHP",
+    "C",
+    "开源"
+  ],
+  "summary": "使用 C 和 PHP 开发，公开了 PHP 扩展、数据流与过滤器的示例代码。",
+  "verified_works": [
+    {
+      "title": "PHP 扩展编写示例",
+      "description": "她将编写 PHP 扩展所用的示例代码整理在独立仓库中，供开发者对照实践。",
+      "url": "https://github.com/auroraeosrose/php-extensions-code"
+    },
+    {
+      "title": "PHP 数据流分支练习",
+      "description": "不同分支分别演示套接字客户端和服务器、自定义数据流及自定义过滤器。",
+      "url": "https://github.com/auroraeosrose/streams-exercises"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-12T23:36:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/8854222",
+    "https://x.com/auroraeosrose",
+    "https://x.com/auroraeosrose/status/2098797841728582112",
+    "https://github.com/auroraeosrose"
+  ],
+  "service_board": null,
+  "language": "en"
+}
