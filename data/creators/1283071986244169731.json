@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1283071986244169731",
+  "handle": "MacdevM",
+  "display_name": "Mac",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Content workflows",
+    "智能体",
+    "Product experiments"
+  ],
+  "summary": "独立开发者，记录怎样把选题调研与内容起草交给分工不同的 AI 助手。",
+  "verified_works": [
+    {
+      "title": "多个助手协作的内容实验",
+      "description": "记录使用 Grok Bot 组织内容工作的过程，将日常主题追踪和图文初稿分配给不同的助手。",
+      "url": "https://x.com/MacdevM/status/2132151058751205484"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T20:48:10+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1283071986244169731",
+    "https://x.com/MacdevM",
+    "https://x.com/MacdevM/status/2136806275187147133",
+    "https://x.com/MacdevM/status/2132151058751205484"
+  ],
+  "service_board": null,
+  "language": "en"
+}

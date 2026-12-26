@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1755718145468203008",
+  "handle": "martbln_dev",
+  "display_name": "Ilia Stepin",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Interactive design",
+    "Web apps",
+    "Retro devices"
+  ],
+  "summary": "独立开发者，在浏览器里重现老式收录机、磁带和随身听的操作体验。",
+  "verified_works": [
+    {
+      "title": "Side B 磁带设备交互作品",
+      "description": "通过按键、可调的收音刻度盘和磁带仓模拟收录机操作，让同一盒磁带在设备间移动。",
+      "url": "https://sideb.click/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-03T23:54:49+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1755718145468203008",
+    "https://x.com/martbln_dev",
+    "https://x.com/martbln_dev/status/2117646691587477765"
+  ],
+  "service_board": null,
+  "language": "en"
+}

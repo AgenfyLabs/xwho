@@ -14,6 +14,16 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "工单分析、日志核对、案例整理": "Ticket investigation, log checks, case notes",
+  "备份查询、测试站、日志查看": "Backup checks, staging sites, log review",
+  "产品网页、短片生成、内容排期": "Product pages, short video generation, scheduling",
+  "合成语音、说话人核验、通话分析": "Synthetic speech, speaker verification, call analysis",
+  "业务智能体、反馈处理、数据同步": "Business agents, feedback handling, data sync",
+  "智能体通信、任务交换、Laravel 接入": "Agent messaging, task exchange, Laravel integration",
+  "编辑器故障、日志分析、进程排查": "Editor crashes, log analysis, process diagnostics",
+  "个人智能体、会话分组、客户端交互": "Personal agents, conversation groups, client interactions",
+  "智能体邮箱、来信筛选、发信确认": "Agent mailboxes, incoming filters, send approvals",
+  "测试演示、链接收藏、自动标签": "Beta demo, link collection, automatic tags",
   "人脉整理、会前准备、跟进草稿": "Professional connections, meeting prep, follow-up drafts",
   "多账号日历、内容草稿、审批权限": "Account calendars, post drafts, publishing permissions",
   "饮食记录、营养估算、手动修正": "Meal logs, nutrition estimates, manual edits",

@@ -1,0 +1,45 @@
+{
+  "x_user_id": "2546650699",
+  "handle": "marcs_dev",
+  "display_name": "Marc",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Tailwind CSS",
+    "Web design",
+    "Household apps"
+  ],
+  "summary": "开发表格和网页组件的可视化编辑器，也制作家庭分工与任务记录应用。",
+  "verified_works": [
+    {
+      "title": "Table Generator 表格编辑器",
+      "description": "用图形界面调整表格内容与样式，再以不同格式导出。",
+      "url": "https://table-generator.de/"
+    },
+    {
+      "title": "Tailwind Generator 组件编辑器",
+      "description": "通过可视化控件设置网页组件的外观，生成使用 Tailwind CSS 的组件代码。",
+      "url": "https://tailwind-generator.com/"
+    },
+    {
+      "title": "Hometude 家务分工工具",
+      "description": "把家务分配给家庭成员，记录完成情况并用积分和连续记录鼓励参与。",
+      "url": "https://hometude.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T01:12:48+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2546650699",
+    "https://x.com/marcs_dev",
+    "https://x.com/marcs_dev/status/2133973768603369648",
+    "https://marcsfolio.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,37 @@
+{
+  "x_user_id": "913499519593172992",
+  "handle": "ThinksDylan",
+  "display_name": "Dylan",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "智能体",
+    "Workflow automation",
+    "Business software"
+  ],
+  "summary": "Pond AI 创办人兼首席执行官，开发把业务数据和日常应用接入智能体的工具。",
+  "verified_works": [
+    {
+      "title": "Pond AI 业务智能体平台",
+      "description": "通过自然语言描述和现有工具搭建智能体，用于分派业务请求、处理反馈和同步客户资料。",
+      "url": "https://joinpond.ai/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T09:12:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/913499519593172992",
+    "https://x.com/ThinksDylan",
+    "https://x.com/ThinksDylan/status/2135906305504399749",
+    "https://x.com/ThinksDylan/status/2135264287539310988",
+    "https://joinpond.ai/llms.txt"
+  ],
+  "service_board": null,
+  "language": "en"
+}

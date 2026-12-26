@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1767845573695053824",
+  "handle": "manol_ai",
+  "display_name": "Manol T.",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Three.js",
+    "Browser games",
+    "Prototyping"
+  ],
+  "summary": "开发移动应用和浏览器小游戏，用 Three.js 测试把短视频中的互动创意做成可玩的原型。",
+  "verified_works": [
+    {
+      "title": "Slap Petryk 网页游戏开发记录",
+      "description": "发布用 Three.js 制作的点击游戏，记录自己用提示词搭建原型并把它放上网页的过程。",
+      "url": "https://x.com/manol_ai/status/2132733913621557262"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T17:14:15+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1767845573695053824",
+    "https://x.com/manol_ai",
+    "https://x.com/manol_ai/status/2136390052506685519",
+    "https://x.com/manol_ai/status/2132733913621557262"
+  ],
+  "service_board": null,
+  "language": "en"
+}

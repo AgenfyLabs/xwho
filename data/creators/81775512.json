@@ -1,0 +1,52 @@
+{
+  "x_user_id": "81775512",
+  "handle": "tibor_tee",
+  "display_name": "Tibor Sekelj",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "PHP",
+    "Laravel",
+    "智能体"
+  ],
+  "summary": "研究人与智能体协作，开发 Agent2Agent 协议的 PHP 工具和面向 Cursor 用户的排障技能。",
+  "verified_works": [
+    {
+      "title": "Agent2Agent 的 PHP 开发包",
+      "description": "用 PHP 实现智能体之间传递任务和交换消息所需的 Agent2Agent 协议接口。",
+      "url": "https://github.com/tibor-src/a2a-php"
+    },
+    {
+      "title": "Laravel 智能体通信扩展",
+      "description": "把 PHP 开发包接到 Laravel AI SDK，让应用既能提供智能体服务，也能调用远端智能体。",
+      "url": "https://github.com/tibor-src/a2a-laravel"
+    },
+    {
+      "title": "Cursor 故障诊断技能",
+      "description": "指导用户结合编辑器和子进程日志排查闪退、卡顿与 MCP 启动故障。",
+      "url": "https://github.com/tibor-src/diagnose-cursor-crash"
+    },
+    {
+      "title": "Cursor 工作流程实践",
+      "description": "用实际场景讲解如何组织项目规则、指定任务约束并选择可复用的技能。",
+      "url": "https://tibor.io/writing/level-up-your-cursor-workflow"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T17:35:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/81775512",
+    "https://x.com/tibor_tee",
+    "https://x.com/tibor_tee/status/2136757871434166521",
+    "https://tibor.io/",
+    "https://tibor.io/projects"
+  ],
+  "service_board": null,
+  "language": "en"
+}

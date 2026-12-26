@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1693348398873681920",
+  "handle": "letcontactabhi",
+  "display_name": "Abhi",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "macOS",
+    "视频",
+    "智能体"
+  ],
+  "summary": "Craftpad 创办人，参与开发短视频生成工具 LightUGC 和集成到 Mac 访达的云盘 Helumi。",
+  "verified_works": [
+    {
+      "title": "LightUGC 产品短视频助手",
+      "description": "从产品网页和用户给出的创意提取内容，生成可供选择和安排发布的短视频。",
+      "url": "https://lightugc.com/"
+    },
+    {
+      "title": "Helumi 访达云盘",
+      "description": "在 Mac 访达中添加云端磁盘，让用户直接从熟悉的应用打开存放在云端的文件。",
+      "url": "https://www.helumi.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-27T00:24:08+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1693348398873681920",
+    "https://x.com/letcontactabhi",
+    "https://x.com/letcontactabhi/status/2136860625527857553",
+    "https://www.helumi.app/terms"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,45 @@
+{
+  "x_user_id": "17650681",
+  "handle": "linuz90",
+  "display_name": "Fabrizio Rinaldi",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Product design",
+    "智能体",
+    "Writing tools"
+  ],
+  "summary": "设计师兼开发者，曾联合创办 Typefully 和 Mailbrew，现开发个人智能体客户端 Moonstone。",
+  "verified_works": [
+    {
+      "title": "Moonstone 智能体会话设计",
+      "description": "记录为 OpenClaw 和 Hermes 设计客户端时的交互取舍，比较按机器人与按对话组织主题的两种方式。",
+      "url": "https://x.com/linuz90/status/2136785429399577085"
+    },
+    {
+      "title": "Typefully 写作与排期工具",
+      "description": "与合伙人从串文编辑器起步，共同设计和开发了支持内容编写和排期的产品，后已出售。",
+      "url": "https://typefully.com/"
+    },
+    {
+      "title": "Mailbrew 邮件摘要工具",
+      "description": "共同创办并参与设计把喜爱的创作者、链接和通讯汇总为每日邮件的工具。",
+      "url": "https://mailbrew.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T19:25:20+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/17650681",
+    "https://x.com/linuz90",
+    "https://x.com/linuz90/status/2136785429399577085",
+    "https://www.fabrizio.so/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

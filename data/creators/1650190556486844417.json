@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1650190556486844417",
+  "handle": "Lokendratwt",
+  "display_name": "Lokendra",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Web performance",
+    "JavaScript",
+    "APIs"
+  ],
+  "summary": "软件工程师，通过前端页面和接口的打包变化定位重复依赖，记录减少构建体积的方法。",
+  "verified_works": [
+    {
+      "title": "拆解新增卡片视图的打包开销",
+      "description": "排查添加视图后构建体积增加的原因，发现多个接口重复引入数据库映射库，改用轻量请求函数后再测量。",
+      "url": "https://x.com/Lokendratwt/status/2136851027353559296"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T23:46:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1650190556486844417",
+    "https://x.com/Lokendratwt",
+    "https://x.com/Lokendratwt/status/2136851027353559296",
+    "https://engg.space/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -451,6 +451,15 @@ const associations = [
   ["101198215", ["Microlink"]],
   ["887701094884880385", ["One Design"]],
   ["227512407", ["Postede"]],
+  ["1827630563966251008", ["Supahelp"]],
+  ["1897807821216878592", ["Revertix"]],
+  ["1693348398873681920", ["LightUGC"]],
+  ["1412380177703702528", ["Detectif.ai"]],
+  ["913499519593172992", ["Pond AI"]],
+  ["81775512", ["A2A PHP", "Diagnose Cursor Crash"]],
+  ["17650681", ["Moonstone"]],
+  ["829651460795277312", ["Molted Email"]],
+  ["630182011", ["SavedHub"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -968,6 +977,16 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Microlink.io")).toEqual(["Microlink"]);
   expect(names("OneDesign Studio")).toEqual(["One Design"]);
   expect(names("Postede AI")).toEqual(["Postede"]);
+  expect(names("Supa Help")).toEqual(["Supahelp"]);
+  expect(names("Revertix WP")).toEqual(["Revertix"]);
+  expect(names("Light UGC")).toEqual(["LightUGC"]);
+  expect(names("DetectifAI")).toEqual(["Detectif.ai"]);
+  expect(names("JoinPond")).toEqual(["Pond AI"]);
+  expect(names("A2A Laravel")).toEqual(["A2A PHP"]);
+  expect(names("CursorCrash")).toEqual(["Diagnose Cursor Crash"]);
+  expect(names("Moonstone Chat")).toEqual(["Moonstone"]);
+  expect(names("MoltedEmail")).toEqual(["Molted Email"]);
+  expect(names("Saved Hub")).toEqual(["SavedHub"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

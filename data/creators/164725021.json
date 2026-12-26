@@ -1,0 +1,39 @@
+{
+  "x_user_id": "164725021",
+  "handle": "milan_milanovic",
+  "display_name": "Milan Milanović",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Software architecture",
+    "Engineering management",
+    "Technical writing"
+  ],
+  "summary": "《软件工程定律》作者，借工程原则和团队案例讲解软件设计与技术决策。",
+  "verified_works": [
+    {
+      "title": "软件工程定律与配套卡片",
+      "description": "用简明的原则卡片解释组织结构、系统设计和工程协作之间的关系。",
+      "url": "https://lawsofsoftwareengineering.com/"
+    },
+    {
+      "title": "Tech World With Milan 技术通讯",
+      "description": "围绕软件架构、工程领导力和职业成长持续撰写技术通讯。",
+      "url": "https://newsletter.techworld-with-milan.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-05-16T18:35:38+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/164725021",
+    "https://x.com/milan_milanovic",
+    "https://x.com/milan_milanovic/status/2055598040124190750",
+    "https://milan.milanovic.org/",
+    "https://milan.milanovic.org/made/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

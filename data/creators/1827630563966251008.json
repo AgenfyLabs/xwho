@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1827630563966251008",
+  "handle": "jimmy_dj_c",
+  "display_name": "Jimmy",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Customer support",
+    "智能体",
+    "Debugging"
+  ],
+  "summary": "Supahelp 开发者，把客服工单、计费记录和应用日志接到同一套桌面排查工具中。",
+  "verified_works": [
+    {
+      "title": "Supahelp 工单排查助手",
+      "description": "让 AI 智能体对照工单、计费系统、日志和代码，将排查结果整理成可供团队查阅的案例。",
+      "url": "https://www.supahelp.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-22T15:56:26+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1827630563966251008",
+    "https://x.com/jimmy_dj_c",
+    "https://x.com/jimmy_dj_c/status/2113177644967817360"
+  ],
+  "service_board": null,
+  "language": "en"
+}
