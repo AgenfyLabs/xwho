@@ -1,0 +1,35 @@
+{
+  "x_user_id": "194054816",
+  "handle": "tonnoz",
+  "display_name": "Tonino Catapano",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "macOS",
+    "Sound design",
+    "Interaction design"
+  ],
+  "summary": "SlapMac 独立开发者，尝试用 MacBook 的按键和屏幕开合动作触发声音与桌面效果。",
+  "verified_works": [
+    {
+      "title": "SlapMac 桌面交互工具",
+      "description": "提供模拟打字机的键盘反馈和随屏幕合拢而折叠的桌面动画。",
+      "url": "https://slapmac.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T20:23:38+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/194054816",
+    "https://x.com/tonnoz",
+    "https://x.com/tonnoz/status/2136437713565888574",
+    "https://x.com/tonnoz/status/2038549034156060916"
+  ],
+  "service_board": null,
+  "language": "en"
+}

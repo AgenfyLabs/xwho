@@ -1,0 +1,40 @@
+{
+  "x_user_id": "2538331874",
+  "handle": "BastianHinter",
+  "display_name": "Bastian Hinterramskogler",
+  "vertical": "finance",
+  "role_tags": [
+    "researcher",
+    "investor"
+  ],
+  "sub_tags": [
+    "Private equity",
+    "Research",
+    "Corporate governance"
+  ],
+  "summary": "研究企业收购与私募股权投资，关注公司控制权和股东结构怎样影响收购对象的选择。",
+  "verified_works": [
+    {
+      "title": "企业收购与私募股权投资者",
+      "description": "在慕尼黑工业大学的博士论文中分析收购目标的所有权结构与控股股东的激励。",
+      "url": "https://mediatum.ub.tum.de/doc/1072788/1072788.pdf"
+    },
+    {
+      "title": "欧洲大陆企业的私有化研究",
+      "description": "合著论文考察大股东的持股与控制权如何影响上市公司被私有化的可能性。",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-036X.2010.00569.x"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-28T23:34:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2538331874",
+    "https://x.com/BastianHinter",
+    "https://x.com/BastianHinter/status/2104595670334148934"
+  ],
+  "service_board": null,
+  "language": "en"
+}

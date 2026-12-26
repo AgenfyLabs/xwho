@@ -1,0 +1,38 @@
+{
+  "x_user_id": "1534938323520737280",
+  "handle": "Cliffinkent",
+  "display_name": "Cliffinkent",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AI workflows",
+    "教程",
+    "Reporting"
+  ],
+  "summary": "围绕日常工作测试 AI 工具，分享怎样整理项目资料、复用报告模板，并交代演示采用的样本。",
+  "verified_works": [
+    {
+      "title": "用一份周报样本定义输出格式",
+      "description": "用虚构项目的笔记、样例和简短说明演示如何让 Claude 按原格式生成 Word 和 PDF 周报。",
+      "url": "https://x.com/Cliffinkent/status/2121285469551956215"
+    },
+    {
+      "title": "将已有对话整理到 ChatGPT 项目",
+      "description": "用示例说明如何归拢相关对话、写作要求和最新文件，使同一个项目的资料便于查找。",
+      "url": "https://cliffinkent.com/guides/move-three-related-chats-into-chatgpt-project"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T20:36:53+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1534938323520737280",
+    "https://x.com/Cliffinkent",
+    "https://x.com/Cliffinkent/status/2136441046112276810",
+    "https://cliffinkent.com/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,40 @@
+{
+  "x_user_id": "703548055",
+  "handle": "sascha_demant",
+  "display_name": "Sascha Demant",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Interactive web",
+    "Digital archives",
+    "计算机视觉"
+  ],
+  "summary": "Invisible Room 联合创办人，开发实时互动网站，也参与面向博物馆照片档案的图像描述项目。",
+  "verified_works": [
+    {
+      "title": "Poster Column 实时数字海报柱",
+      "description": "团队把街头海报柱做成可以张贴内容的共享网页，来访者能看到其他人同时浏览。",
+      "url": "https://x.com/sascha_demant/status/2104981739739263278"
+    },
+    {
+      "title": "为照片档案生成图像说明的 Caption Creator",
+      "description": "与博物馆团队共同介绍原型，结合照片正反面的扫描件生成图像描述与关键词。",
+      "url": "https://www.museum-pritzwalk.de/seite/852216/bildbeschreibung-mit-k%C3%BCnstlicher-intelligenz-f%C3%BCr-das-fotoarchiv.html"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-30T01:08:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/703548055",
+    "https://x.com/sascha_demant",
+    "https://x.com/sascha_demant/status/2104981739739263278",
+    "https://www.museen-brandenburg.de/en/veranstaltungen/museum-digital-user-tagung"
+  ],
+  "service_board": null,
+  "language": "en"
+}

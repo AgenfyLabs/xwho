@@ -1,0 +1,47 @@
+{
+  "x_user_id": "791392986",
+  "handle": "siimh",
+  "display_name": "Siim Haugas",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "Speech recognition",
+    "Mobile apps",
+    "Product engineering"
+  ],
+  "summary": "Superscribe 独立创办人，把通话和听写内容整理成结构化笔记与后续任务。",
+  "verified_works": [
+    {
+      "title": "Superscribe 通话与会议笔记",
+      "description": "将手机通话和桌面会议整理为文字记录、摘要与跟进事项。",
+      "url": "https://superscribe.io/"
+    },
+    {
+      "title": "通话笔记如何交给对方确认",
+      "description": "比较通话后手动分享笔记与设置自动发送的操作流程。",
+      "url": "https://superscribe.io/blog/2026/11/13/send-your-call-notes-to-the-other-person/"
+    },
+    {
+      "title": "VoxConvo 语音与视频日记",
+      "description": "提供录制、整理和分享简短语音与日常视频的界面。",
+      "url": "https://voxconvo.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T08:28:45+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/791392986",
+    "https://x.com/siimh",
+    "https://x.com/siimh/status/2136257804734517584",
+    "https://x.com/siimh/status/2032542553778630967",
+    "https://haugas.dev/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1385538240162287619",
+  "handle": "zan_sheum",
+  "display_name": "Zannatun Sheum",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Desktop apps",
+    "开源",
+    "Themes"
+  ],
+  "summary": "软件工程师，制作开源桌面主题 Hive Night，用细微的动态光效表现蜂巢场景。",
+  "verified_works": [
+    {
+      "title": "Hive Night 桌面主题",
+      "description": "在 Claude 桌面应用的聊天区后铺设六边形网格，用蓝绿光晕、蜂群和半透明对话区构成主题。",
+      "url": "https://github.com/Errr0rr404/hive-night"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-14T11:10:22+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1385538240162287619",
+    "https://x.com/zan_sheum",
+    "https://x.com/zan_sheum/status/2121440577740755366"
+  ],
+  "service_board": null,
+  "language": "en"
+}

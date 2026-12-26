@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1496443494776205316",
+  "handle": "sheikhlimon_dev",
+  "display_name": "Sheikh Limon",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Fedora",
+    "开源",
+    "RAG"
+  ],
+  "summary": "维护 Fedora 项目应用，开发面向贡献者的文档问答工具和 Linux 桌面插件。",
+  "verified_works": [
+    {
+      "title": "Fedora 贡献者文档问答插件",
+      "description": "在 Matrix 聊天室接收问题，结合关键词和向量检索找到 Fedora 文档中的对应段落并重新排序。",
+      "url": "https://github.com/sheikhlimon/maubot-fedora-contrib"
+    },
+    {
+      "title": "Omarchy 任务与时间插件",
+      "description": "将待办、进行中和已完成任务放入桌面栏，配有计时器和 Markdown 便笺。",
+      "url": "https://github.com/sheikhlimon/omarchy-todo"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-26T20:29:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1496443494776205316",
+    "https://x.com/sheikhlimon_dev",
+    "https://x.com/sheikhlimon_dev/status/2125929830873174296",
+    "https://sheikhlimon.vercel.app/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
