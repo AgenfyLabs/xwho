@@ -1,0 +1,41 @@
+{
+  "x_user_id": "717359704226172928",
+  "handle": "danielhanchen",
+  "display_name": "Daniel Han",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Unsloth",
+    "GGUF",
+    "llama.cpp",
+    "LLM 评测"
+  ],
+  "summary": "与兄弟共同创办 Unsloth，研究如何让开源模型更容易在不同硬件上训练和运行。",
+  "verified_works": [
+    {
+      "title": "排查同一模型在不同推理框架里的表现差异",
+      "description": "对比 llama.cpp 和 vLLM 的推理设置，解释为何评测时需要注意是否保留思考内容。",
+      "url": "https://x.com/danielhanchen/status/2136129345462911311"
+    },
+    {
+      "title": "把微调任务分配到内存和固态硬盘",
+      "description": "介绍 Unsloth 支持在微调 Qwen 和 GGUF 模型时把部分数据转移到内存或固态硬盘的功能。",
+      "url": "https://x.com/danielhanchen/status/2133558488626606559"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T13:42:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/717359704226172928",
+    "https://x.com/danielhanchen",
+    "https://x.com/danielhanchen/status/2136336855532736522",
+    "https://unsloth.ai/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,37 @@
+{
+  "x_user_id": "166138615",
+  "handle": "amasad",
+  "display_name": "Amjad Masad",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "Replit",
+    "REPL",
+    "开发工具",
+    "开发者体验"
+  ],
+  "summary": "创办 Replit 并担任 CEO，关注如何让初学者打开浏览器就能开始编程。",
+  "verified_works": [
+    {
+      "title": "从交互式编程理解 Replit",
+      "description": "从 REPL 的读取、求值和输出循环讲起，解释这套交互方式对 Replit 设计的影响。",
+      "url": "https://amasad.me/replit_ide"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T18:47:09+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/166138615",
+    "https://x.com/amasad",
+    "https://x.com/amasad/status/2136051043624751147",
+    "https://amasad.me/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

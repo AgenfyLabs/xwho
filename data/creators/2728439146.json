@@ -1,0 +1,37 @@
+{
+  "x_user_id": "2728439146",
+  "handle": "hwchase17",
+  "display_name": "Harrison Chase",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "LangChain",
+    "LangSmith",
+    "智能体",
+    "开发工具"
+  ],
+  "summary": "把个人 Python 项目 LangChain 发展成智能体开发工具，随后联合创办同名公司。",
+  "verified_works": [
+    {
+      "title": "LangSmith 沙箱如何保留任务文件",
+      "description": "解释如何让沙箱中的文件系统跟随对话线程，使后续任务能继续使用已有文件。",
+      "url": "https://x.com/hwchase17/status/2136591155232194955"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T06:35:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2728439146",
+    "https://x.com/hwchase17",
+    "https://x.com/hwchase17/status/2136591805915476003",
+    "https://www.langchain.com/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

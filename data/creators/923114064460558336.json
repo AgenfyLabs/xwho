@@ -1,0 +1,35 @@
+{
+  "x_user_id": "923114064460558336",
+  "handle": "maximelabonne",
+  "display_name": "Maxime Labonne",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Liquid AI",
+    "Colab",
+    "大模型",
+    "教程"
+  ],
+  "summary": "负责 Liquid AI 的模型后训练工作，也编写面向研究和工程实践的大语言模型课程。",
+  "verified_works": [
+    {
+      "title": "大语言模型学习路线与实验",
+      "description": "把学习路线与 Colab 笔记本放在一起，读者可以边学模型原理边运行代码。",
+      "url": "https://github.com/mlabonne/llm-course"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T04:22:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/923114064460558336",
+    "https://x.com/maximelabonne",
+    "https://x.com/maximelabonne/status/2135471143591051366"
+  ],
+  "service_board": null,
+  "language": "en"
+}

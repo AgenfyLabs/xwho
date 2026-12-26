@@ -1,0 +1,36 @@
+{
+  "x_user_id": "30439303",
+  "handle": "yoheinakajima",
+  "display_name": "Yohei Nakajima",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author",
+    "investor"
+  ],
+  "sub_tags": [
+    "BabyAGI",
+    "Untapped Capital",
+    "智能体",
+    "Python"
+  ],
+  "summary": "在 Untapped Capital 做投资，业余开发 BabyAGI，研究怎样让智能体组合和调用函数。",
+  "verified_works": [
+    {
+      "title": "BabyAGI 的函数管理框架",
+      "description": "用图记录函数之间的依赖关系，提供查看、执行函数和检查运行日志的界面。",
+      "url": "https://github.com/yoheinakajima/babyagi"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T02:12:24+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/30439303",
+    "https://x.com/yoheinakajima",
+    "https://x.com/yoheinakajima/status/2136525483122806909"
+  ],
+  "service_board": null,
+  "language": "en"
+}

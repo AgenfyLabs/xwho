@@ -1,0 +1,33 @@
+{
+  "x_user_id": "9851872",
+  "handle": "hanusek",
+  "display_name": "Johnny",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "VJFX",
+    "WebGL",
+    "MIDI",
+    "Apple 开发"
+  ],
+  "summary": "开发 VJFX，用 WebGL 制作实时视觉效果，探索如何用手机和音乐设备控制画面。",
+  "verified_works": [
+    {
+      "title": "用 iPhone 和 MIDI 控制 WebGL 画面",
+      "description": "介绍 Mac 上的 VJFX 如何配合手机应用、MIDI 输入和音乐制作软件使用。",
+      "url": "https://x.com/hanusek/status/2129033022465024491"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T21:59:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/9851872",
+    "https://x.com/hanusek",
+    "https://x.com/hanusek/status/2136461786572259636"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,36 @@
+{
+  "x_user_id": "175282603",
+  "handle": "jeremyphoward",
+  "display_name": "Jeremy Howard",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "fast.ai",
+    "fastai",
+    "Python",
+    "应用机器学习"
+  ],
+  "summary": "联合创办 fast.ai，参与设计 fastai 深度学习库，关注怎样让初学者和研究人员使用同一套工具。",
+  "verified_works": [
+    {
+      "title": "fastai 如何设计分层接口",
+      "description": "与 Sylvain Gugger 合著，说明高层接口如何简化常见任务，以及研究人员如何重新组合底层组件。",
+      "url": "https://arxiv.org/abs/2002.04688"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T13:45:46+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/175282603",
+    "https://x.com/jeremyphoward",
+    "https://x.com/jeremyphoward/status/2135975197568319502"
+  ],
+  "service_board": null,
+  "language": "en"
+}

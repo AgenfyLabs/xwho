@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1579783530107883521",
+  "handle": "airesearch12",
+  "display_name": "Florian S",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "DecisionModels",
+    "JevBench",
+    "REAX",
+    "LLM 评测"
+  ],
+  "summary": "运营 JevBench，开发 DecisionModels，把决策模型评测和实际推理服务结合起来。",
+  "verified_works": [
+    {
+      "title": "从 JevBench 评测到 DecisionModels",
+      "description": "介绍在比较决策模型之后，如何用团队的 REAX 引擎提供开源模型推理服务。",
+      "url": "https://x.com/airesearch12/status/2110410684873814482"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T01:31:54+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1579783530107883521",
+    "https://x.com/airesearch12",
+    "https://x.com/airesearch12/status/2135790514737938508"
+  ],
+  "service_board": null,
+  "language": "en"
+}

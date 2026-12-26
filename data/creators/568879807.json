@@ -1,0 +1,36 @@
+{
+  "x_user_id": "568879807",
+  "handle": "tri_dao",
+  "display_name": "Tri Dao",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "FlashAttention",
+    "GPU",
+    "Transformer",
+    "大模型"
+  ],
+  "summary": "在普林斯顿大学研究机器学习系统，参与开发 FlashAttention，关注 GPU 读写数据的开销。",
+  "verified_works": [
+    {
+      "title": "FlashAttention 如何减少显存读写",
+      "description": "与合作者提出分块计算方法，减少计算注意力时显存与片上存储之间的数据往返。",
+      "url": "https://arxiv.org/abs/2205.14135"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-06T12:30:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/568879807",
+    "https://x.com/tri_dao",
+    "https://x.com/tri_dao/status/2129433153072992500",
+    "https://x.com/tri_dao/status/1811453622070444071"
+  ],
+  "service_board": null,
+  "language": "en"
+}

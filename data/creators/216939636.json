@@ -1,0 +1,41 @@
+{
+  "x_user_id": "216939636",
+  "handle": "AndrewYNg",
+  "display_name": "Andrew Ng",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "researcher"
+  ],
+  "sub_tags": [
+    "Coursera",
+    "Stanford",
+    "应用机器学习",
+    "教程"
+  ],
+  "summary": "联合创办 Coursera，在斯坦福大学任教，讲授机器学习基础并梳理 AI 工程师需要的技能。",
+  "verified_works": [
+    {
+      "title": "监督学习中的回归与分类",
+      "description": "与其他讲师共同讲授线性回归和逻辑回归，带领学习者训练模型做预测和二分类。",
+      "url": "https://www.coursera.org/learn/machine-learning"
+    },
+    {
+      "title": "AI 工程技能图谱",
+      "description": "用一张图整理他认为 AI 工程师需要重点掌握的技能。",
+      "url": "https://x.com/AndrewYNg/status/2088302050706686198"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-11T07:09:12+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/216939636",
+    "https://x.com/AndrewYNg",
+    "https://x.com/AndrewYNg/status/2131164355777700156"
+  ],
+  "service_board": null,
+  "language": "en"
+}

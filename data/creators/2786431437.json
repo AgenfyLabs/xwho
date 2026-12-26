@@ -1,0 +1,34 @@
+{
+  "x_user_id": "2786431437",
+  "handle": "mckaywrigley",
+  "display_name": "Mckay Wrigley",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Chatbot UI",
+    "交互设计",
+    "大模型"
+  ],
+  "summary": "开发开源聊天界面 Chatbot UI，也分享自己使用 AI 工具修改应用的经验。",
+  "verified_works": [
+    {
+      "title": "Chatbot UI 的多模型聊天界面",
+      "description": "开源项目展示如何部署一套可连接不同模型的聊天界面。",
+      "url": "https://github.com/mckaywrigley/chatbot-ui"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T07:51:44+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2786431437",
+    "https://x.com/mckaywrigley",
+    "https://x.com/mckaywrigley/status/2133349386956804372"
+  ],
+  "service_board": null,
+  "language": "en"
+}

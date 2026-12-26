@@ -1,0 +1,36 @@
+{
+  "x_user_id": "4823778449",
+  "handle": "mudler_it",
+  "display_name": "Ettore Di Giacinto",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "LocalAI",
+    "Kairos",
+    "parakeet.cpp",
+    "语音 AI"
+  ],
+  "summary": "创建 LocalAI 和 Kairos，探索让本地运行的智能体理解语音、说话人和环境声音。",
+  "verified_works": [
+    {
+      "title": "让本地智能体听懂一段录音",
+      "description": "介绍如何使用 parakeet.cpp 转录语音、区分说话人，并识别交谈时周围发生的声音。",
+      "url": "https://x.com/mudler_it/status/2106444647799083121"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T16:40:55+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/4823778449",
+    "https://x.com/mudler_it",
+    "https://x.com/mudler_it/status/2136019276850978857",
+    "https://github.com/mudler/LocalAI"
+  ],
+  "service_board": null,
+  "language": "en"
+}

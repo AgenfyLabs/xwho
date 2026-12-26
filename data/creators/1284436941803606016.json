@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1284436941803606016",
+  "handle": "ayaboch",
+  "display_name": "Aya Bochman",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "FASHN AI",
+    "ComfyUI",
+    "计算机视觉",
+    "工作流"
+  ],
+  "summary": "联合创办 FASHN AI，撰写教程，帮助开发者把虚拟试衣接入现有的图像处理流程。",
+  "verified_works": [
+    {
+      "title": "在 ComfyUI 中接入虚拟试衣",
+      "description": "演示如何安装 FASHN 的节点，在 ComfyUI 工作流中调用虚拟试衣 API。",
+      "url": "https://fashn.ai/blog/fashn-virtual-try-on-api-now-available-in-comfyui"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T03:02:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1284436941803606016",
+    "https://x.com/ayaboch",
+    "https://x.com/ayaboch/status/2136537964142350596",
+    "https://fashn.ai/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,36 @@
+{
+  "x_user_id": "3300401027",
+  "handle": "ggerganov",
+  "display_name": "Georgi Gerganov",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "llama.cpp",
+    "GGML",
+    "GitHub Actions",
+    "开源维护"
+  ],
+  "summary": "参与开发 llama.cpp，记录团队如何改进持续集成，让代码变更更快得到测试。",
+  "verified_works": [
+    {
+      "title": "llama.cpp 如何调整持续集成流程",
+      "description": "介绍团队如何把大部分 GitHub Actions 缓存放进 Hugging Face Buckets，并通过 Hugging Face Jobs 增加运行测试的机器。",
+      "url": "https://x.com/ggerganov/status/2122331536150114728"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T06:01:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3300401027",
+    "https://x.com/ggerganov",
+    "https://x.com/ggerganov/status/2134046373096165641",
+    "https://github.com/ggml-org/llama.cpp/discussions/11801"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,36 @@
+{
+  "x_user_id": "168984685",
+  "handle": "cemnahit",
+  "display_name": "Cem Kone",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev",
+    "founder"
+  ],
+  "sub_tags": [
+    "Three.js",
+    "ChatGPT",
+    "游戏",
+    "AI 编程"
+  ],
+  "summary": "独立游戏开发者，用 AI 工具制作角色扮演游戏和可以双人对战的街机游戏。",
+  "verified_works": [
+    {
+      "title": "一款可以双人对战的街机篮球游戏",
+      "description": "记录用 ChatGPT、fal 和 Three.js 做篮球游戏的过程，并展示实际玩法。",
+      "url": "https://x.com/cemnahit/status/2134012526132179212"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T05:00:30+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/168984685",
+    "https://x.com/cemnahit",
+    "https://x.com/cemnahit/status/2134755845326225571"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -9,21 +9,37 @@
     "oss-author"
   ],
   "sub_tags": [
-    "工程师",
-    "AI"
+    "LobeHub",
+    "Ant Design",
+    "交互设计",
+    "智能体"
   ],
-  "summary": "AI / 开发方向的中文 X 创作者（工程师、AI）。本人 X 简介要点：「Founder of @LobeHub / Design Engineer / core member of @AntDes…」",
-  "verified_works": [],
+  "summary": "LobeHub 创始人、设计工程师，也是 Ant Design 核心成员，关注智能体记忆与日常交互体验。",
+  "verified_works": [
+    {
+      "title": "智能体记住的内容何时会过时",
+      "description": "回看自己保存的记忆，分析哪些信息随时间失去用途，以及这对智能体记忆设计的影响。",
+      "url": "https://x.com/arvin17x/status/2135076170689548479"
+    },
+    {
+      "title": "用 Interaction Bench 评估交互体验",
+      "description": "介绍 Interaction Bench 0.1 如何用开源应用中的实际操作评估用户感受到的交互表现。",
+      "url": "https://x.com/arvin17x/status/2115870635369140238"
+    }
+  ],
   "quote": null,
   "followers_snapshot": {
     "count": 9517,
     "as_of": "2026-11-24T10:55:42+08:00"
   },
-  "verification_tier": "api-verified",
+  "verification_tier": "deep-verified",
   "claim_status": "unclaimed",
-  "last_post_at": "2026-11-17T11:28:30+08:00",
+  "last_post_at": "2026-12-26T11:59:51+08:00",
   "lead_sources": [
-    "dennisthink-mit"
+    "dennisthink-mit",
+    "https://x.com/i/user/811160412901117952",
+    "https://x.com/arvin17x",
+    "https://x.com/arvin17x/status/2136673318761873869"
   ],
   "service_board": null
 }

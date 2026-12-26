@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1380719534970040322",
+  "handle": "alexalbert__",
+  "display_name": "Alex Albert",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "researcher"
+  ],
+  "sub_tags": [
+    "Anthropic",
+    "Claude",
+    "提示词",
+    "视频"
+  ],
+  "summary": "在 Anthropic 做研究，主持 Inside Anthropic 播客，常用视频和交互示例展示 Claude 的能力。",
+  "verified_works": [
+    {
+      "title": "让 Claude 把解说视频讲得更清楚",
+      "description": "建议在提示词中说明观众缺少背景知识、可能只看一遍，让模型集中讲清少数要点。",
+      "url": "https://x.com/alexalbert__/status/2136114693060313461"
+    },
+    {
+      "title": "用 Opus 生成赛车模拟器",
+      "description": "用视频展示一次提示后由 Opus 5.6 编写代码生成的赛车模拟。",
+      "url": "https://x.com/alexalbert__/status/2135115179168072052"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T23:00:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1380719534970040322",
+    "https://x.com/alexalbert__",
+    "https://x.com/alexalbert__/status/2136114693060313461"
+  ],
+  "service_board": null,
+  "language": "en"
+}

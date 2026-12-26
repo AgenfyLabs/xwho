@@ -1,0 +1,37 @@
+{
+  "x_user_id": "369777416",
+  "handle": "jerryjliu0",
+  "display_name": "Jerry Liu",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "ai-exec"
+  ],
+  "sub_tags": [
+    "LlamaIndex",
+    "LlamaParse",
+    "OCR",
+    "PDF"
+  ],
+  "summary": "联合创办 LlamaIndex 并担任 CEO，专注于从复杂的 PDF 中提取内容。",
+  "verified_works": [
+    {
+      "title": "让文档解析在 CPU 上运行",
+      "description": "介绍团队发布的 OCRia-nano-1.5，并比较它与使用 GPU 的视觉语言模型的文档解析表现。",
+      "url": "https://x.com/jerryjliu0/status/2131115393674784831"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T03:45:36+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/369777416",
+    "https://x.com/jerryjliu0",
+    "https://x.com/jerryjliu0/status/2136548937276215483",
+    "https://www.llamaindex.ai/about"
+  ],
+  "service_board": null,
+  "language": "en"
+}
