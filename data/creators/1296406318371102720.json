@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1296406318371102720",
+  "handle": "ajith_io",
+  "display_name": "Ajith",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "DistilBook",
+    "视频",
+    "Animation"
+  ],
+  "summary": "DistilBook 创始人，开发把说明文档和培训资料转成动画讲解的工具。",
+  "verified_works": [
+    {
+      "title": "DistilBook 从文档生成带解说的动画",
+      "description": "作者先提供原始材料并审阅解说稿，确认后由智能体根据文稿生成动画、旁白和字幕。",
+      "url": "https://distilbook.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T16:23:16+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1296406318371102720",
+    "https://x.com/ajith_io",
+    "https://x.com/ajith_io/status/2136014835624387063"
+  ],
+  "service_board": null,
+  "language": "en"
+}

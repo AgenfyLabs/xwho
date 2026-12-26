@@ -1,0 +1,34 @@
+{
+  "x_user_id": "3218781653",
+  "handle": "thegoodventura",
+  "display_name": "Marcelo Ventura",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Imigrei",
+    "数据分析",
+    "Portugal"
+  ],
+  "summary": "开发 Imigrei，整理葡萄牙人口迁移的公开数据，也记录如何向潜在用户收集反馈。",
+  "verified_works": [
+    {
+      "title": "用 Imigrei 比较葡萄牙人口迁移的统计口径",
+      "description": "仪表板列出各项数据的机构来源和计算方法，区分净迁移、流入人数和外籍居民存量，方便读者理解统计差异。",
+      "url": "https://data.imigrei.pt/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T00:41:42+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3218781653",
+    "https://x.com/thegoodventura",
+    "https://x.com/thegoodventura/status/2133965942845833586",
+    "https://x.com/thegoodventura/status/2130304179004735618",
+    "https://imigrei.pt/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

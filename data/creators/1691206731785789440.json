@@ -1,0 +1,37 @@
+{
+  "x_user_id": "1691206731785789440",
+  "handle": "DaniAcostaAI",
+  "display_name": "Dani Acosta",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "CharacterLab",
+    "WebGL2",
+    "开源"
+  ],
+  "summary": "独立开发开源工具 CharacterLab，用 WebGL2 绘制二维角色，并逐部分比较绘制结果和参考图。",
+  "verified_works": [
+    {
+      "title": "CharacterLab 的分部位绘图评估",
+      "description": "工具把代码生成的画面与参考图分区域比较。编程智能体可以根据各部分的分数修改图形，再次渲染以查看变化。",
+      "url": "https://github.com/CharacterLab/CharacterLab"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-19T00:09:01+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1691206731785789440",
+    "https://x.com/DaniAcostaAI",
+    "https://x.com/DaniAcostaAI/status/2111852059662368996",
+    "https://x.com/DaniAcostaAI/status/2111852056801665520"
+  ],
+  "service_board": null,
+  "language": "en"
+}

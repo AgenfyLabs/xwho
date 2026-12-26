@@ -1,0 +1,34 @@
+{
+  "x_user_id": "562095541",
+  "handle": "shubham_habib",
+  "display_name": "Shubham Kshatriya",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "UpperSearch",
+    "SEO",
+    "Desktop apps"
+  ],
+  "summary": "独立开发桌面搜索研究工具 UpperSearch，把关键词、搜索结果和 AI 回答中的引用放到同一应用里。",
+  "verified_works": [
+    {
+      "title": "UpperSearch 如何对照搜索结果和 AI 引用",
+      "description": "用户可以检查 Google 和 Bing 的结果页、追踪站点外链，再查看品牌在 Google AI Overviews 和 ChatGPT 中出现和被引用的情况。",
+      "url": "https://uppersearch.io/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-20T15:42:50+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/562095541",
+    "https://x.com/shubham_habib",
+    "https://x.com/shubham_habib/status/2112449448857235742"
+  ],
+  "service_board": null,
+  "language": "en"
+}

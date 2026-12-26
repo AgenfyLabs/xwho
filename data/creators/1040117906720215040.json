@@ -1,0 +1,39 @@
+{
+  "x_user_id": "1040117906720215040",
+  "handle": "aniketmaurya",
+  "display_name": "Aniket Maurya",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Celesto CI",
+    "GitHub Actions",
+    "软件工程"
+  ],
+  "summary": "Celesto AI 创始人，开发持续集成工具，研究编程智能体频繁提交代码时如何安排测试。",
+  "verified_works": [
+    {
+      "title": "Celesto CI 的隔离测试环境",
+      "description": "该项目为 GitHub Actions 工作流提供执行器，把并发提交的任务分开运行，并用缓存减少重复准备工作。",
+      "url": "https://celesto.ai/"
+    },
+    {
+      "title": "怎样判断一次改动应该重跑哪些测试",
+      "description": "他对比样式调整和共享认证库更新，建议追踪输入和下游依赖。在无法判定影响范围时再运行整套测试。",
+      "url": "https://x.com/aniketmaurya/status/2136758928386265223"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T17:40:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1040117906720215040",
+    "https://x.com/aniketmaurya",
+    "https://x.com/aniketmaurya/status/2136758928386265223"
+  ],
+  "service_board": null,
+  "language": "en"
+}

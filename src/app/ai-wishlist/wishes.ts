@@ -14,6 +14,18 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "创业案例、照片建模、模型导出": "Startup examples, photo modelling, 3D exports",
+  "关键词对照、品牌引用、搜索排名": "Keyword comparisons, brand citations, search rankings",
+  "命令预览、终端切换、权限审批": "Shell instruction previews, terminal switching, permissions",
+  "网站短片、旁白选择、画面配色": "Website clips, narration options, colour palettes",
+  "角色绘制、局部对照、渲染评分": "Character drawing, region comparisons, render scores",
+  "内容规划、文章撰写、发布渠道": "Content planning, article drafts, publishing channels",
+  "酒店接待、房型说明、多渠道预订": "Hotel reception, room details, multichannel booking",
+  "解说稿审阅、动画生成、字幕样式": "Script review, animation generation, caption styles",
+  "书稿翻译、地域用语、单位换算": "Manuscript translation, local expressions, unit conversion",
+  "任务并发、执行器缓存、环境隔离": "Parallel jobs, runner caching, isolated environments",
+  "模型路由、本地推理、流式回复": "Model routing, local inference, streamed responses",
+  "共享预算、月度对比、AI 建议": "Shared budgets, monthly comparisons, AI suggestions",
   "分镜修改、配音调整、竖屏排期": "Scene edits, voice controls, vertical video scheduling",
   "训练照片、并排对照、变化描述": "Progress photos, side-by-side views, change descriptions",
   "工作区、共享记忆、日历联动": "Workspaces, shared memory, calendar sync",

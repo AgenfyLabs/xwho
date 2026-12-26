@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1186185929591013377",
+  "handle": "samuelhyravy",
+  "display_name": "Samuel",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Retail",
+    "Claude Code",
+    "Testing"
+  ],
+  "summary": "参与经营斯洛伐克的眼镜零售连锁店，记录把 AI 用于门店内部系统时的实际限制。",
+  "verified_works": [
+    {
+      "title": "眼镜零售系统怎样验收智能体的工作",
+      "description": "他以自己参与管理的门店为例，说明怎样用内部数据和自动化测试检查任务结果，并把例外情况留给人审核。",
+      "url": "https://x.com/samuelhyravy/status/2136728730621894707"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T18:09:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1186185929591013377",
+    "https://x.com/samuelhyravy",
+    "https://x.com/samuelhyravy/status/2136766397661249590"
+  ],
+  "service_board": null,
+  "language": "en"
+}

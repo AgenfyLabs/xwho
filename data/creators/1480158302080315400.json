@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1480158302080315400",
+  "handle": "TheLawrenceMac",
+  "display_name": "Lawrence Macalpine",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Brewsty",
+    "Inventory",
+    "SaaS"
+  ],
+  "summary": "Brewsty 联合创始人，开发供啤酒厂管理生产、库存和成本的软件。",
+  "verified_works": [
+    {
+      "title": "Brewsty 把酿造批次和单位成本连起来",
+      "description": "啤酒厂可以用配方成本和实际产量计算每桶成本，再结合包装、库存和销售记录查看各环节的数据。",
+      "url": "https://brewstyapp.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T03:30:51+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1480158302080315400",
+    "https://x.com/TheLawrenceMac",
+    "https://x.com/TheLawrenceMac/status/2136545227150143753"
+  ],
+  "service_board": null,
+  "language": "en"
+}

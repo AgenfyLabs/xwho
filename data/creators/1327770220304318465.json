@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1327770220304318465",
+  "handle": "programmerByDay",
+  "display_name": "Arman",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "MicroPoster",
+    "SaaS",
+    "Social media"
+  ],
+  "summary": "AI 工程师，业余时间独立开发 MicroPoster，处理同一篇内容在不同社交平台上的发布格式。",
+  "verified_works": [
+    {
+      "title": "MicroPoster 如何处理连帖和投票",
+      "description": "作者可以指定内容从哪个账号发出、同步到哪些平台，再分别设置引用帖和连帖的处理方式。目标平台支持投票时可以保留投票形式。",
+      "url": "https://microposter.so/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T18:15:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1327770220304318465",
+    "https://x.com/programmerByDay",
+    "https://x.com/programmerByDay/status/2136767978448536019",
+    "https://x.com/programmerByDay/status/2107936287093338198"
+  ],
+  "service_board": null,
+  "language": "en"
+}
