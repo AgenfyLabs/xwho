@@ -153,6 +153,16 @@ const products: (Product & { ownerId: string })[] = [
     topics: "云端沙箱、任务隔离、会话延续", aliases: "Cloudroom 编程工作区" },
   { name: "TimeVP", icon: "timevp", category: "AI 助手", ownerId: "2097720418690035712",
     topics: "工时汇总、项目归类、时段修正", aliases: "Time VP 项目工时" },
+  { name: "Merge Agent Handler", icon: "mergehandler", category: "编程工具", ownerId: "74246812",
+    topics: "连接器配置、工具调用授权、审计记录", aliases: "Merge Agent Handler 工具调用" },
+  { name: "REPPED", icon: "repped", category: "AI 助手", ownerId: "15411204",
+    topics: "艺术家档案、作品补录、同名辨别", aliases: "ArtsEnvoy 艺术家助手" },
+  { name: "Fencio", icon: "fencio", category: "编程工具", ownerId: "132895688",
+    topics: "操作审批、权限规则、拦截日志", aliases: "Fencio 智能体权限" },
+  { name: "Offrun", icon: "offrun", category: "编程工具", ownerId: "1979617515866062848",
+    topics: "编程会话、项目分组、云端定时任务", aliases: "Offrun 桌面编程助手" },
+  { name: "LocalGPT", icon: "localgpt", category: "AI 助手", ownerId: "1683353539312242689",
+    topics: "本地文档、混合检索、模型切换", aliases: "Local GPT 私有文档问答" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

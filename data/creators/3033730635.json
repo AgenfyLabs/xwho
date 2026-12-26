@@ -1,0 +1,32 @@
+{
+  "x_user_id": "3033730635",
+  "handle": "EXM7777",
+  "display_name": "Machina",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Gemini",
+    "视频",
+    "教程"
+  ],
+  "summary": "以 Machina 的名字制作 AI 工具视频教程，通过屏幕演示讲解模型在实际任务中的用法。",
+  "verified_works": [
+    {
+      "title": "Gemini 4 Neon 的操作视频",
+      "description": "他用一段长视频演示自己如何使用 Gemini 4 Neon，并在同一讨论串附上另一节关于 Antigravity 的教程。",
+      "url": "https://x.com/EXM7777/status/2135770336826146830"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T00:11:43+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3033730635",
+    "https://x.com/EXM7777",
+    "https://x.com/EXM7777/status/2135770336826146830"
+  ],
+  "service_board": null,
+  "language": "en"
+}

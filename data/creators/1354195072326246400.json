@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1354195072326246400",
+  "handle": "FredaDuan",
+  "display_name": "Freda Duan",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "AI infrastructure",
+    "LLM"
+  ],
+  "summary": "撰写关于模型效率和 AI 基础设施的分析，讨论怎样区分使用量、计算需求和模型服务收入。",
+  "verified_works": [
+    {
+      "title": "为什么词元用量不能直接代表算力需求",
+      "description": "她从完成相同任务需要多少计算量入手，讨论效率变化如何影响对词元消耗、服务收入和芯片需求的解读。",
+      "url": "https://x.com/FredaDuan/status/2124325047120900224"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-22T10:12:13+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1354195072326246400",
+    "https://x.com/FredaDuan",
+    "https://x.com/FredaDuan/status/2124325047120900224",
+    "https://x.com/FredaDuan/status/2123088477868736729"
+  ],
+  "service_board": null,
+  "language": "en"
+}

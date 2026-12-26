@@ -1,0 +1,39 @@
+{
+  "x_user_id": "9861262",
+  "handle": "visionik",
+  "display_name": "visionik",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "SDL",
+    "Kitty",
+    "开源"
+  ],
+  "summary": "开发 sdl-kitty，探索怎样让图形程序通过终端显示画面，并保留远程操作的方式。",
+  "verified_works": [
+    {
+      "title": "用 sdl-kitty 将 SDL 画面送入终端",
+      "description": "这个视频驱动通过 Kitty 图形协议呈现 SDL3 程序画面，并使用兼容层支持 SDL2 应用。",
+      "url": "https://github.com/visionik/sdl-kitty"
+    },
+    {
+      "title": "图形界面和视频在终端中的运行演示",
+      "description": "他展示了界面组件和视频播放的效果，介绍哪些终端可以使用该驱动，以及本地和远程会话的区别。",
+      "url": "https://x.com/visionik/status/2127217506913845599"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-14T07:41:54+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/9861262",
+    "https://x.com/visionik",
+    "https://x.com/visionik/status/2132259748212863069"
+  ],
+  "service_board": null,
+  "language": "en"
+}

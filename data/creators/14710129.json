@@ -1,0 +1,33 @@
+{
+  "x_user_id": "14710129",
+  "handle": "PeterDiamandis",
+  "display_name": "Peter H. Diamandis",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Moonshots",
+    "XPRIZE"
+  ],
+  "summary": "创办 XPRIZE 并主持 Moonshots，通过访谈追问研究者和技术创业者如何判断 AI 发展的风险。",
+  "verified_works": [
+    {
+      "title": "在 Moonshots 讨论是否应放慢 AI 研发",
+      "description": "他和 Emad Mostaque 从研究人员的公开警告谈起，讨论减缓研发的理由和继续推动技术发展的考量。",
+      "url": "https://www.diamandis.com/podcast/should-we-slow-down-ai-progress"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T07:01:57+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/14710129",
+    "https://x.com/PeterDiamandis",
+    "https://x.com/PeterDiamandis/status/2136598349142765675"
+  ],
+  "service_board": null,
+  "language": "en"
+}

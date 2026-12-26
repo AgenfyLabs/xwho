@@ -14,6 +14,11 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "连接器配置、工具调用授权、审计记录": "Connector setup, tool permissions, audit logs",
+  "艺术家档案、作品补录、同名辨别": "Artist profiles, project credits, name matching",
+  "操作审批、权限规则、拦截日志": "Action approvals, access rules, blocked actions",
+  "编程会话、项目分组、云端定时任务": "Coding sessions, project groups, cloud schedules",
+  "本地文档、混合检索、模型切换": "Local documents, hybrid search, model switching",
   "意向信号、客户匹配、反馈跟进": "Intent signals, prospect matching, follow-up",
   "电话交办、任务回拨、故障说明": "Phone requests, callbacks, issue summaries",
   "硬件识别、本地推理、服务管理": "Hardware detection, local inference, service management",

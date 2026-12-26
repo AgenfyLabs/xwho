@@ -79,6 +79,11 @@ const associations = [
   ["1163045996755951619", ["PDF Vector"]],
   ["1648699406760255488", ["Cloudroom"]],
   ["2097720418690035712", ["TimeVP"]],
+  ["74246812", ["Merge Agent Handler"]],
+  ["15411204", ["REPPED"]],
+  ["132895688", ["Fencio"]],
+  ["1979617515866062848", ["Offrun"]],
+  ["1683353539312242689", ["LocalGPT"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(2, "0")}`, display_name: `Person ${String(index).padStart(2, "0")}`, language: "en",
@@ -167,6 +172,11 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("PDFVector")).toEqual(["PDF Vector"]);
   expect(names("Cloudroom")).toEqual(["Cloudroom"]);
   expect(names("Time VP")).toEqual(["TimeVP"]);
+  expect(names("Merge Agent Handler")).toEqual(["Merge Agent Handler"]);
+  expect(names("ArtsEnvoy")).toEqual(["REPPED"]);
+  expect(names("Fencio")).toEqual(["Fencio"]);
+  expect(names("Offrun")).toEqual(["Offrun"]);
+  expect(names("Local GPT")).toEqual(["LocalGPT"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

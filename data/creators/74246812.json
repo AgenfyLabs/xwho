@@ -1,0 +1,35 @@
+{
+  "x_user_id": "74246812",
+  "handle": "GilFeig",
+  "display_name": "Gil Feig",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Merge",
+    "Agent Handler",
+    "MCP"
+  ],
+  "summary": "共同创办 Merge，参与建设连接智能体和企业软件的工具调用平台 Agent Handler。",
+  "verified_works": [
+    {
+      "title": "Merge Agent Handler 如何处理一次工具调用",
+      "description": "文档用一次请求串起连接器、凭据管理和审计记录，说明智能体如何在用户已授权的应用中调用工具。",
+      "url": "https://docs.merge.dev/merge-agent-handler/overview"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T23:30:15+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/74246812",
+    "https://x.com/GilFeig",
+    "https://x.com/GilFeig/status/2135759899120328978",
+    "https://www.merge.dev/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

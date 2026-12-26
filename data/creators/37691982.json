@@ -1,0 +1,37 @@
+{
+  "x_user_id": "37691982",
+  "handle": "attacomsian",
+  "display_name": "Atta",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Tabcast",
+    "Vitals",
+    "macOS"
+  ],
+  "summary": "制作 Mac 桌面应用 Tabcast 和 Vitals，分别用于查找散落的标签页和排查占用系统资源的进程。",
+  "verified_works": [
+    {
+      "title": "用 Tabcast 搜索标签页和预览窗口",
+      "description": "发布视频展示跨浏览器查找标签页的方法，并在切换窗口之前显示应用缩略图，常用标签页可以绑定数字快捷键。",
+      "url": "https://x.com/attacomsian/status/2135038363367592194"
+    },
+    {
+      "title": "在 Vitals 中追踪 Mac 应用的资源用量",
+      "description": "监视器将处理器、内存、磁盘和网络活动放在一起，用户可以从总览下钻到关联的应用和进程。",
+      "url": "https://vitalsmac.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-21T23:43:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/37691982",
+    "https://x.com/attacomsian",
+    "https://x.com/attacomsian/status/2135038363367592194"
+  ],
+  "service_board": null,
+  "language": "en"
+}
