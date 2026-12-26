@@ -8,7 +8,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { useQA } from "./qa-status";
 import { XMark } from "./x-identity";
 
-const pages = [["/", "找创作者"], ["/tracks", "赛道"], ["/rankings", "排行榜"], ["/events", "今日大事件"], ["/questions", "我的问答"]] as const;
+const pages = [["/", "找创作者"], ["/ai-wishlist", "AI 许愿"], ["/tracks", "赛道"], ["/rankings", "排行榜"], ["/events", "今日大事件"], ["/questions", "我的问答"]] as const;
 const repo = "https://github.com/AgenfyLabs/xwho";
 
 const isPrivate = (path: string) => /^\/(?:questions|q|dashboard|connect|oauth)(?:\/|$)/.test(path);

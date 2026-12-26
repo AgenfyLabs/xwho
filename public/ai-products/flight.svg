@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 252" fill="none">
+  <defs>
+    <linearGradient id="trail" x1="0" y1="204" x2="294" y2="133" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2482dd" stop-opacity="0"/>
+      <stop offset=".55" stop-color="#4595ef"/>
+      <stop offset="1" stop-color="#1466d6"/>
+    </linearGradient>
+    <linearGradient id="wing" x1="312" y1="100" x2="427" y2="179" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#81caff"/>
+      <stop offset=".54" stop-color="#369afb"/>
+      <stop offset="1" stop-color="#1972ee"/>
+    </linearGradient>
+    <linearGradient id="top" x1="241" y1="63" x2="432" y2="63" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#45a1ff"/>
+      <stop offset="1" stop-color="#c6eaff"/>
+    </linearGradient>
+    <linearGradient id="crease" x1="302" y1="121" x2="412" y2="45" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0950c7"/>
+      <stop offset="1" stop-color="#409bfd"/>
+    </linearGradient>
+    <path id="star" d="M0-15Q1-2 12 0Q1 2 0 15Q-1 2-12 0Q-1-2 0-15Z"/>
+  </defs>
+  <path d="M0 178C71 246 240 200 197 137C162 87 117 168 202 176C242 180 273 161 294 139"
+    stroke="url(#trail)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="7 9"/>
+  <path d="M240 94 457 31 303 123Z" fill="url(#top)"/>
+  <path d="m303 123 154-92-144 149z" fill="url(#crease)"/>
+  <path d="m313 180 16-45 128-104z" fill="#1044af"/>
+  <path d="m313 180 16-45 34 18z" fill="#163f93"/>
+  <path d="M329 135 457 31 394 201Z" fill="url(#wing)"/>
+  <path d="M240 94 457 31 329 135l-16 45" stroke="white" stroke-width="1.4" stroke-linejoin="round" stroke-opacity=".8"/>
+  <path d="m329 135 65 66-13-23Z" fill="#1c70dc" opacity=".48"/>
+  <path d="M242 94 455 32 303 123Z" stroke="white" stroke-linejoin="round" stroke-opacity=".52"/>
+  <use href="#star" transform="translate(200 72) scale(1.15)" fill="#f5ad21"/>
+  <use href="#star" transform="translate(228 47) scale(.49)" fill="#378df1"/>
+  <use href="#star" transform="translate(475 146) scale(1.12)" fill="#3c91f4"/>
+  <use href="#star" transform="translate(459 176) scale(.65)" fill="#ffb62a"/>
+  <use href="#star" transform="translate(268 202) scale(.55)" fill="#4599fa"/>
+  <circle cx="340" cy="38" r="3.2" fill="#66adff"/>
+  <circle cx="497" cy="88" r="3.8" fill="#ffbc35"/>
+</svg>
