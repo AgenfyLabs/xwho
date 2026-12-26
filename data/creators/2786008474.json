@@ -1,0 +1,44 @@
+{
+  "x_user_id": "2786008474",
+  "handle": "nico_lrx",
+  "display_name": "Nicolas Le Roux",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "TurkishFluent",
+    "Français Avec Marcel",
+    "EdTech"
+  ],
+  "summary": "创办法语练习应用 Français Avec Marcel，与教师 Sibel 共同打造 TurkishFluent，负责土耳其语学习产品的设计和推广。",
+  "verified_works": [
+    {
+      "title": "用例句讲清法语短语中的连字符",
+      "description": "在 Français Avec Marcel 的署名教程中，用例句解释 c’est-à-dire 的拼写，再与其他短语的连字符规则作对比。",
+      "url": "https://francaisavecmarcel.fr/blog/c-est-a-dire-trait-union"
+    },
+    {
+      "title": "两个读音相同的法语表达怎样区分",
+      "description": "用句子结构解释 c’est 和 s’est 的区别，帮助学习者在写作时选择正确的形式。",
+      "url": "https://francaisavecmarcel.fr/blog/c-est-ou-s-est"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-22T22:12:04+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2786008474",
+    "https://x.com/nico_lrx",
+    "https://x.com/nico_lrx/status/2135377839302005119",
+    "https://x.com/nico_lrx/status/2134762537061175695",
+    "https://turkishfluent.com/about",
+    "https://turkishfluent.com/",
+    "https://francaisavecmarcel.fr/apropos"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,33 @@
+{
+  "x_user_id": "1884131461130825728",
+  "handle": "localjulius",
+  "display_name": "Julius",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Rust",
+    "CUDA",
+    "QLoRA",
+    "智能体"
+  ],
+  "summary": "为保加利亚语电话助手开发本地推理引擎，记录模型量化、语音响应延迟和结构化输出的实验。",
+  "verified_works": [
+    {
+      "title": "在单张显卡上运行保加利亚语电话助手",
+      "description": "在开发记录中解释怎样为通话场景定制 Rust 和 CUDA 推理流程，以及如何约束工具调用的输出格式。",
+      "url": "https://x.com/localjulius/status/2135828611949334781"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-24T04:03:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1884131461130825728",
+    "https://x.com/localjulius",
+    "https://x.com/localjulius/status/2135828611949334781"
+  ],
+  "service_board": null,
+  "language": "en"
+}

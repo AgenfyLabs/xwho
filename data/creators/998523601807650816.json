@@ -1,0 +1,38 @@
+{
+  "x_user_id": "998523601807650816",
+  "handle": "marcushorndt",
+  "display_name": "Marcus Horndt",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Claude",
+    "交互设计"
+  ],
+  "summary": "独立开发通话原型和工作室表单，记录如何缩小产品范围、重做旧原型并简化表单。",
+  "verified_works": [
+    {
+      "title": "从搁置的项目重做一款通话应用",
+      "description": "讲述自己如何让 Claude 对照旧代码重做通话原型，先解决拨号和音频连接，把联系人和号码预订留到以后。",
+      "url": "https://x.com/marcushorndt/status/2135447710073270585"
+    },
+    {
+      "title": "给瑜伽工作室预填表单",
+      "description": "展示怎样用一个模板变量生成各工作室专用的链接，打开页面时就能填好已有信息。",
+      "url": "https://x.com/marcushorndt/status/2136477484912664631"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T23:01:40+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/998523601807650816",
+    "https://x.com/marcushorndt",
+    "https://x.com/marcushorndt/status/2136477484912664631"
+  ],
+  "service_board": null,
+  "language": "en"
+}

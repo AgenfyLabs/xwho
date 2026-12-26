@@ -95,6 +95,18 @@ const products: (Product & { ownerId: string })[] = [
     topics: "个人客户管理、对话检索、跟进提醒", aliases: "You Spot Solo CRM YouSpot.com" },
   { name: "Agent Swarm", icon: "agentswarm", category: "编程工具", ownerId: "480233486",
     topics: "任务分派、执行进度、编辑器集成", aliases: "Desplega agent-swarm.dev AgentSwarm" },
+  { name: "OnDevice LLM", icon: "ondevicellm", category: "AI 助手", ownerId: "4774517295",
+    topics: "离线对话、模型导入、内存限制", aliases: "On Device LLM iPhone GGUF 离线模型" },
+  { name: "Offview", icon: "offview", category: "编程工具", ownerId: "225323876",
+    topics: "浏览器回放、信息遮挡、录像导出", aliases: "Off View 浏览器录制" },
+  { name: "Tasqex", icon: "tasqex", category: "编程工具", ownerId: "788724763",
+    topics: "任务看板、智能体协作、MCP 接口", aliases: "Kanban 看板协作" },
+  { name: "Lingue", icon: "lingue", category: "AI 助手", ownerId: "1445819223771533313",
+    topics: "商店截图、文案生成、多语言排版", aliases: "应用商店 ASO Indie AI Labs" },
+  { name: "TurkishFluent", icon: "turkishfluent", category: "AI 助手", ownerId: "2786008474",
+    topics: "土耳其语对话、口语纠错、词汇复习", aliases: "Turkish Fluent 土耳其语学习" },
+  { name: "Français Avec Marcel", icon: "marcel", category: "AI 助手", ownerId: "2786008474",
+    topics: "法语拼写、听写练习、语法讲解", aliases: "Francais avec Marcel 法语学习" },
 ];
 
 export function wishlistEntries(creators: Creator[]): WishEntry[] {

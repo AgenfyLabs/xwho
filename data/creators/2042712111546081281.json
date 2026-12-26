@@ -1,0 +1,35 @@
+{
+  "x_user_id": "2042712111546081281",
+  "handle": "Mavrix2026",
+  "display_name": "Markus Bechler",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "MB Clubs",
+    "iOS",
+    "Apple Wallet"
+  ],
+  "summary": "业余开发移动应用，把室内高尔夫场地的时段预约和到场流程做进 MB Clubs。",
+  "verified_works": [
+    {
+      "title": "从预订练习时段到入场的手机流程",
+      "description": "球友可以在 iPhone 上选择时段、管理预约、查看剩余时长，并将入场凭证加入 Apple Wallet。",
+      "url": "https://apps.apple.com/au/app/mb-clubs/id6760751539"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-10T16:32:33+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2042712111546081281",
+    "https://x.com/Mavrix2026",
+    "https://x.com/Mavrix2026/status/2130943740118474975",
+    "https://mb-clubs.de/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

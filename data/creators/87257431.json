@@ -1,0 +1,36 @@
+{
+  "x_user_id": "87257431",
+  "handle": "illyism",
+  "display_name": "Ilias Ism",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Whisper",
+    "SRT",
+    "CLI",
+    "TypeScript"
+  ],
+  "summary": "维护音视频转录工具 transcribe-cli，也撰文研究搜索排名与社交账号之间的关系。",
+  "verified_works": [
+    {
+      "title": "用一条命令生成带时间轴的字幕",
+      "description": "用 Whisper 把音视频转成 SRT 字幕，方便在剪辑软件里对照长视频修改文本。",
+      "url": "https://github.com/Illyism/transcribe-cli"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-23T11:46:44+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/87257431",
+    "https://x.com/illyism",
+    "https://x.com/illyism/status/2135582853371248691",
+    "https://github.com/Illyism"
+  ],
+  "service_board": null,
+  "language": "en"
+}

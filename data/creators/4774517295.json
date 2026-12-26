@@ -1,0 +1,41 @@
+{
+  "x_user_id": "4774517295",
+  "handle": "mustafaergisi",
+  "display_name": "Mustafa Ergisi",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "OnDevice LLM",
+    "iOS",
+    "GGUF",
+    "语言模型"
+  ],
+  "summary": "开发 iPhone 应用 OnDevice LLM，让用户按手机可用内存选择模型，离线处理对话和文档。",
+  "verified_works": [
+    {
+      "title": "在 iPhone 上离线使用语言模型",
+      "description": "应用把模型下载到手机后，可在断网时进行对话、阅读文件或整理录音笔记。",
+      "url": "https://apps.apple.com/us/app/ondevice-llm-offline-ai-chat/id6761696880"
+    },
+    {
+      "title": "把 Hugging Face 上的 GGUF 模型装进手机",
+      "description": "说明怎样在手机上查找和添加 GGUF 模型，以及为什么要根据可用内存选择文件。",
+      "url": "https://ondevicellm.app/hugging-face-gguf-iphone"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T21:15:24+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/4774517295",
+    "https://x.com/mustafaergisi",
+    "https://x.com/mustafaergisi/status/2136450738435829972",
+    "https://ondevicellm.app/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
