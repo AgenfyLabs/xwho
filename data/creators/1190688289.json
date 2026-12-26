@@ -1,0 +1,34 @@
+{
+  "x_user_id": "1190688289",
+  "handle": "ygorhsr",
+  "display_name": "Ygor Henrique",
+  "vertical": "general",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "API testing",
+    "Software engineering"
+  ],
+  "summary": "工程师和独立开发者，写作讨论 API 测试工具和日常编程中的取舍。",
+  "verified_works": [
+    {
+      "title": "HTTP 接口测试客户端比较",
+      "description": "他从接口认证、JSON 返回值阅读和测试自动化等日常任务出发，比较几种客户端的使用方式。",
+      "url": "https://medium.com/better-programming/5-curl-alternative-api-testing-clients-baab811423e2"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-11-25T17:21:59+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1190688289",
+    "https://x.com/ygorhsr",
+    "https://x.com/ygorhsr/status/2125520361911677098",
+    "https://medium.com/@ygorhsr"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1926342211353837568",
+  "handle": "AditSavani16",
+  "display_name": "Adit Savani",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Presence",
+    "Android",
+    "AI coaching"
+  ],
+  "summary": "开发 Android 应用 Presence，帮助用户在模拟场景里练习口头表达和肢体语言。",
+  "verified_works": [
+    {
+      "title": "Presence 沟通练习助手",
+      "description": "用户可以排练面试、演讲、工作会议和日常对话，并参考 AI 教练对表达的反馈。",
+      "url": "https://play.google.com/store/apps/details?id=com.adit.presence"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T13:40:05+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1926342211353837568",
+    "https://x.com/AditSavani16",
+    "https://x.com/AditSavani16/status/2136698542123372745"
+  ],
+  "service_board": null,
+  "language": "en"
+}

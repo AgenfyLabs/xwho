@@ -1,0 +1,36 @@
+{
+  "x_user_id": "2883228803",
+  "handle": "_david__wright_",
+  "display_name": "David Wright",
+  "vertical": "general",
+  "role_tags": [],
+  "sub_tags": [
+    "Game development",
+    "Laravel"
+  ],
+  "summary": "软件开发者，连续用视频记录赛车游戏的多人比赛、观战和车辆外观功能。",
+  "verified_works": [
+    {
+      "title": "赛车游戏的涂装定制",
+      "description": "他在开发视频中展示了新增的车辆涂装选项，以及不同比赛组别可选的车型。",
+      "url": "https://x.com/_david__wright_/status/2130809359714144681"
+    },
+    {
+      "title": "在线赛车观战和裁判功能",
+      "description": "他展示在线比赛中供观众和赛道裁判使用的功能，补充驾驶之外的参与方式。",
+      "url": "https://x.com/_david__wright_/status/2130241747955728645"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-10T07:38:34+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2883228803",
+    "https://x.com/_david__wright_",
+    "https://x.com/_david__wright_/status/2130809359714144681"
+  ],
+  "service_board": null,
+  "language": "en"
+}

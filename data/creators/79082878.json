@@ -1,0 +1,34 @@
+{
+  "x_user_id": "79082878",
+  "handle": "Mohamed3nan",
+  "display_name": "Anan",
+  "vertical": "general",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "VS Code",
+    "DevDocs"
+  ],
+  "summary": "开发 VS Code 扩展 DevDocs Tab，让开发者在编辑器内查询选中代码的文档。",
+  "verified_works": [
+    {
+      "title": "DevDocs Tab 编辑器文档查询",
+      "description": "在编辑器中选中词语后，通过快捷键或右键菜单搜索 DevDocs，并在新标签页中查看结果。",
+      "url": "https://github.com/Mohamed3nan/DevDocs-Tab"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T20:56:56+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/79082878",
+    "https://x.com/Mohamed3nan",
+    "https://x.com/Mohamed3nan/status/2136808480006639857",
+    "https://github.com/Mohamed3nan"
+  ],
+  "service_board": null,
+  "language": "en"
+}

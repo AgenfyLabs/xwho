@@ -360,6 +360,19 @@ const associations = [
   ["1985827750515720192", ["MinionArts"]],
   ["1864353928001015809", ["HiringAnt", "RentPrompts"]],
   ["1850138735309930496", ["Summit AI Notes"]],
+  ["2005682764725772295", ["PostCred"]],
+  ["1926342211353837568", ["Presence"]],
+  ["190493046", ["ClipBo", "LiveTranslate Overlay"]],
+  ["1760527642619514880", ["TrenTorch"]],
+  ["1723615060709494784", ["Alchemyst AI"]],
+  ["1635008213023170560", ["PatientGPT"]],
+  ["2092824800666497024", ["phi coding agent"]],
+  ["1389815582334218243", ["EasyProcure"]],
+  ["2200516093", ["Layerize"]],
+  ["1811129640821399552", ["ProgressFolio"]],
+  ["1417911033696505860", ["Podsqueeze", "Audio Enhancer", "Flarecut"]],
+  ["1382736418930237441", ["Ottune", "PixelErase"]],
+  ["1730972369253212160", ["gitmuse"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -633,7 +646,7 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("locktfin")).toEqual(["locktfin"]);
   expect(names("文案对照")).toEqual(["INFLU"]);
   expect(names("自拍参考")).toEqual(["DanteShot"]);
-  expect(names("播客转写")).toEqual(["Transistor"]);
+  expect(names("播客转写")).toEqual(["Transistor", "Podsqueeze"]);
   expect(names("组间计时")).toEqual(["gymclaw"]);
   expect(names("AICanvas")).toEqual(["AI Canvas"]);
   expect(names("多媒体检测")).toEqual(["WasItAIGenerated"]);
@@ -762,6 +775,23 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("Hiring Ant")).toEqual(["HiringAnt"]);
   expect(names("Rent Prompts")).toEqual(["RentPrompts"]);
   expect(names("Summit Notes")).toEqual(["Summit AI Notes"]);
+  expect(names("一周口述起稿")).toEqual(["PostCred"]);
+  expect(names("Adit Presence")).toEqual(["Presence"]);
+  expect(names("剪贴板快捷操作")).toEqual(["ClipBo"]);
+  expect(names("LiveTransOverlay")).toEqual(["LiveTranslate Overlay"]);
+  expect(names("Tren Torch")).toEqual(["TrenTorch"]);
+  expect(names("Alchemyst Labs")).toEqual(["Alchemyst AI"]);
+  expect(names("K Health")).toEqual(["PatientGPT"]);
+  expect(names("pulseaiclub")).toEqual(["phi coding agent"]);
+  expect(names("采购单草稿")).toEqual(["EasyProcure"]);
+  expect(names("Layerize PSD")).toEqual(["Layerize"]);
+  expect(names("Progress Folio")).toEqual(["ProgressFolio"]);
+  expect(names("Pod Squeeze")).toEqual(["Podsqueeze"]);
+  expect(names("AudioEnhancer")).toEqual(["Audio Enhancer"]);
+  expect(names("Flare Cut")).toEqual(["Flarecut"]);
+  expect(names("Ottune GEO")).toEqual(["Ottune"]);
+  expect(names("Pixel Erase")).toEqual(["PixelErase"]);
+  expect(names("Git Muse")).toEqual(["gitmuse"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

@@ -1,0 +1,45 @@
+{
+  "x_user_id": "1417911033696505860",
+  "handle": "wbetiago",
+  "display_name": "Tiago Ferreira",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Podsqueeze",
+    "Audio Enhancer",
+    "Flarecut"
+  ],
+  "summary": "联合创办 Podsqueeze，也开发音频清理和短视频制作工具，关注播客内容的再利用。",
+  "verified_works": [
+    {
+      "title": "Podsqueeze 播客内容处理",
+      "description": "从录制的播客生成文字稿、短片和社交帖子，让创作者按平台重新整理同一期节目。",
+      "url": "https://podsqueeze.com/"
+    },
+    {
+      "title": "Audio Enhancer 录音处理",
+      "description": "这款音频工具可以调整音量、减少背景噪声，并处理口头停顿与填充词。",
+      "url": "https://audioenhancer.com/"
+    },
+    {
+      "title": "Flarecut 竖屏视频制作",
+      "description": "提供不同的短视频形式，支持为画面搭配配音和字幕。",
+      "url": "https://flarecut.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-14T21:59:22+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1417911033696505860",
+    "https://x.com/wbetiago",
+    "https://x.com/wbetiago/status/2132475537394135401",
+    "https://podsqueeze.com/media/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

@@ -14,6 +14,23 @@ export type Product = {
 export type WishEntry = Product & { handle: string; displayName: string };
 
 export const englishTopics: Record<string, string> = {
+  "口述起稿、周计划、帖子编辑": "Voice drafts, weekly planning, post editing",
+  "对话演练、表达反馈、肢体语言": "Conversation rehearsal, delivery feedback, body language",
+  "剪贴板操作、选中文字、截图处理": "Clipboard shortcuts, selected text, screenshot tools",
+  "会议悬浮字幕、语音转写、即时翻译": "Meeting caption overlay, transcription, live translation",
+  "机器学习练习、CUDA 题目、推理算子": "ML exercises, CUDA problems, inference kernels",
+  "对话记忆、客户上下文、信息检索": "Conversation memory, customer context, information retrieval",
+  "就诊信息、对话界面、预约衔接": "Intake information, conversational interface, appointment booking",
+  "终端编程、会话管理、插件接口": "Terminal coding, session management, plugin interfaces",
+  "库存提示、采购草稿、订单复核": "Stock alerts, purchase drafts, order review",
+  "景深分层、PSD 导出、透明图片": "Depth layers, PSD export, transparent images",
+  "提交时间线、作品记录、技能总结": "Commit timeline, project record, skill summaries",
+  "播客转写、片段剪辑、社交文案": "Podcast transcripts, clip editing, social copy",
+  "录音降噪、音量调整、停顿处理": "Noise reduction, level adjustment, pause editing",
+  "短视频模板、配音、字幕样式": "Short video templates, voiceover, caption styles",
+  "AI 引用、产品提及、内容覆盖": "AI citations, product mentions, content coverage",
+  "图片抠图、批量移除背景、透明 PNG": "Image cutouts, bulk background removal, transparent PNGs",
+  "提交说明、变更类型、本地模型": "Commit messages, change types, local models",
   "语义找回、语音笔记、收藏标签": "Semantic retrieval, voice notes, collection tags",
   "向量记忆、历史对话检索、MCP 接入": "Vector memory, past conversation search, MCP integration",
   "简历格式、内容反馈、关键词提示": "Résumé formatting, content feedback, keyword suggestions",

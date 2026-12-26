@@ -1,0 +1,36 @@
+{
+  "x_user_id": "1811129640821399552",
+  "handle": "sami_diriba",
+  "display_name": "Samuel Diriba",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "ProgressFolio",
+    "GitHub"
+  ],
+  "summary": "独立开发 ProgressFolio，用 GitHub 提交和项目活动整理个人作品记录。",
+  "verified_works": [
+    {
+      "title": "ProgressFolio 开发时间线",
+      "description": "接入仓库后，提交记录被整理成时间线，由 AI 起草功能变化、用到的技能和项目心得。",
+      "url": "https://progressfolio.vercel.app/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-12T19:43:18+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1811129640821399552",
+    "https://x.com/sami_diriba",
+    "https://x.com/sami_diriba/status/2131716521814585484",
+    "https://sami.pro.et/",
+    "https://x.com/sami_diriba/status/2100554419553096176"
+  ],
+  "service_board": null,
+  "language": "en"
+}

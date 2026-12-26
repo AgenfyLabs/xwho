@@ -1,0 +1,42 @@
+{
+  "x_user_id": "2092824800666497024",
+  "handle": "rodolfos_2genk",
+  "display_name": "yumosx",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "phi",
+    "Go",
+    "智能体"
+  ],
+  "summary": "参与开发终端编程智能体 phi，使用 Go 实现非交互运行、会话管理和引擎测试。",
+  "verified_works": [
+    {
+      "title": "phi 非交互运行与会话命令",
+      "description": "他在这次提交中增加了非交互运行和会话命令，并为引擎补充测试。",
+      "url": "https://github.com/pulseaiclub/phi/commit/7377fdc7bd59da426c7e5bd172960ad2d0b2b363"
+    },
+    {
+      "title": "phi 终端编程智能体介绍",
+      "description": "他介绍了终端界面、插件、子智能体与修改差异审阅等功能。",
+      "url": "https://x.com/rodolfos_2genk/status/2098389579682521161"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-12T20:08:17+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2092824800666497024",
+    "https://x.com/rodolfos_2genk",
+    "https://x.com/rodolfos_2genk/status/2109617146586443981",
+    "https://x.com/rodolfos_2genk/status/2098389579682521161",
+    "https://github.com/pulseaiclub/phi",
+    "https://github.com/yumosx"
+  ],
+  "service_board": null,
+  "language": "zh"
+}

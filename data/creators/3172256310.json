@@ -1,0 +1,33 @@
+{
+  "x_user_id": "3172256310",
+  "handle": "mohdalirauf",
+  "display_name": "Muhammad Ali Rauf",
+  "vertical": "general",
+  "role_tags": [
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Focused",
+    "Android"
+  ],
+  "summary": "独立开发专注工具 Focused，用用户选择的地点决定何时暂时限制干扰应用。",
+  "verified_works": [
+    {
+      "title": "Focused 地点触发演示",
+      "description": "他演示如何标记地点并选择应用，到达时启动限制，离开后自动恢复使用。",
+      "url": "https://x.com/mohdalirauf/status/2104918330947866846"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-09-29T20:56:52+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/3172256310",
+    "https://x.com/mohdalirauf",
+    "https://x.com/mohdalirauf/status/2104918330947866846"
+  ],
+  "service_board": null,
+  "language": "en"
+}

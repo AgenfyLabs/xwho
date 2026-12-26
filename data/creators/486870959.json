@@ -1,0 +1,34 @@
+{
+  "x_user_id": "486870959",
+  "handle": "mleitz1",
+  "display_name": "Mike Leitz",
+  "vertical": "general",
+  "role_tags": [
+    "founder"
+  ],
+  "sub_tags": [
+    "Databases",
+    "Software engineering"
+  ],
+  "summary": "工程师和技术管理者，记录生产系统中的性能问题以及团队如何确定优化优先级。",
+  "verified_works": [
+    {
+      "title": "仪表盘慢查询改造复盘",
+      "description": "团队起初低估了一个客户常用页面的重要性。他回顾了需求重新评估和把单条慢查询拆成多个并行查询的过程。",
+      "url": "https://x.com/mleitz1/status/2133558964788908364"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:56:21+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/486870959",
+    "https://x.com/mleitz1",
+    "https://x.com/mleitz1/status/2136838531242942827",
+    "https://mikeleitz.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

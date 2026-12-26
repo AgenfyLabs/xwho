@@ -1,0 +1,40 @@
+{
+  "x_user_id": "1389815582334218243",
+  "handle": "17Anuragmishra",
+  "display_name": "Anurag Mishra",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "RiderConnect",
+    "EasyProcure",
+    "ERP"
+  ],
+  "summary": "软件开发者，参与制作团体出行地图和辅助库存管理、采购下单的工具。",
+  "verified_works": [
+    {
+      "title": "RiderConnect 团体出行地图",
+      "description": "同行成员能在地图上互相分享位置，并在队伍间距超过设定范围时收到提醒。",
+      "url": "https://github.com/17AnuragMishra/riderconnect"
+    },
+    {
+      "title": "EasyProcure 采购协作工具",
+      "description": "演示案例从库存不足提示开始，由采购助手起草订单，把判断依据交给团队复核。",
+      "url": "https://easyprocure.in/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-19T00:09:22+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1389815582334218243",
+    "https://x.com/17Anuragmishra",
+    "https://x.com/17Anuragmishra/status/2133957804839031243",
+    "https://github.com/17AnuragMishra"
+  ],
+  "service_board": null,
+  "language": "en"
+}
