@@ -1,0 +1,32 @@
+{
+  "x_user_id": "1764021802257330177",
+  "handle": "ayaan_is_a_dev",
+  "display_name": "Mohammad Ayaan Noor",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Three.js",
+    "GLSL",
+    "WebGL"
+  ],
+  "summary": "创意开发者，用 Three.js 和着色器制作实时图形，分享粒子在流场中的运动效果。",
+  "verified_works": [
+    {
+      "title": "流场粒子模拟练习",
+      "description": "用 JavaScript、Three.js 和 GLSL 实时计算粒子运动，演示中注明参考了 Bruno Simon 的作品。",
+      "url": "https://x.com/ayaan_is_a_dev/status/2080993410056691870"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-04T00:55:07+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1764021802257330177",
+    "https://x.com/ayaan_is_a_dev",
+    "https://x.com/ayaan_is_a_dev/status/2128533502874603973"
+  ],
+  "service_board": null,
+  "language": "en"
+}

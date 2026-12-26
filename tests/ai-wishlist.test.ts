@@ -420,6 +420,17 @@ const associations = [
   ["1938827527994384387", ["The Artifact"]],
   ["1791100529948479489", ["Prefer"]],
   ["2905837002", ["Pokobot"]],
+  ["1844017390092271616", ["Feeqd"]],
+  ["1139968142703243265", ["TourSync", "Tattooist", "Insect Identifier"]],
+  ["1650376699580936192", ["Sona UI"]],
+  ["2729480450", ["Vocasun"]],
+  ["361311792", ["Domainiom", "Postivate"]],
+  ["1713767384849485824", ["OpenFix.AI"]],
+  ["1457655137334333444", ["Masters AI"]],
+  ["1599892120202010624", ["ShipDocs"]],
+  ["2480319486", ["Marketing Skills"]],
+  ["1409436325", ["Traccia"]],
+  ["1857516996755165184", ["Feectory"]],
 ] as const;
 const people = associations.map(([x_user_id], index) => creator({
   x_user_id, handle: `Maker_${String(index).padStart(4, "0")}`, display_name: `Person ${String(index).padStart(4, "0")}`, language: "en",
@@ -895,6 +906,20 @@ it("按产品、公司别名、账号和建议方向搜索，可与分类组合"
   expect(names("theartifact.art")).toEqual(["The Artifact"]);
   expect(names("TryPrefer")).toEqual(["Prefer"]);
   expect(names("Poko Bot")).toEqual(["Pokobot"]);
+  expect(names("FeeqdKit")).toEqual(["Feeqd"]);
+  expect(names("TourSync App")).toEqual(["TourSync"]);
+  expect(names("Tattooist AI")).toEqual(["Tattooist"]);
+  expect(names("Insect Identifier Bug AI")).toEqual(["Insect Identifier"]);
+  expect(names("SonaUI")).toEqual(["Sona UI"]);
+  expect(names("Vocasun SRS")).toEqual(["Vocasun"]);
+  expect(names("Domainiom AI")).toEqual(["Domainiom"]);
+  expect(names("Postivate AI")).toEqual(["Postivate"]);
+  expect(names("OpenFix AI")).toEqual(["OpenFix.AI"]);
+  expect(names("Masters.chat")).toEqual(["Masters AI"]);
+  expect(names("ShipDocs.sh")).toEqual(["ShipDocs"]);
+  expect(names("MarketingSkills")).toEqual(["Marketing Skills"]);
+  expect(names("Traccia AI")).toEqual(["Traccia"]);
+  expect(names("Feectory AI")).toEqual(["Feectory"]);
   expect(names("龙虾")).toEqual(["OpenClaw"]);
   expect(names("Dify 插件市场")).toEqual(["Dify"]);
   expect(names("Lobe Chat")).toEqual(["LobeHub"]);

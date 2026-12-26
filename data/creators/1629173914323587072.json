@@ -1,0 +1,45 @@
+{
+  "x_user_id": "1629173914323587072",
+  "handle": "coderustle",
+  "display_name": "Madalin Popa",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Go",
+    "Python",
+    "DevOps"
+  ],
+  "summary": "DevOps 工程师，维护 Go 记账工具和 Python 设计模式示例，关注终端与自托管应用。",
+  "verified_works": [
+    {
+      "title": "gocost 终端记账工具",
+      "description": "在终端记录房租、订阅等经常性支出，并查看每月合计。",
+      "url": "https://github.com/madalinpopa/gocost"
+    },
+    {
+      "title": "gocost 自托管网页版",
+      "description": "在浏览器里按月查看经常性和一次性开销，数据保存在自己部署的应用中。",
+      "url": "https://github.com/madalinpopa/gocost-web"
+    },
+    {
+      "title": "Python 设计模式示例集",
+      "description": "用 Python 示例说明仓储模式、服务层、工作单元和事件如何组织代码。",
+      "url": "https://github.com/madalinpopa/py-patterns"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-20T02:18:32+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1629173914323587072",
+    "https://x.com/coderustle",
+    "https://x.com/coderustle/status/2134352697893568520",
+    "https://github.com/madalinpopa"
+  ],
+  "service_board": null,
+  "language": "en"
+}

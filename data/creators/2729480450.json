@@ -1,0 +1,38 @@
+{
+  "x_user_id": "2729480450",
+  "handle": "aesatiroglu",
+  "display_name": "Ahmet E.",
+  "vertical": "ai-dev",
+  "role_tags": [],
+  "sub_tags": [
+    "Vocasun",
+    "Navo",
+    "CLI"
+  ],
+  "summary": "开发词汇练习平台 Vocasun 和本地项目检查工具 Navo，在个人项目笔记中讲解实现过程。",
+  "verified_works": [
+    {
+      "title": "Vocasun 词汇练习平台",
+      "description": "将英式发音听辨、拼写回忆和主动写作结合起来，按学习者的记忆情况安排复习。",
+      "url": "https://ahmete.com/en/projects/vocasun"
+    },
+    {
+      "title": "Navo 本地项目检查",
+      "description": "从命令行汇总多包项目的文档、环境配置和依赖状态，便于维护者在本地检查。",
+      "url": "https://ahmete.com/en/projects/navo"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-25T07:43:46+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2729480450",
+    "https://x.com/aesatiroglu",
+    "https://x.com/aesatiroglu/status/2136246485683503227",
+    "https://vocasun.com/"
+  ],
+  "service_board": null,
+  "language": "en"
+}

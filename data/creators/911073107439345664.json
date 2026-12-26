@@ -1,0 +1,35 @@
+{
+  "x_user_id": "911073107439345664",
+  "handle": "brol1dev",
+  "display_name": "Eric Vargas",
+  "vertical": "general",
+  "role_tags": [
+    "founder",
+    "indie-dev"
+  ],
+  "sub_tags": [
+    "Scroll Survival",
+    "Mobile apps"
+  ],
+  "summary": "独立开发 Scroll Survival，尝试用村庄成长的游戏机制帮助用户在专注时段暂时停用指定应用。",
+  "verified_works": [
+    {
+      "title": "Scroll Survival 专注应用",
+      "description": "选择需要暂停使用的应用，完成专注时段后回到自己的虚拟村庄，查看村庄的变化。",
+      "url": "https://scrollsurvival.com/"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-17T11:33:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/911073107439345664",
+    "https://x.com/brol1dev",
+    "https://x.com/brol1dev/status/2133405073556332595",
+    "https://x.com/brol1dev/status/2121404188810706978"
+  ],
+  "service_board": null,
+  "language": "en"
+}

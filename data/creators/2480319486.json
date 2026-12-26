@@ -1,0 +1,42 @@
+{
+  "x_user_id": "2480319486",
+  "handle": "coreyhainesco",
+  "display_name": "Corey Haines",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "founder",
+    "oss-author"
+  ],
+  "sub_tags": [
+    "Marketing Skills",
+    "AI agents",
+    "SaaS"
+  ],
+  "summary": "营销工具和开源项目作者，开发 Marketing Skills，把文案、转化分析和内容优化方法整理成智能体可用的任务说明。",
+  "verified_works": [
+    {
+      "title": "Marketing Skills 营销技能库",
+      "description": "按具体任务整理营销步骤，覆盖网页文案、转化流程检查、搜索优化和数据分析。",
+      "url": "https://github.com/coreyhaines31/marketingskills"
+    },
+    {
+      "title": "Scholion Bible 阅读器演示",
+      "description": "展示点选词语后如何查看希腊语或希伯来语词条，并在阅读时查阅相关段落和笔记。",
+      "url": "https://x.com/coreyhainesco/status/2136816844715737566"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T23:29:02+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/2480319486",
+    "https://x.com/coreyhainesco",
+    "https://x.com/coreyhainesco/status/2136846757367775670",
+    "https://marketing-skills.com/",
+    "https://x.com/coreyhainesco/status/2013272998191812906"
+  ],
+  "service_board": null,
+  "language": "en"
+}

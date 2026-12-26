@@ -1,0 +1,35 @@
+{
+  "x_user_id": "1713767384849485824",
+  "handle": "adil_kadival",
+  "display_name": "Adil Kadival",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "OpenFix.AI",
+    "GitHub",
+    "智能体"
+  ],
+  "summary": "AI 工程师，开发面向开源维护者的 OpenFix.AI，关注代码任务的拆分和结果验证。",
+  "verified_works": [
+    {
+      "title": "OpenFix.AI 维护任务规划",
+      "description": "开发中的工具结合仓库内容和 GitHub 议题，提出修改步骤和相关文件，供维护者审核。",
+      "url": "https://github.com/adilkadivala/open-fix"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-12-26T22:30:00+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/1713767384849485824",
+    "https://x.com/adil_kadival",
+    "https://x.com/adil_kadival/status/2136831901742563490",
+    "https://github.com/adilkadivala"
+  ],
+  "service_board": null,
+  "language": "en"
+}

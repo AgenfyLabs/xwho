@@ -1,0 +1,40 @@
+{
+  "x_user_id": "15049831",
+  "handle": "dakoller",
+  "display_name": "Daniel Koller",
+  "vertical": "ai-dev",
+  "role_tags": [
+    "oss-author"
+  ],
+  "sub_tags": [
+    "OPDS",
+    "FastAPI",
+    "ScanPay"
+  ],
+  "summary": "开发自托管工具，从电子书目录到志愿者活动的收款界面，记录如何把现成服务接入日常设备。",
+  "verified_works": [
+    {
+      "title": "Audiobookshelf 到 OPDS 的桥接实验",
+      "description": "把已有的电子书收藏转换为兼容阅读器能访问的 OPDS 目录，避免为不同设备另存一套书库。",
+      "url": "https://dakoller.net/projects/audiobookshelf-opds/"
+    },
+    {
+      "title": "ScanPay 志愿活动收款工具",
+      "description": "为活动商品生成可打印的二维码，志愿者扫码后在关联的读卡器上发起结账。",
+      "url": "https://github.com/dakoller/scanpay"
+    }
+  ],
+  "quote": null,
+  "followers_snapshot": null,
+  "verification_tier": "deep-verified",
+  "claim_status": "unclaimed",
+  "last_post_at": "2026-10-29T16:00:39+08:00",
+  "lead_sources": [
+    "https://x.com/i/user/15049831",
+    "https://x.com/dakoller",
+    "https://x.com/dakoller/status/2115715423089877004",
+    "https://dakoller.net/projects/scanpay/"
+  ],
+  "service_board": null,
+  "language": "en"
+}
